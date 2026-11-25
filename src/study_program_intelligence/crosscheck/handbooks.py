@@ -256,8 +256,8 @@ def results():
     m = d.merge(A[["row_id", "verdict", "emi_modules"]].rename(columns={"verdict": "a", "emi_modules": "a_mod"}), on="row_id") \
          .merge(B[["row_id", "verdict", "emi_modules"]].rename(columns={"verdict": "b", "emi_modules": "b_mod"}), on="row_id")
     m["agree"] = m.a == m.b
-    tr_p = VDIR / "handbook_reviews" / "third_reader.csv"
-    tr = pd.read_csv(tr_p).set_index("row_id") if tr_p.exists() else pd.DataFrame(columns=["verdict", "emi_modules"])
+    tr_fs = sorted((VDIR / "handbook_reviews").glob("third_reader*.csv"))
+    tr = pd.concat([pd.read_csv(f) for f in tr_fs]).set_index("row_id") if tr_fs else pd.DataFrame(columns=["verdict", "emi_modules"])
     if len(tr):
         tr["verdict"] = tr.verdict.str.strip().str.lower()
     def final(r):
@@ -285,9 +285,14 @@ def results():
         worst = el_best.tail(k).mean() if k else 0.0
         ov = lambda e: (num_c + e * need_el) / (den_c + need_el) if den_c + need_el else float("nan")
         # one-programme share: covered credits (compulsory + elective share) by the EMI programme of the first named module
+        prog_of = lambda s: s.final_mod.astype(str).str.split().str[0].map(cat.programme)
         cov = comp[comp.final == "covered"].copy()
-        cov["prog"] = cov.final_mod.astype(str).str.split().str[0].map(cat.programme)
+        cov["prog"] = prog_of(cov)
         by = cov.groupby("prog").ects.sum()
+        if len(elec) and need_el:   # electives count with the same weight as in the overlap
+            ce = elec[elec.final == "covered"].copy()
+            ce["prog"] = prog_of(ce)
+            by = by.add(ce.groupby("prog").size() / len(elec) * need_el, fill_value=0)
         one = (by.max() / (den_c + need_el)) if len(by) else 0.0
         out.append({"ref": ref, "kind": g.kind.iloc[0], "reference": g.reference.iloc[0], "modules": len(g),
                     "agreement": g.agree.mean(), "kappa": kappa(g.a.where(g.a.isin(CATS)), g.b.where(g.b.isin(CATS))),

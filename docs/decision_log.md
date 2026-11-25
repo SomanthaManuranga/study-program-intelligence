@@ -496,3 +496,8 @@ Decided by: Poovallal (method); corrections as stated.
 - Rule: compulsory modules count with their credits; the elective credits a student must take (programme credits minus compulsory credits) count at the average mark of all listed electives. Best and worst elective choice are reported as a check. Placeholder modules without content ("Wahlpflichtmodul 1") are marked like any other module (usually "unclear") and excluded from the denominator.
 - Aalen: only the four core modules and the overall compulsory part are compulsory; specialisation modules count as electives; duplicates removed.
 - Decided before marking; Poovallal agreed to the handbook test on 2026-11-17.
+
+## 2026-11-25: Handbook test, one-programme share includes electives (method fix)
+
+- The one-programme share counted covered compulsory credits only. For elective-heavy Masters (TH Nürnberg Informatik: only project and thesis are compulsory) it showed 0 %, which is meaningless. Electives now count with the same weight as in the overlap (share of covered electives per EMI programme x elective credits needed).
+- Found while computing the Informatik results, before the third reader ran. The IT-Sicherheit shares are recomputed with the same rule and reported with both values.
