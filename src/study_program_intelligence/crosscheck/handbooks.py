@@ -19,6 +19,10 @@ REFS = {
     "itsec_ba_thws": ("IT-Sicherheit | BA", "TH Würzburg-Schweinfurt, Informationssicherheit (B.Sc.)", RAW / "handbook_test" / "itsec_ba_thws.pdf", "thws"),
     "itsec_ma_thd": ("IT-Sicherheit | MA", "TH Deggendorf, Cyber Security (M.Eng., part-time)", RAW / "handbook_test" / "itsec_ma_thd.pdf", "thd"),
     "itsec_ma_aalen": ("IT-Sicherheit | MA", "Hochschule Aalen, Cyber Security (M.Sc., part-time)", RAW / "handbook_test" / "itsec_ma_aalen.pdf", "aalen"),
+    "inf_ba_othr": ("Informatik | BA", "OTH Regensburg, Informatik (B.Sc.)", RAW / "handbook_test" / "inf_ba_othr.pdf", "othr"),
+    "inf_ba_thn": ("Informatik | BA", "TH Nürnberg, Informatik (B.Sc.)", RAW / "handbook_test" / "inf_ba_thn.pdf", "thn"),
+    "inf_ma_othr": ("Informatik | MA", "OTH Regensburg, Informatik (M.Sc.)", RAW / "handbook_test" / "inf_ma_othr.pdf", "othr"),
+    "inf_ma_thn": ("Informatik | MA", "TH Nürnberg, Informatik (M.Sc.)", RAW / "handbook_test" / "inf_ma_thn.pdf", "thn"),
 }
 CONTENT_START = re.compile(r"(Lerninhalte|Inhalte der Lehrveranstaltung|Inhalte|Lehrinhalte|Qualifikationsziele des Moduls|Modulziele)")
 CONTENT_STOP = re.compile(r"(Literatur|Lehr- und Lernmethoden|Lehrmethoden|Prüfungsform|Enthaltene Lehrveranstaltungen|Empfohlene Literatur)")
@@ -100,7 +104,56 @@ def parse_aalen(path):
     return rows
 
 
-PARSERS = {"thd": parse_thd, "thws": parse_thws, "aalen": parse_aalen}
+def parse_othr(path):
+    """OTH Regensburg: an overview page per module (name, type, ECTS), then sub-module pages with the content."""
+    pages = _pages(path)
+    rows, cur = [], None
+    for full, _ in pages:
+        if "Modulbezeichnung (ggf. englische Bezeichnung)" in full:
+            if cur:
+                rows.append(cur)
+            after = full.split("Modulbezeichnung (ggf. englische Bezeichnung)", 1)[1].split("Modulverantwortliche", 1)[0]
+            lines = [x.strip() for x in after.splitlines()[1:] if x.strip()]
+            name = " ".join(lines)
+            name = re.sub(r"\s+(?=[A-Z0-9_]*[0-9_][A-Z0-9_]*$|[A-Z]{2,6}$)\S+$", "", name)   # trailing module code
+            name = re.sub(r"^[IV]+(\.\d+)+\s*", "", name).strip()
+            table = full.split("[ECTS-Credits]", 1)[1] if "[ECTS-Credits]" in full else ""
+            table = re.split(r"Zugeordnete Teilmodule|Verpflichtende Voraussetzungen|Empfohlene Vorkenntnisse|Inhalte", table)[0]
+            row = next((l for l in table.splitlines() if re.search(r"\d", l)), "")
+            ects = re.findall(r"(\d+(?:[.,]\d+)?)\s*$", row.strip())
+            mt = re.search(r"^(Wahlpflichtmodul|Pflichtmodul|Wahlpflicht|Pflicht)\b", table, re.M)
+            typ = "elective" if mt and "Wahl" in mt.group(1) else "compulsory"
+            cur = {"module_no": "", "title": name, "ects": float(ects[-1].replace(",", ".")) if ects else None, "type": typ,
+                   "_page": full, "_text": ""}
+        elif cur:
+            cur["_text"] += "\n" + full
+    if cur:
+        rows.append(cur)
+    for i, r in enumerate(rows):
+        r["module_no"] = f"M{i + 1:03d}"
+        page = r.pop("_page")
+        r["content"] = clean(r.pop("_text")) if "Teilmodul" in page and r.get("_text", "") != "" else clean(page)
+    return rows
+
+
+def parse_thn(path):
+    """TH Nürnberg: each module starts with 'Studiengang ... Informatik', the area lines, then 'Modul <name>'."""
+    pages = _pages(path)
+    text = "\n".join(f for f, _ in pages)
+    starts = list(re.finditer(r"^Studiengang (?:Bachelor|Master) Informatik\n((?:(?!Modul )[^\n]*\n){0,4})Modul (.+)$", text, re.M))
+    rows = []
+    for i, m in enumerate(starts):
+        block = text[m.start(): starts[i + 1].start() if i + 1 < len(starts) else len(text)]
+        lp = re.search(r"^Leistungspunkte\s+(\d+(?:[.,]\d+)?)", block, re.M)
+        area = m.group(1)
+        typ = "elective" if re.search(r"Wahl|Kernmodul|Schwerpunkt|Vertief|frei wählbar", area) else "compulsory"
+        body = re.sub(r"^(Lernziel|Inhalt)", r"Inhalte \1", block, flags=re.M)
+        rows.append({"module_no": f"N{i + 1:03d}", "title": m.group(2).strip(), "ects": float(lp.group(1).replace(",", ".")) if lp else None,
+                     "type": typ, "area": " / ".join(x for x in area.splitlines() if x.strip()), "content": clean(body)})
+    return rows
+
+
+PARSERS = {"thd": parse_thd, "thws": parse_thws, "aalen": parse_aalen, "othr": parse_othr, "thn": parse_thn}
 
 
 def main():
@@ -115,6 +168,22 @@ def main():
     a = d.ref == "itsec_ma_aalen"
     d.loc[a, "type"] = ["compulsory" if n in aalen_core else "elective" for n in d.loc[a, "module_no"]]
     d = d.drop_duplicates(["ref", "module_no"]).reset_index(drop=True)
+    # OTH Regensburg: catalogue modules are electives (BA: specialisation 'VT' modules after the thesis; MA: sections II/III)
+    for ref in ("inf_ba_othr", "inf_ma_othr"):
+        g = d.index[d.ref == ref]
+        thesis = [i for i in g if re.search(r"Bachelorarbeit|Masterarbeit", str(d.at[i, "title"]))]
+        if ref == "inf_ba_othr" and thesis:
+            d.loc[[i for i in g if i > thesis[0]], "type"] = "elective"
+        if ref == "inf_ma_othr":
+            core = r"Projektstudium|Wissenschaftliches Seminar|Masterseminar|Masterarbeit|Wahlpflichtmodul"
+            d.loc[[i for i in g if not re.search(core, str(d.at[i, "title"]))], "type"] = "elective"
+            d.loc[[i for i in g if re.search(r"Projektstudium|Seminar|Masterarbeit", str(d.at[i, "title"]))], "type"] = "compulsory"
+    # OTH Regensburg BA: the practical semester shows no credits on its overview page; its sub-modules give 24 + 2
+    d.loc[(d.ref == "inf_ba_othr") & d.title.str.startswith("Praktisches Studiensemester"), "ects"] = 26.0
+    # placeholder slots ("Wahlpflichtmodul 1", "Vorlage"): elective slots, not compulsory content
+    slot = d.title.astype(str).str.contains(r"Wahlpflichtmodul\s*\d*$|^Vorlage$|Fachbezogenes Wahlpflichtmodul", regex=True)
+    has_el = d.groupby("ref").type.transform(lambda s: (s == "elective").any())
+    d.loc[slot & has_el, "type"] = "slot"
     d.insert(0, "row_id", [f"H{i:04d}" for i in range(len(d))])
     d.to_csv(VDIR / "handbook_modules.csv", index=False)
     return d
@@ -165,7 +234,8 @@ def packets(n_suggest: int = 8, max_rows: int = 32, seed: int = 2026):
     return pd.DataFrame(man)
 
 
-TOTAL_CREDITS = {"itsec_ba_thd": 210, "itsec_ba_thws": 210, "itsec_ma_thd": 90, "itsec_ma_aalen": 90}
+TOTAL_CREDITS = {"itsec_ba_thd": 210, "itsec_ba_thws": 210, "itsec_ma_thd": 90, "itsec_ma_aalen": 90,
+                 "inf_ba_othr": 210, "inf_ba_thn": 210, "inf_ma_othr": 90, "inf_ma_thn": 90}
 HSCORE = {"covered": 1.0, "partly": 0.5, "new": 0.0}
 HORDER = {"new": 0, "unclear": 1, "partly": 2, "covered": 3}
 
@@ -203,7 +273,7 @@ def results():
     for ref, g in m.groupby("ref"):
         j = g[g.final != "unclear"]
         comp, elec = j[j.type == "compulsory"], j[j.type == "elective"]
-        comp_cr = g[g.type == "compulsory"].ects.sum()
+        comp_cr = g[g.type == "compulsory"].ects.fillna(0).sum()
         need_el = max(TOTAL_CREDITS[ref] - comp_cr, 0) if len(g[g.type == "elective"]) else 0
         sc = lambda x: x.final.map(HSCORE)
         num_c, den_c = (comp.ects * sc(comp)).sum(), comp.ects.sum()
