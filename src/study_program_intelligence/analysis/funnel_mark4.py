@@ -180,6 +180,8 @@ def read_marks(k, rows_wanted: set[str] | None = None) -> pd.DataFrame:
         m[c] = m[c].str.lower()
     cat, tt = set(pd.read_csv(CAT_TABLE)["number"]), set(pd.read_csv(TT_TABLE)["number"])
     errors = []
+    if str(k) == "c":                                       # K8: a row in several pairs keeps the facts of its lowest-numbered pair
+        m = m.drop_duplicates("row", keep="first").reset_index(drop=True)
     if m["row"].duplicated().any():
         errors.append(f"rows marked twice: {sorted(m.loc[m['row'].duplicated(), 'row'])[:5]}")
     for r in m.itertuples():

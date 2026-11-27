@@ -15,7 +15,7 @@ Code: `analysis/funnel_mark4.py`.
 | K5 | Topic of a covered row | its covering module(s) if the reader leaves it empty |
 | K6 | Facts compared between readers (sample_pass, third reader) | covered or not; topic none or not none; parent_field; lab; general; and, for a row both call covered, whether the covering modules pass the size test. Which E numbers are named, and E1 against E2, are not compared |
 | K7 | Size test | the covering modules' catalogue ECTS together are at least the module's ECTS |
-| K8 | Consistency pass | pairs of rows from different references whose titles are equal after `title_merge.normalise`, or that share a content word of `title_words` with a topic on one side and none on the other; at most 120 pairs, the pairs with equal titles first, then by row number |
+| K8 | Consistency pass | pairs of rows from different references whose titles are equal after `title_merge.normalise`, or that share a content word of `title_words` with a topic on one side and none on the other; at most 120 pairs, the pairs with equal titles first, then by row number; a row in several pairs keeps the facts of its lowest-numbered pair |
 | K9 | Person-check sheet | `version_4.person_check`; rows of the candidates in the band under strict x content; English side by side; the persons record the same facts |
 
 ## Criteria
