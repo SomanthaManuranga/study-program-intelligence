@@ -379,7 +379,7 @@ def readings(f: pd.DataFrame, mark: str, size: str, ce: dict) -> pd.DataFrame:
     """One combination: per row covered / N / new / lab / general, and whether it counts."""
     cov = f["covered"].isin(["E1", "E2"])
     if size == "size":
-        cov = cov & [size_pass(c, e, ce) for c, e in zip(f["covering"], f["ects"])]
+        cov = cov & np.array([size_pass(c, e, ce) for c, e in zip(f["covering"], f["ects"])], dtype=bool)
     gen, lab = f["general"].eq("yes"), f["lab"].eq("yes")
     topic = f["topic"].ne("none") | (f["covered"].isin(["E1", "E2"]) & ~cov)            # a row covered by content only has its covering modules as topic
     n = ~cov & ~gen & ~lab & (topic | (f["parent_field"].eq("yes") if mark == "lenient" else False))
