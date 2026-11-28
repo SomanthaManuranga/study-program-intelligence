@@ -989,18 +989,18 @@ on the compared facts of 570 rows (89 %); a blind third reader settled the 72 ot
 pairs of rows with the same or a related title side by side (51 equal titles); 143 rows got their facts there.
 Marks: `docs/funnel4_marks_1_*`, `_2_*`, `_3_*`, `_c_*.csv`.
 
-**Result under the four combinations (AI facts only):**
+**Result under the four combinations (AI facts only; figures after the W7 fixes):**
 
-| Candidate (order) | Overlap strict x content | Overlap strict x size | Outside teaching X, strict | Verdict |
-|---|---|---|---|---|
-| Cybersecurity bachelor (2) | 58-76 % | 53-58 % | 6-10 ECTS | conditional: passes only when new modules in EMI's parent field count as teachable (lenient), size reading included |
-| Business analytics and data science bachelor (3) | 41 % | 38 % | 62 ECTS | fail |
-| Elektrotechnik bachelor (5) | 76-79 % | 71-75 % | 13 ECTS, and lab rows | fail (labs EMI does not have) |
-| Systems engineering bachelor (10) | 43 % | 37 % | 23 ECTS, and lab rows | fail |
-| Data science bachelor (18) | 55-77 % | 38-47 % | 6-12 ECTS | conditional: passes only under lenient x content |
-| Computational / software engineering bachelor (19) | 33-43 % | 26-30 % | 35 ECTS | fail |
-| Communication and social media bachelor (20) | 43-47 % | 33-36 % | 33 ECTS | fail |
-| Informatik bachelor (control, 25) | 77 % | 66-68 % | 0 / 6 ECTS | conditional: passes under lenient x size; under strict it passes on TH Ingolstadt (X 0) but not on HFT Stuttgart (X 6) |
+| Candidate (order) | Overlap strict x content | Overlap strict x size | Outside teaching X, strict x size | X, lenient x size | Verdict |
+|---|---|---|---|---|---|
+| Cybersecurity bachelor (2) | 58-76 % | 53-59 % | 10.0 ECTS | 0 | conditional: passes when new modules in EMI's parent field count as teachable (lenient), size reading included |
+| Business analytics and data science bachelor (3) | 41 % | 38 % | 61.0 ECTS | 46.0 | fail |
+| Elektrotechnik bachelor (5) | 76-79 % | 71-80 % | 7.0 ECTS | 0.5 | fail (5 rows need labs EMI does not have; outside teaching) |
+| Systems engineering bachelor (10) | 43 % | 38 % | 21.5 ECTS | 8.2 | fail (lab rows; outside teaching; below 40 % by size) |
+| Data science bachelor (18) | 55-77 % | 38-47 % | 11.3 ECTS | 0 | conditional: passes only under lenient x content (below 40 % by size on one handbook) |
+| Computational / software engineering bachelor (19) | 33-43 % | 26-30 % | 35.0 ECTS | 10.2 | fail |
+| Communication and social media bachelor (20) | 43-47 % | 34-36 % | 29.7 ECTS | 26.4 | fail |
+| Informatik bachelor (control, 25) | 77 % | 67-68 % | 5.3 ECTS | 0 | conditional: passes under lenient x size; under strict it passes on TH Ingolstadt (X 0) but not on HFT Stuttgart |
 
 **No candidate is a firm existing-resources passer** (strict marking and size reading). Every conditional verdict
 is "pending person check": 190 rows decide outside teaching; 40 of them, drawn in proportion, are on the persons'
