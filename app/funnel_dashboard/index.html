@@ -547,13 +547,13 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
       li("fact", `${inside.length} candidates from the best ${R.top}, plus an Informatik bachelor for comparison, were checked: ${D.readers.rows} modules of ${D.books.length} real module handbooks. ${D.checked.filter((c) => c.passes && !c.control).length} of the ${inside.length} passes.`),
       li("fact", `Cybersecurity, the best-ranked of the checked candidates, fails, by the readers' marks, only on one compulsory IT-law module in each handbook (${n0(cyber["no suitable teacher"])} credits) that no EMI teacher can teach.`),
       li("fact", `${failOne.map((c) => c.label).join(", ")} meet every other condition; they fail only because some modules have no suitable EMI teacher.`),
-      li("fact", `German first-years in the data science field in Bavaria grew by about ${nf(W.trend)} % a year (${D["built from"]["statistics window"]})${W["trend validated"] ? "; the trend passed the reliability test" : "; the trend did not pass the reliability test"}.`),
+      li("fact", `German first-years in the subjects of the data science field in Bavaria grew by about ${nf(W.trend)} % a year (${D["built from"]["statistics window"]})${W["trend validated"] ? "; the trend passed the reliability test" : "; the trend did not pass the reliability test"}.`),
       li("reading", `The answer depends on how the rules are read: data science holds in ${winPasses.length} of ${D.sensitivity.length} rule readings.`),
     ].join("");
     $("#ovChallenges").innerHTML = [
       li("model", `The model expects ${nf(W["first-years"])} first-years, only just above the minimum of ${n0(R["min cohort"])}.`),
       li("fact", `Competition: ${n0(W["similar 150"])} similar programmes within 150 km, against ${n0(cyber["similar 150"])} for cybersecurity (count not validated).`),
-      li("fact", `German first-years in the field's subjects fell by ${pc(1 - ws.values[ws.values.length - 1] / ws.values[ws.values.length - 2], 1)} from ${ws.years[ws.years.length - 2]} to ${ws.years[ws.years.length - 1]}, the last year of the series.`),
+      li("fact", `German first-years in data science's subjects in Bavaria fell by ${pc(1 - ws.values[ws.values.length - 1] / ws.values[ws.values.length - 2], 1)} from ${ws.years[ws.years.length - 2]} to ${ws.years[ws.years.length - 1]}, the last year of the series.`),
       li("reading", `Up to ${pc(W["one-programme share"])} of it is taught in ${W["one programme"] === "KI family" ? "OTH's AI programmes" : "one existing OTH programme"} today, so some students may move from there. Above ${pc(W["break-even"])} from OTH, fewer than ${n0(R["recommend if new"])} would be new.`),
     ].join("");
     $("#ovOpps").innerHTML = [
@@ -672,7 +672,7 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
     }, true);
     c.off("click"); c.on("click", (p) => { state.sel = list[p.dataIndex].id; refreshCheck(); });
   }
-  const STAT = [["taught", "Already taught", "s1"], ["general", "General (thesis, internship)", "muted"], ["N", "New, EMI teacher suitable", "s3"], ["new", "No suitable EMI teacher", "bad"], ["lab", "Needs a lab EMI lacks", "s2"]];
+  const STAT = [["taught", "Already taught", "s1"], ["general", "General (languages, soft skills, academic writing)", "muted"], ["N", "New, EMI teacher suitable", "s3"], ["new", "No suitable EMI teacher", "bad"], ["lab", "Needs a lab EMI lacks", "s2"]];
   function drawBooks() {
     const t = T(), c = chart("chBooks"); if (!c) return;
     $("#bookLegend").innerHTML = STAT.map(([k, n, col]) => `<span><i style="background:var(--${col === "muted" ? "mark-muted" : col})"></i>${n}</span>`).join("");

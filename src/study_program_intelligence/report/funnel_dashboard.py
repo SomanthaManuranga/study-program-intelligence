@@ -54,7 +54,7 @@ VARIANT_TEXT = {"final frame": "The agreed rules (final decision)",
                 "teaching assignments up to 10 ECTS allowed": "Hired teachers allowed for up to 10 credits",
                 "minimum cohort 25": "At least 25 first-years instead of 20",
                 "80 % end on one existing programme": "The 80 % limit applied to one existing programme"}
-STATUS = {"taught": "Already taught at EMI", "general": "General module (thesis, internship), counted as taught",
+STATUS = {"taught": "Already taught at EMI", "general": "General module (languages, soft skills, academic writing), counted as taught by OTH's existing offer",
           "N": "New course, an EMI teacher is suitable", "new": "No suitable EMI teacher", "lab": "Needs a lab EMI does not have"}
 
 
@@ -273,6 +273,10 @@ def main() -> None:
     assert LABELS[win_id] == "Data science", "the page names data science as the winner"
     assert all(abs(b["no suitable teacher"] - 5.0) < 1e-6 and b["split"]["lab"] == 0 for b in bk(159)), "cybersecurity: one 5-credit module per handbook"
     assert all(abs(b["no suitable teacher"] - 5.0) < 0.1 and b["split"]["lab"] == 0 for b in bk(279)), "systems engineering: one module"
+    for cid in (159, 279):                                                              # "a single compulsory module per handbook"
+        for b in bk(cid):
+            bad = [m for m in mods if m["ref"] == b["ref"] and m["status"] in ("new", "lab") and m["counted"] > 0]
+            assert len(bad) == 1 and bad[0]["kind"] == "compulsory", f"{b['ref']}: one compulsory module without a teacher"
     et = [b for b in bk(160) if b["split"]["new"] > 0]
     assert len(et) == 1 and et[0]["overlap"] > MAX_OVERLAP and abs(et[0]["no suitable teacher"] - 5.0) < 1e-6, "Elektrotechnik: one handbook fails on one module and on 80 %"
     assert any("berufsbegleitend" in b["title"] and b["split"]["new"] == 0 and b["overlap"] <= MAX_OVERLAP for b in bk(160)), "the part-time Elektrotechnik handbook passes both"

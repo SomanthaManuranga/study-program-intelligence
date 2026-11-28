@@ -235,7 +235,11 @@ Forecasts validated with rolling-origin backtests (MASE).
 - report/: key_numbers.py (every number with its source doc, verbatim check), figures.py, outline.py, draft.py
   (docs/report/ -> reports/final/report.md/.docx/.pdf; fails on unknown placeholders or typed numbers; pandoc via
   pypandoc_binary, PDF via MiKTeX xelatex), spotcheck.py, claims.py (claim sheet for reviews).
-- app/: Streamlit dashboard, local only (`streamlit run app/dashboard.py`); screenshots via `python app/screenshots.py`.
+- app/: Streamlit dashboard of the baseline, local only (`streamlit run app/dashboard.py`); screenshots via `python app/screenshots.py`.
+  Funnel dashboard (the current result): `python -m study_program_intelligence.report.funnel_dashboard` builds
+  reports/dashboard/ (template app/funnel_dashboard/index.html + data.js from results/, with self-checks; criteria
+  docs/criteria_dashboard_funnel.md); open reports/dashboard/index.html in a browser (charts need internet for the
+  chart library). Published privately as a claude.ai Artifact for the meeting.
 - Blocked or unusable sources: Regionaldatenbank (robots.txt), GENESIS Bayern (login falls back to guest), OTH person
   pages, TH Mannheim handbook, THI and TH Augsburg robotics handbooks. data/interim/pdf_text and module_emb.npy are
   leftovers no code uses. E&IT handbook SPO 222B not found.
