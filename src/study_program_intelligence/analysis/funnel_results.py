@@ -38,6 +38,16 @@ FILES = {  # step folder: (file in data/interim, what it holds)
                        ("funnel2_listspecs.csv", "list-changing specs (8b)"), ("funnel2_step8b.json", "8b summary"),
                        ("funnel2_gate_references_sens.csv", "second-handbook check: a plain Informatik bachelor (TH Ingolstadt)"),
                        ("funnel2_step7_sens.json", "second-handbook check summary")],
+    # the rerun under rules version 4 (after the independent re-check): the current result
+    "v4_rerun": [("funnel4_units.csv", "R1: every unit with its merged candidate"), ("funnel4_candidates.csv", "R1: merged candidates with their measures"),
+                 ("funnel4_gate_order.csv", "R1: gate order (job ads by the version-3 keyword rule on the merged titles)"),
+                 ("funnel4_gate_order_as_written.csv", "R1: gate order with the union of keywords (the rule as first written)"), ("funnel4_merge.json", "R1 summary"),
+                 ("funnel4_check_list.csv", "R2: the first 20 and the control, EMI-field marks, who gets a module check"),
+                 ("funnel4_gate_references.csv", "R3-R8: overlap and new teaching per handbook under the four combinations"),
+                 ("funnel4_gate.csv", "R3-R8: verdict per candidate"), ("funnel4_step7.json", "R3-R8 summary"),
+                 ("funnel4_rank_inputs.csv", "Step 8: low / central / high of every input"), ("funnel4_conditions.csv", "Step 8: the professor's conditions, candidate by candidate"),
+                 ("funnel4_rank.csv", "Step 8: values, scores, probabilities"), ("funnel4_stress.csv", "Step 8: stress grid, winners by factor level"),
+                 ("funnel4_step8.json", "Step 8: decision, sentences, sensitivities")],
 }
 
 
