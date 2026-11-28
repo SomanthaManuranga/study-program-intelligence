@@ -233,6 +233,7 @@ data/processed/
 *.db
 *.html
 !docs/**/*.html
+!app/funnel_dashboard/index.html
 
 # Secrets and credentials
 .env

@@ -1,0 +1,902 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EMI Programme Finder</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: a fixed section rail on the left, one question per view on the right; summary first, evidence below. */
+:root {
+  --bg: #f5f6f8; --surface: #ffffff; --surface-2: #eef1f5; --line: #dce1e8; --line-2: #c9d0da;
+  --ink: #141a24; --ink-2: #485263; --ink-3: #737d8f;
+  --accent: #2459b8; --accent-soft: #e4ecfa;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --mark-muted: #b9c1cd;
+  --good: #0ca30c; --good-ink: #0a6e0a; --good-bg: #e5f3e5;
+  --bad: #d03b3b; --bad-ink: #a42a2a; --bad-bg: #fbeaea;
+  --warn-bg: #fff4dc; --warn-ink: #7a5300;
+  --f-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #10141b; --surface: #171c25; --surface-2: #1f2631; --line: #2a3240; --line-2: #3a4456;
+    --ink: #edf0f5; --ink-2: #b3bbc9; --ink-3: #8a94a6;
+    --accent: #6ea3f2; --accent-soft: #1c2a42;
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --mark-muted: #4a5465;
+    --good: #2fb52f; --good-ink: #6fd66f; --good-bg: #15301a;
+    --bad: #e66767; --bad-ink: #f19a9a; --bad-bg: #3a1d1f;
+    --warn-bg: #3a2e12; --warn-ink: #f0c56a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #10141b; --surface: #171c25; --surface-2: #1f2631; --line: #2a3240; --line-2: #3a4456;
+  --ink: #edf0f5; --ink-2: #b3bbc9; --ink-3: #8a94a6;
+  --accent: #6ea3f2; --accent-soft: #1c2a42;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --mark-muted: #4a5465;
+  --good: #2fb52f; --good-ink: #6fd66f; --good-bg: #15301a;
+  --bad: #e66767; --bad-ink: #f19a9a; --bad-bg: #3a1d1f;
+  --warn-bg: #3a2e12; --warn-ink: #f0c56a;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.5; margin: 0; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+h1 { font-size: 1.9rem; line-height: 1.15; font-weight: 600; }
+h2 { font-size: 1.15rem; font-weight: 600; }
+h3 { font-size: 0.98rem; font-weight: 600; }
+p { margin: 0; }
+button, select, input { font: inherit; color: inherit; }
+a { color: var(--accent); }
+.num { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+.app { display: grid; grid-template-columns: 236px minmax(0, 1fr); min-height: 100vh; }
+.rail { position: sticky; top: env(safe-area-inset-top, 0px); height: 100vh; overflow-y: auto; border-right: 1px solid var(--line); background: var(--surface);
+  padding-block: 22px; padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: 18px; display: flex; flex-direction: column; gap: 20px; }
+.brand { display: grid; gap: 4px; }
+.brand b { font-family: var(--f-display); font-size: 1.05rem; }
+.brand span { color: var(--ink-3); font-size: 0.8rem; }
+.nav { display: grid; gap: 2px; }
+.nav a { display: grid; grid-template-columns: 22px 1fr; align-items: baseline; gap: 6px; padding: 7px 10px; border-radius: 8px; color: var(--ink-2); text-decoration: none; font-size: 0.92rem; }
+.nav a .q { color: var(--ink-3); font-family: var(--f-mono); font-size: 0.75rem; }
+.nav a:hover { background: var(--surface-2); color: var(--ink); }
+.nav a[aria-current="page"] { background: var(--accent-soft); color: var(--ink); font-weight: 600; }
+.nav a[aria-current="page"] .q { color: var(--accent); }
+.rail-foot { margin-top: auto; display: grid; gap: 8px; font-size: 0.78rem; color: var(--ink-3); }
+.btn { border: 1px solid var(--line-2); background: var(--surface); border-radius: 8px; padding: 6px 11px; cursor: pointer; font-size: 0.86rem; }
+.btn:hover { border-color: var(--accent); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+
+main { min-width: 0; padding-block: 28px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.view { max-width: 1180px; margin: 0 auto; display: grid; gap: 22px; }
+.view-head { display: grid; gap: 8px; max-width: 78ch; }
+.eyebrow { font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+.why { color: var(--ink-2); font-size: 1rem; }
+.why b { color: var(--ink); font-weight: 600; }
+
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; display: grid; gap: 12px; min-width: 0; }
+.panel-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 14px; }
+.panel-head p { color: var(--ink-2); font-size: 0.9rem; flex-basis: 100%; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.split { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.split.wide { grid-template-columns: minmax(0, 2.3fr) minmax(0, 1fr); }
+#tModules td:first-child { min-width: 220px; }
+.chart { width: 100%; height: 380px; }
+.chart.tall { height: 470px; }
+.chart.short { height: 300px; }
+.note { font-size: 0.82rem; color: var(--ink-3); }
+
+.tag { display: inline-flex; align-items: center; gap: 5px; font-size: 0.7rem; font-family: var(--f-mono); letter-spacing: 0.06em; text-transform: uppercase;
+  padding: 2px 7px; border-radius: 999px; border: 1px solid var(--line-2); color: var(--ink-2); white-space: nowrap; }
+.tag.fact::before, .tag.reading::before, .tag.open::before { content: ""; width: 6px; height: 6px; border-radius: 50%; }
+.tag.fact::before { background: var(--s1); }
+.tag.reading::before { background: var(--s2); }
+.tag.open::before { background: var(--s3); }
+.chip { display: inline-flex; align-items: center; gap: 5px; font-size: 0.8rem; font-weight: 500; padding: 2px 9px; border-radius: 999px; white-space: nowrap; }
+.chip.ok { background: var(--good-bg); color: var(--good-ink); }
+.chip.no { background: var(--bad-bg); color: var(--bad-ink); }
+.chip.na { background: var(--surface-2); color: var(--ink-2); white-space: normal; }
+.answer > * { min-width: 0; }
+.chip.warn { background: var(--warn-bg); color: var(--warn-ink); }
+.ico { font-weight: 700; font-family: var(--f-mono); }
+
+/* overview */
+.answer { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 18px; align-items: stretch; }
+.answer-main { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; display: grid; gap: 14px; align-content: start; }
+.answer-main .rec { font-family: var(--f-display); font-size: 2.1rem; font-weight: 600; line-height: 1.1; }
+.answer-main .lead { color: var(--ink-2); max-width: 62ch; }
+.kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.kpi { background: var(--surface); padding: 14px 16px; display: grid; gap: 3px; align-content: start; }
+.kpi .k { font-size: 0.78rem; color: var(--ink-3); text-transform: uppercase; letter-spacing: 0.05em; font-family: var(--f-mono); }
+.kpi .v { font-family: var(--f-display); font-size: 1.55rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.kpi .s { font-size: 0.82rem; color: var(--ink-2); }
+.funnel { display: grid; gap: 0; }
+.step { display: grid; grid-template-columns: 112px 16px minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 8px 6px; border-radius: 8px; cursor: pointer; text-align: left; border: 0; background: none; width: 100%; }
+.step:hover { background: var(--surface-2); }
+.step .n { font-family: var(--f-display); font-size: 1.35rem; font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
+.step .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--accent); justify-self: center; box-shadow: 0 0 0 4px var(--accent-soft); }
+.step.last .dot { background: var(--good); box-shadow: 0 0 0 4px var(--good-bg); }
+.step .l { color: var(--ink-2); }
+.step .go { color: var(--ink-3); font-size: 0.8rem; }
+.list { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.list li { display: grid; gap: 4px; padding-left: 14px; position: relative; }
+.list li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; border-radius: 2px; background: var(--line-2); }
+
+/* tables */
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; color: var(--ink-2); background: var(--surface-2); font-size: 0.8rem; position: sticky; top: 0; white-space: nowrap; }
+th.sort { cursor: pointer; user-select: none; }
+th.sort:hover { color: var(--ink); }
+td.r, th.r { text-align: right; }
+tbody tr { cursor: pointer; }
+tbody tr:hover { background: var(--surface-2); }
+tbody tr.sel { background: var(--accent-soft); }
+.matrix td.c, .matrix th.c { text-align: center; }
+.matrix th { white-space: normal; min-width: 92px; vertical-align: bottom; line-height: 1.25; }
+.matrix th:first-child { min-width: 150px; }
+.cell { display: inline-grid; place-items: center; width: 30px; height: 26px; border-radius: 6px; font-family: var(--f-mono); font-weight: 700; }
+.cell.ok { background: var(--good-bg); color: var(--good-ink); }
+.cell.no { background: var(--bad-bg); color: var(--bad-ink); }
+
+/* controls */
+.controls { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; }
+.controls label { font-size: 0.82rem; color: var(--ink-2); display: inline-flex; gap: 6px; align-items: center; }
+.controls select, .controls input[type="search"] { border: 1px solid var(--line-2); background: var(--surface); border-radius: 8px; padding: 6px 9px; font-size: 0.88rem; max-width: 100%; }
+.controls input[type="search"] { min-width: 0; width: 230px; }
+.seg { display: inline-flex; border: 1px solid var(--line-2); border-radius: 8px; overflow: hidden; flex-wrap: wrap; }
+.seg button { border: 0; background: var(--surface); padding: 6px 10px; cursor: pointer; font-size: 0.84rem; border-right: 1px solid var(--line); }
+.seg button:last-child { border-right: 0; }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--ink); font-weight: 600; }
+.pill-toggle { border: 1px solid var(--line-2); background: var(--surface); border-radius: 999px; padding: 4px 10px; cursor: pointer; font-size: 0.82rem; display: inline-flex; gap: 6px; align-items: center; }
+.pill-toggle .sw { width: 10px; height: 10px; border-radius: 3px; }
+.pill-toggle[aria-pressed="false"] { opacity: 0.45; }
+
+.detail { display: grid; gap: 12px; align-content: start; }
+.detail dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; margin: 0; font-size: 0.88rem; }
+.detail dt { color: var(--ink-3); }
+.detail dd { margin: 0; font-variant-numeric: tabular-nums; }
+.bars { display: grid; gap: 7px; }
+.bar-row { display: grid; grid-template-columns: 112px minmax(0, 1fr) 36px; gap: 8px; align-items: center; font-size: 0.84rem; }
+.bar-track { height: 10px; background: var(--surface-2); border-radius: 4px; overflow: hidden; }
+.bar-fill { height: 100%; background: var(--s1); border-radius: 0 4px 4px 0; }
+.reason { background: var(--surface-2); border-radius: 8px; padding: 10px 12px; font-size: 0.88rem; }
+.banner { border: 1px dashed var(--line-2); border-radius: var(--radius); padding: 12px 16px; background: var(--warn-bg); color: var(--warn-ink); font-size: 0.9rem; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 0.82rem; color: var(--ink-2); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.next { display: flex; justify-content: flex-end; }
+.next a { text-decoration: none; font-weight: 500; }
+.selbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.86rem; color: var(--ink-2); }
+.cols3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.cols3 .panel h2 { display: flex; gap: 8px; align-items: center; }
+.empty { color: var(--ink-3); font-size: 0.88rem; padding: 10px 0; }
+
+/* presentation mode */
+body.present .app { grid-template-columns: minmax(0, 1fr); }
+body.present .rail { display: none; }
+body.present main { font-size: 1.06rem; padding-top: 16px; }
+.pbar { display: none; }
+body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; align-items: center; max-width: 1180px; margin: 0 auto 18px; }
+.pbar a { font-size: 0.82rem; padding: 4px 10px; border-radius: 999px; text-decoration: none; color: var(--ink-2); border: 1px solid var(--line); }
+.pbar a[aria-current="page"] { background: var(--accent); color: var(--surface); border-color: var(--accent); }
+
+@media (max-width: 1000px) {
+  .answer, .split, .grid-2, .cols3, .grid-3 { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 820px) {
+  .app { grid-template-columns: minmax(0, 1fr); }
+  .rail { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--line); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .nav { grid-auto-flow: column; grid-auto-columns: max-content; overflow-x: auto; }
+  .rail-foot { display: none; }
+  h1 { font-size: 1.5rem; }
+  .answer-main .rec { font-size: 1.6rem; }
+  .step { grid-template-columns: 76px 14px minmax(0, 1fr); }
+  .step .go { display: none; }
+  .kpis { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .view { animation: rise 0.28s ease-out; }
+  @keyframes rise { from { transform: translateY(6px); } to { transform: none; } }
+}
+</style>
+
+<div class="app">
+  <aside class="rail" aria-label="Sections">
+    <div class="brand"><b>EMI Programme Finder</b><span>Which new study programme should the EMI faculty start?</span></div>
+    <nav class="nav" id="nav"></nav>
+    <div class="rail-foot">
+      <button class="btn" id="presentBtn" type="button">Presentation mode</button>
+      <span id="builtFrom"></span>
+    </div>
+  </aside>
+  <main>
+    <div class="pbar" id="pbar"></div>
+
+    <!-- OVERVIEW -->
+    <section class="view" id="v-overview" data-title="Overview">
+      <div class="view-head">
+        <span class="eyebrow">The answer in thirty seconds</span>
+        <h1>Which new programme can EMI start with its own teachers and labs, and still bring new students to OTH?</h1>
+      </div>
+      <div class="answer">
+        <div class="answer-main">
+          <span class="eyebrow">Recommendation under the agreed rules</span>
+          <div class="rec" id="recName"></div>
+          <div class="selbar" id="recChips"></div>
+          <p class="lead" id="recLead"></p>
+          <div class="selbar"><span class="tag fact">Fact</span><span class="tag reading">Our reading</span><span class="tag open">Open question</span><span class="note">mark what each statement is</span></div>
+        </div>
+        <div class="kpis" id="kpis"></div>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <div class="panel-head"><h2>How the answer was found</h2><p>Every programme in Germany went through the same filters. Click a step to see its evidence.</p></div>
+          <div class="funnel" id="funnel"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h2>What stands out</h2></div>
+          <ul class="list" id="ovFindings"></ul>
+        </div>
+      </div>
+      <div class="cols3">
+        <div class="panel"><h2>Challenges</h2><ul class="list" id="ovChallenges"></ul></div>
+        <div class="panel"><h2>Opportunities</h2><ul class="list" id="ovOpps"></ul></div>
+        <div class="panel"><h2>Data behind it</h2><ul class="list" id="ovData"></ul></div>
+      </div>
+      <div class="next"><a href="#candidates">Next: where the candidates came from &rarr;</a></div>
+    </section>
+
+    <!-- CANDIDATES -->
+    <section class="view" id="v-candidates" data-title="Candidates" hidden>
+      <div class="view-head">
+        <span class="eyebrow">Where are the opportunities?</span>
+        <h1>Every candidate programme, scored on students, jobs, fit and competition</h1>
+        <p class="why"><b>Why it matters:</b> the shortlist came from the data, not from our own ideas. This view shows where the shortlisted programmes sit among all candidates.</p>
+      </div>
+      <div class="panel">
+        <div class="controls">
+          <label for="cLevel">Level</label>
+          <select id="cLevel"><option value="all">Bachelor and master</option><option value="bachelor">Bachelor</option><option value="master">Master</option></select>
+          <label for="cShow">Show</label>
+          <select id="cShow"><option value="all">All candidates</option><option value="top">Only the best scores</option></select>
+          <input type="search" id="cSearch" placeholder="Search a programme name" aria-label="Search a programme name">
+          <span class="note" id="cCount"></span>
+        </div>
+        <div class="legend" id="cLegend"></div>
+        <div class="split">
+          <div><div class="chart tall" id="chScatter" role="img" aria-label="Scatter chart of all candidates"></div>
+            <p class="note">Each dot is one candidate. Right means the number of German students starting in its field in Bavaria is growing (for a master: graduates of the field); up means more expected first-years new to OTH. Drag or scroll inside the chart to zoom. <span class="tag fact">Fact</span> for positions, <span class="tag reading">Our reading</span> for the model estimates.</p></div>
+          <div class="detail" id="cDetail"></div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>The best scores, and what happened to each</h2><p>The score combines five things with the team's agreed weights. Click a row to see it in the chart.</p></div>
+        <div class="tablewrap"><table id="tTop"></table></div>
+      </div>
+      <div class="next"><a href="#check">Next: can EMI teach them? &rarr;</a></div>
+    </section>
+
+    <!-- CHECK -->
+    <section class="view" id="v-check" data-title="Module check" hidden>
+      <div class="view-head">
+        <span class="eyebrow">Can EMI really teach it?</span>
+        <h1>The deciding test: every module of real programmes compared with what EMI teaches today</h1>
+        <p class="why"><b>Why it matters:</b> the professor's main condition is "existing resources only". A programme passes only if every module can be taught by a suitable EMI teacher and the share EMI already teaches stays inside the agreed band.</p>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>The conditions, candidate by candidate</h2><p>Each row is a checked candidate. Click a row to follow it through the other views.</p><span class="tag fact">Fact under the agreed rules</span></div>
+        <div class="tablewrap"><table class="matrix" id="tMatrix"></table></div>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <div class="panel-head"><h2>Share already taught at EMI</h2><p>The line spans the two handbooks of each candidate. The shaded band is the allowed range.</p></div>
+          <div class="chart" id="chOverlap" role="img" aria-label="Range of the share already taught at EMI per candidate"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h2>What each handbook would need</h2><p>Credits of each real programme, sorted by who can teach them. Click a bar to open its modules.</p></div>
+          <div class="legend" id="bookLegend"></div>
+          <div class="chart tall" id="chBooks" role="img" aria-label="Credits of each handbook by teaching status"></div>
+        </div>
+      </div>
+      <div class="panel" id="notTeachPanel"></div>
+      <div class="next"><a href="#modules">Next: look at single modules &rarr;</a></div>
+    </section>
+
+    <!-- MODULES -->
+    <section class="view" id="v-modules" data-title="Module explorer" hidden>
+      <div class="view-head">
+        <span class="eyebrow">Explore the evidence</span>
+        <h1>Module explorer</h1>
+        <p class="why"><b>Why it matters:</b> every pass or fail above rests on these rows. Each row is one module of a real programme with the reason the readers gave.</p>
+      </div>
+      <div class="panel">
+        <div class="controls">
+          <label for="mCand">Candidate</label><select id="mCand"></select>
+          <label for="mBook">Handbook</label><select id="mBook"></select>
+          <label for="mKind">Type</label>
+          <select id="mKind"><option value="all">Compulsory and elective</option><option value="compulsory">Compulsory</option><option value="elective">Elective</option></select>
+          <input type="search" id="mSearch" placeholder="Search a module or EMI code" aria-label="Search a module or EMI code">
+          <button class="btn" type="button" id="mReset">Reset filters</button>
+        </div>
+        <div class="controls" id="mStatus"></div>
+        <p class="note" id="mCount"></p>
+        <div class="split wide">
+          <div class="tablewrap" style="max-height: 600px; overflow-y: auto;"><table id="tModules"></table></div>
+          <div class="detail panel" id="mDetail"></div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>Where EMI is already strong</h2><p>Credits of the checked handbooks that each EMI module covers (an EMI pair shares the credits). Click a bar to list those modules.</p><span class="tag fact">Fact from the readers' marks</span></div>
+        <div class="chart" id="chStrengths" role="img" aria-label="EMI modules that cover the most credits"></div>
+      </div>
+      <div class="next"><a href="#students">Next: students and jobs &rarr;</a></div>
+    </section>
+
+    <!-- STUDENTS -->
+    <section class="view" id="v-students" data-title="Students and jobs" hidden>
+      <div class="view-head">
+        <span class="eyebrow">Will students come, and will they find jobs?</span>
+        <h1>Student numbers, expected first-years and the job market</h1>
+        <p class="why"><b>Why it matters:</b> the professor's measure of success is students new to OTH. A programme that EMI can teach is only useful if enough of them come.</p>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <div class="panel-head"><h2>German first-years in the field, Bavaria</h2><p>Indexed to the first year so that fields of different size can be compared. Click a name to show or hide it.</p><span class="tag fact">Fact, official statistics</span></div>
+          <div class="controls" id="sToggles"></div>
+          <div class="chart" id="chTrend" role="img" aria-label="Indexed German first-years per field"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h2>Expected first-years new to OTH</h2><p>The bar is the model's central value; the line is the rough range. The dashed line is the level at which a single passing programme is recommended.</p><span class="tag reading">Model estimate</span></div>
+          <div class="chart" id="chNew" role="img" aria-label="Expected first-years new to OTH per candidate"></div>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="panel">
+          <div class="panel-head"><h2 id="curveTitle"></h2><p id="curveText"></p><span class="tag reading">Model estimate</span></div>
+          <div class="chart short" id="chCurve" role="img" aria-label="New students against the share coming from OTH"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h2>Jobs and competition</h2><p id="jobsText"></p></div>
+          <div class="tablewrap"><table id="tJobs"></table></div>
+          <p class="note">Job ads count how often the programme's keywords appear in ads, not jobs waiting for graduates. The count of similar programmes is not validated.</p>
+        </div>
+      </div>
+      <div class="next"><a href="#robustness">Next: how sure are we? &rarr;</a></div>
+    </section>
+
+    <!-- ROBUSTNESS -->
+    <section class="view" id="v-robustness" data-title="How sure" hidden>
+      <div class="view-head">
+        <span class="eyebrow">How sure are we?</span>
+        <h1>What happens to the answer when a rule is read differently</h1>
+        <p class="why"><b>Why it matters:</b> several rules had to be interpreted. If the answer only holds under one reading, the professor should know which reading it is.</p>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>One rule changed at a time</h2><p>Each row changes one rule; each column is a checked candidate. Hover a cell for the reason.</p><span class="tag fact">Fact, final decision</span></div>
+        <div class="tablewrap"><table class="matrix" id="tSens"></table></div>
+        <p class="note" id="sensNote"></p>
+      </div>
+      <div class="banner" id="earlierBanner"></div>
+      <div class="grid-2">
+        <div class="panel">
+          <div class="panel-head"><h2>Earlier run: random draws</h2><p id="mcText"></p><span class="tag fact">Earlier run</span></div>
+          <div class="chart short" id="chMC" role="img" aria-label="Share of random draws in which each candidate ranks first"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h2>Earlier run: stress test of rule combinations</h2><p id="stressText"></p><span class="tag fact">Earlier run</span></div>
+          <div class="chart short" id="chStress" role="img" aria-label="Winners of the rule combinations"></div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>How the module marks were made</h2><span class="tag fact">Fact</span></div>
+        <ul class="list" id="readers"></ul>
+      </div>
+      <div class="next"><a href="#findings">Next: findings and next steps &rarr;</a></div>
+    </section>
+
+    <!-- FINDINGS -->
+    <section class="view" id="v-findings" data-title="Findings" hidden>
+      <div class="view-head">
+        <span class="eyebrow">Findings and recommendations</span>
+        <h1>What the data shows, what we read from it, and what to check next</h1>
+        <p class="why"><b>Why it matters:</b> a recommendation is only as strong as the line between fact and interpretation.</p>
+      </div>
+      <div class="cols3">
+        <div class="panel"><h2><span class="tag fact">Fact</span> What the data shows</h2><ul class="list" id="fFacts"></ul></div>
+        <div class="panel"><h2><span class="tag reading">Our reading</span> What we interpret</h2><ul class="list" id="fReading"></ul></div>
+        <div class="panel"><h2><span class="tag open">Open</span> What to investigate next</h2><ul class="list" id="fOpen"></ul></div>
+      </div>
+      <div class="panel"><h2>Limits</h2><ul class="list" id="fLimits"></ul></div>
+      <div class="next"><a href="#overview">Back to the overview &rarr;</a></div>
+    </section>
+  </main>
+</div>
+
+<script src="data.js" charset="utf-8"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.4.3/echarts.min.js"></script>
+<script>
+(function () {
+  "use strict";
+  const D = window.DASH;
+  const $ = (s, el) => (el || document).querySelector(s);
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const nf = (x, d = 1) => (x == null ? "n/a" : Number(x).toLocaleString("en-GB", { minimumFractionDigits: d, maximumFractionDigits: d }));
+  const n0 = (x) => nf(x, 0);
+  const pc = (x, d = 0) => (x == null ? "n/a" : nf(x * 100, d) + " %");
+  const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+  const hasCharts = typeof window.echarts !== "undefined";
+
+  // ---------------------------------------------------------------- data helpers
+  const R = D.rules, dec = D.decision;
+  const byId = Object.fromEntries(D.checked.map((c) => [c.id, c]));
+  const W = byId[D.winner];
+  const inside = D.checked.filter((c) => !c.control);
+  const control = D.checked.find((c) => c.control);
+  const range = (s) => String(s).split("-").map(Number);
+  const [ovLo, ovHi] = range(dec["overlap (min-max)"]);
+  const [ntLo, ntHi] = range(dec["new teaching ECTS (min-max)"]);
+  const [peLo, peHi] = range(dec["professor-equivalents (min-max)"]);
+  const booksOf = (id) => D.books.filter((b) => b.candidate === id);
+  const sensRow = (v) => D.sensitivity.find((s) => s.variant === v);
+  const passersIn = (v) => inside.filter((c) => sensRow(v).cells[c.id].passes);
+  const winPasses = D.sensitivity.filter((s) => s.cells[D.winner].passes);
+  const label = (id) => (byId[id] ? byId[id].label : String(id));
+
+  const state = { view: "overview", sel: D.winner, cand: null, book: "all", status: new Set(["taught", "general", "N", "new", "lab"]), kind: "all", q: "", sort: { key: "status", dir: 1 }, row: null, hidden: new Set() };
+
+  // ---------------------------------------------------------------- navigation
+  const VIEWS = [["overview", "Overview"], ["candidates", "Candidates"], ["check", "Module check"], ["modules", "Module explorer"], ["students", "Students and jobs"], ["robustness", "How sure are we?"], ["findings", "Findings"]];
+  const letters = "ABCDEFG";
+  $("#nav").innerHTML = VIEWS.map(([k, t], i) => `<a href="#${k}" data-v="${k}"><span class="q">${letters[i]}</span><span>${t}</span></a>`).join("");
+  $("#pbar").innerHTML = VIEWS.map(([k, t]) => `<a href="#${k}" data-v="${k}">${t}</a>`).join("") + `<button class="btn" type="button" id="exitPresent">Exit presentation</button>`;
+  const rendered = new Set();
+  function show(v) {
+    if (!VIEWS.some(([k]) => k === v)) v = "overview";
+    state.view = v;
+    VIEWS.forEach(([k]) => { $("#v-" + k).hidden = k !== v; });
+    document.querySelectorAll("[data-v]").forEach((a) => a.setAttribute("aria-current", a.dataset.v === v ? "page" : "false"));
+    if (!rendered.has(v)) { RENDER[v](); rendered.add(v); } else { REFRESH[v] && REFRESH[v](); }
+    charts.forEach((c) => c.resize());
+    window.scrollTo({ top: 0 });
+  }
+  const route = () => show((location.hash || "#overview").slice(1));
+  window.addEventListener("hashchange", route);
+  const go = (v) => { if (location.hash === "#" + v) route(); else location.hash = v; };
+  document.addEventListener("keydown", (e) => {
+    if (/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) return;
+    const i = VIEWS.findIndex(([k]) => k === state.view);
+    if (e.key === "ArrowRight" || e.key === "PageDown") go(VIEWS[Math.min(i + 1, VIEWS.length - 1)][0]);
+    if (e.key === "ArrowLeft" || e.key === "PageUp") go(VIEWS[Math.max(i - 1, 0)][0]);
+    if (e.key === "Escape" && document.body.classList.contains("present")) setPresent(false);
+  });
+  function setPresent(on) {
+    document.body.classList.toggle("present", on);
+    try { localStorage.setItem("present", on ? "1" : "0"); } catch (e) { /* storage blocked */ }
+    if (on && document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(() => {});
+    if (!on && document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(() => {});
+    setTimeout(() => charts.forEach((c) => c.resize()), 60);
+  }
+  $("#presentBtn").addEventListener("click", () => setPresent(true));
+  $("#exitPresent").addEventListener("click", () => setPresent(false));
+  $("#builtFrom").textContent = `Results of the final frame, run ${D["built from"]["final frame date"]} (code ${D["built from"]["final frame commit"]}). Use the arrow keys to move between sections.`;
+
+  // ---------------------------------------------------------------- charts
+  const charts = [];
+  function chart(id) {
+    if (!hasCharts) { $("#" + id).innerHTML = `<p class="empty">Charts need an internet connection to load the chart library. The tables on this page still work.</p>`; return null; }
+    const old = echarts.getInstanceByDom($("#" + id));
+    if (old) return old;
+    const c = echarts.init($("#" + id), null, { renderer: "svg" });
+    charts.push(c);
+    return c;
+  }
+  window.addEventListener("resize", () => charts.forEach((c) => c.resize()));
+  const T = () => ({ ink: css("--ink"), ink2: css("--ink-2"), ink3: css("--ink-3"), line: css("--line"), line2: css("--line-2"), surface: css("--surface"),
+    s1: css("--s1"), s2: css("--s2"), s3: css("--s3"), muted: css("--mark-muted"), good: css("--good"), bad: css("--bad"), accent: css("--accent"), accentSoft: css("--accent-soft"), surface2: css("--surface-2") });
+  const axis = (t, extra) => Object.assign({ axisLine: { lineStyle: { color: t.line2 } }, axisTick: { show: false }, axisLabel: { color: t.ink2, fontFamily: "IBM Plex Sans, sans-serif" },
+    splitLine: { lineStyle: { color: t.line, type: [3, 4] } }, nameTextStyle: { color: t.ink2, fontFamily: "IBM Plex Sans, sans-serif" } }, extra || {});
+  const tip = (t, extra) => Object.assign({ backgroundColor: t.surface, borderColor: t.line2, textStyle: { color: t.ink, fontFamily: "IBM Plex Sans, sans-serif", fontSize: 13 }, extraCssText: "box-shadow:0 6px 20px rgba(0,0,0,.12);border-radius:8px;max-width:340px;white-space:normal;" }, extra || {});
+  const themeWatch = () => { Object.keys(DRAW).forEach((k) => { if (rendered.has(DRAW[k].view)) DRAW[k].fn(); }); };
+  try { window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", themeWatch); } catch (e) { /* old browser */ }
+  new MutationObserver(themeWatch).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  const DRAW = {};
+  const reg = (name, view, fn) => { DRAW[name] = { view, fn }; fn(); };
+
+  // ---------------------------------------------------------------- shared text
+  const sub = (k) => W.conditions[k];
+  const cyber = byId[159];
+  const assign = sensRow("teaching assignments up to 10 ECTS allowed");
+  const assignPassers = inside.filter((c) => assign.cells[c.id].passes).map((c) => c.label);
+  const kinds = D.kinds;
+  const li = (tag, html) => `<li><span>${tag ? `<span class="tag ${tag}">${{ fact: "Fact", reading: "Our reading", open: "Open" }[tag]}</span> ` : ""}${html}</span></li>`;
+
+  // ---------------------------------------------------------------- A overview
+  function renderOverview() {
+    $("#recName").textContent = `${W.label} bachelor`;
+    $("#recChips").innerHTML = `<span class="chip ok"><span class="ico">&#10003;</span> Passes every condition</span><span class="chip warn"><span class="ico">!</span> Narrow pass</span><span class="chip na">modelled on ${booksOf(W.id).map((b) => esc(b.institution)).join(" and ")}</span>`;
+    $("#recLead").innerHTML = `Of the ${R.top} best-scoring candidates, ${inside.length} could be checked module by module against EMI's ${D["emi modules"]} bachelor modules. Only the data science bachelor passes every condition: existing teachers only, no new lab, ${pc(R["min overlap"])} to ${pc(R["max overlap"])} already taught, at least ${n0(R["min cohort"])} first-years. It passes only just: it holds in ${winPasses.length} of ${D.sensitivity.length} rule readings.`;
+    $("#kpis").innerHTML = [
+      ["First-years a year", nf(dec["first-years"]), `the minimum is ${n0(R["min cohort"])}`],
+      ["New to OTH", nf(dec["new to OTH"]), `rough range ${nf(dec["new to OTH range"][0])} to ${nf(dec["new to OTH range"][1])}`],
+      ["Already taught at EMI", `${pc(ovLo)}&ndash;${pc(ovHi)}`, `allowed ${pc(R["min overlap"])} to ${pc(R["max overlap"])}, two handbooks`],
+      ["New teaching", `${n0(ntLo)}&ndash;${n0(ntHi)} credits`, `about ${nf(peLo)} to ${nf(peHi)} professors' teaching a year`],
+      ["Teachers and labs", "Existing only", "every module has a suitable EMI teacher; no new lab"],
+      ["Student trend", `${W.trend > 0 ? "+" : ""}${nf(W.trend)} % a year`, `German first-years in the field, Bavaria, ${D["built from"]["statistics window"]}`],
+    ].map(([k, v, s]) => `<div class="kpi"><span class="k">${k}</span><span class="v">${v}</span><span class="s">${s}</span></div>`).join("");
+    const targets = ["candidates", "candidates", "candidates", "candidates", "candidates:top", "check", "modules"];
+    $("#funnel").innerHTML = D.stages.map((s, i) => `<button type="button" class="step${i === D.stages.length - 1 ? " last" : ""}" data-go="${targets[i]}"><span class="n num">${n0(s.n)}</span><span class="dot"></span><span class="l">${esc(i === 4 ? `The ${R.top} best scores` : i === D.stages.length - 1 ? `${s.label}: the ${W.label.toLowerCase()} bachelor` : s.label)}</span><span class="go">open &rarr;</span></button>`).join("");
+    $("#funnel").addEventListener("click", (e) => {
+      const b = e.target.closest("[data-go]"); if (!b) return;
+      const [v, opt] = b.dataset.go.split(":");
+      if (opt === "top") { $("#cShow").value = "top"; state.candShow = "top"; }
+      if (v === "modules") { state.sel = D.winner; state.book = "all"; }
+      go(v);
+    });
+    const failOne = inside.filter((c) => !c.passes && ["at least 40 % already taught", "not above 80 %", "no lab EMI lacks", "at least 20 first-years"].every((k) => c.conditions[k]));
+    $("#ovFindings").innerHTML = [
+      li("fact", `${inside.length} candidates from the best ${R.top}, plus an Informatik bachelor for comparison, were checked: ${D.readers.rows} modules of ${D.books.length} real module handbooks. ${D.checked.filter((c) => c.passes && !c.control).length} of the ${inside.length} passes.`),
+      li("fact", `Cybersecurity, the best-ranked of the checked candidates, fails only on one compulsory IT-law module in each handbook (${n0(cyber["no suitable teacher"])} credits) that no EMI teacher can teach.`),
+      li("fact", `${failOne.map((c) => c.label).join(", ")} meet every other condition; they fail only because some modules have no suitable EMI teacher.`),
+      li("fact", `German first-years in the data science field in Bavaria grew by about ${nf(W.trend)} % a year (${D["built from"]["statistics window"]})${W["trend validated"] ? "; the trend passed the reliability test" : "; the trend did not pass the reliability test"}.`),
+      li("reading", `The answer depends on how strictly "existing resources" is read: data science holds in ${winPasses.length} of ${D.sensitivity.length} readings.`),
+    ].join("");
+    $("#ovChallenges").innerHTML = [
+      li("fact", `Only just above the minimum: ${nf(W["first-years"])} expected first-years against a minimum of ${n0(R["min cohort"])}.`),
+      li("fact", `Competition: ${n0(W["similar 150"])} similar programmes within 150 km, against ${n0(cyber["similar 150"])} for cybersecurity.`),
+      li("reading", `Up to ${pc(W["one-programme share"])} of it is taught in ${W["one programme"] === "KI family" ? "OTH's AI programmes" : "one existing OTH programme"} today, so some students may move from there. Above ${pc(W["break-even"])} from OTH, fewer than ${n0(R["recommend if new"])} would be new.`),
+    ].join("");
+    $("#ovOpps").innerHTML = [
+      li("fact", `With hired teachers allowed for up to ${n0(R["assignment cap"])} credits, ${assignPassers.join(", ")} would pass; cybersecurity would expect about ${n0(cyber["first-years"])} first-years.`),
+      li("fact", `A plain Informatik bachelor also passes (ranked ${control.order}th, outside the best ${R.top}).`),
+      li("fact", `The EMI modules that cover the most credits of the checked handbooks are ${D.strengths.slice(0, 3).map((x) => x.title).join(", ")} (module explorer).`),
+    ].join("");
+    $("#ovData").innerHTML = [
+      li("", `Federal Statistical Office: first-years by subject, ${D["built from"]["statistics window"]}.`),
+      li("", `The national programme catalogue: ${n0(D.stages[0].n)} programmes.`),
+      li("", `Federal Employment Agency job board, counted on ${esc(D["built from"]["job ads counted on"])}.`),
+      li("", `Published module handbooks of ${D.books.length} programmes at other universities, and EMI's own handbooks.`),
+    ].join("");
+  }
+
+  // ---------------------------------------------------------------- B candidates
+  const CAT = (c) => (c.status === "passes" && !(c.label || "").includes("control") ? "pass" : c.label ? "checked" : c.top20 ? "top" : "other");
+  const CATS = [["pass", "Passes", "good"], ["checked", "Checked, fails (or control)", "s1"], ["top", "Best scores, not checked", "s2"], ["other", "Other candidates", "muted"]];
+  function candFiltered() {
+    const lv = $("#cLevel").value, showTop = $("#cShow").value === "top", q = $("#cSearch").value.trim().toLowerCase();
+    return D.candidates.filter((c) => (lv === "all" || c.level === lv) && (!showTop || c.top20) && (!q || c["full name"].toLowerCase().includes(q) || (c.label || "").toLowerCase().includes(q)));
+  }
+  function drawScatter() {
+    const t = T(), c = chart("chScatter"); if (!c) return;
+    const list = candFiltered();
+    $("#cCount").textContent = `${list.length} of ${D.candidates.length} candidates shown`;
+    $("#cLegend").innerHTML = CATS.map(([k, n, col]) => `<span><i style="background:var(--${col === "muted" ? "mark-muted" : col})"></i>${n}</span>`).join("");
+    const col = { pass: t.good, checked: t.s1, top: t.s2, other: t.muted };
+    const series = CATS.map(([k, n]) => ({
+      name: n, type: "scatter", symbolSize: (v) => (k === "other" ? 8 : 12),
+      itemStyle: { color: col[k], borderColor: t.surface, borderWidth: 1.5, opacity: k === "other" ? 0.75 : 1 },
+      emphasis: { scale: 1.5, itemStyle: { borderColor: t.ink, borderWidth: 2 } },
+      label: { show: k === "pass" || (k === "checked"), formatter: (p) => p.data.c.label || "", position: "right", color: t.ink2, fontSize: 11 },
+      labelLayout: { hideOverlap: true },
+      data: list.filter((x) => CAT(x) === k && x.trend != null).map((x) => ({ value: [x.trend, x["new to OTH"]], c: x })),
+      z: k === "other" ? 1 : 3,
+    }));
+    const sel = state.cand ? list.find((x) => x.id === state.cand.id && x.level === state.cand.level) : null;
+    if (sel && sel.trend != null) series.push({ type: "effectScatter", symbolSize: 18, rippleEffect: { scale: 2.2, brushType: "stroke" }, itemStyle: { color: "transparent", borderColor: t.ink, borderWidth: 2 }, data: [{ value: [sel.trend, sel["new to OTH"]], c: sel }], z: 5, silent: true, tooltip: { show: false } });
+    series[0].markLine = { silent: true, symbol: "none", lineStyle: { color: t.line2, type: "dashed" }, label: { color: t.ink3, fontSize: 11 },
+      data: [{ xAxis: 0, label: { formatter: "no growth", position: "end" } }, { yAxis: R["recommend if new"], label: { formatter: `${n0(R["recommend if new"])} new to OTH`, position: "insideEndTop" } }] };
+    c.setOption({
+      animationDuration: 400, grid: { left: 54, right: 24, top: 18, bottom: 54 },
+      tooltip: tip(t, { trigger: "item", formatter: (p) => { const x = p.data.c; return `<b>${esc(x.label || x.name)}</b> (${x.level})<br>Score rank ${x.order} of ${D.candidates.length}<br>Student trend ${x.trend > 0 ? "+" : ""}${nf(x.trend)} % a year${x["trend validated"] ? "" : " (not validated)"}<br>First-years ${nf(x["first-years"])}, new to OTH ${nf(x["new to OTH"])}<br>Job ads within 100 km ${n0(x.ads)}<br><span style="color:${t.ink3}">${esc(x.why || x.status)}</span>`; } }),
+      xAxis: axis(t, { type: "value", name: "Student trend, % a year", nameLocation: "middle", nameGap: 32, splitLine: { show: false } }),
+      yAxis: axis(t, { type: "value", name: "New to OTH a year", nameLocation: "middle", nameGap: 38 }),
+      dataZoom: [{ type: "inside", xAxisIndex: 0, filterMode: "none" }, { type: "inside", yAxisIndex: 0, filterMode: "none" }],
+      series,
+    }, true);
+    c.off("click"); c.on("click", (p) => { if (p.data && p.data.c) selectCand(p.data.c); });
+  }
+  function selectCand(x) {
+    state.cand = x;
+    if (x.label && byId[x.id] && x.level === "bachelor") state.sel = x.id;
+    drawCandDetail(); drawScatter(); drawTop();
+  }
+  function drawCandDetail() {
+    const x = state.cand;
+    if (!x) { $("#cDetail").innerHTML = `<p class="empty">Click a dot or a row to see a candidate's details.</p>`; return; }
+    const v = x.values, w = R["score weights"];
+    const names = { demand: "Students", labour: "Jobs", fit: "Fit to EMI (titles)", differentiation: "Little competition", regional: "Keeps young people here" };
+    const chip = x.status === "passes" ? `<span class="chip ok"><span class="ico">&#10003;</span> passes</span>` : x.status === "fails" ? `<span class="chip no"><span class="ico">&#10007;</span> fails</span>` : `<span class="chip na">${esc(x.status)}</span>`;
+    $("#cDetail").innerHTML = `<div><span class="eyebrow">Rank ${x.order} of ${D.candidates.length} &middot; ${x.level}</span><h2>${esc(x.label || x.name)}</h2><p class="note">${esc(x["full name"])}</p></div>
+      <div class="selbar">${chip}${x.why && x.status !== "passes" ? `<span class="note">${esc(x.why)}</span>` : ""}</div>
+      <div><h3>Score parts (one to five)</h3><div class="bars">${Object.keys(names).map((k) => `<div class="bar-row" title="weight ${pc(w[k])}"><span>${names[k]} <span class="note">${pc(w[k])}</span></span><div class="bar-track"><div class="bar-fill" style="width:${((v[k] - 1) / 4) * 100}%"></div></div><span class="num">${nf(v[k])}</span></div>`).join("")}</div></div>
+      <dl><dt>Score</dt><dd class="num">${nf(x.score, 2)}</dd><dt>First-years</dt><dd class="num">${nf(x["first-years"])}</dd><dt>New to OTH</dt><dd class="num">${nf(x["new to OTH"])} (${nf(x["new low"])} to ${nf(x["new high"])})</dd>
+      <dt>Student trend</dt><dd class="num">${x.trend == null ? "no value" : (x.trend > 0 ? "+" : "") + nf(x.trend) + " % a year"}${x["trend validated"] ? "" : " (not validated)"}</dd><dt>Job ads within 100 km</dt><dd class="num">${n0(x.ads)}</dd><dt>Similar programmes within 150 km</dt><dd class="num">${n0(x["similar 150"])}</dd></dl>
+      ${x.label && byId[x.id] && x.level === "bachelor" ? `<button class="btn primary" type="button" id="toCheck">See its module check &rarr;</button>` : ""}`;
+    const b = $("#toCheck"); if (b) b.addEventListener("click", () => go("check"));
+  }
+  function drawTop() {
+    const rows = D.candidates.filter((c) => c.top20 || (c.label && c.label.includes("control")));
+    $("#tTop").innerHTML = `<thead><tr><th class="r">Rank</th><th>Programme</th><th>Level</th><th class="r">Score</th><th class="r">First-years</th><th>Result</th><th>Why</th></tr></thead><tbody>${rows.map((c) => {
+      const chip = c.status === "passes" ? `<span class="chip ok"><span class="ico">&#10003;</span> passes</span>` : c.status === "fails" ? `<span class="chip no"><span class="ico">&#10007;</span> fails</span>` : `<span class="chip na">not checked</span>`;
+      const s = state.cand && state.cand.id === c.id && state.cand.level === c.level ? " sel" : "";
+      return `<tr class="${s}" data-id="${c.id}" data-lv="${c.level}"><td class="r num">${c.order}</td><td>${esc(c.label || c.name)}</td><td>${c.level}</td><td class="r num">${nf(c.score, 2)}</td><td class="r num">${nf(c["first-years"])}</td><td>${chip}</td><td class="note">${esc(c.status === "passes" ? (c.top20 ? "" : `passes, but ranked outside the best ${R.top}`) : c.why)}</td></tr>`;
+    }).join("")}</tbody>`;
+  }
+  function renderCandidates() {
+    if (state.candShow) $("#cShow").value = state.candShow;
+    state.cand = D.candidates.find((c) => c.id === state.sel && c.level === "bachelor") || null;
+    ["#cLevel", "#cShow"].forEach((s) => $(s).addEventListener("change", drawScatter));
+    $("#cSearch").addEventListener("input", drawScatter);
+    $("#tTop").addEventListener("click", (e) => { const tr = e.target.closest("tr[data-id]"); if (tr) selectCand(D.candidates.find((c) => String(c.id) === tr.dataset.id && c.level === tr.dataset.lv)); });
+    reg("scatter", "candidates", drawScatter); drawCandDetail(); drawTop();
+  }
+
+  // ---------------------------------------------------------------- C module check
+  function drawMatrix() {
+    $("#tMatrix").innerHTML = `<thead><tr><th>Candidate</th><th class="r">Rank</th>${D.conditions.map((c) => `<th class="c">${esc(c.text)}</th>`).join("")}<th>Result</th></tr></thead><tbody>${D.checked.map((c) => `<tr class="${c.id === state.sel ? "sel" : ""}" data-id="${c.id}"><td><b>${esc(c.label)}</b></td><td class="r num">${c.order}</td>${D.conditions.map((k) => `<td class="c"><span class="cell ${c.conditions[k.key] ? "ok" : "no"}" title="${esc(k.text)}: ${c.conditions[k.key] ? "yes" : "no"}">${c.conditions[k.key] ? "&#10003;" : "&#10007;"}</span></td>`).join("")}<td>${c.passes ? `<span class="chip ok"><span class="ico">&#10003;</span> passes</span>` : `<span class="chip no"><span class="ico">&#10007;</span> fails</span>`}</td></tr>`).join("")}</tbody>`;
+  }
+  function drawOverlap() {
+    const t = T(), c = chart("chOverlap"); if (!c) return;
+    const list = D.checked.slice().reverse();
+    c.setOption({
+      grid: { left: 8, right: 24, top: 22, bottom: 30, containLabel: true },
+      tooltip: tip(t, { trigger: "item", formatter: (p) => { const x = list[p.dataIndex]; return `<b>${esc(x.label)}</b><br>Already taught: ${pc(x.overlap[0])} to ${pc(x.overlap[1])}<br>${booksOf(x.id).map((b) => `${esc(b.institution)}: ${pc(b.overlap, 1)}`).join("<br>")}`; } }),
+      xAxis: axis(t, { type: "value", min: 0.2, max: 1, axisLabel: { color: t.ink2, formatter: (v) => Math.round(v * 100) + " %" } }),
+      yAxis: axis(t, { type: "category", data: list.map((x) => x.label), splitLine: { show: false }, axisLabel: { color: t.ink2 } }),
+      series: [{
+        type: "custom", data: list.map((x, i) => [i, x.overlap[0], x.overlap[1]]),
+        renderItem: (params, api) => {
+          const y = api.coord([0, api.value(0)])[1], a = api.coord([api.value(1), 0])[0], b = api.coord([api.value(2), 0])[0];
+          const x = list[api.value(0)], col = x.id === state.sel ? t.accent : x.passes ? t.good : t.s1;
+          return { type: "group", children: [
+            { type: "line", shape: { x1: a, y1: y, x2: Math.max(b, a + 0.5), y2: y }, style: { stroke: col, lineWidth: 3 } },
+            { type: "circle", shape: { cx: a, cy: y, r: 5 }, style: { fill: col, stroke: t.surface, lineWidth: 2 } },
+            { type: "circle", shape: { cx: b, cy: y, r: 5 }, style: { fill: col, stroke: t.surface, lineWidth: 2 } }] };
+        },
+        markArea: { silent: true, itemStyle: { color: t.accentSoft, opacity: 0.6 }, label: { color: t.ink3, position: "top", fontSize: 11 }, data: [[{ xAxis: R["min overlap"], name: "allowed band" }, { xAxis: R["max overlap"] }]] },
+        z: 3,
+      }],
+    }, true);
+    c.off("click"); c.on("click", (p) => { state.sel = list[p.dataIndex].id; refreshCheck(); });
+  }
+  const STAT = [["taught", "Already taught", "s1"], ["general", "General (thesis, internship)", "muted"], ["N", "New, EMI teacher suitable", "s3"], ["new", "No suitable EMI teacher", "bad"], ["lab", "Needs a lab EMI lacks", "s2"]];
+  function drawBooks() {
+    const t = T(), c = chart("chBooks"); if (!c) return;
+    $("#bookLegend").innerHTML = STAT.map(([k, n, col]) => `<span><i style="background:var(--${col === "muted" ? "mark-muted" : col})"></i>${n}</span>`).join("");
+    const books = D.checked.flatMap((x) => booksOf(x.id)).reverse();
+    const cat = books.map((b) => b.label + "|" + b.institution);
+    const colr = { s1: t.s1, muted: t.muted, s3: t.s3, bad: t.bad, s2: t.s2 };
+    c.setOption({
+      grid: { left: 8, right: 18, top: 8, bottom: 30, containLabel: true },
+      tooltip: tip(t, { trigger: "axis", axisPointer: { type: "shadow" }, formatter: (ps) => { const b = books[ps[0].dataIndex]; return `<b>${esc(b.label)}</b><br>${esc(b.institution)}, ${esc(b.title)}<br>${ps.map((p) => `${p.marker}${esc(p.seriesName)}: ${nf(p.value)} credits`).join("<br>")}<br><span style="color:${t.ink3}">Click to open its modules</span>`; } }),
+      xAxis: axis(t, { type: "value", max: R["taught base"], name: "credits counted", nameLocation: "middle", nameGap: 26 }),
+      yAxis: axis(t, { type: "category", data: cat, splitLine: { show: false }, axisLabel: { color: t.ink2, fontSize: 11, lineHeight: 13, formatter: (v) => { const [a, b] = v.split("|"); return "{a|" + a + "}\n{b|" + (b.length > 34 ? b.slice(0, 33) + "…" : b) + "}"; }, rich: { a: { color: t.ink, fontSize: 11 }, b: { color: t.ink3, fontSize: 10 } } } }),
+      series: STAT.map(([k, n, col]) => ({ name: n, type: "bar", stack: "a", barWidth: 14, itemStyle: { color: colr[col], borderColor: t.surface, borderWidth: 1 },
+        emphasis: { focus: "series" }, data: books.map((b) => ({ value: b.split[k], itemStyle: { opacity: b.candidate === state.sel ? 1 : 0.55 } })) })),
+    }, true);
+    c.off("click"); c.on("click", (p) => { const b = books[p.dataIndex]; state.sel = b.candidate; state.book = b.ref; state.status = new Set([STAT[p.seriesIndex][0]]); go("modules"); });
+  }
+  function drawNotTeach() {
+    const x = byId[state.sel];
+    const bad = D.modules.filter((m) => m.candidate === x.id && (m.status === "new" || m.status === "lab") && m.counted > 0);
+    $("#notTeachPanel").innerHTML = `<div class="panel-head"><h2>${esc(x.label)}: modules no EMI teacher can teach</h2><p>${x.passes ? "None: every counted module is either taught at EMI already or has a suitable EMI teacher." : `${bad.length} counted module${bad.length === 1 ? "" : "s"} block this candidate. ${esc(x.reason)}.`}</p></div>
+      ${bad.length ? `<div class="tablewrap"><table><thead><tr><th>Module</th><th>Handbook</th><th>Type</th><th class="r">Credits</th><th>Problem</th></tr></thead><tbody>${bad.map((m) => { const b = D.books.find((k) => k.ref === m.ref); return `<tr data-row="${m.row}"><td>${esc(m.module)}</td><td>${esc(b.institution)}</td><td>${m.kind}</td><td class="r num">${nf(m.ects)}</td><td>${m.status === "lab" ? "needs a lab" : "no suitable teacher"}</td></tr>`; }).join("")}</tbody></table></div>` : ""}`;
+    $("#notTeachPanel").querySelectorAll("tr[data-row]").forEach((tr) => tr.addEventListener("click", () => { const m = D.modules.find((k) => k.row === tr.dataset.row); state.book = m.ref; state.row = m.row; state.status = new Set(["taught", "general", "N", "new", "lab"]); go("modules"); }));
+  }
+  function refreshCheck() { drawMatrix(); drawNotTeach(); if (DRAW.overlap) { DRAW.overlap.fn(); DRAW.books.fn(); } }
+  function renderCheck() {
+    drawMatrix(); drawNotTeach();
+    $("#tMatrix").addEventListener("click", (e) => { const tr = e.target.closest("tr[data-id]"); if (tr) { state.sel = Number(tr.dataset.id); refreshCheck(); } });
+    reg("overlap", "check", drawOverlap); reg("books", "check", drawBooks);
+  }
+
+  // ---------------------------------------------------------------- D modules
+  const ORDER = { new: 0, lab: 1, N: 2, taught: 3, general: 4 };
+  function modFiltered() {
+    const q = state.q.toLowerCase();
+    return D.modules.filter((m) => m.candidate === state.sel && (state.book === "all" || m.ref === state.book) && state.status.has(m.status) && (state.kind === "all" || m.kind === state.kind)
+      && (!q || m.module.toLowerCase().includes(q) || m.covering.some((c) => c.code.toLowerCase() === q || c.title.toLowerCase().includes(q)) || (m.topic && (m.topic.code.toLowerCase() === q || m.topic.title.toLowerCase().includes(q)))));
+  }
+  function statusChip(s) {
+    const cls = { taught: "ok", general: "na", N: "warn", new: "no", lab: "no" }[s];
+    const ico = { taught: "&#10003;", general: "&#10003;", N: "+", new: "&#10007;", lab: "&#10007;" }[s];
+    return `<span class="chip ${cls}"><span class="ico">${ico}</span> ${esc({ taught: "taught at EMI", general: "general", N: "new, EMI teacher", new: "no EMI teacher", lab: "needs lab" }[s])}</span>`;
+  }
+  function drawModControls() {
+    $("#mCand").innerHTML = D.checked.map((c) => `<option value="${c.id}" ${c.id === state.sel ? "selected" : ""}>${esc(c.label)}</option>`).join("");
+    $("#mBook").innerHTML = `<option value="all">Both handbooks</option>` + booksOf(state.sel).map((b) => `<option value="${b.ref}" ${b.ref === state.book ? "selected" : ""}>${esc(b.institution)}</option>`).join("");
+    if (state.book !== "all" && !booksOf(state.sel).some((b) => b.ref === state.book)) state.book = "all";
+    $("#mBook").value = state.book;
+    $("#mKind").value = state.kind;
+    $("#mSearch").value = state.q;
+    $("#mStatus").innerHTML = `<span class="note">Status</span>` + STAT.map(([k, n, col]) => `<button type="button" class="pill-toggle" data-s="${k}" aria-pressed="${state.status.has(k)}"><span class="sw" style="background:var(--${col === "muted" ? "mark-muted" : col})"></span>${n}</button>`).join("");
+  }
+  function drawModTable() {
+    const list = modFiltered();
+    const { key, dir } = state.sort;
+    const val = { module: (m) => m.module.toLowerCase(), kind: (m) => m.kind, ects: (m) => m.ects, counted: (m) => m.counted, status: (m) => (m.counted > 0 ? ORDER[m.status] : 9), book: (m) => m.ref };
+    list.sort((a, b) => (val[key](a) > val[key](b) ? dir : val[key](a) < val[key](b) ? -dir : a.module.localeCompare(b.module)));
+    const counted = list.reduce((s, m) => s + m.counted, 0);
+    const unused = list.filter((m) => m.counted === 0).length;
+    $("#mCount").textContent = `${list.length} modules shown, ${nf(counted)} counted credits.` + (unused ? ` ${unused === 1 ? "One is an elective" : `${unused} are electives`} a new programme would not need; ${unused === 1 ? "it counts" : "they count"} zero.` : "");
+    const head = [["module", "Module"], ["book", "Handbook"], ["kind", "Type"], ["ects", "Credits"], ["counted", "Counted"], ["status", "Status"]];
+    $("#tModules").innerHTML = `<thead><tr>${head.map(([k, n]) => `<th class="sort${k === "ects" || k === "counted" ? " r" : ""}" data-k="${k}">${n}${state.sort.key === k ? (dir > 0 ? " &#9650;" : " &#9660;") : ""}</th>`).join("")}</tr></thead><tbody>${list.map((m) => {
+      const b = D.books.find((k) => k.ref === m.ref);
+      return `<tr class="${m.row === state.row ? "sel" : ""}" data-row="${m.row}"><td>${esc(m.module)}${m.unsure ? ` <span class="chip na" title="a reader was unsure">unsure</span>` : ""}</td><td class="note">${esc(b.institution.replace(/^(Technische Hochschule|Hochschule)\s+/, ""))}</td><td>${m.kind}</td><td class="r num">${nf(m.ects)}</td><td class="r num">${nf(m.counted)}</td><td>${m.counted > 0 ? statusChip(m.status) : `<span class="chip na" title="${esc(D["status text"][m.status])}">elective not needed</span>`}</td></tr>`;
+    }).join("") || `<tr><td colspan="6" class="empty">No module matches these filters. Reset the filters to see all.</td></tr>`}</tbody>`;
+    drawModDetail();
+  }
+  function drawModDetail() {
+    const m = D.modules.find((k) => k.row === state.row && k.candidate === state.sel);
+    if (!m) { $("#mDetail").innerHTML = `<h2>Module details</h2><p class="empty">Click a row to see why the readers marked it this way.</p>`; return; }
+    const b = D.books.find((k) => k.ref === m.ref);
+    const basis = m.basis.replace("first two agree", "two readers agreed").replace("third reader", "a third reader decided (the first two differed)").replace("; consistency pass", "; checked again against similar modules");
+    $("#mDetail").innerHTML = `<div><span class="eyebrow">${esc(b.label)} &middot; ${esc(b.institution)}</span><h2>${esc(m.module)}</h2></div>
+      <div class="selbar">${statusChip(m.status)}<span class="chip na">${m.kind}, ${nf(m.ects)} credits</span></div>
+      <p class="note">${esc(D["status text"][m.status])}</p>
+      <div><h3>The readers' reason</h3><p class="reason">${esc(m.reason)}</p><p class="note">AI readers, following written rules: ${esc(basis)}.${m.unsure ? " A reader marked it as unsure." : ""}</p></div>
+      <dl>${m.covering.length ? `<dt>Covered by</dt><dd>${m.covering.map((c) => `<span class="num">${esc(c.code)}</span> ${esc(c.title)}`).join("<br>")}</dd>` : ""}${m.topic ? `<dt>Closest EMI topic</dt><dd><span class="num">${esc(m.topic.code)}</span> ${esc(m.topic.title)}</dd>` : ""}<dt>Counted credits</dt><dd class="num">${nf(m.counted)}</dd></dl>
+      ${b.url ? `<p class="note">Source: <a href="${esc(b.url)}" target="_blank" rel="noopener">published module handbook</a></p>` : ""}`;
+  }
+  function drawStrengths() {
+    const t = T(), c = chart("chStrengths"); if (!c) return;
+    const list = D.strengths.slice().reverse();
+    c.setOption({
+      grid: { left: 8, right: 40, top: 8, bottom: 30, containLabel: true },
+      tooltip: tip(t, { trigger: "item", formatter: (p) => { const x = list[p.dataIndex]; return `<b>${esc(x.code)} ${esc(x.title)}</b><br>${nf(x.ects)} credits covered<br>used by: ${x.candidates.map(esc).join(", ")}<br><span style="color:${t.ink3}">Click to list the modules</span>`; } }),
+      xAxis: axis(t, { type: "value", name: "credits covered, all checked handbooks", nameLocation: "middle", nameGap: 24 }),
+      yAxis: axis(t, { type: "category", data: list.map((x) => `${x.code}  ${x.title}`), splitLine: { show: false }, axisLabel: { color: t.ink2, fontSize: 11, width: 240, overflow: "truncate" } }),
+      series: [{ type: "bar", barWidth: 12, data: list.map((x) => x.ects), itemStyle: { color: t.s1, borderRadius: [0, 4, 4, 0] }, label: { show: true, position: "right", color: t.ink2, fontSize: 11, formatter: (p) => nf(p.value) } }],
+    }, true);
+    c.off("click"); c.on("click", (p) => { const x = list[p.dataIndex]; state.q = x.code; state.book = "all"; state.status = new Set(["taught", "general", "N", "new", "lab"]); drawModControls(); drawModTable(); $("#mSearch").scrollIntoView({ behavior: "smooth", block: "center" }); });
+  }
+  function renderModules() {
+    drawModControls(); drawModTable();
+    $("#mCand").addEventListener("change", (e) => { state.sel = Number(e.target.value); state.book = "all"; state.row = null; drawModControls(); drawModTable(); });
+    $("#mBook").addEventListener("change", (e) => { state.book = e.target.value; drawModTable(); });
+    $("#mKind").addEventListener("change", (e) => { state.kind = e.target.value; drawModTable(); });
+    $("#mSearch").addEventListener("input", (e) => { state.q = e.target.value.trim(); drawModTable(); });
+    $("#mReset").addEventListener("click", () => { state.book = "all"; state.kind = "all"; state.q = ""; state.status = new Set(["taught", "general", "N", "new", "lab"]); drawModControls(); drawModTable(); });
+    $("#mStatus").addEventListener("click", (e) => { const b = e.target.closest("[data-s]"); if (!b) return; const s = b.dataset.s; if (state.status.has(s)) state.status.delete(s); else state.status.add(s); if (!state.status.size) state.status.add(s); drawModControls(); drawModTable(); });
+    $("#tModules").addEventListener("click", (e) => { const th = e.target.closest("th[data-k]"); if (th) { state.sort = { key: th.dataset.k, dir: state.sort.key === th.dataset.k ? -state.sort.dir : 1 }; drawModTable(); return; } const tr = e.target.closest("tr[data-row]"); if (tr) { state.row = tr.dataset.row; drawModTable(); } });
+    reg("strengths", "modules", drawStrengths);
+  }
+
+  // ---------------------------------------------------------------- E students and jobs
+  function drawTrend() {
+    const t = T(), c = chart("chTrend"); if (!c) return;
+    const ids = D.checked.map((x) => x.id);
+    $("#sToggles").innerHTML = ids.map((id) => `<button type="button" class="pill-toggle" data-id="${id}" aria-pressed="${!state.hidden.has(id)}"><span class="sw" style="background:${id === state.sel ? t.accent : t.muted}"></span>${esc(label(id))}</button>`).join("");
+    const s0 = D.series[String(ids[0])];
+    c.setOption({
+      grid: { left: 48, right: 150, top: 14, bottom: 36 },
+      tooltip: tip(t, { trigger: "axis", formatter: (ps) => `<b>${ps[0].axisValue}</b><br>` + ps.slice().sort((a, b) => b.value - a.value).map((p) => { const id = p.seriesId; const raw = D.series[id].values[p.dataIndex]; return `${p.marker}${esc(label(Number(id)))}: index ${nf(p.value, 0)} (${n0(raw)} first-years)`; }).join("<br>") }),
+      xAxis: axis(t, { type: "category", data: s0.years.map(String), boundaryGap: false, splitLine: { show: false } }),
+      yAxis: axis(t, { type: "value", scale: true, name: "index, first year = 100", nameLocation: "middle", nameGap: 34 }),
+      series: ids.filter((id) => !state.hidden.has(id)).map((id) => { const s = D.series[String(id)]; const on = id === state.sel; return {
+        id: String(id), name: label(id), type: "line", data: s.values.map((v) => (v / s.values[0]) * 100), symbol: "circle", symbolSize: on ? 8 : 5,
+        lineStyle: { width: on ? 3 : 1.5, color: on ? t.accent : t.muted }, itemStyle: { color: on ? t.accent : t.muted }, z: on ? 5 : 2,
+        endLabel: { show: on, formatter: () => `${label(id)}\n${s.trend > 0 ? "+" : ""}${nf(s.trend)} % a year`, color: t.ink, fontSize: 11 }, emphasis: { focus: "series" } }; }),
+    }, true);
+  }
+  function drawNew() {
+    const t = T(), c = chart("chNew"); if (!c) return;
+    const list = D.checked.slice().reverse();
+    c.setOption({
+      grid: { left: 8, right: 30, top: 24, bottom: 30, containLabel: true },
+      tooltip: tip(t, { trigger: "item", formatter: (p) => { const x = list[p.dataIndex]; return `<b>${esc(x.label)}</b><br>First-years ${nf(x["first-years"])}<br>New to OTH ${nf(x["new to OTH"])} (range ${nf(x["new low"])} to ${nf(x["new high"])})<br>Share coming from OTH programmes (model) ${pc(x["share from OTH"])}`; } }),
+      xAxis: axis(t, { type: "log", min: 4, max: 200, name: "new to OTH a year (log scale)", nameLocation: "middle", nameGap: 26 }),
+      yAxis: axis(t, { type: "category", data: list.map((x) => x.label), splitLine: { show: false } }),
+      series: [
+        { type: "bar", barWidth: 12, data: list.map((x) => ({ value: x["new to OTH"], itemStyle: { color: x.id === state.sel ? t.accent : x.passes ? t.good : t.s1, opacity: x.id === state.sel ? 1 : 0.75, borderRadius: [0, 4, 4, 0] } })),
+          markLine: { silent: true, symbol: "none", lineStyle: { color: t.ink3, type: "dashed" }, label: { color: t.ink3, formatter: `${n0(R["recommend if new"])}`, fontSize: 11, position: "start" }, data: [{ xAxis: R["recommend if new"] }] } },
+        { type: "custom", data: list.map((x, i) => [i, x["new low"], x["new high"]]), z: 4, renderItem: (params, api) => { const y = api.coord([1, api.value(0)])[1], a = api.coord([api.value(1), 0])[0], b = api.coord([api.value(2), 0])[0];
+          return { type: "group", children: [{ type: "line", shape: { x1: a, y1: y, x2: b, y2: y }, style: { stroke: t.ink2, lineWidth: 1.2 } }, { type: "line", shape: { x1: a, y1: y - 5, x2: a, y2: y + 5 }, style: { stroke: t.ink2, lineWidth: 1.2 } }, { type: "line", shape: { x1: b, y1: y - 5, x2: b, y2: y + 5 }, style: { stroke: t.ink2, lineWidth: 1.2 } }] }; } },
+      ],
+    }, true);
+    c.off("click"); c.on("click", (p) => { state.sel = list[p.dataIndex].id; refreshStudents(); });
+  }
+  function drawCurve() {
+    const t = T(), c = chart("chCurve"); if (!c) return;
+    $("#curveTitle").textContent = `${W.label}: how many are really new?`;
+    $("#curveText").textContent = `Some first-years would otherwise have chosen another OTH programme. The model expects ${pc(W["share from OTH"])} of them to come from OTH; above ${pc(W["break-even"])} fewer than ${n0(R["recommend if new"])} would be new to OTH.`;
+    c.setOption({
+      grid: { left: 48, right: 24, top: 18, bottom: 40 },
+      tooltip: tip(t, { trigger: "axis", formatter: (ps) => `${pc(D.curve[ps[0].dataIndex].share)} from OTH: ${nf(ps[0].value)} new to OTH` }),
+      xAxis: axis(t, { type: "category", data: D.curve.map((p) => p.share), boundaryGap: false, axisLabel: { color: t.ink2, interval: 9, formatter: (v) => Math.round(v * 100) + " %" }, name: "share of first-years coming from OTH programmes", nameLocation: "middle", nameGap: 26, splitLine: { show: false } }),
+      yAxis: axis(t, { type: "value", min: 0 }),
+      series: [{ type: "line", data: D.curve.map((p) => p.new), symbol: "none", lineStyle: { color: t.accent, width: 2.5 }, areaStyle: { color: t.accentSoft, opacity: 0.5 },
+        markLine: { silent: true, symbol: "none", lineStyle: { color: t.ink3, type: "dashed" }, label: { color: t.ink3, fontSize: 11 }, data: [{ yAxis: R["recommend if new"], label: { formatter: "recommendation level", position: "insideEndTop" } }] },
+        markPoint: { symbol: "circle", symbolSize: 10, itemStyle: { color: t.accent, borderColor: t.surface, borderWidth: 2 }, label: { show: true, position: "top", color: t.ink, fontSize: 11, formatter: (p) => p.name },
+          data: [{ name: `model: ${nf(dec["new to OTH"])}`, coord: [Math.round(W["share from OTH"] * 100), dec["new to OTH"]] }, { name: `break-even ${pc(W["break-even"])}`, coord: [Math.round(W["break-even"] * 100), R["recommend if new"]], itemStyle: { color: t.bad } }] } }],
+    }, true);
+  }
+  function drawJobs() {
+    $("#jobsText").textContent = `Counted on ${D["built from"]["job ads counted on"]} on the Federal Employment Agency's job board, for the programme's own keywords.`;
+    $("#tJobs").innerHTML = `<thead><tr><th>Candidate</th><th class="r">Job ads, 100 km</th><th class="r">Similar, 100 km</th><th class="r">Similar, 150 km</th><th class="r">Trend a year</th></tr></thead><tbody>${D.checked.map((x) => `<tr class="${x.id === state.sel ? "sel" : ""}" data-id="${x.id}"><td>${esc(x.label)}</td><td class="r num">${n0(x.ads)}</td><td class="r num">${n0(x["similar 100"])}</td><td class="r num">${n0(x["similar 150"])}</td><td class="r num">${x.trend > 0 ? "+" : ""}${nf(x.trend)} %${x["trend validated"] ? "" : "*"}</td></tr>`).join("")}</tbody>`;
+  }
+  function refreshStudents() { drawJobs(); if (DRAW.trend) { DRAW.trend.fn(); DRAW.newc.fn(); } }
+  function renderStudents() {
+    $("#sToggles").addEventListener("click", (e) => { const b = e.target.closest("[data-id]"); if (!b) return; const id = Number(b.dataset.id); if (state.hidden.has(id)) state.hidden.delete(id); else state.hidden.add(id); DRAW.trend.fn(); });
+    $("#tJobs").addEventListener("click", (e) => { const tr = e.target.closest("tr[data-id]"); if (tr) { state.sel = Number(tr.dataset.id); state.hidden.delete(state.sel); refreshStudents(); } });
+    drawJobs(); reg("trend", "students", drawTrend); reg("newc", "students", drawNew); reg("curve", "students", drawCurve);
+  }
+
+  // ---------------------------------------------------------------- F robustness
+  function renderRobust() {
+    const cols = D.checked;
+    $("#tSens").innerHTML = `<thead><tr><th>If we read the rules like this</th>${cols.map((c) => `<th class="c">${esc(c.label)}</th>`).join("")}<th class="r">Passers</th></tr></thead><tbody>${D.sensitivity.map((s, i) => `<tr${i === 0 ? ' class="sel"' : ""}><td>${esc(s.text)}</td>${cols.map((c) => { const x = s.cells[c.id]; return `<td class="c"><span class="cell ${x.passes ? "ok" : "no"}" title="${esc(c.label)}: ${esc(x.reason)}">${x.passes ? "&#10003;" : "&#10007;"}</span></td>`; }).join("")}<td class="r num">${inside.filter((c) => s.cells[c.id].passes).length}</td></tr>`).join("")}</tbody>`;
+    $("#sensNote").textContent = `The first row is the final decision. The passer count leaves out the Informatik control, which ranks outside the best ${R.top}. Data science passes in ${winPasses.length} of ${D.sensitivity.length} rows.`;
+    const E = D.earlier, cy = E.rank.find((x) => x.id === 159), ds = E.rank.find((x) => x.id === D.winner);
+    $("#earlierBanner").innerHTML = `<b>Earlier run, not evidence for data science.</b> The two charts below come from an earlier run with looser rules (rules version four), in which cybersecurity and data science both passed on conditions. They show that cybersecurity is the stronger programme whenever it is allowed. The final decision has only one passer, so no ranking was needed there.`;
+    $("#mcText").textContent = `The computer drew ${n0(E.draws)} versions of all scores and weights, each within its low-to-high range, and counted how often each candidate came first. A second method (PROMETHEE) also put ${label(E["promethee first"])} first.`;
+    const st = E["by combination"];
+    $("#stressText").textContent = `${n0(E.specs)} combinations of stricter and looser rules. Cybersecurity came first in ${pc(E.winners["159 bachelor"], 1)} of them, data science in none; in all the others nothing passed. Under the strict reading nothing passed at all.`;
+    const t0 = T();
+    reg("mc", "robustness", () => { const t = T(), c = chart("chMC"); if (!c) return; c.setOption({ grid: { left: 8, right: 50, top: 10, bottom: 10, containLabel: true },
+      tooltip: tip(t, { trigger: "item", formatter: (p) => `${esc(p.name)}: first in ${pc(p.value, 1)} of the draws` }),
+      xAxis: axis(t, { type: "value", max: 1, axisLabel: { color: t.ink2, formatter: (v) => Math.round(v * 100) + " %" } }), yAxis: axis(t, { type: "category", data: [ds.label, cy.label], splitLine: { show: false } }),
+      series: [{ type: "bar", barWidth: 16, data: [{ value: ds.p1, itemStyle: { color: t.s1 } }, { value: cy.p1, itemStyle: { color: t.s2 } }], label: { show: true, position: "right", color: t.ink2, formatter: (p) => pc(p.value) }, itemStyle: { borderRadius: [0, 4, 4, 0] } }] }, true); });
+    reg("stress", "robustness", () => { const t = T(), c = chart("chStress"); if (!c) return; const combos = Object.keys(st);
+      const nm = (k) => k.replace("strict", "strict marking").replace("lenient", "lenient marking").replace(" x content", ", content counts").replace(" x size", ", credits must match");
+      c.setOption({ grid: { left: 8, right: 20, top: 10, bottom: 36, containLabel: true }, legend: { bottom: 0, textStyle: { color: t.ink2 }, data: ["Nothing passes", "Cybersecurity first"] },
+        tooltip: tip(t, { trigger: "axis", axisPointer: { type: "shadow" }, formatter: (ps) => `<b>${esc(ps[0].axisValue)}</b><br>` + ps.map((p) => `${p.marker}${p.seriesName}: ${pc(p.value, 1)}`).join("<br>") }),
+        xAxis: axis(t, { type: "value", max: 1, axisLabel: { color: t.ink2, formatter: (v) => Math.round(v * 100) + " %" } }), yAxis: axis(t, { type: "category", data: combos.map(nm), splitLine: { show: false } }),
+        series: [{ name: "Nothing passes", type: "bar", stack: "s", barWidth: 14, itemStyle: { color: t.muted, borderColor: t.surface, borderWidth: 1 }, data: combos.map((k) => st[k].none || 0) },
+          { name: "Cybersecurity first", type: "bar", stack: "s", barWidth: 14, itemStyle: { color: t.s2, borderColor: t.surface, borderWidth: 1 }, data: combos.map((k) => st[k]["159 bachelor"] || 0) }] }, true); });
+    const Rd = D.readers;
+    $("#readers").innerHTML = [
+      li("fact", `${n0(Rd.rows)} modules of ${D.books.length} handbooks were compared with EMI's ${D["emi modules"]} bachelor modules by AI readers (language models) following written rules.`),
+      li("fact", `Two readers marked every module without seeing each other's answers. They agreed on ${n0(Rd.agree)} (${pc(Rd.agreement)}); a third reader decided the other ${n0(Rd.third)}.`),
+      li("fact", `${n0(Rd.pairs)} pairs of modules with the same or a related title were then read side by side, so that the same topic gets the same answer; ${n0(Rd["consistency rows"])} rows were checked again this way.`),
+      li("reading", `No person checked the module marks; the planned check by the team was dropped.`),
+    ].join("");
+  }
+
+  // ---------------------------------------------------------------- G findings
+  function renderFindings() {
+    $("#fFacts").innerHTML = [
+      li("", `Of ${n0(D.stages[0].n)} programmes in Germany, ${n0(D.stages[3].n)} candidates were scored; ${inside.length} of the best ${R.top} could be checked module by module.`),
+      li("", `Under the agreed rules only the data science bachelor passes: ${pc(ovLo)} to ${pc(ovHi)} already taught, a suitable EMI teacher for every counted module, no new lab, ${nf(W["first-years"])} expected first-years.`),
+      li("", `Cybersecurity and systems engineering fail only on a single compulsory module per handbook that no EMI teacher can teach; Elektrotechnik fails on one law module and is also just above ${pc(R["max overlap"])}.`),
+      li("", `German first-years in the data science field in Bavaria grew by about ${nf(W.trend)} % a year; there are ${n0(W["similar 150"])} similar programmes within 150 km.`),
+      li("", `Data science passes in ${winPasses.length} of ${D.sensitivity.length} rule readings; it fails with a minimum of ${n0(R["cohort variant"])} first-years, with credit-size matching, with strict marking and with electives counted as listed.`),
+    ].join("");
+    $("#fReading").innerHTML = [
+      li("", `Data science is a feasible new programme with EMI's current staff, built mostly from mathematics, statistics, programming, databases and machine learning that EMI already teaches.`),
+      li("", `It is a narrow choice: small, with a lot of competition, and partly overlapping with OTH's AI programmes.`),
+      li("", `Cybersecurity is the stronger programme if the faculty can cover one IT-law module from outside; in the earlier run it ranked first in ${pc(D.earlier["p1 top"])} of the random draws.`),
+      li("", `The result depends more on how "existing resources" is read than on the student or job data.`),
+    ].join("");
+    $("#fOpen").innerHTML = [
+      li("", `Ask the professor to confirm the readings: the share band against all EMI modules, credits counted by content, and electives chosen by what EMI can teach.`),
+      li("", `Ask whether one module (about ${n0(cyber["no suitable teacher"])} credits) may be taught by a hired lecturer; that decides between data science and cybersecurity.`),
+      li("", `Check whether EMI's teachers have the hours for ${n0(ntLo)} to ${n0(ntHi)} credits of new teaching (not tested).`),
+      li("", `Have a person check the modules that decide each verdict; all marks are from AI readers.`),
+      li("", `Look at the three master candidates that could not be checked because no complete handbook is published.`),
+    ].join("");
+    $("#fLimits").innerHTML = [
+      li("", `First-years are rough model sizes; "new to OTH" is modelled from distance to OTH's nearest programme, not measured.`),
+      li("", `Job ads count words in ads, not jobs for graduates; the count of similar programmes is not validated.`),
+      li("", `Under the rules as first written no programme passes. Data science entered the check after a rule change, and it passes only because electives are counted as a new programme would choose them. Both choices were made after earlier results were seen and are logged with the results without them.`),
+      li("", `Our reading of the professor's conditions is not yet confirmed by him in writing.`),
+    ].join("");
+  }
+
+  const RENDER = { overview: renderOverview, candidates: renderCandidates, check: renderCheck, modules: renderModules, students: renderStudents, robustness: renderRobust, findings: renderFindings };
+  const REFRESH = {
+    candidates: () => { drawScatter(); drawTop(); },
+    check: refreshCheck,
+    modules: () => { drawModControls(); drawModTable(); drawStrengths(); if (state.row) { const tr = document.querySelector(`#tModules tr[data-row="${state.row}"]`); if (tr) tr.scrollIntoView({ block: "center" }); } },
+    students: refreshStudents,
+  };
+  try { if (localStorage.getItem("present") === "1") document.body.classList.add("present"); } catch (e) { /* storage blocked */ }
+  route();
+})();
+</script>
