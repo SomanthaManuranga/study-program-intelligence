@@ -73,9 +73,9 @@ def reference_figures(g: pd.DataFrame, spec: dict, ce: dict, cat: pd.DataFrame) 
     """One reference handbook under a spec: overlap, N / T / X ECTS, lab, one-programme share."""
     lv = g["level"].iloc[0]
     r = readings(g, spec["marking"], spec["size"], ce)
+    gen = float(g.loc[r["general"], "ects"].sum()) if spec["size"] == "size" else 0.0      # general modules leave the size base (computed before they are dropped)
     keep = r["counts"]
     g, r = g[keep], r[keep]
-    gen = float(g.loc[r["general"], "ects"].sum()) if spec["size"] == "size" else 0.0
     taught = TAUGHT[lv] - gen
     w = weights(g, r, taught, spec["electives"])
     counted = float(w.sum())
@@ -104,7 +104,7 @@ def main() -> None:
     stamp = run_stamp()
     f, ce, cat = final_facts(), cat_ects(), pd.read_csv(CAT_TABLE)
     chk = pd.read_csv(LIST4)
-    chk = chk[chk["module check"]]
+    chk = chk[chk["module check"] & ((chk["gate order"] <= 20) | chk["control"])]      # G1: the first 20 and the control
     C = pd.read_csv(CANDIDATES4, float_precision="round_trip").set_index(["candidate", "level"])
     rows, cands = [], []
     for vname, change in VARIANTS.items():

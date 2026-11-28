@@ -48,6 +48,9 @@ FILES = {  # step folder: (file in data/interim, what it holds)
                  ("funnel4_rank_inputs.csv", "Step 8: low / central / high of every input"), ("funnel4_conditions.csv", "Step 8: the professor's conditions, candidate by candidate"),
                  ("funnel4_rank.csv", "Step 8: values, scores, probabilities"), ("funnel4_stress.csv", "Step 8: stress grid, winners by factor level"),
                  ("funnel4_step8.json", "Step 8: decision, sentences, sensitivities")],
+    # the final frame (Soma's answers): the current result
+    "final_frame": [("funnel5_frame.csv", "every handbook under the final frame and its sensitivities"),
+                    ("funnel5_candidates.csv", "every candidate: each condition, pass or fail, reason"), ("funnel5_decision.json", "the decision and the passers by variant")],
 }
 
 
