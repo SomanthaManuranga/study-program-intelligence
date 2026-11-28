@@ -209,7 +209,7 @@ def read_marks(k, rows_wanted: set[str] | None = None) -> pd.DataFrame:
 def check(k: str) -> None:
     key = pd.read_csv(KEY4)
     m = read_marks(k, set(key["row"]) if k == "1" else None)
-    print(json.dumps({"reader": int(k), "rows": len(m), "covered": int(m["covered"].isin(["E1", "E2"]).sum()), "topic named": int((m["topic"] != "none").sum()),
+    print(json.dumps({"reader": k, "rows": len(m), "covered": int(m["covered"].isin(["E1", "E2"]).sum()), "topic named": int((m["topic"] != "none").sum()),
                       "parent field yes": int((m["parent_field"] == "yes").sum()), "lab": int((m["lab"] == "yes").sum()), "general": int((m["general"] == "yes").sum()),
                       "unsure": int(m["unsure"].sum())}, indent=1))
 
