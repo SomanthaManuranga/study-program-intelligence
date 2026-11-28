@@ -200,7 +200,7 @@ def read_marks(k, rows_wanted: set[str] | None = None) -> pd.DataFrame:
         errors.append(f"rows missing: {sorted(rows_wanted - set(m['row']))[:8]}; rows not asked: {sorted(set(m['row']) - rows_wanted)[:8]}")
     if errors:
         raise SystemExit(f"reader {k}: {len(errors)} problems, e.g. " + " | ".join(errors[:12]))
-    m["topic"] = [t.strip().split()[0] if t.strip() and t.strip() != "none" else (c.split("+")[0].strip() if v in ("E1", "E2") and c.strip() else "none")
+    m["topic"] = [t.strip().split()[0] if t.strip() else (c.split("+")[0].strip() if v in ("E1", "E2") and c.strip() else "none")
                   for t, c, v in zip(m["topic"], m["covering"], m["covered"])]                                                          # K5
     m["unsure"] = m["unsure"].str.strip().str.lower().isin(["yes", "true", "1", "unsure"])
     return m.set_index("row")
@@ -382,6 +382,7 @@ def readings(f: pd.DataFrame, mark: str, size: str, ce: dict) -> pd.DataFrame:
     if size == "size":
         cov = cov & np.array([size_pass(c, e, ce) for c, e in zip(f["covering"], f["ects"])], dtype=bool)
     gen, lab = f["general"].eq("yes"), f["lab"].eq("yes")
+    cov = cov & ~lab                                                                    # a lab row is never covered (marking rules: lab wins)
     topic = f["topic"].ne("none") | (f["covered"].isin(["E1", "E2"]) & ~cov)            # a row covered by content only has its covering modules as topic
     n = ~cov & ~gen & ~lab & (topic | (f["parent_field"].eq("yes") if mark == "lenient" else False))
     new = ~cov & ~gen & ~lab & ~n
@@ -389,9 +390,11 @@ def readings(f: pd.DataFrame, mark: str, size: str, ce: dict) -> pd.DataFrame:
                          "counts": ~gen if size == "size" else pd.Series(True, index=f.index)}, index=f.index)
 
 
-def one_programme(g: pd.DataFrame, cov: pd.Series, gen: pd.Series, taught: float, cat: pd.DataFrame) -> tuple[float, str]:
+def one_programme(g: pd.DataFrame, cov: pd.Series, gen: pd.Series, taught: float, cat: pd.DataFrame, level: str) -> tuple[float, str]:
+    """version_4.marking.one_programme_share: programmes of the candidate's level, the KI family counted as one."""
+    tag = "_ba_" if level == "bachelor" else "_ma_"
     progs_of = {n: {FAMILY.get(p, p) for p in str(ps).split("; ")} for n, ps in zip(cat["number"], cat["programmes"])}
-    allp = sorted({p for v in progs_of.values() for p in v if "_ba_" in p})
+    allp = sorted({FAMILY.get(p, p) for ps in cat["programmes"] for p in str(ps).split("; ") if tag in p})
     best, name = 0.0, ""
     for p in allp:
         hit = pd.Series([bool(c and not gn and any(p in progs_of.get(x, set()) for x in numbers(cv))) for c, gn, cv in zip(cov, gen, g["covering"])], index=g.index)
@@ -414,7 +417,7 @@ def verdict() -> None:
             r = readings(g, mark, size, ce)
             gg = g[r["counts"]].reset_index(drop=True)
             rr = r[r["counts"]].reset_index(drop=True)
-            gen_ects = float(g.loc[r["general"] & (g["kind"] == "compulsory"), "ects"].sum()) if size == "size" else 0.0
+            gen_ects = float(g.loc[r["general"], "ects"].sum()) if size == "size" else 0.0        # general_modules: left out, base reduced by them
             taught = TAUGHT[lv] - gen_ects
             ov = fill(gg, rr["covered"], taught)
             sh = {k: fill(gg, rr[k], taught)["share"] for k in ("N", "new", "lab")}
@@ -422,7 +425,7 @@ def verdict() -> None:
             n_e, new_e = sh["N"] * taught, (sh["new"] + sh["lab"]) * taught
             t_e = min(sh["new"] * taught, T_CAP[lv])
             x_e = sh["new"] * taught - t_e + sh["lab"] * taught
-            op, opn = one_programme(gg, rr["covered"], gg["general"].eq("yes"), taught, cat)
+            op, opn = one_programme(gg, rr["covered"], gg["general"].eq("yes"), taught, cat, lv)
             rows_.append({"ref": ref, "candidate": int(g["candidate"].iloc[0]), "level": lv, "marking": mark, "size": size, "rows": len(g), "counted ECTS": ov["counted"],
                           "taught base": taught, "overlap": ov["share"], "overlap (best electives)": ov["best"], "overlap (worst electives)": ov["worst"],
                           "one-programme share": op, "programme": opn, "N ECTS": n_e, "T ECTS": t_e, "X ECTS": x_e, "new teaching ECTS": new_ects,
@@ -440,6 +443,8 @@ def verdict() -> None:
         firm = out["passes strict x size"]
         cond = [t for t in ("strict x content", "lenient x size", "lenient x content") if out[f"passes {t}"]]
         out["verdict"] = "firm existing-resources passer" if firm else (f"conditional passer (needs {cond[0]})" if cond else "fail")
+        if cond and not firm:                                                           # verdict.conditional: the ECTS that depend on the condition
+            out["ECTS depending on the condition"] = round(float(g[(g["marking"] == "strict") & (g["size"] == cond[0].split(" x ")[1])]["X ECTS"].max()), 1)                 if cond[0].startswith("lenient") else round(float((g[(g["marking"] == "strict") & (g["size"] == "content")]["N ECTS"]).max()), 1)
         q = qualifying(f, ce, R).get((c, lv), [])                                       # person_check.cut
         done = set(read_marks("p").index) if MARKS("p") else set()
         out["person-check rows"], out["person-check rows done"] = len(q), len(set(q) & done)
