@@ -1116,3 +1116,46 @@ checked for lack of a public handbook. The supervisor has not yet confirmed the 
 reading of "existing resources" no new programme fits; if the faculty lets its current lecturers write new modules in
 their own field, a cybersecurity bachelor is the leading candidate (ahead of data science, and ahead of a plain
 Informatik bachelor in the information ranking), with about 31 first-years of whom about 26 would be new to OTH.
+
+## The final frame: the decision under Soma's answers
+
+Code `analysis/funnel_final.py`; rule: sixth entry of `version_4.deviations`; readings G1-G5 and criteria H1-H6 in
+`docs/criteria_funnel_final.md`; outputs `data/interim/funnel5_frame.csv`, `funnel5_candidates.csv`,
+`funnel5_decision.json` (copies in `results/final_frame/`). Reasoning for the supervisor: `docs/funnel_reasoning.md`.
+
+**The frame.** No new and no hired lecturers: every module needs a suitable existing EMI lecturer (same field,
+lenient marking); content counts (two 5-ECTS EMI modules may cover one); overlap between 40 % and 80 % against all EMI
+modules; at least 20 first-years; electives filled first from those an EMI lecturer can teach. The timetables are not
+used for free hours (Soma: incomplete; the university plans hours later).
+
+**Result.** One candidate of the first 20 passes: the **data science bachelor** (handbooks of Hochschule Karlsruhe and
+Hochschule Darmstadt). By `decision.rule.one` (one passer, new to OTH at least 15) it is **recommended**: 20.3
+first-years, 17.4 new to OTH (range 5.4-54.6; 13.2 at 35 % from OTH, 10.2 at 50 %; below 15 above 26 %), overlap 55-79 %,
+35-75 ECTS of new teaching by existing lecturers (0.78-1.66 professor-equivalents), no new lab. The Informatik control
+(25th) passes too but is outside the first 20. The others fail because at least one module has no suitable EMI lecturer:
+cybersecurity (a compulsory IT-security law module of 5 ECTS in each handbook), Elektrotechnik (a compulsory law module
+of 5 ECTS; also 80.2 % overlap on one handbook), systems engineering (one compulsory module of 5 ECTS), communication
+(36 ECTS), business analytics and data science (55 ECTS), computational engineering (15 ECTS and labs EMI lacks).
+
+**How sure: it passes narrowly.** Data science passes in 3 of 7 variants: it fails with electives split as listed
+(3 ECTS no lecturer is suitable for), with the credit-size reading (38-47 % overlap), with strict marking, and with a
+minimum cohort of 25. It lies 0.013 below the 80 % end on the Karlsruhe handbook; that figure depends on the elective
+choice (77 % to 81 % for different teachable choices; the rule's split by ECTS gives 79 %). Up to 54 % of it is taught
+in OTH's AI programmes today. With teaching assignments up to 10 ECTS allowed, cybersecurity and systems engineering
+pass as well.
+
+**Scorecard.**
+
+| # | Criterion | Target | Result | Pass |
+|---|---|---|---|---|
+| H1 | Every candidate with each condition and reason | 11 | 8 checked and 3 without a handbook | yes |
+| H2 | Second run, same hashes | same | same | yes |
+| H3 | Fresh reviewer recomputes all figures and the decision | no wrong number | round 1: decision and all pass/fail correct; 14 figures of the credit-size variant wrong (general modules not taken out of the base); fixed; round 2: all 98 figures equal the reviewer's | yes (after a fix) |
+| H4 | Sensitivities for every candidate | all | 7 variants x 11 candidates | yes |
+| H5 | Reasoning document checked claim by claim | no unsupported claim | see the commit of the document | open until that review |
+| H6 | Tests | all pass | see below | |
+
+**What we achieved.** With the supervisor's conditions taken literally (no new or hired lecturers, 40-80 % overlap,
+20 first-years), the data selects one programme EMI can run with its existing staff and labs: a data science bachelor.
+The answer is honest about how thin it is: it rests on about 20 expected first-years, on a 79 % overlap close to the
+80 % limit, and on AI readers' module judgements.
