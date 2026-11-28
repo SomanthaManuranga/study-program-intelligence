@@ -176,6 +176,7 @@ def read_marks(k, rows_wanted: set[str] | None = None) -> pd.DataFrame:
     for c in ("row", "covered", "covering", "topic", "parent_field", "lab", "general", "unsure"):
         m[c] = m[c].str.strip()
     m["covered"] = m["covered"].replace({"No": "no", "NO": "no"})
+    m["topic"] = m["topic"].str.split("+").str[0].str.strip()          # K5: a topic naming two modules counts as its first
     for c in ("parent_field", "lab", "general"):
         m[c] = m[c].str.lower()
     cat, tt = set(pd.read_csv(CAT_TABLE)["number"]), set(pd.read_csv(TT_TABLE)["number"])
