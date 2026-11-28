@@ -37,6 +37,10 @@ def _fresh_engine():
 _fresh_engine()
 
 CRITERIA = E.CRITERIA
+# Public edition (CC_PUBLIC=1): hides everything that shows the internal timetables (lecturer codes, rooms,
+# module-by-module schedule). Used for the PDF export and for any shared or hosted copy.
+import os  # noqa: E402
+PUBLIC = os.environ.get("CC_PUBLIC") == "1"
 
 # ---- console log: one line per run in the terminal where streamlit was started
 log = logging.getLogger("crosscheck")

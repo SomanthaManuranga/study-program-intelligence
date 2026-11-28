@@ -92,6 +92,7 @@ else:
                           yaxis_title=None)
         st.plotly_chart(fig, width="stretch", config={"displayModeBar": False})
 
+if tp and not state.PUBLIC:
     L = prep.tt["link"]
     covered = [i for i in range(len(tp)) if prep.tt["best_all"][kind][i] >= tau]
     idx = [prep.tt["best_idx"][kind][i] for i in covered]
@@ -114,6 +115,7 @@ with story.details("Show the numbers: topic matches and timetable modules"):
         st.dataframe(t, hide_index=True, width="stretch", height=360,
                      column_config={"similarity": st.column_config.ProgressColumn(min_value=0, max_value=max(0.5, best.max()), format="%.2f")})
         st.caption(f"Covered = text similarity ≥ tau ({tau:.2f}); nearly = ≥ {nr:.0%} of tau.")
+    if tp and not state.PUBLIC:
         st.dataframe(rows[["title", "tt_module", "semesters", "lecturers", "rooms"]].rename(
             columns={"title": "handbook module", "tt_module": "timetable module"}), hide_index=True, width="stretch")
     soma = state.somantha()
