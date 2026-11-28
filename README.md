@@ -9,65 +9,46 @@ the shortlisted options with a multi-criteria decision analysis under uncertaint
 
 ---
 
-## Result (data-driven funnel, rerun under rules version 4; analysis freeze 4 Dec 2026)
+## Result (data-driven funnel under the supervisor's conditions; analysis freeze 4 Dec 2026)
 
-**Under the strict reading of "existing resources" no new programme fits. If the faculty lets its current lecturers
-write new modules in their own field, a cybersecurity bachelor is the leading candidate.** By the project's own
-decision rule this is a conditional shortlist, not a recommendation: the answer does not survive the stricter
-readings.
+**Recommendation: a data science bachelor at the EMI faculty.** Among the 20 best-ranked candidates it is the only
+one that meets every condition: it attracts new students, every module can be taught by a suitable existing EMI
+lecturer (no new and no hired lecturers, no new lab), EMI already teaches 55-79 % of it, and about 20 first-years are
+expected. It passes narrowly.
 
-The professor's conditions were applied to every candidate: more students for EMI through a new programme, existing
-staff and labs only, at least 20 first-years, and an overlap with existing lectures between 40 % and 80 %.
+| | Data science bachelor (modelled on Hochschule Karlsruhe and Hochschule Darmstadt) |
+|---|---|
+| First-years | about 20 a year (20.3, just above the minimum of 20); about 17 new to OTH (rough range 5-55) |
+| Already taught at EMI | 55-79 % (by content; two 5-ECTS EMI modules may cover one module) |
+| New teaching | 35-75 ECTS, all by existing EMI lecturers in their own field; about 0.8-1.7 professors' teaching a year |
+| New lab | none |
+| Weak points | fails with a minimum cohort of 25; 79 % overlap on one handbook, close to the 80 % limit (depends on which electives are offered); up to 54 % of it is taught in OTH's AI programmes today, and below 15 new students if more than 26 % would otherwise choose an OTH programme |
 
-| Candidate (order in the list) | First-years | EMI already teaches (by content / by credit size) | Lab EMI lacks | Teaching beyond current lecturers and the 10-ECTS allowance for teaching assignments, strict / lenient | Verdict |
-|---|---|---|---|---|---|
-| **Cybersecurity bachelor (2)** | 30.8 | 58-76 % / 53-59 % | no | 10.0 / 0 ECTS | **conditional, first in the ranking** |
-| Data science bachelor (18) | 20.3 | 55-77 % / 38-47 % | no | 11.3 / 0 ECTS | conditional, by content only |
-| Informatik bachelor (control, 25) | 21.9 | 77 % / 67-68 % | no | 6.2 / 0 ECTS | conditional; outside the first 20, so not eligible |
-| Elektrotechnik bachelor (5) | 28.8 | 76-79 % / 71-80 % | yes | 12.7 / 1.8 ECTS | fails |
-| Business analytics and data science (3), systems engineering (10), computational / software engineering (19), communication and social media (20), all bachelors | 21-78 | 33-47 % / 26-38 % | two of them | 23-62 / 9-47 ECTS | fail |
-| Four masters | | | | | not checked: three have no complete public module handbook (6, 8, 9), one is below the minimum cohort (15) |
+**The other candidates of the first 20** fail because at least one module has no suitable EMI lecturer:
+cybersecurity and Elektrotechnik on a single compulsory law module (5 ECTS), systems engineering on one compulsory
+module (5 ECTS), communication, business analytics and computational engineering on 15-55 ECTS (the last also needs
+labs EMI lacks). Three masters could not be checked (no complete public handbook). A plain Informatik bachelor passes
+as well but ranks 25th, outside the first 20.
 
-- **Strict or lenient** is about new topics. Strict: only a topic an EMI module or timetable subject already has
-  counts as teachable by current lecturers. Lenient: a new module in a field EMI teaches (computing, electrical and
-  information engineering, media) also counts. **By content or by credit size** is about existing modules: does an
-  EMI module with the same content cover a module, or must its credits match as well? Up to 10 ECTS on other topics
-  may go to teaching assignments; anything above that is teaching beyond existing resources.
-- **Cybersecurity bachelor in numbers:** about 31 first-years, about 26 of them new to OTH (range 8 to 83; fewer than
-  15 if more than 51 % came from OTH's own programmes). New teaching 63-70 ECTS by credit size, about 1.4-1.6
-  professor-equivalents a year, no new lab. Under the strict reading 15-20 ECTS lie on topics no current lecturer
-  teaches (10 within the allowance for teaching assignments, 5-10 beyond it), among them penetration testing,
-  forensics, reverse engineering, security operations, hardware security and IT-security law. Under the lenient
-  reading the computing topics count as new modules by current lecturers, and about 5-7 ECTS (IT-security law,
-  non-computing electives) remain teaching assignments.
-- **Ranking:** cybersecurity is first in 91.6 % of 10,000 Monte Carlo draws against data science, first under every
-  leave-one-criterion-out, and PROMETHEE II agrees. In an information ranking with the Informatik control it is first
-  in 59.5 % of the draws (Informatik 36.3 %).
-- **Robustness:** it wins 13.9 % of 248,832 rule combinations; in the other 86.1 % nothing passes. It falls with the
-  strict reading, with a cap of 20 ECTS or less on new modules by current lecturers, or with at most 50 % from one
-  existing programme (content reading).
+**If hired lecturers were allowed for up to 10 ECTS**, cybersecurity (about 31 first-years) and systems engineering
+would pass too. Under the stricter readings (credits must match, or only exact topics count) no programme passes.
 
-**How this differs from the first funnel run.** That run named a general computer science bachelor as "the only
-candidate". An independent re-check (`docs/funnel_recheck.md`) showed that only two EMI bachelors had been compared,
-that the marking was not consistent, and that the lead came from a small "Computer Science" group. The rerun counts
-each field as one candidate (Informatik then ranks 25th, 63rd as the rule was first written, for its many competitors
-and a modest job measure), checks every EMI-field candidate of the first 20 that has a complete public handbook and
-reaches the minimum cohort (7 bachelors, plus Informatik as a control), and marks all modules under one standard.
+**How it was found.** All 19,872 German offers were grouped into 824 kinds of programme; candidates were screened
+(not at OTH, in EMI's field, not shrinking) and ranked on student trend, first-years new to OTH, job ads, competition
+and region; the 20 best were checked module by module against real module handbooks (14 handbooks, 642 modules, two
+blind AI readers per module, a third on every difference). The step-by-step reasoning for the supervisor is in
+`docs/funnel_reasoning.md`; every number is in `docs/funnel_run2_notes.md` and `results/`.
 
-**Limits.** Every module judgement comes from AI readers (two blind readers on every module, a third on every
-difference, a consistency pass); no person checked a row. First-year numbers are rough model sizes; "new to OTH" is
-modelled, not measured. The job measure counts words in ads; competition counts are not validated. Earlier quality
-checks that were not passed stay on record (Step 2 reader check 22 of 30, Step 3 coherence 70 %, similarity check,
-Step 1b threshold). The supervisor has not yet confirmed three rule readings in writing (the 40-80 % reading,
-uncapped new modules by current lecturers, two EMI modules covering one). Every rule changed after a result is a
-logged deviation (`configs/funnel.yaml`, `version_4.deviations`). Details: `docs/funnel_run2_notes.md`; tables:
-`results/v4_rerun/`.
+**Limits.** Module judgements come from AI readers following written rules (no person checked them); first-years are
+rough model sizes and "new to OTH" is modelled; the job measure counts words in ads; competition counts are not
+validated; whether lecturers have the hours is not tested. Every rule changed after a result is a logged deviation
+(`configs/funnel.yaml`, `version_4.deviations`; `docs/decision_log.md`). An earlier run named a general computer
+science bachelor; an independent re-check (`docs/funnel_recheck.md`) found it was not established, and the steps were
+redone.
 
 **Earlier baseline (with new resources):** before the existing-resources condition, the analysis recommended a
-Cyber Security B.Sc. with about 2 new professorships and a lab (tag `baseline-new-resources`,
-`docs/evidence_tie_break.md`). The rerun reaches the same field from the data: under the lenient reading it needs no
-lab EMI lacks and no new field of expertise, but 1.4-1.6 professor-equivalents of extra teaching that current staff
-would have to absorb (whether they have the hours is not tested). The report and dashboard still show the baseline and are rewritten before the freeze.
+Cyber Security B.Sc. with about 2 new professorships and a lab (tag `baseline-new-resources`). The report and
+dashboard still show the baseline and are rewritten before the freeze.
 
 ---
 
@@ -98,7 +79,8 @@ reviewed):
 | 6 | How many first-years, how many new to OTH? (Huff model) | `funnel_capture.py` |
 | 7 | Can EMI teach it? (real handbooks, module by module, AI readers) | `funnel_shortlist.py`, `funnel_refs.py`, `funnel_feasibility.py` |
 | 8 | Which one, and how sure? (MCDA, Monte Carlo, PROMETHEE, stress grid) | `funnel_rank.py`, `funnel_listspecs.py` |
-| rerun | Rules version 4 after the re-check: one candidate per title, every EMI-field candidate of the first 20 with a complete public handbook, one marking standard, decision | `funnel_merge.py`, `funnel_gate4.py`, `funnel_mark4.py`, `funnel_rank4.py` |
+| rerun | Rules version 4 after the re-check: one candidate per title, every EMI-field candidate of the first 20 with a complete public handbook, one marking standard, decision |
+| final | The supervisor's conditions: suitable existing lecturers only, 40-80 % overlap, 20 first-years | `funnel_final.py` | `funnel_merge.py`, `funnel_gate4.py`, `funnel_mark4.py`, `funnel_rank4.py` |
 
 ---
 
@@ -214,6 +196,7 @@ python -m study_program_intelligence.analysis.funnel_merge keywords; python -m s
 python -m study_program_intelligence.analysis.funnel_gate4 list
 python -m study_program_intelligence.analysis.funnel_mark4 verdict
 python -m study_program_intelligence.analysis.funnel_rank4
+python -m study_program_intelligence.analysis.funnel_final      # the decision under the supervisor's conditions
 python -m study_program_intelligence.analysis.funnel_results      # copies the final tables into results/
 ```
 Steps 5 and 7 and the rerun also collect data (job-ad counts, reference handbooks, AI marks); how is described in

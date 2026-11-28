@@ -181,6 +181,11 @@ conditional shortlist led by the cybersecurity bachelor (30.8 first-years, 26.2 
 explainer part 7, notebook, results/v4_rerun). Open: the supervisor's written answer on the 40-80 % reading, uncapped
 new modules by current lecturers and two EMI modules covering one; report, dashboard and summary rewrite before the
 freeze.
+Final frame (Soma, 28 Nov: no new or hired lecturers, suitable = same field, 40-80 % against all EMI modules, content
+counts, electives chosen teachable-first; funnel_final.py, docs/criteria_funnel_final.md): the CURRENT RESULT is the
+data science bachelor (only passer of the first 20; 20.3 first-years, 17.4 new to OTH, 55-79 % overlap, 35-75 ECTS new
+teaching by existing lecturers, no lab), recommended by decision.rule.one but narrow (fails at cohort 25, with the
+size reading, strict marking or electives as listed). Reasoning for the supervisor: docs/funnel_reasoning.md.
 Read data/interim/funnel2_screen.csv with float_precision="round_trip". The label CSVs in docs/ are tracked
 (exceptions in .gitignore).
 

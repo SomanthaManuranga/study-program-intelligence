@@ -1153,7 +1153,7 @@ pass as well.
 | H3 | Fresh reviewer recomputes all figures and the decision | no wrong number | round 1: decision and all pass/fail correct; 14 figures of the credit-size variant wrong (general modules not taken out of the base); fixed; round 2: all 98 figures equal the reviewer's | yes (after a fix) |
 | H4 | Sensitivities for every candidate | all | 7 variants x 11 candidates | yes |
 | H5 | Reasoning document checked claim by claim | no unsupported claim | see the commit of the document | open until that review |
-| H6 | Tests | all pass | see below | |
+| H6 | Tests | all pass | 254 pass | yes |
 
 **What we achieved.** With the supervisor's conditions taken literally (no new or hired lecturers, 40-80 % overlap,
 20 first-years), the data selects one programme EMI can run with its existing staff and labs: a data science bachelor.

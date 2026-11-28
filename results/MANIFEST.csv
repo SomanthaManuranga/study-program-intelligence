@@ -45,3 +45,6 @@ v4_rerun/funnel4_conditions.csv,"Step 8: the professor's conditions, candidate b
 v4_rerun/funnel4_rank.csv,"Step 8: values, scores, probabilities",8.0,a97d9d73626962ef,
 v4_rerun/funnel4_stress.csv,"Step 8: stress grid, winners by factor level",66.0,b0d85c81d2448aec,
 v4_rerun/funnel4_step8.json,"Step 8: decision, sentences, sensitivities",,985f76225638ac02,1b4cc68
+final_frame/funnel5_frame.csv,every handbook under the final frame and its sensitivities,98.0,ec10b6a5b658f4c7,
+final_frame/funnel5_candidates.csv,"every candidate: each condition, pass or fail, reason",77.0,24a78797df2ed5f3,
+final_frame/funnel5_decision.json,the decision and the passers by variant,,ccdd222543fbe909,6d4a3d0
