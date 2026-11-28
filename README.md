@@ -14,15 +14,17 @@ the shortlisted options with a multi-criteria decision analysis under uncertaint
 **Recommendation: a data science bachelor at the EMI faculty.** Among the 20 best-ranked candidates it is the only
 one that meets every condition: it attracts new students, every module can be taught by a suitable existing EMI
 lecturer (no new and no hired lecturers, no new lab), EMI already teaches 55-79 % of it, and about 20 first-years are
-expected. It passes narrowly.
+expected. It passes narrowly: it is the smallest of the checked candidates, and it passes only under rule choices
+made after earlier results were seen (electives counted as a new programme would choose them; see
+`docs/funnel_reasoning.md`). The exact readings of the conditions are the team's and not yet confirmed by the supervisor.
 
 | | Data science bachelor (modelled on Hochschule Karlsruhe and Hochschule Darmstadt) |
 |---|---|
 | First-years | about 20 a year (20.3, just above the minimum of 20); about 17 new to OTH (rough range 5-55) |
 | Already taught at EMI | 55-79 % (by content; two 5-ECTS EMI modules may cover one module) |
-| New teaching | 35-75 ECTS, all by existing EMI lecturers in their own field; about 0.8-1.7 professors' teaching a year |
+| New teaching | 35-75 ECTS by existing EMI lecturers in their own field (up to 21 of them on topics EMI does not teach today); about 0.8-1.7 professors' teaching a year |
 | New lab | none |
-| Weak points | fails with a minimum cohort of 25; 79 % overlap on one handbook, close to the 80 % limit (depends on which electives are offered); up to 54 % of it is taught in OTH's AI programmes today, and below 15 new students if more than 26 % would otherwise choose an OTH programme |
+| Weak points | high competition (11 similar programmes within 150 km); fails with a minimum cohort of 25; 79 % overlap on one handbook, close to the 80 % limit (depends on which electives are offered); up to 54 % of it is taught in OTH's AI programmes today, and below 15 new students if more than 26 % would otherwise choose an OTH programme |
 
 **The other candidates of the first 20** fail because at least one module has no suitable EMI lecturer:
 cybersecurity and Elektrotechnik on a single compulsory law module (5 ECTS), systems engineering on one compulsory

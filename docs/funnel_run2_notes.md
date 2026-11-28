@@ -1152,7 +1152,7 @@ pass as well.
 | H2 | Second run, same hashes | same | same | yes |
 | H3 | Fresh reviewer recomputes all figures and the decision | no wrong number | round 1: decision and all pass/fail correct; 14 figures of the credit-size variant wrong (general modules not taken out of the base); fixed; round 2: all 98 figures equal the reviewer's | yes (after a fix) |
 | H4 | Sensitivities for every candidate | all | 7 variants x 11 candidates | yes |
-| H5 | Reasoning document checked claim by claim | no unsupported claim | see the commit of the document | open until that review |
+| H5 | Reasoning document checked claim by claim | no unsupported claim | about 60 claims, no wrong headline number; 2 wrong (handbook count, public-data wording), 6 overclaims, 5 hidden weaknesses (post-hoc rule choices, smallest candidate, strict-new credits, elective blocks, the dropped person check) and missing ranking weights; all fixed in the document | yes (after the fixes) |
 | H6 | Tests | all pass | 254 pass | yes |
 
 **What we achieved.** With the supervisor's conditions taken literally (no new or hired lecturers, 40-80 % overlap,
