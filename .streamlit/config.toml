@@ -2,6 +2,7 @@
 [server]
 runOnSave = true          # reload automatically when a code file changes (no "Rerun" button needed)
 address = "localhost"     # local only: the app is not reachable from other computers
+enableStaticServing = true  # serves app_crosscheck/static (three.js for the 3D background) without the internet
 
 [browser]
 gatherUsageStats = false

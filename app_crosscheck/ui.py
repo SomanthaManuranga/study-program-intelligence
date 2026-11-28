@@ -16,10 +16,15 @@ CSS = f"""
          --green:{GREEN}; --amber:{AMBER}; --red:{RED}; --muted:{MUTED}; }}
 .cc-board, .cc-ribbon, .cc-rail {{ font-family: 'IBM Plex Sans', system-ui, sans-serif; }}
 [data-testid="stIconMaterial"] {{ font-family: 'Material Symbols Rounded' !important; }}
-.stApp {{ background: var(--paper); color: var(--ink); }}
-[data-testid="stMain"], [data-testid="stHeader"] {{ background: transparent; position: relative; z-index: 1; }}
+html, body {{ background: var(--paper); }}
+/* the page paint lives on <body>; every Streamlit layer above the 3D canvas is see-through (old and new versions) */
+.stApp, [data-testid="stApp"], [data-testid="stAppViewContainer"], section.main, [data-testid="stMain"],
+[data-testid="stHeader"], header.stAppHeader {{ background: transparent !important; }}
+.stApp {{ color: var(--ink); }}
+[data-testid="stMain"], section.main, [data-testid="stHeader"] {{ position: relative; z-index: 1; }}
 [data-testid="stSidebar"] {{ z-index: 2; }}
-.block-container {{ padding-top: 2.2rem; max-width: 1280px; }}
+.block-container, [data-testid="stMainBlockContainer"] {{ padding-top: 2.2rem; padding-left: 3rem; padding-right: 3rem;
+  max-width: 1640px !important; }}
 h1, h2, h3 {{ color: var(--ink); letter-spacing: -0.01em; }}
 h1 {{ font-family: 'IBM Plex Sans Condensed', sans-serif; font-weight: 700; font-size: 2.3rem; line-height: 1.1; }}
 h2 {{ font-weight: 600; font-size: 1.35rem; margin-top: 1.6rem; }}
@@ -162,6 +167,8 @@ def rail(steps: list[tuple[str, str, str, bool]]) -> str:
     return f'<div class="cc-rail">{out}</div>'
 
 
+# three.js ships with the app (app_crosscheck/static, served by Streamlit); the CDN copy is only a fallback.
+THREE_LOCAL = "/app/static/three.min.js"
 THREE_URL = "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"
 _NETWORK_JS = r"""/* 3D module network behind the cross-check app. Runs in the page itself (injected by a tiny Streamlit component).
    Modules = glowing points, clustered into programmes; links inside and between programmes; pulses travel along links. */
@@ -169,7 +176,8 @@ _NETWORK_JS = r"""/* 3D module network behind the cross-check app. Runs in the p
   const W = window, D = document;
   if (W.__ccNet) return;
   W.__ccNet = true;
-  const THREE_URL = "%THREE_URL%";
+  const THREE_URLS = ["%THREE_LOCAL%", "%THREE_URL%"];
+  const log = (m) => W.console && W.console.info("[cc-net] " + m);
 
   function start() {
     const THREE = W.THREE;
@@ -185,7 +193,7 @@ _NETWORK_JS = r"""/* 3D module network behind the cross-check app. Runs in the p
 
     let renderer;
     try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); }
-    catch (e) { canvas.remove(); W.__ccNet = false; return; }          // no WebGL: plain background
+    catch (e) { canvas.remove(); W.__ccNet = false; log("WebGL not available, plain background"); return; }
     renderer.setPixelRatio(Math.min(W.devicePixelRatio || 1, 1.75));
     renderer.setClearColor(0x000000, 0);
 
@@ -304,12 +312,23 @@ _NETWORK_JS = r"""/* 3D module network behind the cross-check app. Runs in the p
     W.__ccNetStop = () => { W.cancelAnimationFrame(raf); renderer.dispose(); canvas.remove(); W.__ccNet = false; };
   }
 
-  if (W.THREE) start();
-  else {
-    const s = D.createElement("script");
-    s.src = THREE_URL; s.onload = start; s.onerror = () => { W.__ccNet = false; };
-    D.head.appendChild(s);
+  function boot() { try { start(); log("3D background running"); } catch (e) { W.__ccNet = false; log("start failed: " + e); } }
+  // Streamlit serves static files as text/plain, which a script tag with src refuses, so the local copy is fetched as text.
+  function load(i) {
+    if (i >= THREE_URLS.length) { W.__ccNet = false; log("three.js could not be loaded, plain background"); return; }
+    const url = THREE_URLS[i], next = () => { log("could not load " + url); load(i + 1); };
+    if (url.startsWith("/")) {
+      W.fetch(url).then((r) => (r.ok ? r.text() : Promise.reject(r.status))).then((code) => {
+        const s = D.createElement("script"); s.textContent = code; D.head.appendChild(s);
+        if (W.THREE) boot(); else next();
+      }).catch(next);
+    } else {
+      const s = D.createElement("script");
+      s.src = url; s.onload = boot; s.onerror = () => { s.remove(); next(); };
+      D.head.appendChild(s);
+    }
   }
+  if (W.THREE) boot(); else load(0);
 })();
 """
 
@@ -317,12 +336,12 @@ _NETWORK_JS = r"""/* 3D module network behind the cross-check app. Runs in the p
 def background_component(on: bool) -> str:
     """HTML for a zero-height Streamlit component that starts (or stops) the 3D network in the parent page."""
     import json
-    code = json.dumps(_NETWORK_JS.replace("%THREE_URL%", THREE_URL))
+    code = json.dumps(_NETWORK_JS.replace("%THREE_URL%", THREE_URL).replace("%THREE_LOCAL%", THREE_LOCAL))
     if on:
         body = f"if (!P.__ccNet) {{ const s = D.createElement('script'); s.textContent = {code}; D.body.appendChild(s); }}"
     else:
         body = "if (P.__ccNetStop) P.__ccNetStop();"
-    return f"<script>(function(){{ const P = window.parent, D = P.document; try {{ {body} }} catch (e) {{}} }})();</script>"
+    return f"<script>(function(){{ const P = window.parent, D = P.document; try {{ {body} }} catch (e) {{ console.warn('[cc-net] background script blocked: ' + e); }} }})();</script>"
 
 
 def plotly_template():
