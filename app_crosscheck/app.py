@@ -9,6 +9,7 @@ import state  # noqa: E402
 rules = state.sidebar_rules()
 res = state.results(rules)
 st.session_state.rules, st.session_state.res = rules, res
+state.run_status()
 
 pages = [
     st.Page("views/overview.py", title="Overview", icon="🧭", default=True),

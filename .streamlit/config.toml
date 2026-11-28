@@ -1,0 +1,10 @@
+# Local settings for the Streamlit apps in this repo (start them from the repo folder).
+[server]
+runOnSave = true          # reload automatically when a code file changes (no "Rerun" button needed)
+address = "localhost"     # local only: the app is not reachable from other computers
+
+[browser]
+gatherUsageStats = false
+
+[logger]
+level = "info"

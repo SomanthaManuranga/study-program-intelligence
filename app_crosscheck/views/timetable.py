@@ -14,7 +14,7 @@ st.write("The official fit check counts every module in the EMI handbooks. The s
 
 hb_rules, tt_rules = copy.deepcopy(rules), copy.deepcopy(rules)
 hb_rules["step3_fit"]["module_basis"], tt_rules["step3_fit"]["module_basis"] = "handbook", "timetable"
-hb, tt = state.results(hb_rules), state.results(tt_rules)
+hb, tt = state.results(hb_rules, quiet=True), state.results(tt_rules, quiet=True)
 
 c = st.columns(2)
 for col, lvl, name in [(c[0], "BA", "Bachelor"), (c[1], "MA", "Master")]:

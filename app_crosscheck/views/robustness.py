@@ -45,7 +45,7 @@ rows = []
 for label, f in scen:
     rr = copy.deepcopy(rules)
     f(rr)
-    w = state.results(rr)["winners"]
+    w = state.results(rr, quiet=True)["winners"]
     rows.append({"change": label, "Bachelor winner": w.get("BA"), "Master winner": w.get("MA"),
                  "same as now": "yes" if w == base else "no"})
 import pandas as pd

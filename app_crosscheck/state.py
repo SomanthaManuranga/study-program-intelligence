@@ -4,7 +4,9 @@ from __future__ import annotations
 
 import copy
 import json
+import logging
 import sys
+import time
 from pathlib import Path
 
 import streamlit as st
@@ -36,6 +38,16 @@ _fresh_engine()
 
 CRITERIA = E.CRITERIA
 
+# ---- console log: one line per run in the terminal where streamlit was started
+log = logging.getLogger("crosscheck")
+if not log.handlers:
+    _h = logging.StreamHandler()
+    _h.setFormatter(logging.Formatter("%(asctime)s [cross-check] %(message)s", "%H:%M:%S"))
+    log.addHandler(_h)
+    log.setLevel(logging.INFO)
+    log.propagate = False
+_RUN = {"computed": False}
+
 
 @st.cache_resource(show_spinner="Preparing data (once, about 20 s)...", max_entries=2)
 def _prepared(fingerprint: str, exclude_part_time: bool = False):
@@ -51,6 +63,7 @@ def prepared(exclude_part_time: bool = False):
 @st.cache_data(show_spinner=False, max_entries=64)
 def _run(rules_json: str, fingerprint: str):
     r = json.loads(rules_json)
+    _RUN["computed"] = True            # only reached when the result is not in the cache
     return E.run(prepared(bool(r.get("step1_universe", {}).get("exclude_part_time", False))), r)
 
 
@@ -162,9 +175,38 @@ def sidebar_rules() -> dict:
     return r
 
 
-def results(rules: dict) -> dict:
+def results(rules: dict, quiet: bool = False) -> dict:
+    """Run the analysis for these rules (cached per rule set) and log it."""
     _fresh_engine()
-    return _run(json.dumps(rules, sort_keys=True), E._fingerprint())
+    _RUN["computed"] = False
+    t0 = time.perf_counter()
+    res = _run(json.dumps(rules, sort_keys=True), E._fingerprint())
+    secs = time.perf_counter() - t0
+    how = "computed" if _RUN["computed"] else "from cache"
+    changed = "; ".join(res["changed"]) or "agreed rules"
+    w = res["winners"]
+    kind = "  scenario" if quiet else "run"
+    log.info(f"{kind} {how} in {secs:.2f} s | {changed} | BA: {w.get('BA')} | MA: {w.get('MA')}")
+    if not quiet:
+        st.session_state.last_run = {"at": time.strftime("%H:%M:%S"), "secs": secs, "how": how,
+                                     "official": not res["changed"], "winners": w}
+    return res
+
+
+def run_status():
+    """Sidebar box: when the analysis last ran, how long it took, computed or reused."""
+    lr = st.session_state.get("last_run")
+    if not lr:
+        return
+    box = st.sidebar.container(border=True)
+    icon = "⚙️" if lr["how"] == "computed" else "♻️"
+    box.markdown(f"{icon} **Last run {lr['at']}** · {lr['secs']:.2f} s  \n"
+                 f"{'newly computed' if lr['how'] == 'computed' else 'same rules as before: reused from cache'}  \n"
+                 f"BA **{lr['winners'].get('BA')}** · MA **{lr['winners'].get('MA')}**")
+    if box.button("Recompute now (ignore cache)", width="stretch"):
+        _run.clear()
+        log.info("cache cleared by the user")
+        st.rerun()
 
 
 def banner(res: dict):
@@ -176,7 +218,7 @@ def banner(res: dict):
 
 def official() -> dict:
     """Result with the agreed rules (for comparisons on the what-if pages)."""
-    return results(agreed())
+    return results(agreed(), quiet=True)
 
 
 def fmt_pct(x):
