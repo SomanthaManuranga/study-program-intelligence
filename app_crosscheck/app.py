@@ -15,6 +15,8 @@ res = state.results(rules)
 st.session_state.rules, st.session_state.res = rules, res
 state.run_status()
 with st.sidebar.expander("Display", expanded=False):
+    st.toggle("Presentation mode", key="present",
+              help="Larger text, and the detail tables ('Show the numbers') are hidden. Turn off to answer questions.")
     st.toggle("Animated background", value=True, key="bg_anim",
               help="A slowly turning 3D network of course modules behind the pages (WebGL). "
                    "Stays still when the computer asks for reduced motion.")

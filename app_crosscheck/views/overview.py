@@ -1,15 +1,70 @@
 import streamlit as st
 
 import state
+import story
 import ui
 
 res = st.session_state.res
 off = state.official()
 R = res["ranking"]
+v = state.ver()
+hb, sweep = v["hb"], v["sweep"]
+NAMES = {"BA": "bachelor", "MA": "master"}
 
-st.title("Which new study programme for EMI?")
-st.caption("Independent cross-check for OTH Amberg-Weiden, AI Project 3")
 
+def win_share(subject: str, lvl: str) -> float | None:
+    if sweep is None:
+        return None
+    return float(sweep[(sweep.level == lvl) & (sweep.winner == subject)].win_share.sum())
+
+
+def handbook(kind: str) -> str | None:
+    """'pass', 'relabel', 'low' or None (not tested)."""
+    if hb is None or kind not in set(hb.kind):
+        return None
+    g = hb[hb.kind == kind]
+    if g.passes.all():
+        return "pass"
+    if not g.passes.any():
+        return "relabel" if (g.overlap > 0.80).all() else "low"
+    return "mixed"
+
+
+def sentence(lvl: str) -> tuple[str, bool]:
+    """One sentence per level; True when the top-ranked subject comes with a caveat."""
+    g = R[(R.level == lvl) & R.eligible]
+    if g.empty:
+        return f"No {NAMES[lvl]} subject passes the current rules.", True
+    top = g.iloc[0]
+    test = handbook(top.kind)
+    ws = win_share(top.subject, lvl)
+    if test in ("relabel", "low"):
+        why = ("is mostly OTH's existing programme under a new name" if test == "relabel"
+               else "would need too much new teaching")
+        alt = next((r for r in g.iloc[1:].itertuples() if handbook(r.kind) == "pass"), None)
+        if alt is not None:
+            ws_alt = win_share(alt.subject, lvl)
+            extra = f" and wins {ws_alt:.0%} of alternative rule sets" if ws_alt else ""
+            return (f"For the {NAMES[lvl]}, <b>{ui.e(top.subject)}</b> ranks first, but the handbook test shows it {why}. "
+                    f"The runner-up <b>{ui.e(alt.subject)}</b> passes that test{extra}.", True)
+        return f"For the {NAMES[lvl]}, <b>{ui.e(top.subject)}</b> ranks first, but the handbook test shows it {why}.", True
+    proof = []
+    if ws:
+        proof.append(f"wins {ws:.0%} of 2,000 alternative rule sets")
+    if test == "pass":
+        proof.append("passes the handbook test")
+    tail = f": it {' and '.join(proof)}" if proof else ""
+    return f"For the {NAMES[lvl]}, <b>{ui.e(top.subject)}</b> ranks first (score {top.score:.2f} of 5){tail}.", False
+
+
+(ba, ba_c), (ma, ma_c) = sentence("BA"), sentence("MA")
+story.page(1, f"<p>{ba}</p><p>{ma}</p>", tone="warn" if (ba_c or ma_c) else "good",
+           how=[("database", "Collect public data", "Every study offer in Germany, student numbers, job ads and EMI's own modules."),
+                ("rule", "Apply rules agreed in advance", "Remove what does not fit EMI, then score the rest on six criteria."),
+                ("verified", "Check the answer", "2,000 alternative rule sets, AI topic checks and a module-by-module handbook test.")])
+
+story.section("The two winners under the current rules",
+              "The stamps show how the winner did in the three independent checks of chapter 8.")
 cells = []
 for lvl, name in [("BA", "Bachelor"), ("MA", "Master")]:
     g = R[(R.level == lvl) & R.eligible]
@@ -19,17 +74,22 @@ for lvl, name in [("BA", "Bachelor"), ("MA", "Master")]:
         continue
     top = g.iloc[0]
     facts = [(f"{top.new_to_oth:.0f}", "first-years new to OTH a year"),
-             (f"{top.coverage:.0%}", "topics EMI already teaches"),
+             (f"{top.coverage:.0%}", "of its topics EMI already teaches"),
              (f"{int(top.within_150km)}", "similar offers within 150 km")]
     cells.append(ui.verdict(name, top.subject, top.score, top.p_first_eligible, facts, state.evidence(top.kind),
                             official_name=off["winners"].get(lvl)))
 st.markdown(ui.board(*cells), unsafe_allow_html=True)
-st.caption("Stamps: how often the programme wins across 2,000 alternative rule sets, the AI topic check, and the "
-           "module-by-module handbook test (pass = 40-80 % already taught at EMI). Details on the Verification page.")
 
-st.subheader("How the analysis works")
 f = res["funnel"].pivot(index="stage", columns="level", values="remaining")
 stages = list(res["funnel"].stage.unique())
+tot = lambda i: int(f.loc[stages[i]].sum())
+story.section("From hundreds of subjects to two answers",
+              "Bachelor and master together. Chapter 3 shows where each subject leaves.")
+st.markdown(story.shrink([(tot(0), "subject kinds in Germany"), (tot(1), "fit EMI's field"),
+                          (tot(2), "have enough topic data"), (tot(3), "are not a copy of one OTH programme"),
+                          (tot(4), "pass every rule"), (2, "winners, one per level")]), unsafe_allow_html=True)
+
+story.section("The steps, in order", "Amber dots mark steps whose rules you changed in the sidebar.")
 left = lambda i: f"BA {int(f.loc[stages[i], 'BA'])} left, MA {int(f.loc[stages[i], 'MA'])}"
 changed_steps = {c.split(".")[0] for c in res["changed"]}
 steps = [
@@ -43,8 +103,20 @@ steps = [
     ("Ranking", "Weights and Monte Carlo", "", "step7_ranking" in changed_steps),
 ]
 st.markdown(ui.rail(steps), unsafe_allow_html=True)
-cal = res["calibration"]
-st.caption(f"Amber dots mark steps whose rules differ from the agreed set. Of {int(f.iloc[0].BA)} bachelor and "
-           f"{int(f.iloc[0].MA)} master subject kinds, the counts show how many remain after each step. "
-           f"Match threshold tau {cal['tau_used']:.2f}: OTH's own subjects {cal['mean_pos']:.0%} covered, unrelated "
-           f"subjects {cal['mean_neg']:.0%}.")
+
+story.section("The story in nine chapters", "Each page answers one question. Click to jump.")
+cols = st.columns(4)
+for i, (t, path, q) in enumerate(story.CHAPTERS[1:], 2):
+    with cols[(i - 2) % 4]:
+        st.page_link(path, label=f"{i}. {q}")
+
+with story.details("Show the numbers: how topic matching was calibrated"):
+    cal = res["calibration"]
+    st.write(f"A topic counts as taught at EMI when the text match is at least tau = {cal['tau_used']:.2f}. "
+             f"With that threshold OTH's own subjects come out {cal['mean_pos']:.0%} covered and unrelated subjects "
+             f"{cal['mean_neg']:.0%}, so the measure separates the two groups clearly.")
+    st.write("Stamps: share of 2,000 alternative rule sets the subject wins; AI topic check (share of topics two AI "
+             "reviewers and a third reader confirm); handbook test (pass = 40-80 % of a real programme's credits "
+             "already taught at EMI, and at most 80 % from one OTH programme).")
+
+story.next_chapter(1)
