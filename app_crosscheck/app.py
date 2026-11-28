@@ -8,8 +8,6 @@ import state  # noqa: E402
 import ui  # noqa: E402
 
 st.markdown(ui.CSS, unsafe_allow_html=True)
-if st.session_state.get("bg_anim", True):
-    st.markdown(ui.BACKGROUND, unsafe_allow_html=True)
 ui.plotly_template()
 
 rules = state.sidebar_rules()
@@ -18,7 +16,10 @@ st.session_state.rules, st.session_state.res = rules, res
 state.run_status()
 with st.sidebar.expander("Display", expanded=False):
     st.toggle("Animated background", value=True, key="bg_anim",
-              help="Slowly drifting module blocks behind the pages. Turns itself off when the computer asks for reduced motion.")
+              help="A slowly turning 3D network of course modules behind the pages (WebGL). "
+                   "Stays still when the computer asks for reduced motion.")
+# our own fixed script (no user input): starts or stops the 3D network in the page
+st.html(ui.background_component(st.session_state.get("bg_anim", True)), unsafe_allow_javascript=True)
 
 pages = [
     st.Page("views/overview.py", title="Overview", icon=":material/dashboard:", default=True),

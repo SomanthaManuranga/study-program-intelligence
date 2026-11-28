@@ -92,27 +92,10 @@ p, li {{ line-height: 1.55; }}
 .cc-step span {{ color:var(--muted); font-size:.82rem; line-height:1.3; display:block; }}
 .cc-step em {{ font-style:normal; color:var(--ink); font-size:.82rem; display:block; margin-top:.3rem; }}
 
-/* 3D background: course-module blocks drifting over a faint timetable grid */
-.cc-bg {{ position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; perspective: 900px; }}
-.cc-floor {{ position: absolute; left: -20%; right: -20%; bottom: -35%; height: 80%;
-            background-image: linear-gradient(rgba(31,78,121,.09) 1px, transparent 1px),
-                              linear-gradient(90deg, rgba(31,78,121,.09) 1px, transparent 1px);
-            background-size: 64px 64px; transform: rotateX(68deg); transform-origin: center top;
-            animation: cc-scroll 18s linear infinite;
-            -webkit-mask-image: linear-gradient(to bottom, transparent, #000 45%); mask-image: linear-gradient(to bottom, transparent, #000 45%); }}
-@keyframes cc-scroll {{ to {{ background-position: 0 64px; }} }}
-.cc-cube {{ position: absolute; width: var(--s); height: var(--s); transform-style: preserve-3d;
-           animation: cc-spin var(--d) linear infinite, cc-float calc(var(--d) * .55) ease-in-out infinite alternate; }}
-.cc-cube i {{ position: absolute; inset: 0; border: 1.5px solid rgba(31,78,121,.55); border-radius: 3px; opacity: var(--o, .6); }}
-.cc-cube i:nth-child(1) {{ transform: translateZ(calc(var(--s) / 2)); background: rgba(230,238,246,.75); }}
-.cc-cube i:nth-child(2) {{ transform: rotateY(180deg) translateZ(calc(var(--s) / 2)); background: rgba(214,226,238,.7); }}
-.cc-cube i:nth-child(3) {{ transform: rotateY(90deg) translateZ(calc(var(--s) / 2)); background: rgba(196,214,232,.7); }}
-.cc-cube i:nth-child(4) {{ transform: rotateY(-90deg) translateZ(calc(var(--s) / 2)); background: rgba(205,220,235,.7); }}
-.cc-cube i:nth-child(5) {{ transform: rotateX(90deg) translateZ(calc(var(--s) / 2)); background: rgba(62,142,208,.35); }}
-.cc-cube i:nth-child(6) {{ transform: rotateX(-90deg) translateZ(calc(var(--s) / 2)); background: rgba(31,78,121,.25); }}
-@keyframes cc-spin {{ from {{ transform: rotateX(var(--rx)) rotateY(0deg); }} to {{ transform: rotateX(var(--rx)) rotateY(360deg); }} }}
-@keyframes cc-float {{ from {{ margin-top: 0; }} to {{ margin-top: -26px; }} }}
-@media (prefers-reduced-motion: reduce) {{ .cc-cube, .cc-floor {{ animation: none; }} }}
+/* text stays legible over the animated network: a soft halo in the page colour */
+[data-testid="stMain"] h1, [data-testid="stMain"] h2, [data-testid="stMain"] h3,
+[data-testid="stMain"] [data-testid="stCaptionContainer"], [data-testid="stMain"] [data-testid="stMarkdownContainer"] > p,
+.cc-rail b, .cc-rail span, .cc-rail em {{ text-shadow: 0 0 3px var(--paper), 0 0 8px var(--paper), 0 0 14px var(--paper); }}
 
 @media (max-width: 900px) {{
   .cc-board {{ grid-template-columns: 1fr; }} .cc-verdict + .cc-verdict {{ border-left:0; border-top:1px solid var(--line); }}
@@ -179,13 +162,167 @@ def rail(steps: list[tuple[str, str, str, bool]]) -> str:
     return f'<div class="cc-rail">{out}</div>'
 
 
-_CUBES = [  # left %, top %, size px, duration s, tilt, opacity: kept to the right edge and the bottom, away from text
-    (96, 14, 44, 34, "-24deg", .7), (97, 48, 62, 46, "-18deg", .65), (93, 80, 36, 30, "-30deg", .7),
-    (70, 92, 50, 52, "-22deg", .6), (45, 95, 32, 30, "-28deg", .6), (24, 90, 42, 40, "-20deg", .6),
-]
-BACKGROUND = '<div class="cc-bg" aria-hidden="true"><div class="cc-floor"></div>' + "".join(
-    f'<div class="cc-cube" style="left:{x}%;top:{y}%;--s:{s}px;--d:{d}s;--rx:{rx};--o:{o}"><i></i><i></i><i></i><i></i><i></i><i></i></div>'
-    for x, y, s, d, rx, o in _CUBES) + "</div>"
+THREE_URL = "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"
+_NETWORK_JS = r"""/* 3D module network behind the cross-check app. Runs in the page itself (injected by a tiny Streamlit component).
+   Modules = glowing points, clustered into programmes; links inside and between programmes; pulses travel along links. */
+(function () {
+  const W = window, D = document;
+  if (W.__ccNet) return;
+  W.__ccNet = true;
+  const THREE_URL = "%THREE_URL%";
+
+  function start() {
+    const THREE = W.THREE;
+    const reduce = W.matchMedia && W.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const canvas = D.createElement("canvas");
+    canvas.id = "cc-net";
+    canvas.setAttribute("aria-hidden", "true");
+    Object.assign(canvas.style, { position: "fixed", inset: "0", width: "100vw", height: "100vh", zIndex: "0",
+      pointerEvents: "none", opacity: "0", transition: "opacity 1.4s ease",
+      webkitMaskImage: "linear-gradient(100deg, transparent 18%, rgba(0,0,0,.35) 42%, #000 72%)",
+      maskImage: "linear-gradient(100deg, transparent 18%, rgba(0,0,0,.35) 42%, #000 72%)" });
+    D.body.prepend(canvas);
+
+    let renderer;
+    try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); }
+    catch (e) { canvas.remove(); W.__ccNet = false; return; }          // no WebGL: plain background
+    renderer.setPixelRatio(Math.min(W.devicePixelRatio || 1, 1.75));
+    renderer.setClearColor(0x000000, 0);
+
+    const BG = 0xF5F7FA;
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.Fog(BG, 14, 40);
+    const camera = new THREE.PerspectiveCamera(50, 1, 0.1, 100);
+    camera.position.set(0, 0, 24);
+
+    let seed = 20261128;
+    const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+
+    // programmes on a loose shell, modules around them
+    const N_CL = 14, PER = 28, centers = [];
+    for (let c = 0; c < N_CL; c++) {
+      const y = 1 - ((c + 0.5) / N_CL) * 2, r = Math.sqrt(1 - y * y), th = c * 2.399963;
+      centers.push(new THREE.Vector3(Math.cos(th) * r * 10.5, y * 7, Math.sin(th) * r * 10.5));
+    }
+    const pts = [], cl = [];
+    centers.forEach((ctr, c) => {
+      for (let i = 0; i < PER; i++) {
+        const v = new THREE.Vector3(rnd() - 0.5, rnd() - 0.5, rnd() - 0.5).normalize().multiplyScalar(0.5 + Math.pow(rnd(), 0.7) * 2.3);
+        pts.push(ctr.clone().add(v)); cl.push(c);
+      }
+    });
+
+    // links: 2 nearest neighbours inside a programme, plus links between neighbouring programmes
+    const key = new Set(), inner = [], outer = [];
+    const add = (arr, a, b) => { const k = a < b ? a + "-" + b : b + "-" + a; if (!key.has(k)) { key.add(k); arr.push([a, b]); } };
+    for (let i = 0; i < pts.length; i++) {
+      const near = [];
+      for (let j = 0; j < pts.length; j++) if (j !== i && cl[j] === cl[i]) near.push([pts[i].distanceToSquared(pts[j]), j]);
+      near.sort((a, b) => a[0] - b[0]);
+      add(inner, i, near[0][1]); add(inner, i, near[1][1]);
+    }
+    for (let c = 0; c < N_CL; c++) {
+      const order = centers.map((p, j) => [centers[c].distanceToSquared(p), j]).sort((a, b) => a[0] - b[0]);
+      for (let k = 1; k <= 3; k++) {
+        const o = order[k][1];
+        for (let m = 0; m < 2; m++) add(outer, c * PER + Math.floor(rnd() * PER), o * PER + Math.floor(rnd() * PER));
+      }
+    }
+
+    const group = new THREE.Group();
+    group.position.set(7.5, -1.5, 0);          // sit to the right, behind the margin rather than the text
+    scene.add(group);
+    const lineGeo = (edges) => {
+      const a = new Float32Array(edges.length * 6);
+      edges.forEach(([i, j], n) => { a.set([pts[i].x, pts[i].y, pts[i].z, pts[j].x, pts[j].y, pts[j].z], n * 6); });
+      const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.BufferAttribute(a, 3)); return g;
+    };
+    group.add(new THREE.LineSegments(lineGeo(inner), new THREE.LineBasicMaterial({ color: 0x1F4E79, transparent: true, opacity: 0.22, fog: true })));
+    group.add(new THREE.LineSegments(lineGeo(outer), new THREE.LineBasicMaterial({ color: 0x3E8ED0, transparent: true, opacity: 0.32, fog: true })));
+
+    // round soft sprite for points
+    const sprite = (() => {
+      const c = D.createElement("canvas"); c.width = c.height = 64; const g = c.getContext("2d");
+      const grd = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+      grd.addColorStop(0, "rgba(255,255,255,1)"); grd.addColorStop(0.35, "rgba(255,255,255,0.95)");
+      grd.addColorStop(0.6, "rgba(255,255,255,0.35)"); grd.addColorStop(1, "rgba(255,255,255,0)");
+      g.fillStyle = grd; g.fillRect(0, 0, 64, 64); const t = new THREE.CanvasTexture(c); return t;
+    })();
+    const palette = [new THREE.Color(0x1F4E79), new THREE.Color(0x2D6CA8), new THREE.Color(0x3E8ED0), new THREE.Color(0x5B7FA6)];
+    const pos = new Float32Array(pts.length * 3), col = new Float32Array(pts.length * 3);
+    pts.forEach((p, i) => { pos.set([p.x, p.y, p.z], i * 3); const k = palette[Math.floor(rnd() * palette.length)]; col.set([k.r, k.g, k.b], i * 3); });
+    const pg = new THREE.BufferGeometry();
+    pg.setAttribute("position", new THREE.BufferAttribute(pos, 3)); pg.setAttribute("color", new THREE.BufferAttribute(col, 3));
+    group.add(new THREE.Points(pg, new THREE.PointsMaterial({ size: 0.42, map: sprite, vertexColors: true, transparent: true,
+      depthWrite: false, opacity: 0.9, fog: true })));
+
+    // programme hubs: larger, paler halos
+    const hg = new THREE.BufferGeometry();
+    hg.setAttribute("position", new THREE.BufferAttribute(new Float32Array(centers.flatMap((c) => [c.x, c.y, c.z])), 3));
+    group.add(new THREE.Points(hg, new THREE.PointsMaterial({ size: 2.4, map: sprite, color: 0x9CC3E6, transparent: true,
+      depthWrite: false, opacity: 0.45, fog: true })));
+
+    // pulses travelling along links
+    const ALL = inner.concat(outer), NP = 70;
+    const pulses = Array.from({ length: NP }, () => ({ e: Math.floor(rnd() * ALL.length), t: rnd(), s: 0.004 + rnd() * 0.008 }));
+    const ppos = new Float32Array(NP * 3);
+    const pgeo = new THREE.BufferGeometry(); pgeo.setAttribute("position", new THREE.BufferAttribute(ppos, 3));
+    group.add(new THREE.Points(pgeo, new THREE.PointsMaterial({ size: 0.55, map: sprite, color: 0x1C9BD6, transparent: true,
+      depthWrite: false, opacity: 0.95, fog: true })));
+    const placePulses = () => {
+      pulses.forEach((p, n) => {
+        const [i, j] = ALL[p.e], a = pts[i], b = pts[j];
+        ppos[n * 3] = a.x + (b.x - a.x) * p.t; ppos[n * 3 + 1] = a.y + (b.y - a.y) * p.t; ppos[n * 3 + 2] = a.z + (b.z - a.z) * p.t;
+      });
+      pgeo.attributes.position.needsUpdate = true;
+    };
+
+    const resize = () => { const w = W.innerWidth, h = W.innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); };
+    resize(); W.addEventListener("resize", resize);
+    const mouse = { x: 0, y: 0 };
+    W.addEventListener("mousemove", (e) => { mouse.x = e.clientX / W.innerWidth - 0.5; mouse.y = e.clientY / W.innerHeight - 0.5; });
+
+    let raf = 0, t0 = performance.now();
+    const frame = (now) => {
+      const t = (now - t0) / 1000;
+      group.rotation.y = t * 0.035;
+      group.rotation.x = Math.sin(t * 0.05) * 0.18;
+      camera.position.x += (mouse.x * 4 - camera.position.x) * 0.03;
+      camera.position.y += (-mouse.y * 3 - camera.position.y) * 0.03;
+      camera.lookAt(4, -1, 0);
+      pulses.forEach((p) => { p.t += p.s; if (p.t > 1) { p.t = 0; p.e = Math.floor(rnd() * ALL.length); } });
+      placePulses();
+      renderer.render(scene, camera);
+      if (!reduce) raf = W.requestAnimationFrame(frame);
+    };
+    placePulses(); frame(performance.now());
+    requestAnimationFrame(() => (canvas.style.opacity = "0.8"));
+    D.addEventListener("visibilitychange", () => {
+      if (reduce) return;
+      if (D.hidden) W.cancelAnimationFrame(raf); else raf = W.requestAnimationFrame(frame);
+    });
+    W.__ccNetStop = () => { W.cancelAnimationFrame(raf); renderer.dispose(); canvas.remove(); W.__ccNet = false; };
+  }
+
+  if (W.THREE) start();
+  else {
+    const s = D.createElement("script");
+    s.src = THREE_URL; s.onload = start; s.onerror = () => { W.__ccNet = false; };
+    D.head.appendChild(s);
+  }
+})();
+"""
+
+
+def background_component(on: bool) -> str:
+    """HTML for a zero-height Streamlit component that starts (or stops) the 3D network in the parent page."""
+    import json
+    code = json.dumps(_NETWORK_JS.replace("%THREE_URL%", THREE_URL))
+    if on:
+        body = f"if (!P.__ccNet) {{ const s = D.createElement('script'); s.textContent = {code}; D.body.appendChild(s); }}"
+    else:
+        body = "if (P.__ccNetStop) P.__ccNetStop();"
+    return f"<script>(function(){{ const P = window.parent, D = P.document; try {{ {body} }} catch (e) {{}} }})();</script>"
 
 
 def plotly_template():
