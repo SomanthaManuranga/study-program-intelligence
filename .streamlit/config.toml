@@ -8,3 +8,11 @@ gatherUsageStats = false
 
 [logger]
 level = "info"
+
+[theme]
+base = "light"
+primaryColor = "#1F4E79"
+backgroundColor = "#F5F7FA"
+secondaryBackgroundColor = "#EDF1F5"
+textColor = "#1B2533"
+font = "sans serif"

@@ -97,7 +97,8 @@ def sidebar_rules() -> dict:
         _reset()
         st.session_state.rules_init = True
     sb = st.sidebar
-    sb.header("Rule set")
+    sb.header("Rules")
+    sb.caption("Change any rule; the analysis re-runs at once. Reset brings back the agreed set.")
     sb.button("Reset to the agreed rules", on_click=_reset, width="stretch")
     r = copy.deepcopy(a)
 
@@ -306,3 +307,26 @@ def badges(kind: str) -> list[tuple[str, str]]:
 
 def badge_text(kind: str) -> str:
     return "  ".join(b for b, _ in badges(kind))
+
+
+def evidence(kind: str) -> list[tuple[str, str]]:
+    """Stamps for the verdict board: (text, tone) with tone ok / warn / bad / neutral."""
+    v = ver()
+    out = []
+    s = v["sweep"]
+    if s is not None:
+        subj, lvl = kind.split(" | ")
+        share = float(s[(s.level == lvl) & (s.winner == subj)].win_share.sum())
+        out.append((f"Wins {share:.0%} of rule sets", "ok" if share >= 0.5 else "warn" if share >= 0.1 else "neutral"))
+    t = v["topic"]
+    if t is not None and kind in set(t.kind):
+        out.append((f"Topic check {t.set_index('kind').loc[kind, 'checked']:.0%}", "neutral"))
+    hb = v["hb"]
+    if hb is not None and kind in set(hb.kind):
+        g = hb[hb.kind == kind]
+        n, ok = len(g), int(g.passes.sum())
+        why = ": relabel" if ok == 0 and (g.overlap > 0.80).all() else ": too little overlap" if ok == 0 else ""
+        out.append((f"Handbook test {ok}/{n}{why}", "ok" if ok == n else "bad" if ok == 0 else "warn"))
+    else:
+        out.append(("Handbook test not run", "neutral"))
+    return out
