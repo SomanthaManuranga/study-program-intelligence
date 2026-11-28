@@ -87,7 +87,7 @@ def inputs() -> pd.DataFrame:
             h = rr[rr["combo"] == combo].sort_values("ref")
             for col, name in (("overlap", "overlaps"), ("one-programme share", "one-programme shares"), ("lab rows", "lab rows"), ("X ECTS", "X ECTS"), ("N ECTS", "N ECTS"),
                               ("T ECTS", "T ECTS"), ("new teaching ECTS", "new teaching ECTS"), ("professor-equivalents", "professor-equivalents")):
-                row[f"{name} [{combo}]"] = "; ".join(f"{x:.4f}" for x in h[col])
+                row[f"{name} [{combo}]"] = "; ".join(f"{x:.6f}" for x in h[col])
         rows.append(row)
     return pd.DataFrame(rows)
 
