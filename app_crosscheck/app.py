@@ -18,8 +18,14 @@ with st.sidebar.expander("Display", expanded=False):
     st.toggle("Animated background", value=True, key="bg_anim",
               help="A slowly turning 3D network of course modules behind the pages (WebGL). "
                    "Stays still when the computer asks for reduced motion.")
-# our own fixed script (no user input): starts or stops the 3D network in the page
-st.html(ui.background_component(st.session_state.get("bg_anim", True)), unsafe_allow_javascript=True)
+# our own fixed script (no user input): starts or stops the 3D network in the page.
+# Newer Streamlit runs it in the page (st.html with JavaScript); older versions use a zero-height component.
+_bg = ui.background_component(st.session_state.get("bg_anim", True))
+try:
+    st.html(_bg, unsafe_allow_javascript=True)
+except TypeError:
+    import streamlit.components.v1 as components
+    components.html(_bg, height=0)
 
 pages = [
     st.Page("views/overview.py", title="Overview", icon=":material/dashboard:", default=True),
