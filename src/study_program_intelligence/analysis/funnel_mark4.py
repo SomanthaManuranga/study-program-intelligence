@@ -440,6 +440,11 @@ def verdict() -> None:
         firm = out["passes strict x size"]
         cond = [t for t in ("strict x content", "lenient x size", "lenient x content") if out[f"passes {t}"]]
         out["verdict"] = "firm existing-resources passer" if firm else (f"conditional passer (needs {cond[0]})" if cond else "fail")
+        q = qualifying(f, ce, R).get((c, lv), [])                                       # person_check.cut
+        done = set(read_marks("p").index) if MARKS("p") else set()
+        out["person-check rows"], out["person-check rows done"] = len(q), len(set(q) & done)
+        if out["verdict"] != "fail" and set(q) - done:
+            out["verdict"] += " pending person check"
         cands.append(out)
     C = pd.DataFrame(cands)
     R.to_csv(INTERIM / "funnel4_gate_references.csv", index=False)
@@ -453,6 +458,20 @@ def verdict() -> None:
 
 
 # --------------------------------------------------------------------------------------------------- person sheet
+
+def qualifying(f: pd.DataFrame, ce: dict, R: pd.DataFrame) -> dict:
+    """person_check.candidates and rows (before the cut): rows new under strict x size or lab, of the candidates in the
+    band under strict x content on any reference."""
+    band = config()["feasibility_gate"]["band"]
+    sc = R[(R["marking"] == "strict") & (R["size"] == "content")]
+    out = {}
+    for (c, lv), h in sc.groupby(["candidate", "level"]):
+        if ((h["overlap"] >= band["min"]) & (h["one-programme share"] <= band["max"])).any():
+            g = f[(f["candidate"] == c) & (f["level"] == lv)]
+            r = readings(g, "strict", "size", ce)
+            out[(int(c), lv)] = list(g.index[r["new"] | r["lab"]])
+    return out
+
 
 def person() -> None:
     """K9, version_4.person_check: rows new under strict x size or lab, plus 5 covered or N rows per candidate, for the
