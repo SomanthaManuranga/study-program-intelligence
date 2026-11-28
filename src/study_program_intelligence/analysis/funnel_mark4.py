@@ -472,9 +472,13 @@ def person() -> None:
         extra = list(np.random.default_rng(SEED).choice(sorted(other), size=min(PERSON_EXTRA, len(other)), replace=False)) if other else []
         pick[c] = sorted(set(deciding) | set(extra))
     total = sum(len(v) for v in pick.values())
-    if total > PERSON_MAX:
+    if total > PERSON_MAX:                                   # proportional, largest remainder, exactly PERSON_MAX rows
+        exact = {c: PERSON_MAX * len(v) / total for c, v in pick.items()}
+        size = {c: int(np.floor(x)) for c, x in exact.items()}
+        for c in sorted(exact, key=lambda c: (-(exact[c] - size[c]), c))[:PERSON_MAX - sum(size.values())]:
+            size[c] += 1
         rng = np.random.default_rng(SEED)
-        pick = {c: sorted(rng.choice(v, size=max(1, round(PERSON_MAX * len(v) / total)), replace=False)) for c, v in pick.items()}
+        pick = {c: sorted(rng.choice(v, size=size[c], replace=False)) for c, v in pick.items() if size[c]}
     rows_ = [r for v in pick.values() for r in v]
     rows_ = [rows_[i] for i in np.random.default_rng(SEED).permutation(len(rows_))]
     sheet = {r["row"]: r for r in json.loads(ROWS4.read_text(encoding="utf-8"))["rows"]}
@@ -489,6 +493,10 @@ def person() -> None:
                   "<br>Timetable: " + "; ".join(s["timetable subjects shown"]) + " |", "",
                   "Question: covered by EMI (E1/E2/no, which)? If not, which EMI module or timetable subject has its main topic (or none)? Parent field EMI? Lab? General?", ""]
     (REPORTS / "v4_person_sheet.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    for who in ("soma", "teammate"):                        # each alone; settled together into docs/funnel4_marks_p_1.csv
+        f = REPO_ROOT / "docs" / f"funnel4_person_{who}.csv"
+        if not f.exists():
+            pd.DataFrame({"row": rows_, **{c: "" for c in FACTS}}).to_csv(f, index=False)
     print(json.dumps({"candidates in the band (strict x content)": [f"{c[0]} {c[1]}" for c in sorted(inband)], "rows qualifying before the cut": total, "rows on the sheet": len(rows_)}, indent=1))
 
 
