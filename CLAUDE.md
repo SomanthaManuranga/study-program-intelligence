@@ -173,8 +173,14 @@ reported, Soma and the teammate check the rows that decide outside teaching. Rul
 docs/funnel_rules_v4.md, approved and committed. R1 merge done (analysis/funnel_merge.py, notes in docs/funnel_run2_notes.md):
 merged Informatik bachelor at gate order 30 after the job-ad deviation (79 as written), checked as a control. R2-R8 done
 (funnel_gate4.py, funnel_mark4.py): 8 candidates, 642 rows, two blind readers plus third and consistency pass; no firm
-passer; conditional (lenient): cybersecurity, data science, Informatik control; person check of 40 rows open (Soma +
-teammate); then Step 8 again. Earlier: R2 (EMI-field marks
+passer; conditional (lenient): cybersecurity, data science, Informatik control. Soma dropped the person check
+(deviation 5: AI marks only). Step 8 under rules version 4 (funnel_rank4.py, criteria docs/criteria_funnel_v4_step8.md):
+conditional shortlist led by the cybersecurity bachelor (30.8 first-years, 26.2 new to OTH, 63-70 ECTS new teaching,
+1.4-1.6 professor-equivalents, no new lab; first in 91.6 % of draws against data science; wins 13.9 % of 248,832 specs,
+0 under strict marking), not a recommendation by the decision rule. This is the current funnel result (README,
+explainer part 7, notebook, results/v4_rerun). Open: the supervisor's written answer on the 40-80 % reading, uncapped
+new modules by current lecturers and two EMI modules covering one; report, dashboard and summary rewrite before the
+freeze. Earlier: R2 (EMI-field marks
 for the first 20, module checks).
 Read data/interim/funnel2_screen.csv with float_precision="round_trip". The label CSVs in docs/ are tracked
 (exceptions in .gitignore).

@@ -1084,9 +1084,10 @@ the run and is not changed.
 30.8 first-years, 26.2 of them new to OTH at the model's 15 % from OTH's own programmes (range 8.0 to 82.9; 20.0 at
 35 %, 15.4 at 50 %; below 15 above 51 %). EMI already teaches 58-76 % of it by content and 53-59 % by credit size;
 at most 53 % comes from one existing programme; no lab EMI lacks. New teaching: 62.7-70.0 ECTS by credit size
-(1.39-1.56 professor-equivalents a year), 39.4-70.0 by content. Under strict marking up to 10 ECTS lie on topics no
-EMI text or timetable subject has: penetration testing, digital, cloud and network forensics, reverse engineering,
-a security operations centre, hardware security, IT-security law and compliance. The condition is therefore: **the
+(1.39-1.56 professor-equivalents a year), 39.4-70.0 by content. Under strict marking 15 to 20 ECTS
+lie on topics no EMI text or timetable subject has (10 of them within the allowance for teaching assignments, 5 to
+10 beyond it): penetration testing, digital, cloud and network forensics, reverse engineering, a security operations
+centre, hardware security, IT-security law and compliance. The condition is therefore: **the
 faculty accepts that current lecturers write these modules in their own field, and that new modules by current
 lecturers are not capped.**
 

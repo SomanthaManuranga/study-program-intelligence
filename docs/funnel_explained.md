@@ -15,7 +15,7 @@ offered in Germany (19,872 offers), sorted them into kinds of programme, removed
 measured the rest: Are there students? Are there jobs? How many students would come to Amberg or Weiden? Then we
 checked the best-ranked ones against real course plans: can EMI teach it?
 
-**What we found.** We could check **6 candidates** in depth. **One of them passes**: a **general computer science
+**What we found in the first run.** We could check **6 candidates** in depth. **One of them passes**: a **general computer science
 (Informatik) bachelor**.
 
 - EMI already teaches about **half to two thirds** of what such a programme contains (49 % to 68 %, depending on how
@@ -24,15 +24,16 @@ checked the best-ranked ones against real course plans: can EMI teach it?
 - It needs at least about **52 credits of new teaching**, almost all of it written and taught by EMI's current
   lecturers. That is roughly the yearly teaching of **at least 1.2 professors**. **No new lab** is needed.
 
-**How sure are we.** The answer holds under the rules **our team** set while reading the supervisor's conditions.
+**How sure we were.** That answer held under the rules **our team** set while reading the supervisor's conditions.
 The supervisor has **not yet confirmed** those rules, and under some stricter readings no candidate passes at all
 (part 4). Many strong-looking candidates further down the list were never checked. We say all of this openly.
 
-**This is a preliminary result.** An independent re-check (part 6) found the arithmetic correct, but also that the
-module judgements were not made to one consistent standard, and that several deciding rules were set after earlier
-results were known. What is established: an Informatik bachelor fits the 40-80 % band. What is not: that it is the
-only programme EMI can run, that it attracts the most students, and the exact number of students new to OTH. A
-corrected rerun is planned.
+**After an independent re-check we redid the key steps (parts 6 and 7).** The re-check found the arithmetic
+correct, but the "one candidate passes" result above did not hold up: only two EMI bachelors had been compared, and
+the module judgements were not made to one standard. The rerun gives a different, conditional answer: under a strict
+reading of "existing resources" no new programme fits; if current lecturers may write new modules in their own
+field, a **cybersecurity bachelor** is the leading candidate, with about 31 first-years. Parts 1 to 5 describe the
+first run; part 7 is the current result.
 
 ![How 19,872 programmes became one recommendation](figures/funnel_explained.png){ width=100% }
 
@@ -318,26 +319,65 @@ by roughly 49 % to 68 %, inside the 40-80 % band, on two handbooks.
 - **"New to OTH" is not measured.** Measured as general Informatik, if more than about 28 % to 35 % of the students came from OTH's existing
   programmes (Medieninformatik, Industrie-4.0-Informatik, the AI bachelors), fewer than 15 would be new.
 
-**What happens next** (each step with the team's OK, rules written first):
+**What we did about it.** We wrote new rules first (version 4), then redid the key steps. Part 7 has the result.
 
-1. Correct this document, the README and the progress notebook (done).
-2. Write rules version 4: check **every** EMI-field candidate near the top, not 3 per level; mark every module so
-   that a strict and a lenient reading can both be computed and show the result under each; Soma and the second
-   team member check the 20-30 module rows that decide outside teaching.
-3. Treat the Informatik groups as one candidate and measure competition, jobs and students on it.
-4. Report "new to OTH" as scenarios with the break-even share, and the overlap as a range.
-5. Rerun the module check and the decision.
-6. Ask the supervisor to confirm in writing the 40-80 % reading, uncapped new modules by current lecturers, and the
-   rule that two EMI modules may cover one.
+# 7. The rerun and its result
 
-Whatever does not finish by the analysis freeze on 4 Dec 2026 is stated as a limit in the report.
+**What changed in the method.**
 
-# 7. Where to find everything
+- **One candidate per field.** Programmes with the same title ("Informatik", "Computer Science", "Angewandte
+  Informatik") now count as one candidate. Measured this way Informatik has 38 similar programmes within 150 km and
+  drops from 1st to 25th in the order of candidates.
+- **More candidates checked.** A fresh reader marked which of the first 20 candidates belong to EMI's field. Every
+  one of them with a complete public module handbook was checked: 8 bachelors, with Informatik as a control. Three
+  masters could not be checked, because their only programme publishes no complete handbook.
+- **One marking standard.** For 642 modules of 14 handbooks, two AI readers who did not see each other's answers
+  recorded facts, with the whole list of EMI modules at hand. A third reader settled the 72 modules on which they
+  differed. Then 120 pairs of similar modules were read side by side, so that the same topic gets the same answer.
+- **Four readings, all shown.** *Strict*: a module counts as teachable by current lecturers only if an EMI module or
+  timetable subject already has its topic. *Lenient*: a new module in a field EMI teaches also counts. And each of
+  these once by content and once by credit size.
+- **No person check.** We had planned that the two of us check 40 deciding modules by hand. We decided against it;
+  all module judgements are AI marks.
+
+**The professor's conditions, applied to every candidate:** more students for EMI through a new programme, existing
+staff and labs only, at least 20 first-years, and between 40 % and 80 % overlap with existing lectures.
+
+| Candidate | First-years | EMI already teaches (content / credit size) | Result |
+|---|---|---|---|
+| Cybersecurity bachelor | about 31 | 58-76 % / 53-59 % | fits under the lenient reading; first in the ranking |
+| Data science bachelor | about 20 | 55-77 % / 38-47 % | fits under the lenient reading by content only |
+| Informatik bachelor (control) | about 22 | 77 % / 67-68 % | fits under the lenient reading, but ranks 25th, outside the first 20 |
+| Elektrotechnik bachelor | about 29 | 76-79 % / 71-80 % | fails: needs labs EMI does not have |
+| Four other bachelors | 21 to 78 | 33-47 % / 26-38 % | fail: too much teaching beyond current lecturers |
+
+**The answer.**
+
+- **Under the strict reading, no new programme fits.** Every candidate needs some teaching on topics no current
+  lecturer teaches today.
+- **Under the lenient reading, a cybersecurity bachelor is the leading candidate.** About 31 first-years, about 26 of
+  them new to OTH (a rough estimate, range 8 to 83). EMI already teaches more than half of it. It needs 63 to 70
+  credits of new teaching, about 1.4 to 1.6 professors' teaching a year, and no new lab. Topics that current
+  lecturers would have to build up: penetration testing, forensics, reverse engineering, security operations,
+  hardware security and IT-security law (15 to 20 credits).
+- **How sure.** Against data science, cybersecurity came first in 92 % of 10,000 random versions of the inputs and
+  weights, and a second ranking method agrees. But it wins only 14 % of the 248,832 rule combinations we tested: it
+  falls with the strict reading, with a cap of 20 credits or less on new modules by current lecturers, or if at most
+  half of the programme may come from one existing programme.
+- **So by our own decision rule this is a conditional shortlist, not a recommendation.** The condition is a question
+  for the faculty and the supervisor: may current lecturers write new modules in their own field, without a cap?
+
+**Limits.** AI readers made every module judgement. Student numbers are rough model sizes, and "new to OTH" is
+modelled, not measured. The job measure counts words in job ads. The supervisor has not yet confirmed our reading of
+his 40-80 % measure in writing.
+
+# 8. Where to find everything
 
 | What | Where |
 |---|---|
 | Every step with all numbers | `docs/funnel_run2_notes.md` |
 | Every decision with date and reason | `docs/decision_log.md` |
 | The rules fixed in advance | `configs/funnel.yaml`, `docs/funnel_preregistration.md` |
-| The final tables | `results/` (one folder per step) |
+| The final tables | `results/` (one folder per step; the rerun in `results/v4_rerun/`) |
+| The rules of the rerun | `docs/funnel_rules_v4.md`, block `version_4` in `configs/funnel.yaml` |
 | A version for the progress meetings | `notebooks/funnel_progress.ipynb` |
