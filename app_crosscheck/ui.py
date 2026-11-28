@@ -14,8 +14,11 @@ CSS = f"""
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&display=swap');
 :root {{ --ink:{INK}; --paper:{PAPER}; --panel:{PANEL}; --line:{LINE}; --blue:{BLUE}; --blue-soft:{BLUE_SOFT};
          --green:{GREEN}; --amber:{AMBER}; --red:{RED}; --muted:{MUTED}; }}
-html, body, .stApp, [class*="st-"], button, input, textarea, select {{ font-family: 'IBM Plex Sans', system-ui, sans-serif; }}
+.cc-board, .cc-ribbon, .cc-rail {{ font-family: 'IBM Plex Sans', system-ui, sans-serif; }}
+[data-testid="stIconMaterial"] {{ font-family: 'Material Symbols Rounded' !important; }}
 .stApp {{ background: var(--paper); color: var(--ink); }}
+[data-testid="stMain"], [data-testid="stHeader"] {{ background: transparent; position: relative; z-index: 1; }}
+[data-testid="stSidebar"] {{ z-index: 2; }}
 .block-container {{ padding-top: 2.2rem; max-width: 1280px; }}
 h1, h2, h3 {{ color: var(--ink); letter-spacing: -0.01em; }}
 h1 {{ font-family: 'IBM Plex Sans Condensed', sans-serif; font-weight: 700; font-size: 2.3rem; line-height: 1.1; }}
@@ -29,11 +32,27 @@ p, li {{ line-height: 1.55; }}
 [data-testid="stDataFrame"] {{ border: 1px solid var(--line); border-radius: 6px; }}
 [data-testid="stMetricValue"] {{ font-family: 'IBM Plex Sans Condensed', sans-serif; font-weight: 600; color: var(--ink); }}
 [data-testid="stMetricLabel"] p {{ color: var(--muted); }}
-.stTabs [data-baseweb="tab-list"] {{ gap: 1.4rem; border-bottom: 1px solid var(--line); }}
-.stTabs [data-baseweb="tab"] {{ padding-left: 0; padding-right: 0; }}
-.stTabs [aria-selected="true"] {{ color: var(--blue); }}
-.stButton button {{ border-radius: 6px; border-color: var(--blue); color: var(--blue); }}
-.stButton button:hover {{ background: var(--blue-soft); }}
+.stButton button {{ background: var(--blue); color: #fff; border: 0; border-radius: 8px; font-weight: 500;
+                   box-shadow: 0 1px 2px rgba(31,78,121,.25); transition: transform .12s ease, box-shadow .12s ease; }}
+.stButton button:hover {{ background: #183F63; color: #fff; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(31,78,121,.25); }}
+.stButton button:active {{ transform: translateY(0); }}
+.stButton button p {{ color: #fff; }}
+/* navigation as pills with a marker on the active page */
+[data-testid="stSidebarNav"] a {{ border-radius: 8px; margin: 1px 0; transition: background .12s ease; }}
+[data-testid="stSidebarNav"] a:hover {{ background: #E3EAF2; }}
+[data-testid="stSidebarNav"] a[aria-current="page"] {{ background: var(--panel); box-shadow: inset 3px 0 0 var(--blue), 0 1px 2px rgba(27,37,51,.08); }}
+[data-testid="stSidebarNav"] a[aria-current="page"] span {{ color: var(--blue); font-weight: 600; }}
+/* tables and charts as panels */
+[data-testid="stDataFrame"], [data-testid="stPlotlyChart"] {{ background: var(--panel); border-radius: 10px;
+     box-shadow: 0 1px 2px rgba(27,37,51,.06), 0 4px 16px rgba(27,37,51,.05); padding: 4px; }}
+[data-testid="stPlotlyChart"] {{ padding: 8px 6px; }}
+/* metrics as small cards */
+[data-testid="stMetric"] {{ background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: .7rem .9rem; }}
+/* tabs as pills */
+.stTabs [data-baseweb="tab-list"] {{ gap: .4rem; border-bottom: 0; background: #E8EDF3; padding: 4px; border-radius: 10px; width: fit-content; }}
+.stTabs [data-baseweb="tab"] {{ padding: .35rem .9rem; border-radius: 8px; height: auto; }}
+.stTabs [aria-selected="true"] {{ background: var(--panel); box-shadow: 0 1px 2px rgba(27,37,51,.1); }}
+.stTabs [data-baseweb="tab-highlight"], .stTabs [data-baseweb="tab-border"] {{ display: none; }}
 *:focus-visible {{ outline: 2px solid var(--blue) !important; outline-offset: 2px; }}
 
 /* status ribbon */
@@ -44,7 +63,7 @@ p, li {{ line-height: 1.55; }}
 .cc-chip {{ font-size:.82rem; background:var(--panel); border:1px solid #E7D3AE; border-radius:4px; padding:.1rem .45rem; }}
 
 /* verdict board */
-.cc-board {{ display:grid; grid-template-columns: 1fr 1fr; border:1px solid var(--line); border-radius:10px;
+.cc-board {{ box-shadow: 0 2px 4px rgba(27,37,51,.05), 0 12px 32px rgba(27,37,51,.07); display:grid; grid-template-columns: 1fr 1fr; border:1px solid var(--line); border-radius:10px;
             background:var(--panel); overflow:hidden; }}
 .cc-verdict {{ padding:1.4rem 1.6rem 1.3rem; }}
 .cc-verdict + .cc-verdict {{ border-left:1px solid var(--line); }}
@@ -72,6 +91,28 @@ p, li {{ line-height: 1.55; }}
 .cc-step b {{ display:block; font-weight:600; font-size:.95rem; }}
 .cc-step span {{ color:var(--muted); font-size:.82rem; line-height:1.3; display:block; }}
 .cc-step em {{ font-style:normal; color:var(--ink); font-size:.82rem; display:block; margin-top:.3rem; }}
+
+/* 3D background: course-module blocks drifting over a faint timetable grid */
+.cc-bg {{ position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; perspective: 900px; }}
+.cc-floor {{ position: absolute; left: -20%; right: -20%; bottom: -35%; height: 80%;
+            background-image: linear-gradient(rgba(31,78,121,.09) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(31,78,121,.09) 1px, transparent 1px);
+            background-size: 64px 64px; transform: rotateX(68deg); transform-origin: center top;
+            animation: cc-scroll 18s linear infinite;
+            -webkit-mask-image: linear-gradient(to bottom, transparent, #000 45%); mask-image: linear-gradient(to bottom, transparent, #000 45%); }}
+@keyframes cc-scroll {{ to {{ background-position: 0 64px; }} }}
+.cc-cube {{ position: absolute; width: var(--s); height: var(--s); transform-style: preserve-3d;
+           animation: cc-spin var(--d) linear infinite, cc-float calc(var(--d) * .55) ease-in-out infinite alternate; }}
+.cc-cube i {{ position: absolute; inset: 0; border: 1.5px solid rgba(31,78,121,.55); border-radius: 3px; opacity: var(--o, .6); }}
+.cc-cube i:nth-child(1) {{ transform: translateZ(calc(var(--s) / 2)); background: rgba(230,238,246,.75); }}
+.cc-cube i:nth-child(2) {{ transform: rotateY(180deg) translateZ(calc(var(--s) / 2)); background: rgba(214,226,238,.7); }}
+.cc-cube i:nth-child(3) {{ transform: rotateY(90deg) translateZ(calc(var(--s) / 2)); background: rgba(196,214,232,.7); }}
+.cc-cube i:nth-child(4) {{ transform: rotateY(-90deg) translateZ(calc(var(--s) / 2)); background: rgba(205,220,235,.7); }}
+.cc-cube i:nth-child(5) {{ transform: rotateX(90deg) translateZ(calc(var(--s) / 2)); background: rgba(62,142,208,.35); }}
+.cc-cube i:nth-child(6) {{ transform: rotateX(-90deg) translateZ(calc(var(--s) / 2)); background: rgba(31,78,121,.25); }}
+@keyframes cc-spin {{ from {{ transform: rotateX(var(--rx)) rotateY(0deg); }} to {{ transform: rotateX(var(--rx)) rotateY(360deg); }} }}
+@keyframes cc-float {{ from {{ margin-top: 0; }} to {{ margin-top: -26px; }} }}
+@media (prefers-reduced-motion: reduce) {{ .cc-cube, .cc-floor {{ animation: none; }} }}
 
 @media (max-width: 900px) {{
   .cc-board {{ grid-template-columns: 1fr; }} .cc-verdict + .cc-verdict {{ border-left:0; border-top:1px solid var(--line); }}
@@ -136,6 +177,15 @@ def rail(steps: list[tuple[str, str, str, bool]]) -> str:
     out = "".join(f'<div class="cc-step{" changed" if ch else ""}"><b>{e(t)}</b><span>{e(d)}</span>'
                   f'{f"<em>{e(x)}</em>" if x else ""}</div>' for t, d, x, ch in steps)
     return f'<div class="cc-rail">{out}</div>'
+
+
+_CUBES = [  # left %, top %, size px, duration s, tilt, opacity: kept to the right edge and the bottom, away from text
+    (96, 14, 44, 34, "-24deg", .7), (97, 48, 62, 46, "-18deg", .65), (93, 80, 36, 30, "-30deg", .7),
+    (70, 92, 50, 52, "-22deg", .6), (45, 95, 32, 30, "-28deg", .6), (24, 90, 42, 40, "-20deg", .6),
+]
+BACKGROUND = '<div class="cc-bg" aria-hidden="true"><div class="cc-floor"></div>' + "".join(
+    f'<div class="cc-cube" style="left:{x}%;top:{y}%;--s:{s}px;--d:{d}s;--rx:{rx};--o:{o}"><i></i><i></i><i></i><i></i><i></i><i></i></div>'
+    for x, y, s, d, rx, o in _CUBES) + "</div>"
 
 
 def plotly_template():
