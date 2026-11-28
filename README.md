@@ -9,33 +9,48 @@ the shortlisted options with a multi-criteria decision analysis under uncertaint
 
 ---
 
-## Result (preliminary, as of 18 Oct 2026; final after the 4 Dec 2026 data freeze)
+## Result (data-driven funnel under the supervisor's conditions; analysis freeze 4 Dec 2026)
 
-> **Status note:** the result below is the **baseline with new resources**. The supervisor has since made "existing
-> staff and labs only" binding, and the cybersecurity bachelor needs new staff and a lab. Current answer
-> (`docs/evidence_tie_break.md`): under the strict existing-resources rule no candidate passes; under the lenient
-> sensitivity, Robotics + AI B.Sc. (path B, assistive / service robotics) is a conditional candidate; with investment,
-> the cybersecurity bachelor below remains the answer. This section is rewritten after the 4 Dec 2026 freeze.
+**Recommendation: a data science bachelor at the EMI faculty.** Among the 20 best-ranked candidates it is the only
+one that meets every condition: it attracts new students, every module can be taught by a suitable existing EMI
+lecturer (no new and no hired lecturers, no new lab), EMI already teaches 55-79 % of it, and about 20 first-years are
+expected. It passes narrowly: it is the smallest of the checked candidates, and it passes only under rule choices
+made after earlier results were seen (electives counted as a new programme would choose them; see
+`docs/funnel_reasoning.md`). The exact readings of the conditions are the team's and not yet confirmed by the supervisor.
 
-**Recommendation: a Cyber Security B.Sc. at the EMI faculty.**
-
-| | Result |
+| | Data science bachelor (modelled on Hochschule Karlsruhe and Hochschule Darmstadt) |
 |---|---|
-| Ranking (10,000 Monte Carlo draws) | Cyber Security B.Sc. ranked first in **~92 %** of draws; first in every leave-one-criterion-out run (base case; five of six with German-only demand trends). With demand measured on German entrants only: first in ~78 %, just below the 80 % robustness bar |
-| Expected first-years per year | **21 / 39 / 75** (low / central / high), year 1: 12 / 24 / 45 |
-| New to OTH (not taken from existing programmes) | **~82 %** in the central case (73-86 % across model variants; a model estimate that does not see OTH programmes without a security focus) |
-| Regional pool | ~5,500 qualified school leavers a year; no full-time dedicated cyber bachelor within ~80 km |
-| Demand trend | Bavarian first-years in the cyber-related subjects: 4,936 (2024); central planning value (midpoint of KMK scenario and trend) ~5,540 (2030), ~6,220 (2035). Most of the growth is foreign students: German first-years +1.9 % a year (2019-2024), foreign +12.8 % |
-| Labour market | IT occupations in Bavaria +24 % (2019-2023), +34 % with a degree; Informatik a shortage occupation at bachelor level in Germany (2025) |
-| Faculty fit | EMI covers ~71 % of the foundations but at most ~31 % of the security content |
-| Resources needed | ~2 new professorships, 1 lab engineer, 1 security lab |
+| First-years | about 20 a year (20.3, just above the minimum of 20); about 17 new to OTH (rough range 5-55) |
+| Already taught at EMI | 55-79 % (by content; two 5-ECTS EMI modules may cover one module) |
+| New teaching | 35-75 ECTS by existing EMI lecturers in their own field (up to 21 of them on topics EMI does not teach today); about 0.8-1.7 professors' teaching a year |
+| New lab | none |
+| Weak points | high competition (11 similar programmes within 150 km); fails with a minimum cohort of 25; 79 % overlap on one handbook, close to the 80 % limit (depends on which electives are offered); up to 54 % of it is taught in OTH's AI programmes today, and below 15 new students if more than 26 % would otherwise choose an OTH programme |
 
-Options compared: Cyber Security B.Sc. (winner), Cyber/OT Security M.Sc. (second; proposed as a later
-follow-on), Robotics + AI B.Sc. (third; better as a specialisation of the existing KI B.Sc.).
+**The other candidates of the first 20** fail because at least one module has no suitable EMI lecturer:
+cybersecurity and Elektrotechnik on a single compulsory law module (5 ECTS), systems engineering on one compulsory
+module (5 ECTS), communication, business analytics and computational engineering on 15-55 ECTS (the last also needs
+labs EMI lacks). Three masters could not be checked (no complete public handbook). A plain Informatik bachelor passes
+as well but ranks 25th, outside the first 20.
 
-**Main limitations:** no published intake figures for comparable programmes (wide first-year range; the low case
-only just reaches the assumed minimum cohort of 20, and only about 15 of its 21 first-years would be new to OTH), Destatis has no separate cyber-security subject (a proxy is used),
-and job-ad counts are keyword matches, not vacancy statistics. All of these are stated in the report.
+**If hired lecturers were allowed for up to 10 ECTS**, cybersecurity (about 31 first-years) and systems engineering
+would pass too. Under the stricter readings (credits must match, or only exact topics count) no programme passes.
+
+**How it was found.** All 19,872 German offers were grouped into 824 kinds of programme; candidates were screened
+(not at OTH, in EMI's field, not shrinking) and ranked on student trend, first-years new to OTH, job ads, competition
+and region; the 20 best were checked module by module against real module handbooks (14 handbooks, 642 modules, two
+blind AI readers per module, a third on every difference). The step-by-step reasoning for the supervisor is in
+`docs/funnel_reasoning.md`; every number is in `docs/funnel_run2_notes.md` and `results/`.
+
+**Limits.** Module judgements come from AI readers following written rules (no person checked them); first-years are
+rough model sizes and "new to OTH" is modelled; the job measure counts words in ads; competition counts are not
+validated; whether lecturers have the hours is not tested. Every rule changed after a result is a logged deviation
+(`configs/funnel.yaml`, `version_4.deviations`; `docs/decision_log.md`). An earlier run named a general computer
+science bachelor; an independent re-check (`docs/funnel_recheck.md`) found it was not established, and the steps were
+redone.
+
+**Earlier baseline (with new resources):** before the existing-resources condition, the analysis recommended a
+Cyber Security B.Sc. with about 2 new professorships and a lab (tag `baseline-new-resources`). The report and
+dashboard still show the baseline and are rewritten before the freeze.
 
 ---
 
@@ -51,6 +66,23 @@ and job-ad counts are keyword matches, not vacancy statistics. All of these are 
 All options then go through the kill rules (`docs/kill_rules.md`) and a ranking with MCDA + Monte Carlo
 (Dirichlet-sampled weights, sampled score ranges, leave-one-criterion-out). Rules, weights and scoring scales
 were fixed before any ranking was run; every method decision is in `docs/decision_log.md`.
+
+**The data-driven funnel** (the current working answer; rules written before each step in `configs/funnel.yaml`,
+`docs/funnel_preregistration.md`, later changes recorded in `docs/decision_log.md`; one step at a time, each
+reviewed):
+
+| Step | Question | Code (`analysis/`) |
+|---|---|---|
+| 0-1 | Rules; is the data there? | `funnel_inventory.py`, `funnel_modules.py` |
+| 2 | What kinds of programme exist? (824 types from all offers, multilingual embeddings + clustering) | `funnel_types.py` |
+| 3 | Not at OTH, in EMI's field; competition by content similarity | `funnel_units.py` |
+| 4 | Are students coming? (subject pools, backtested trends) | `funnel_demand.py` |
+| 5 | Are there jobs nearby? (BA job board) | `funnel_labour.py` |
+| 6 | How many first-years, how many new to OTH? (Huff model) | `funnel_capture.py` |
+| 7 | Can EMI teach it? (real handbooks, module by module, AI readers) | `funnel_shortlist.py`, `funnel_refs.py`, `funnel_feasibility.py` |
+| 8 | Which one, and how sure? (MCDA, Monte Carlo, PROMETHEE, stress grid) | `funnel_rank.py`, `funnel_listspecs.py` |
+| rerun | Rules version 4 after the re-check: one candidate per title, every EMI-field candidate of the first 20 with a complete public handbook, one marking standard, decision |
+| final | The supervisor's conditions: suitable existing lecturers only, 40-80 % overlap, 20 first-years | `funnel_final.py` | `funnel_merge.py`, `funnel_gate4.py`, `funnel_mark4.py`, `funnel_rank4.py` |
 
 ---
 
@@ -68,12 +100,15 @@ src/study_program_intelligence/
   report/           key numbers, figures, outline, report builder, spot checks
 app/                Streamlit dashboard
 data/               raw / interim / processed data (git-ignored, regenerated by the code)
+results/            final tables of the funnel, one folder per step (committed; MANIFEST.csv lists every file)
 reports/            generated tables, figures and the final report (git-ignored)
 tests/              tests
 ```
 
 Key documents to start with:
-- `docs/evidence_funnel.md`: how the shortlist was narrowed down
+- `docs/funnel_run2_notes.md`: the data-driven funnel, step by step, with every number
+- `notebooks/funnel_progress.ipynb`: the same in plain language, for the progress meetings
+- `docs/evidence_funnel.md`: how the baseline shortlist was narrowed down
 - `docs/evidence_ranking.md`: the final ranking and its robustness
 - `docs/decision_log.md`: every method decision with date and reason
 - `docs/kill_rules.md`: the exclusion and scoring rules
@@ -147,6 +182,29 @@ python app/screenshots.py      # screenshots of every page (dashboard must be ru
 Every number in the report and dashboard comes from `reports/key_numbers.yaml`, which links each value to its
 evidence document. The report build stops on unknown placeholders or hand-typed numbers.
 
+**The funnel** runs step by step, each from committed code (it refuses to run on uncommitted changes):
+```powershell
+python -m study_program_intelligence.analysis.funnel_types scan; python -m study_program_intelligence.analysis.funnel_types embed; python -m study_program_intelligence.analysis.funnel_types run
+python -m study_program_intelligence.analysis.funnel_units run
+python -m study_program_intelligence.analysis.funnel_demand
+python -m study_program_intelligence.analysis.funnel_labour measure
+python -m study_program_intelligence.analysis.funnel_capture
+python -m study_program_intelligence.analysis.funnel_shortlist
+python -m study_program_intelligence.analysis.funnel_feasibility verdict
+python -m study_program_intelligence.analysis.funnel_rank
+python -m study_program_intelligence.analysis.funnel_listspecs
+# rerun under rules version 4 (the current result)
+python -m study_program_intelligence.analysis.funnel_merge keywords; python -m study_program_intelligence.analysis.funnel_merge run
+python -m study_program_intelligence.analysis.funnel_gate4 list
+python -m study_program_intelligence.analysis.funnel_mark4 verdict
+python -m study_program_intelligence.analysis.funnel_rank4
+python -m study_program_intelligence.analysis.funnel_final      # the decision under the supervisor's conditions
+python -m study_program_intelligence.analysis.funnel_results      # copies the final tables into results/
+```
+Steps 5 and 7 and the rerun also collect data (job-ad counts, reference handbooks, AI marks); how is described in
+`docs/funnel_run2_notes.md`. The marks of the AI readers are committed in `docs/funnel_module_marks_*.csv` and
+`docs/funnel4_marks_*.csv`.
+
 ### Manual downloads
 A few sources cannot be fetched by script (robots.txt or no API). These files must be placed by hand:
 - **Google Trends** CSVs in `data/raw/trends/` (settings are recorded in `docs/evidence_demand_trends.md`)
@@ -165,6 +223,7 @@ The team's hand-checked theme labels (Step 38) are committed as `docs/theme_labe
 - **Every source is registered** in `configs/sources.yaml` with licence notes, and every download is recorded in
   a manifest in `docs/` (URL, date, SHA-256).
 - **Raw data is not redistributed.** `data/` is git-ignored; the code regenerates it from the original sources.
+  `results/` holds only derived tables (no raw download, no module text of another university, no internal file).
 
 Main sources: Destatis GENESIS-Online (tables 21311, 21321), Bayerisches Landesamt für Statistik (school leavers,
 employment, students by origin), KMK projections, Bundesagentur für Arbeit (Studiensuche/Hochschulkompass data,
