@@ -501,3 +501,9 @@ Decided by: Poovallal (method); corrections as stated.
 
 - The one-programme share counted covered compulsory credits only. For elective-heavy Masters (TH Nürnberg Informatik: only project and thesis are compulsory) it showed 0 %, which is meaningless. Electives now count with the same weight as in the overlap (share of covered electives per EMI programme x elective credits needed).
 - Found while computing the Informatik results, before the third reader ran. The IT-Sicherheit shares are recomputed with the same rule and reported with both values.
+
+## 2026-11-28: Part-time offers labelled full-time (open decision)
+
+- Finding: the catalogue lists some part-time continuing-education programmes as "Vollzeitstudium"; their study models say "berufsbegleitend". Checked by hand for TH Ingolstadt, TH Deggendorf and Hochschule Aalen (cyber-security Masters, all part-time with fees). 728 of 12,069 offers in the universe (6 %; 507 Masters) carry the flag.
+- Rule added, default off so the agreed result is unchanged: `step1_universe.exclude_part_time`. Effect when on: winners unchanged (BA Informatik, MA IT-Sicherheit); IT-Sicherheit MA has 7 instead of 12 offers in Germany and 0 instead of 3 within 150 km; its score rises from 4.55 to 4.65.
+- To decide by Soma and Poovallal before the freeze: switch it on (it applies the agreed "full-time only" rule more correctly) or keep it off.

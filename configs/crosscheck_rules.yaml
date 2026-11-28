@@ -2,6 +2,7 @@
 # app is a what-if and is shown as such. Changing this file itself is a method decision -> docs/decision_log.md.
 
 step1_universe:
+  exclude_part_time: false      # true = drop offers whose study models say 'berufsbegleitend' (part-time, mislabelled full-time)
   emi_fit_share: 0.25          # a subject fits EMI if it is EMI's own or >= this share of its offers co-list an EMI subject
   min_topics: 5                # fewer catalogue focus items -> "no topic data", not ranked
 

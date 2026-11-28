@@ -2,7 +2,7 @@ import streamlit as st
 
 import state
 
-prep = state.prepared()
+prep = state.current_prep()
 st.title("Data sources")
 st.write("Where every number in this app comes from. All sources are public except the timetables, "
          "which stay on our computers (lecturers appear only as codes).")

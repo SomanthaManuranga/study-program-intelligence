@@ -46,8 +46,12 @@ def subjects_of(cell) -> list[str]:
     return [base_subject(x) for x in cell.split(";") if x.strip()]
 
 
-def load_universe() -> pd.DataFrame:
-    """Full-time bachelor and master offers in Germany, one row per offer, with level and base subjects."""
+def load_universe(exclude_part_time: bool = False) -> pd.DataFrame:
+    """Full-time bachelor and master offers in Germany, one row per offer, with level and base subjects.
+
+    exclude_part_time: also drop offers whose study models say "berufsbegleitend" (the catalogue labels some
+    part-time continuing-education programmes as Vollzeitstudium; checked for three cyber-security Masters).
+    """
     d = pd.read_csv(PROCESSED / "programmes_full.csv", low_memory=False, dtype={"programme_id": str})
     d = d[d.degree.isin(["Bachelor/Bakkalaureus", "Master"]) & (d.study_form == "Vollzeitstudium")].copy()
     d["level"] = d.degree.map({"Bachelor/Bakkalaureus": "BA", "Master": "MA"})
@@ -55,6 +59,8 @@ def load_universe() -> pd.DataFrame:
     teacher = d.subj.map(lambda xs: any(x.startswith(("Lehramt", "Lernbereich")) for x in xs)) | \
         d.title.str.contains(r"Lehramt|Master of Education", case=False, na=False)
     d = d[~teacher]
+    if exclude_part_time:
+        d = d[~d.study_models.fillna("").str.contains("berufsbegleitend")]
     return d
 
 

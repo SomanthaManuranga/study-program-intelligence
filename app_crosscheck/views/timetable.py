@@ -6,7 +6,7 @@ import streamlit as st
 
 import state
 
-rules, prep = st.session_state.rules, state.prepared()
+rules, prep = st.session_state.rules, state.current_prep()
 st.title("Handbook vs timetable")
 st.write("The official fit check counts every module in the EMI handbooks. The stricter check counts only modules "
          "that are actually scheduled in the timetables of WS 2026/27 and SS 2026. Decided before the run: the "

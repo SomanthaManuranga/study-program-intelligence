@@ -35,9 +35,10 @@ tbl = g.assign(
     **{"P(first)": g.p_first_eligible.map(state.fmt_pct), "coverage": g.coverage.map(state.fmt_pct),
        "new to OTH / year": g.new_to_oth.round(0), "relabel risk": g.relabel_risk.map({True: "yes", False: ""}),
        "eligible": g.eligible.map({True: "yes", False: "no"})})
+tbl["verified"] = [state.badge_text(k) for k in g.kind]
 offr = off["ranking"].set_index("kind")["rank"]
 tbl["official rank"] = [offr.get(k) for k in g.kind]
-cols = ["rank", "subject", "score", "P(first)", "eligible", "band", "coverage", "new to OTH / year", "within_150km",
+cols = ["rank", "subject", "verified", "score", "P(first)", "eligible", "band", "coverage", "new to OTH / year", "within_150km",
         "jobs_100km", "relabel risk"] + (["official rank"] if res["changed"] else []) + crit
 st.dataframe(tbl[cols], hide_index=True, width="stretch",
              column_config={"score": st.column_config.NumberColumn(format="%.2f"),

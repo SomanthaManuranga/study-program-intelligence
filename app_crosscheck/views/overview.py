@@ -1,5 +1,7 @@
 import streamlit as st
 
+import state
+
 res = st.session_state.res
 st.title("Which new study programme for EMI?")
 st.caption("OTH Amberg-Weiden · AI Project 3 · independent cross-check")
@@ -14,6 +16,7 @@ for col, lvl, name in [(c1, "BA", "Bachelor"), (c2, "MA", "Master")]:
         top = g.iloc[0]
         st.metric(f"{name}: winner", top.subject)
         st.markdown(f"**Score {top.score:.2f}** of 5 · wins in **{top.p_first_eligible:.0%}** of the weight draws")
+        st.caption(state.badge_text(top.kind))
         st.caption(f"About {top.new_to_oth:.0f} first-years new to OTH a year · EMI covers {top.coverage:.0%} "
                    f"of its topics · {int(top.within_150km)} offers within 150 km")
 

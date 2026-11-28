@@ -64,8 +64,8 @@ class Prepared:
     tt: dict = field(default_factory=dict)   # same three arrays with only timetable-scheduled modules, + "link", "best_idx"
 
 
-def _fingerprint() -> str:
-    h = hashlib.sha1()
+def _fingerprint(exclude_part_time: bool = False) -> str:
+    h = hashlib.sha1(f"xpt={exclude_part_time}".encode())
     for p in INPUTS:
         st = p.stat()
         h.update(f"{p.name}{st.st_size}{int(st.st_mtime)}".encode())
@@ -75,16 +75,17 @@ def _fingerprint() -> str:
     return h.hexdigest()[:12]
 
 
-def prepare(force: bool = False) -> Prepared:
-    fp = _fingerprint()
-    if CACHE.exists() and not force:
+def prepare(force: bool = False, exclude_part_time: bool = False) -> Prepared:
+    fp = _fingerprint(exclude_part_time)
+    cache = CACHE.with_name("prepared_xpt.pkl") if exclude_part_time else CACHE
+    if cache.exists() and not force:
         try:
-            prep = pickle.loads(CACHE.read_bytes())
+            prep = pickle.loads(cache.read_bytes())
             if prep.fingerprint == fp and getattr(prep, "tt", None):
                 return prep
         except Exception:   # cache from another Python/pandas version: rebuild
             pass
-    u = load_universe()
+    u = load_universe(exclude_part_time)
     k = S.step1(u)                                       # subject x level, co-occurrence (threshold applied in run)
     # relabel names: OTH programmes of the same level carrying the subject or its name
     modules = pd.read_csv(REPO / "data" / "interim" / "modules_emi_2026.csv")
@@ -129,7 +130,7 @@ def prepare(force: bool = False) -> Prepared:
                     programmes=progs, universe_size=len(u), sources=_sources(u, modules), fingerprint=fp,
                     meta={"emi_subjects": S.log["step1"]["emi_subjects"], "step6_places": S.log.get("step6_places")})
     OUT.mkdir(parents=True, exist_ok=True)
-    CACHE.write_bytes(pickle.dumps(prep))
+    cache.write_bytes(pickle.dumps(prep))
     return prep
 
 
@@ -335,5 +336,10 @@ def run(prep: Prepared, rules: dict) -> dict:
             "changed": rules_differ(rules)}
 
 
+def prepare_for(rules: dict, force: bool = False) -> Prepared:
+    return prepare(force, bool(rules.get("step1_universe", {}).get("exclude_part_time", False)))
+
+
 def run_agreed(force: bool = False) -> dict:
-    return run(prepare(force), agreed_rules())
+    r = agreed_rules()
+    return run(prepare_for(r, force), r)

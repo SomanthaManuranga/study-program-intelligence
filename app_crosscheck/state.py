@@ -37,20 +37,21 @@ _fresh_engine()
 CRITERIA = E.CRITERIA
 
 
-@st.cache_resource(show_spinner="Preparing data (once, about 20 s)...", max_entries=1)
-def _prepared(fingerprint: str):
-    return E.prepare()
+@st.cache_resource(show_spinner="Preparing data (once, about 20 s)...", max_entries=2)
+def _prepared(fingerprint: str, exclude_part_time: bool = False):
+    return E.prepare(exclude_part_time=exclude_part_time)
 
 
-def prepared():
+def prepared(exclude_part_time: bool = False):
     """Cached in memory, but rebuilt automatically when the code or the input data change."""
     _fresh_engine()
-    return _prepared(E._fingerprint())
+    return _prepared(E._fingerprint(exclude_part_time), exclude_part_time)
 
 
 @st.cache_data(show_spinner=False, max_entries=64)
 def _run(rules_json: str, fingerprint: str):
-    return E.run(prepared(), json.loads(rules_json))
+    r = json.loads(rules_json)
+    return E.run(prepared(bool(r.get("step1_universe", {}).get("exclude_part_time", False))), r)
 
 
 def agreed() -> dict:
@@ -88,6 +89,10 @@ def sidebar_rules() -> dict:
     r = copy.deepcopy(a)
 
     with sb.expander("Step 1 · Universe", expanded=False):
+        r["step1_universe"]["exclude_part_time"] = st.checkbox(
+            "Leave out part-time offers mislabelled as full-time ('berufsbegleitend')",
+            key=_key("step1_universe", "exclude_part_time"),
+            help="Open decision (decision log 2026-11-28). 728 offers; first use rebuilds the data (~20 s).")
         r["step1_universe"]["emi_fit_share"] = st.slider(
             "EMI fit: share of offers that co-list an EMI subject", 0.0, 1.0, step=0.05,
             key=_key("step1_universe", "emi_fit_share"))
@@ -211,3 +216,51 @@ def lab_rooms() -> set:
         return set()
     r = pd.read_csv(p)
     return set(r[r.lab_sessions > 0].room)
+
+
+def current_prep():
+    """Prepared data for the universe chosen in the sidebar (part-time offers in or out)."""
+    r = st.session_state.get("rules") or agreed()
+    return prepared(bool(r.get("step1_universe", {}).get("exclude_part_time", False)))
+
+
+# ---- verification results (stored, not recomputed live)
+VDIR = E.OUT / "verification"
+
+
+@st.cache_data(show_spinner=False)
+def verification(_stamp: float):
+    import pandas as pd
+    f = lambda n: pd.read_csv(VDIR / n) if (VDIR / n).exists() else None
+    return {"sweep": f("sweep_winners.csv"), "eligible": f("sweep_eligible.csv"),
+            "topic": f("topic_check_kinds.csv"), "topic_rows": f("topic_check_rows.csv"),
+            "hb": f("handbook_results.csv"), "hb_rows": f("handbook_rows.csv"),
+            "contenders": f("contenders_handbook_test.csv")}
+
+
+def ver():
+    stamp = max((p.stat().st_mtime for p in VDIR.glob("*.csv")), default=0.0)
+    return verification(stamp)
+
+
+def badges(kind: str) -> list[tuple[str, str]]:
+    """(icon+label, tooltip) for one programme kind."""
+    v = ver()
+    out = []
+    t = v["topic"]
+    if t is not None and kind in set(t.kind):
+        r = t.set_index("kind").loc[kind]
+        out.append((f"🔎 topic-checked {r.checked:.0%}", f"Two AI reviewers + third reader; automatic {r.auto_coverage:.0%}"))
+    hb = v["hb"]
+    if hb is not None and kind in set(hb.kind):
+        g = hb[hb.kind == kind]
+        n, ok = len(g), int(g.passes.sum())
+        icon = "✅" if ok == n else ("⚠️" if ok else "❌")
+        out.append((f"{icon} handbook test {ok}/{n}", "; ".join(f"{x.reference}: {x.overlap:.0%}" for x in g.itertuples())))
+    if not out:
+        out.append(("· not verified", "automatic numbers only"))
+    return out
+
+
+def badge_text(kind: str) -> str:
+    return "  ".join(b for b, _ in badges(kind))

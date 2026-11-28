@@ -6,7 +6,7 @@ import streamlit as st
 import state
 from study_program_intelligence.crosscheck.common import EMI_PROGRAMME_NAMES
 
-res, prep = st.session_state.res, state.prepared()
+res, prep = st.session_state.res, state.current_prep()
 K = res["kinds"].set_index("kind")
 R = res["ranking"].set_index("kind")
 st.title("Candidate details")
@@ -23,6 +23,8 @@ if kind in R.index:
                 + ("eligible ✅" if x.eligible else "not eligible ⚠️"))
 else:
     st.error("Not ranked.")
+for b, tip in state.badges(kind):
+    st.caption(f"**{b}** — {tip}")
 reasons = res["drop_log"][res["drop_log"].kind == kind]
 for t in reasons.reason:
     st.warning(t)
