@@ -119,16 +119,18 @@ for tab, lvl in zip(tabs, ["BA", "MA"]):
 if res["changed"]:
     a = off["kinds"].set_index("kind")[["ranked", "eligible"]]
     b = res["kinds"].set_index("kind")[["ranked", "eligible"]]
-    d = a.join(b, lsuffix="_official", rsuffix="_now")
+    d = a.join(b, lsuffix="_official", rsuffix="_now", how="outer")
+    for c_ in d.columns:
+        d[c_] = d[c_].astype("boolean").fillna(False).astype(bool)
     d = d[(d.eligible_official != d.eligible_now) | (d.ranked_official != d.ranked_now)]
     story.section("What your rule change did", "Compared with the official rules.")
-    if d.empty:
-        st.info("This what-if removes the same programmes as the official rules.")
+    if not (d.eligible_now != d.eligible_official).any():
+        st.info("This what-if leaves the same subjects eligible as the official rules.")
     else:
         reasons = res["first_reason"].set_index("kind").reason
         st.markdown(story.chips([
-            ("Now eligible", "", [(k.replace(" | ", ", "), "") for k in d.index[d.eligible_now]], "ok"),
-            ("No longer eligible", "", [(k.replace(" | ", ", "), reasons.get(k, "")) for k in d.index[~d.eligible_now.astype(bool)]], "out"),
+            ("Now eligible", "", [(k.replace(" | ", ", "), "") for k in d.index[d.eligible_now & ~d.eligible_official]], "ok"),
+            ("No longer eligible", "", [(k.replace(" | ", ", "), reasons.get(k, "")) for k in d.index[~d.eligible_now & d.eligible_official]], "out"),
         ]), unsafe_allow_html=True)
 
 with story.details("Show the numbers: every removal with its reason"):

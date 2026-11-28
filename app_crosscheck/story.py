@@ -96,6 +96,28 @@ CSS = """
 .st-chip { font-size:.84rem; padding:.22rem .6rem; border-radius:999px; background:var(--panel); border:1px solid var(--line); cursor:default; }
 .st-chip.ok { background:#E5F2EB; border-color:#B9DCC9; color:#1F5C42; font-weight:500; }
 .st-chip.out { color:#4A5868; }
+/* cards grid */
+.st-cards { display:grid; grid-template-columns:repeat(var(--cols,3),1fr); gap:.9rem; margin:.3rem 0 1rem; }
+.st-card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:1rem 1.1rem;
+        box-shadow:0 1px 2px rgba(27,37,51,.05), 0 6px 18px rgba(27,37,51,.05); position:relative; }
+.st-card.ok { border-top:4px solid var(--green); } .st-card.bad { border-top:4px solid var(--red); }
+.st-card.warn { border-top:4px solid var(--amber); } .st-card.info { border-top:4px solid var(--blue); }
+.st-card .ic { display:inline-flex; width:2.3rem; height:2.3rem; border-radius:10px; align-items:center; justify-content:center;
+        background:var(--blue-soft); color:var(--blue); margin-bottom:.5rem; } .st-card .ic .ms { font-size:1.35rem; }
+.st-card h4 { margin:0 0 .25rem; font-size:1.02rem; font-weight:600; line-height:1.3; color:var(--ink); padding:0; }
+.st-card p { margin:0; color:var(--muted); font-size:.9rem; line-height:1.45; }
+.st-card .big { font-family:'IBM Plex Sans Condensed',sans-serif; font-weight:700; font-size:2.1rem; line-height:1.05; color:var(--ink); margin:.1rem 0 .2rem; }
+.st-card .meta { margin-top:.6rem; font-size:.82rem; color:var(--ink); }
+.st-card .stamps { display:flex; flex-wrap:wrap; gap:.4rem; margin-top:.7rem; }
+/* yes / no list inside a card */
+.st-yn { list-style:none; padding:0; margin:.5rem 0 0; } .st-yn li { display:flex; gap:.45rem; align-items:center; font-size:.9rem; margin:.2rem 0; }
+.st-yn .ms { font-size:1.15rem; } .st-yn .y { color:var(--green); } .st-yn .n { color:var(--red); }
+/* big number row */
+.st-nums { display:grid; grid-template-columns:repeat(var(--cols,4),1fr); gap:1.2rem; margin:.4rem 0 1rem; }
+.st-nums strong { display:block; font-family:'IBM Plex Sans Condensed',sans-serif; font-size:2.4rem; font-weight:700; line-height:1; color:var(--blue); }
+.st-nums span { display:block; color:var(--ink); font-size:.92rem; margin-top:.3rem; line-height:1.35; }
+.st-nums em { display:block; font-style:normal; color:var(--muted); font-size:.82rem; margin-top:.15rem; }
+@media (max-width: 900px) { .st-cards, .st-nums { grid-template-columns:1fr 1fr; } }
 @media (max-width: 900px) { .st-strip { grid-template-columns:repeat(3,1fr); } .st-how { grid-template-columns:1fr; row-gap:1rem; }
   .st-how > div + div::before { display:none; } .st-q { font-size:1.9rem; } }
 </style>
@@ -144,15 +166,44 @@ def details(label: str = "Show the numbers"):
 
 def next_chapter(n: int) -> None:
     if n >= len(CHAPTERS):
-        return
-    t, path, q = CHAPTERS[n]
+        t, path, q = CHAPTERS[0]
+        label = f"Back to chapter 1: {q}"
+    else:
+        t, path, q = CHAPTERS[n]
+        label = f"Next, chapter {n + 1}: {q}"
     st.markdown('<div class="st-next"></div>', unsafe_allow_html=True)
     try:
         box = st.container(key="cc_next")
     except TypeError:          # older Streamlit: no key on containers, the link keeps the plain card style
         box = st.container()
     with box:
-        st.page_link(path, label=f"Next, chapter {n + 1}: {q}", icon=":material/arrow_forward:")
+        st.page_link(path, label=label, icon=":material/arrow_forward:")
+
+
+def cards(items: list[dict], cols: int = 3) -> str:
+    """items: dict(icon, title, body, big, meta, tone, stamps=[(text, tone)]) -> grid of cards. Values may hold <b>."""
+    out = []
+    for it in items:
+        ic = f'<span class="ic">{icon(it["icon"])}</span>' if it.get("icon") else ""
+        big = f'<div class="big">{it["big"]}</div>' if it.get("big") else ""
+        body = f'<p>{it["body"]}</p>' if it.get("body") else ""
+        meta = f'<div class="meta">{it["meta"]}</div>' if it.get("meta") else ""
+        yn = ""
+        if it.get("yn"):
+            yn = '<ul class="st-yn">' + "".join(
+                f'<li>{icon("check_circle") if ok else icon("cancel")}<span>{e(t)}</span></li>'.replace(
+                    'class="ms"', f'class="ms {"y" if ok else "n"}"', 1) for t, ok in it["yn"]) + "</ul>"
+        stamps = ""
+        if it.get("stamps"):
+            stamps = '<div class="stamps">' + "".join(f'<span class="cc-stamp {tn}">{e(t)}</span>' for t, tn in it["stamps"]) + "</div>"
+        out.append(f'<div class="st-card {it.get("tone", "")}">{ic}<h4>{e(it["title"])}</h4>{big}{body}{yn}{meta}{stamps}</div>')
+    return f'<div class="st-cards" style="--cols:{cols}">{"".join(out)}</div>'
+
+
+def nums(items: list[tuple[str, str, str]], cols: int = 4) -> str:
+    """Big numbers: (value, label, note)."""
+    cells = "".join(f'<div><strong>{e(v)}</strong><span>{e(l)}</span>{f"<em>{e(n)}</em>" if n else ""}</div>' for v, l, n in items)
+    return f'<div class="st-nums" style="--cols:{cols}">{cells}</div>'
 
 
 def chips(groups: list[tuple[str, str, list[tuple[str, str]], str]]) -> str:
