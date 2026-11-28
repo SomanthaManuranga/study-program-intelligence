@@ -35,7 +35,7 @@ reading of "existing resources" no new programme fits; if current lecturers may 
 field, a **cybersecurity bachelor** is the leading candidate, with about 31 first-years. Parts 1 to 5 describe the
 first run; part 7 is the current result.
 
-![How 19,872 programmes became one recommendation](figures/funnel_explained.png){ width=100% }
+![How 19,872 programmes were narrowed down in the first run](figures/funnel_explained.png){ width=100% }
 
 # 1. Words you will meet
 
@@ -211,7 +211,7 @@ This is the most important test, because of the supervisor's condition.
 **A correction we made.** One candidate (a communication and media master) should never have been checked, because
 it expected fewer than 20 first-years. We removed it and checked the next valid candidate in line (architecture).
 
-## Step 8: Which one, and how sure?
+## Step 8: Which one, and how sure? (first run; superseded by part 7)
 
 1. **Only within the scope.** Only a candidate that EMI can run with existing staff and labs may be recommended.
    Of the 6 checked, that is **only computer science**. So there was nothing to rank it against: under the rules it
@@ -226,7 +226,7 @@ it expected fewer than 20 first-years. We removed it and checked the next valid 
 3. **Stress test.** We changed 20 rules that we had fixed in advance (for example a stricter minimum class size, or a
    cap on new teaching) in every possible combination, about **18 million**, and recorded the answer for each.
 
-**The answer:** start a **general computer science (Informatik) bachelor**.
+**The answer of the first run:** start a **general computer science (Informatik) bachelor**.
 
 | What | Value |
 |------------|--------------------|
@@ -243,7 +243,7 @@ Informatik bachelor (TH Ingolstadt) in the same way, with the same AI readers. I
 67 % already taught, 55 credits of new teaching, about 1.2 professors' teaching, no new lab. It also depends on the
 two-module rule (32 % without it).
 
-# 4. How firm is the answer?
+# 4. How firm was the answer of the first run?
 
 **It holds:**
 
@@ -268,7 +268,7 @@ uncapped new teaching by current lecturers and our reading of the 80 % limit.
 
 **Why "computer science" and not "Informatik".** In our grouping, a few English-titled "Computer Science" programmes
 formed their own small group. That made the competition look small and the student numbers look high. The real
-competitors are the many Informatik programmes nearby. The recommendation is therefore a general Informatik bachelor,
+competitors are the many Informatik programmes nearby. The first run's recommendation was therefore a general Informatik bachelor,
 with about 18 to 20 new first-years.
 
 # 5. Limits we state openly
@@ -327,10 +327,12 @@ by roughly 49 % to 68 %, inside the 40-80 % band, on two handbooks.
 
 - **One candidate per field.** Programmes with the same title ("Informatik", "Computer Science", "Angewandte
   Informatik") now count as one candidate. Measured this way Informatik has 38 similar programmes within 150 km and
-  drops from 1st to 25th in the order of candidates.
+  drops from 1st to 25th in the order of candidates (63rd as the rule was first written; we then corrected how job
+  ads are counted for merged candidates).
 - **More candidates checked.** A fresh reader marked which of the first 20 candidates belong to EMI's field. Every
-  one of them with a complete public module handbook was checked: 8 bachelors, with Informatik as a control. Three
-  masters could not be checked, because their only programme publishes no complete handbook.
+  one of them with a complete public module handbook and at least 20 expected first-years was checked: 7 bachelors,
+  plus Informatik (25th) as a control. Three masters could not be checked, because their only programme publishes no
+  complete handbook; one master was below the minimum class size.
 - **One marking standard.** For 642 modules of 14 handbooks, two AI readers who did not see each other's answers
   recorded facts, with the whole list of EMI modules at hand. A third reader settled the 72 modules on which they
   differed. Then 120 pairs of similar modules were read side by side, so that the same topic gets the same answer.
@@ -353,23 +355,26 @@ staff and labs only, at least 20 first-years, and between 40 % and 80 % overlap 
 
 **The answer.**
 
-- **Under the strict reading, no new programme fits.** Every candidate needs some teaching on topics no current
-  lecturer teaches today.
+- **Under the strict reading, no new programme fits.** Every candidate needs teaching on topics no current
+  lecturer teaches today, and on at least one handbook more than the 10 credits that hired lecturers may cover.
 - **Under the lenient reading, a cybersecurity bachelor is the leading candidate.** About 31 first-years, about 26 of
   them new to OTH (a rough estimate, range 8 to 83). EMI already teaches more than half of it. It needs 63 to 70
-  credits of new teaching, about 1.4 to 1.6 professors' teaching a year, and no new lab. Topics that current
-  lecturers would have to build up: penetration testing, forensics, reverse engineering, security operations,
-  hardware security and IT-security law (15 to 20 credits).
+  credits of new teaching, about 1.4 to 1.6 professors' teaching a year, and no new lab. Under the strict reading 15 to 20 credits
+  lie on topics no current lecturer teaches, among them penetration testing, forensics, reverse engineering, security
+  operations, hardware security and IT-security law. Under the lenient reading the computing topics count as new
+  modules by current lecturers, and about 5 to 7 credits (IT-security law, non-computing electives) would go to hired
+  lecturers.
 - **How sure.** Against data science, cybersecurity came first in 92 % of 10,000 random versions of the inputs and
   weights, and a second ranking method agrees. But it wins only 14 % of the 248,832 rule combinations we tested: it
-  falls with the strict reading, with a cap of 20 credits or less on new modules by current lecturers, or if at most
-  half of the programme may come from one existing programme.
+  falls with the strict reading, with a cap of 20 credits or less on new modules by current lecturers, or, in the content reading, if at
+  most half of the programme may come from one existing programme.
 - **So by our own decision rule this is a conditional shortlist, not a recommendation.** The condition is a question
   for the faculty and the supervisor: may current lecturers write new modules in their own field, without a cap?
 
 **Limits.** AI readers made every module judgement. Student numbers are rough model sizes, and "new to OTH" is
-modelled, not measured. The job measure counts words in job ads. The supervisor has not yet confirmed our reading of
-his 40-80 % measure in writing.
+modelled, not measured. The job measure counts words in job ads. The supervisor has not yet confirmed three
+of our readings in writing: how the 40-80 % measure is applied, that new modules by current lecturers are not capped,
+and that two EMI modules may together cover one module.
 
 # 8. Where to find everything
 

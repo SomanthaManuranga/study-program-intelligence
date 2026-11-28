@@ -19,23 +19,27 @@ readings.
 The professor's conditions were applied to every candidate: more students for EMI through a new programme, existing
 staff and labs only, at least 20 first-years, and an overlap with existing lectures between 40 % and 80 %.
 
-| Candidate (order in the list) | First-years | EMI already teaches (by content / by credit size) | Lab EMI lacks | Teaching beyond current lecturers, strict / lenient | Verdict |
+| Candidate (order in the list) | First-years | EMI already teaches (by content / by credit size) | Lab EMI lacks | Teaching beyond current lecturers and the 10-ECTS allowance for teaching assignments, strict / lenient | Verdict |
 |---|---|---|---|---|---|
 | **Cybersecurity bachelor (2)** | 30.8 | 58-76 % / 53-59 % | no | 10.0 / 0 ECTS | **conditional, first in the ranking** |
 | Data science bachelor (18) | 20.3 | 55-77 % / 38-47 % | no | 11.3 / 0 ECTS | conditional, by content only |
 | Informatik bachelor (control, 25) | 21.9 | 77 % / 67-68 % | no | 6.2 / 0 ECTS | conditional; outside the first 20, so not eligible |
 | Elektrotechnik bachelor (5) | 28.8 | 76-79 % / 71-80 % | yes | 12.7 / 1.8 ECTS | fails |
 | Business analytics and data science (3), systems engineering (10), computational / software engineering (19), communication and social media (20), all bachelors | 21-78 | 33-47 % / 26-38 % | two of them | 23-62 / 9-47 ECTS | fail |
-| Three masters (6, 8, 9) | | | | | not checked: no complete public module handbook |
+| Four masters | | | | | not checked: three have no complete public module handbook (6, 8, 9), one is below the minimum cohort (15) |
 
-- **Strict** means: only topics an EMI module or timetable subject already has count as teachable by current
-  lecturers, and credits must match. **Lenient** means: a new module in a field EMI teaches (computing, electrical
-  and information engineering, media) also counts.
+- **Strict or lenient** is about new topics. Strict: only a topic an EMI module or timetable subject already has
+  counts as teachable by current lecturers. Lenient: a new module in a field EMI teaches (computing, electrical and
+  information engineering, media) also counts. **By content or by credit size** is about existing modules: does an
+  EMI module with the same content cover a module, or must its credits match as well? Up to 10 ECTS on other topics
+  may go to teaching assignments; anything above that is teaching beyond existing resources.
 - **Cybersecurity bachelor in numbers:** about 31 first-years, about 26 of them new to OTH (range 8 to 83; fewer than
   15 if more than 51 % came from OTH's own programmes). New teaching 63-70 ECTS by credit size, about 1.4-1.6
   professor-equivalents a year, no new lab. Under the strict reading 15-20 ECTS lie on topics no current lecturer
-  teaches (penetration testing, forensics, reverse engineering, security operations, hardware security, IT-security
-  law).
+  teaches (10 within the allowance for teaching assignments, 5-10 beyond it), among them penetration testing,
+  forensics, reverse engineering, security operations, hardware security and IT-security law. Under the lenient
+  reading the computing topics count as new modules by current lecturers, and about 5-7 ECTS (IT-security law,
+  non-computing electives) remain teaching assignments.
 - **Ranking:** cybersecurity is first in 91.6 % of 10,000 Monte Carlo draws against data science, first under every
   leave-one-criterion-out, and PROMETHEE II agrees. In an information ranking with the Informatik control it is first
   in 59.5 % of the draws (Informatik 36.3 %).
@@ -46,8 +50,9 @@ staff and labs only, at least 20 first-years, and an overlap with existing lectu
 **How this differs from the first funnel run.** That run named a general computer science bachelor as "the only
 candidate". An independent re-check (`docs/funnel_recheck.md`) showed that only two EMI bachelors had been compared,
 that the marking was not consistent, and that the lead came from a small "Computer Science" group. The rerun counts
-each field as one candidate (Informatik then ranks 25th for its many competitors), checks every EMI-field candidate of
-the first 20, and marks all modules under one standard.
+each field as one candidate (Informatik then ranks 25th, 63rd as the rule was first written, for its many competitors
+and a modest job measure), checks every EMI-field candidate of the first 20 that has a complete public handbook and
+reaches the minimum cohort (7 bachelors, plus Informatik as a control), and marks all modules under one standard.
 
 **Limits.** Every module judgement comes from AI readers (two blind readers on every module, a third on every
 difference, a consistency pass); no person checked a row. First-year numbers are rough model sizes; "new to OTH" is
@@ -60,8 +65,9 @@ logged deviation (`configs/funnel.yaml`, `version_4.deviations`). Details: `docs
 
 **Earlier baseline (with new resources):** before the existing-resources condition, the analysis recommended a
 Cyber Security B.Sc. with about 2 new professorships and a lab (tag `baseline-new-resources`,
-`docs/evidence_tie_break.md`). The rerun reaches the same field from the data, with existing staff, under the lenient
-reading only. The report and dashboard still show the baseline and are rewritten before the freeze.
+`docs/evidence_tie_break.md`). The rerun reaches the same field from the data: under the lenient reading it needs no
+lab EMI lacks and no new field of expertise, but 1.4-1.6 professor-equivalents of extra teaching that current staff
+would have to absorb (whether they have the hours is not tested). The report and dashboard still show the baseline and are rewritten before the freeze.
 
 ---
 
@@ -92,7 +98,7 @@ reviewed):
 | 6 | How many first-years, how many new to OTH? (Huff model) | `funnel_capture.py` |
 | 7 | Can EMI teach it? (real handbooks, module by module, AI readers) | `funnel_shortlist.py`, `funnel_refs.py`, `funnel_feasibility.py` |
 | 8 | Which one, and how sure? (MCDA, Monte Carlo, PROMETHEE, stress grid) | `funnel_rank.py`, `funnel_listspecs.py` |
-| rerun | Rules version 4 after the re-check: one candidate per title, every EMI-field candidate of the first 20, one marking standard, decision | `funnel_merge.py`, `funnel_gate4.py`, `funnel_mark4.py`, `funnel_rank4.py` |
+| rerun | Rules version 4 after the re-check: one candidate per title, every EMI-field candidate of the first 20 with a complete public handbook, one marking standard, decision | `funnel_merge.py`, `funnel_gate4.py`, `funnel_mark4.py`, `funnel_rank4.py` |
 
 ---
 

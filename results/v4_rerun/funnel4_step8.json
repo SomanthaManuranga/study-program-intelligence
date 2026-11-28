@@ -1,6 +1,6 @@
 {
   "stamp": {
-    "commit": "7469c2e",
+    "commit": "1b4cc68",
     "date": "2026-11-28",
     "clean": true
   },
@@ -124,9 +124,9 @@
     "funnel4_check_list.csv": "73348a11790f7967"
   },
   "files": {
-    "funnel4_rank_inputs.csv": "76bd28a3b0decec2",
+    "funnel4_rank_inputs.csv": "6a8d4c06864504db",
     "funnel4_rank.csv": "a97d9d73626962ef",
     "funnel4_stress.csv": "b0d85c81d2448aec",
-    "funnel4_conditions.csv": "b3f7c13683a3454a"
+    "funnel4_conditions.csv": "8e4a6a5580a2a17b"
   }
 }

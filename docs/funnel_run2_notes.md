@@ -976,7 +976,7 @@ the new ones are full; the marking sheet cuts every text the same way.
 instead of two EMI bachelors before. Three masters cannot be checked because their only programme publishes no
 complete handbook; they are named, not replaced (rule `version_4.gate_breadth.no_handbook`).
 
-## Rules version 4, R3-R8: module check under one standard (AI facts; person check open)
+## Rules version 4, R3-R8: module check under one standard (AI facts; the person check was later dropped, see Step 8)
 
 Code `analysis/funnel_mark4.py` (rows, check, sample, third, consistency, verdict, person); readings K1-K9 and
 criteria W1-W8 in `docs/criteria_funnel_v4_marking.md`; reader instructions `docs/funnel_marking_rules.md` (version 4).
@@ -996,14 +996,15 @@ Marks: `docs/funnel4_marks_1_*`, `_2_*`, `_3_*`, `_c_*.csv`.
 | Cybersecurity bachelor (2) | 58-76 % | 53-59 % | 10.0 ECTS | 0 | conditional: passes when new modules in EMI's parent field count as teachable (lenient), size reading included |
 | Business analytics and data science bachelor (3) | 41 % | 38 % | 61.0 ECTS | 46.0 | fail |
 | Elektrotechnik bachelor (5) | 76-79 % | 71-80 % | 7.0 ECTS | 0.5 | fail (5 rows need labs EMI does not have; outside teaching) |
-| Systems engineering bachelor (10) | 43 % | 38 % | 21.5 ECTS | 8.2 | fail (lab rows; outside teaching; below 40 % by size) |
+| Systems engineering bachelor (10) | 43 % | 37 % | 21.5 ECTS | 8.2 | fail (lab rows; outside teaching; below 40 % by size) |
 | Data science bachelor (18) | 55-77 % | 38-47 % | 11.3 ECTS | 0 | conditional: passes only under lenient x content (below 40 % by size on one handbook) |
 | Computational / software engineering bachelor (19) | 33-43 % | 26-30 % | 35.0 ECTS | 10.2 | fail |
-| Communication and social media bachelor (20) | 43-47 % | 34-36 % | 29.7 ECTS | 26.4 | fail |
+| Communication and social media bachelor (20) | 43-47 % | 33-36 % | 29.7 ECTS | 26.4 | fail |
 | Informatik bachelor (control, 25) | 77 % | 67-68 % | 5.3 ECTS | 0 | conditional: passes under lenient x size; under strict it passes on TH Ingolstadt (X 0) but not on HFT Stuttgart |
 
 **No candidate is a firm existing-resources passer** (strict marking and size reading). Every conditional verdict
-is "pending person check": 190 rows decide outside teaching; 40 of them, drawn in proportion, are on the persons'
+was "pending person check" at this point (the check was dropped on 28 Nov 2026, see Step 8): 150 rows decide outside
+teaching (190 qualify with the 5 control rows per candidate); 40 of them, drawn in proportion, are on the persons'
 sheet (`reports/funnel2/v4_person_sheet.md`, answer files `docs/funnel4_person_soma.csv`, `_teammate.csv`); the rest
 stay AI-only, as the rule's cut says.
 
@@ -1017,7 +1018,7 @@ none passes; with new modules in EMI's own fields counted as teachable, cybersec
 Informatik control pass. Which one the faculty could start therefore depends on how much new teaching in its own
 fields it accepts, and on the person check.
 
-**Scorecard (R3-R8, before the person check).**
+**Scorecard (R3-R8).**
 
 | # | Criterion | Target | Result | Pass |
 |---|---|---|---|---|
@@ -1042,16 +1043,16 @@ module verdict is "AI marks only".
 
 **The professor's conditions, candidate by candidate** (`funnel4_conditions.csv`):
 
-| Candidate (order) | First-years | Overlap by content | Overlap by credit size | Lab EMI lacks | Outside teaching, strict / lenient (ECTS) | Verdict |
+| Candidate (order) | First-years | Overlap by content | Overlap by credit size | Lab EMI lacks | Outside teaching X beyond the 10-ECTS allowance, strict / lenient (ECTS) | Verdict |
 |---|---|---|---|---|---|---|
 | Cybersecurity bachelor (2) | 30.8 | 58-76 % | 53-59 % | no | 10.0 / 0 | conditional |
 | Business analytics and data science bachelor (3) | 78.2 | 41 % | 38 % | no | 61.7 / 46.7 | fail |
 | Elektrotechnik bachelor (5) | 28.8 | 76-79 % | 71-80 % | yes | 12.7 / 1.8 | fail |
 | Business analytics and AI master (6), Elektrotechnik / renewable energy master (8), design management master (9) | | | | | | not checked: no complete public handbook |
-| Systems engineering bachelor (10) | 39.7 | 43 % | 38 % | yes | 22.9 / 8.9 | fail |
+| Systems engineering bachelor (10) | 39.7 | 43 % | 37 % | yes | 22.9 / 8.9 | fail |
 | Data science bachelor (18) | 20.3 | 55-77 % | 38-47 % | no | 11.3 / 0 | conditional (by content only) |
 | Computational / software engineering bachelor (19) | 21.1 | 33-43 % | 26-30 % | yes | 35.0 / 10.2 | fail |
-| Communication and social media bachelor (20) | 25.5 | 43-47 % | 34-36 % | no | 32.5 / 27.8 | fail |
+| Communication and social media bachelor (20) | 25.5 | 43-47 % | 33-36 % | no | 32.5 / 27.8 | fail |
 | Informatik bachelor (control, 25) | 21.9 | 77 % | 67-68 % | no | 6.2 / 0 | conditional (control) |
 
 All eight checked candidates reach 20 first-years. No candidate lies above 80 % from one existing OTH programme
@@ -1086,10 +1087,13 @@ the run and is not changed.
 at most 53 % comes from one existing programme; no lab EMI lacks. New teaching: 62.7-70.0 ECTS by credit size
 (1.39-1.56 professor-equivalents a year), 39.4-70.0 by content. Under strict marking 15 to 20 ECTS
 lie on topics no EMI text or timetable subject has (10 of them within the allowance for teaching assignments, 5 to
-10 beyond it): penetration testing, digital, cloud and network forensics, reverse engineering, a security operations
-centre, hardware security, IT-security law and compliance. The condition is therefore: **the
-faculty accepts that current lecturers write these modules in their own field, and that new modules by current
-lecturers are not capped.**
+10 beyond it), among them penetration testing, digital, cloud and network forensics, reverse engineering, a security
+operations centre, hardware security, and IT-security law and compliance (the Mannheim handbook's electives add
+others, such as security consulting and awareness). Under lenient marking the computing topics count as new modules by
+current lecturers; the rows outside EMI's fields (IT-security law, non-computing electives) stay with teaching
+assignments, 5.0 to 6.7 ECTS, within the allowance. The condition is therefore: **the faculty accepts that current
+lecturers write the security modules in their own field, and that new modules by current lecturers are not capped.**
+Whether current staff have the hours for 1.4-1.6 professor-equivalents is not tested.
 
 **Scorecard.**
 
@@ -1101,7 +1105,7 @@ lecturers are not capped.**
 | S4 | Sentences name condition, new teaching, first-years, break-even | all | all, after the fix of S2 | yes |
 | S5 | Every condition for every checked candidate | all | 8 checked and 3 without a handbook, each with its row | yes |
 | S6 | Tests | all pass | all pass | yes |
-| S7 | README, explainer, notebook checked claim by claim | no unsupported claim | see the commit of the write-up | open until that review |
+| S7 | README, explainer, notebook checked claim by claim | no unsupported claim | about 95 claims checked; no wrong headline number; 19 points fixed (2 roundings, 1 count, wording on outside teaching and on who was checked, stale sentences) | yes (after the fixes) |
 
 **Limits.** All module verdicts are AI marks (two blind readers, a third on every difference, a consistency pass); no
 person checked a row. The first-years are rough model sizes (band a third to three times). "New to OTH" is modelled,

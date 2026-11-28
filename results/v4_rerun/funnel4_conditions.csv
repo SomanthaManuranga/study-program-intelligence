@@ -1,7 +1,7 @@
 candidate,level,gate order,control,first-years (central),at least 20 first-years,overlap by content (min-max over the handbooks),overlap by credit size (min-max),at least 40 % (content),at least 40 % (size),largest share from one OTH programme,at most 80 % from one programme,at most 80 % overlap with all EMI modules,no lab EMI lacks,"outside teaching X, strict (max ECTS over both size readings)","outside teaching X, lenient (max ECTS over both size readings)",verdict
 Cyber Security; Internet-Sicherheit; IT-Siche,bachelor,2,False,30.8,True,58%-76%,53%-59%,True,True,53%,True,True,True,10.0,0.0,conditional passer (needs lenient x size) (AI marks only)
 Business Analytics & Data Science; Data Scien,bachelor,3,False,78.2,True,41%-41%,38%-38%,True,False,28%,True,True,True,61.7,46.7,fail
-elektrotechnik,bachelor,5,False,28.8,True,76%-79%,71%-80%,True,True,76%,True,False,False,12.7,1.8,fail
+elektrotechnik,bachelor,5,False,28.8,True,76%-79%,71%-80%,True,True,77%,True,False,False,12.7,1.8,fail
 Business Analytics & AI; Analytics and Artifi,master,6,False,,,,,,,,,,,,,not checked: no complete public module handbook
 Elektrotechnik - Erneuerbare Energien und Sys,master,8,False,,,,,,,,,,,,,not checked: no complete public module handbook
 Design Management; Designmanagement,master,9,False,,,,,,,,,,,,,not checked: no complete public module handbook

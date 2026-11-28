@@ -40,8 +40,8 @@ v4_rerun/funnel4_check_list.csv,"R2: the first 20 and the control, EMI-field mar
 v4_rerun/funnel4_gate_references.csv,R3-R8: overlap and new teaching per handbook under the four combinations,56.0,7bb552396a6759b2,
 v4_rerun/funnel4_gate.csv,R3-R8: verdict per candidate,8.0,ab880da6e86ff22f,
 v4_rerun/funnel4_step7.json,R3-R8 summary,,84708e46730761d4,21157ef
-v4_rerun/funnel4_rank_inputs.csv,Step 8: low / central / high of every input,8.0,76bd28a3b0decec2,
-v4_rerun/funnel4_conditions.csv,"Step 8: the professor's conditions, candidate by candidate",11.0,b3f7c13683a3454a,
+v4_rerun/funnel4_rank_inputs.csv,Step 8: low / central / high of every input,8.0,6a8d4c06864504db,
+v4_rerun/funnel4_conditions.csv,"Step 8: the professor's conditions, candidate by candidate",11.0,8e4a6a5580a2a17b,
 v4_rerun/funnel4_rank.csv,"Step 8: values, scores, probabilities",8.0,a97d9d73626962ef,
 v4_rerun/funnel4_stress.csv,"Step 8: stress grid, winners by factor level",66.0,b0d85c81d2448aec,
-v4_rerun/funnel4_step8.json,"Step 8: decision, sentences, sensitivities",,e965b250386031ae,7469c2e
+v4_rerun/funnel4_step8.json,"Step 8: decision, sentences, sensitivities",,985f76225638ac02,1b4cc68
