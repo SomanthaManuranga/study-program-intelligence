@@ -631,3 +631,15 @@ readings (share from one existing programme, the primary reading since 14 Nov 20
 modules).
 Reason: Soma: "no need the check go ahead, go for step 8", with the conditions above.
 Decided by: Soma.
+
+## 2026-11-28: The final frame (Soma's answers to the open questions)
+Decision: (a) no new and no hired lecturers: every module of the new programme needs a suitable existing EMI lecturer;
+(b) suitable = same field (lenient marking); (c) overlap at least 40 % and at most 80 % against all EMI modules;
+(d) content counts, two 5-ECTS EMI modules may cover one module; (e) electives are filled first from those an EMI
+lecturer can teach, compulsory modules cannot be avoided. The timetables are not used for free hours (incomplete;
+the university plans hours later); the public module handbooks are the basis. Deviation 6 in `configs/funnel.yaml`.
+Reason: Soma: "no new lecturers ... we have to get those lectures with suitability", "40 % is right ... above 80 %
+... can not be considered as a new program", "EMI has mostly 5 ECTS modules so we consider that pathway", "take the
+recommended step". (e) was proposed by Claude knowing that without it no candidate passes; the result without (e) is
+reported next to it.
+Decided by: Soma; (e) proposed by Claude.
