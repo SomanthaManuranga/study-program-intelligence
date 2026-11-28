@@ -164,8 +164,8 @@ def main() -> None:
 
     # funnel stages
     stages = [{"n": s2["offers"], "label": "All bachelor and master programmes in Germany"},
-              {"n": s2["units"], "label": f"Grouped into {s2['stable_types'] + s2['mid_sized_types'] + s2['rare_types']:,} kinds of programme, each as bachelor and master"},
-              {"n": s3["primary"], "label": "Left after removing: already at OTH, teacher training, falling numbers, outside EMI's field"},
+              {"n": s2["units"], "label": f"Sorted into {s2['stable_types'] + s2['mid_sized_types'] + s2['rare_types']:,} kinds of programme; kinds at bachelor or master level offered by at least two universities"},
+              {"n": s3["primary"], "label": "Left after removing: already at OTH, teacher training, a reliably falling trend, clearly outside EMI's field"},
               {"n": len(order), "label": "Same-named groups joined into candidates, each given a score"},
               {"n": int((chk["gate order"] <= 20).sum()), "label": "The best scores"},
               {"n": len(inside), "label": "In EMI's field, enough students and a public module handbook: checked module by module"},
@@ -239,7 +239,11 @@ def main() -> None:
                 e = cover.setdefault(c["code"], {"code": c["code"], "title": c["title"], "ects": 0.0, "candidates": set()})
                 e["ects"] += m["counted"] / len(m["covering"])
                 e["candidates"].add(LABELS[m["candidate"]])
-    strengths = sorted(({**v, "ects": r(v["ects"], 1), "candidates": sorted(v["candidates"])} for v in cover.values()), key=lambda v: -v["ects"])[:15]
+    strengths = sorted(({**v, "ects": r(v["ects"], 1), "candidates": sorted(v["candidates"])} for v in cover.values()), key=lambda v: (-v["ects"], v["code"]))
+    strengths = [v for v in strengths if v["ects"] >= strengths[14]["ects"]]          # the first 15, ties at the cut kept
+    for c in check:                                                                     # credits on topics EMI does not teach today (N without a topic)
+        c["new topics"] = r(max(sum(m["counted"] for m in mods if m["ref"] == b["ref"] and m["status"] == "N" and m["topic"] is None)
+                                for b in books if b["candidate"] == c["id"]), 1)
 
     # D4: the new-to-OTH curve for the recommendation
     w = next(x for x in check if x["id"] == win_id)
@@ -263,6 +267,22 @@ def main() -> None:
                "winners": step8["winners over the grid"], "by combination": step8["winners within each combination"],
                "promethee first": step8["decision"]["PROMETHEE rank 1"][0], "p1 top": step8["decision"]["P(rank 1)"]}
 
+    # guards for the sentences the page states in words (they must still hold after a rerun)
+    by = {c["id"]: c for c in check}
+    bk = lambda cid: [b for b in books if b["candidate"] == cid]
+    assert LABELS[win_id] == "Data science", "the page names data science as the winner"
+    assert all(abs(b["no suitable teacher"] - 5.0) < 1e-6 and b["split"]["lab"] == 0 for b in bk(159)), "cybersecurity: one 5-credit module per handbook"
+    assert all(abs(b["no suitable teacher"] - 5.0) < 0.1 and b["split"]["lab"] == 0 for b in bk(279)), "systems engineering: one module"
+    et = [b for b in bk(160) if b["split"]["new"] > 0]
+    assert len(et) == 1 and et[0]["overlap"] > MAX_OVERLAP and abs(et[0]["no suitable teacher"] - 5.0) < 1e-6, "Elektrotechnik: one handbook fails on one module and on 80 %"
+    assert any("berufsbegleitend" in b["title"] and b["split"]["new"] == 0 and b["overlap"] <= MAX_OVERLAP for b in bk(160)), "the part-time Elektrotechnik handbook passes both"
+    assert BASE["min_cohort"] <= by[win_id]["first-years"] < VARIANTS["minimum cohort 25"]["min_cohort"], "just above the minimum"
+    assert by[13]["passes"] and by[13]["control"], "the Informatik control passes"
+    assert step8["winners over the grid"].get(f"{win_id} bachelor", 0) == 0, "earlier run: data science wins no spec"
+    assert all(v.get("none") == 1.0 for k, v in step8["winners within each combination"].items() if k.startswith("strict")), "earlier run: nothing passes under strict marking"
+    not_checked = base[base["reason"] == "not checked: no complete public module handbook"]
+    assert (not_checked["level"] == "master").all()
+
     stamp = dec["stamp"]
     data = {"built from": {"final frame commit": stamp["commit"], "final frame date": stamp["date"],
                            "job ads counted on": str(C.at[(win_id, "bachelor"), "counted on"]), "statistics window": "2019-2024"},
@@ -275,7 +295,7 @@ def main() -> None:
             "modules": mods, "strengths": strengths, "series": series([x["id"] for x in check]), "curve": curve,
             "sensitivity": sens, "earlier": earlier, "labels": {str(k): v for k, v in LABELS.items()},
             "conditions": [{"key": k, "text": CONDITION_TEXT[k]} for k in CONDITIONS], "status text": STATUS,
-            "emi modules": int((cat["level"] == "bachelor").sum()), "readers": readers_summary()}
+            "emi modules": int((cat["level"] == "bachelor").sum()), "readers": readers_summary(), "masters not checked": len(not_checked)}
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "data.js").write_text("window.DASH = " + json.dumps(data, ensure_ascii=True, default=lambda o: sorted(o) if isinstance(o, set) else str(o)) + ";\n", encoding="utf-8")
     shutil.copyfile(TEMPLATE, OUT / "index.html")

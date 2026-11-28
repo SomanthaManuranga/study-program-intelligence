@@ -93,7 +93,8 @@ main { min-width: 0; padding-block: 28px 64px; padding-left: max(16px, env(safe-
 
 .tag { display: inline-flex; align-items: center; gap: 5px; font-size: 0.7rem; font-family: var(--f-mono); letter-spacing: 0.06em; text-transform: uppercase;
   padding: 2px 7px; border-radius: 999px; border: 1px solid var(--line-2); color: var(--ink-2); white-space: nowrap; }
-.tag.fact::before, .tag.reading::before, .tag.open::before { content: ""; width: 6px; height: 6px; border-radius: 50%; }
+.tag.fact::before, .tag.reading::before, .tag.open::before, .tag.model::before { content: ""; width: 6px; height: 6px; border-radius: 50%; }
+.tag.model::before { background: var(--s2); border-radius: 1px; }
 .tag.fact::before { background: var(--s1); }
 .tag.reading::before { background: var(--s2); }
 .tag.open::before { background: var(--s3); }
@@ -231,7 +232,7 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
           <div class="rec" id="recName"></div>
           <div class="selbar" id="recChips"></div>
           <p class="lead" id="recLead"></p>
-          <div class="selbar"><span class="tag fact">Fact</span><span class="tag reading">Our reading</span><span class="tag open">Open question</span><span class="note">mark what each statement is</span></div>
+          <div class="selbar"><span class="tag fact">Fact</span><span class="tag model">Model estimate</span><span class="tag reading">Our reading</span><span class="tag open">Open question</span><span class="note">mark what each statement is</span></div>
         </div>
         <div class="kpis" id="kpis"></div>
       </div>
@@ -272,7 +273,7 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
         <div class="legend" id="cLegend"></div>
         <div class="split">
           <div><div class="chart tall" id="chScatter" role="img" aria-label="Scatter chart of all candidates"></div>
-            <p class="note">Each dot is one candidate. Right means the number of German students starting in its field in Bavaria is growing (for a master: graduates of the field); up means more expected first-years new to OTH. Drag or scroll inside the chart to zoom. <span class="tag fact">Fact</span> for positions, <span class="tag reading">Our reading</span> for the model estimates.</p></div>
+            <p class="note">Each dot is one candidate. Right means the number of German students starting in its field in Bavaria is growing (for a master: graduates of the field); up means more expected first-years new to OTH. Drag or scroll inside the chart to zoom. Left to right is derived from official statistics; up and down is a <span class="tag model">Model estimate</span></p></div>
           <div class="detail" id="cDetail"></div>
         </div>
       </div>
@@ -291,18 +292,19 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
         <p class="why"><b>Why it matters:</b> the professor's main condition is "existing resources only". A programme passes only if every module can be taught by a suitable EMI teacher and the share EMI already teaches stays inside the agreed band.</p>
       </div>
       <div class="panel">
-        <div class="panel-head"><h2>The conditions, candidate by candidate</h2><p>Each row is a checked candidate. Click a row to follow it through the other views.</p><span class="tag fact">Fact under the agreed rules</span></div>
+        <div class="panel-head"><h2>The conditions, candidate by candidate</h2><p>Each row is a checked candidate. Click a row to follow it through the other views.</p><span class="tag fact">By the readers' marks, under the agreed rules</span><span class="tag model">First-years: model estimate</span></div>
         <div class="tablewrap"><table class="matrix" id="tMatrix"></table></div>
       </div>
       <div class="grid-2">
         <div class="panel">
-          <div class="panel-head"><h2>Share already taught at EMI</h2><p>The line spans the two handbooks of each candidate. The shaded band is the allowed range.</p></div>
+          <div class="panel-head"><h2>Share already taught at EMI</h2><p>The line spans the candidate's handbooks (one or two). The shaded band is the allowed range.</p></div>
           <div class="chart" id="chOverlap" role="img" aria-label="Range of the share already taught at EMI per candidate"></div>
         </div>
         <div class="panel">
           <div class="panel-head"><h2>What each handbook would need</h2><p>Credits of each real programme, sorted by who can teach them. Click a bar to open its modules.</p></div>
           <div class="legend" id="bookLegend"></div>
           <div class="chart tall" id="chBooks" role="img" aria-label="Credits of each handbook by teaching status"></div>
+          <p class="note" id="booksNote"></p>
         </div>
       </div>
       <div class="panel" id="notTeachPanel"></div>
@@ -335,6 +337,7 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
       <div class="panel">
         <div class="panel-head"><h2>Where EMI is already strong</h2><p>Credits of the checked handbooks that each EMI module covers (an EMI pair shares the credits). Click a bar to list those modules.</p><span class="tag fact">Fact from the readers' marks</span></div>
         <div class="chart" id="chStrengths" role="img" aria-label="EMI modules that cover the most credits"></div>
+        <p class="note">Some entries are generic slots of EMI's handbooks (project and elective modules), not subject strengths. The Informatik control is left out.</p>
       </div>
       <div class="next"><a href="#students">Next: students and jobs &rarr;</a></div>
     </section>
@@ -348,7 +351,7 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
       </div>
       <div class="grid-2">
         <div class="panel">
-          <div class="panel-head"><h2>German first-years in the field, Bavaria</h2><p>Indexed to the first year so that fields of different size can be compared. Click a name to show or hide it.</p><span class="tag fact">Fact, official statistics</span></div>
+          <div class="panel-head"><h2>German first-years in the field's subjects, Bavaria</h2><p>Indexed to the first year so that fields of different size can be compared. Click a name to show or hide it.</p><span class="tag fact">Derived from official statistics</span></div>
           <div class="controls" id="sToggles"></div>
           <div class="chart" id="chTrend" role="img" aria-label="Indexed German first-years per field"></div>
         </div>
@@ -510,12 +513,12 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
   const reg = (name, view, fn) => { DRAW[name] = { view, fn }; fn(); };
 
   // ---------------------------------------------------------------- shared text
-  const sub = (k) => W.conditions[k];
+  const ws = D.series[String(D.winner)];
   const cyber = byId[159];
   const assign = sensRow("teaching assignments up to 10 ECTS allowed");
   const assignPassers = inside.filter((c) => assign.cells[c.id].passes).map((c) => c.label);
   const kinds = D.kinds;
-  const li = (tag, html) => `<li><span>${tag ? `<span class="tag ${tag}">${{ fact: "Fact", reading: "Our reading", open: "Open" }[tag]}</span> ` : ""}${html}</span></li>`;
+  const li = (tag, html) => `<li><span>${tag ? `<span class="tag ${tag}">${{ fact: "Fact", reading: "Our reading", open: "Open", model: "Model estimate" }[tag]}</span> ` : ""}${html}</span></li>`;
 
   // ---------------------------------------------------------------- A overview
   function renderOverview() {
@@ -523,11 +526,11 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
     $("#recChips").innerHTML = `<span class="chip ok"><span class="ico">&#10003;</span> Passes every condition</span><span class="chip warn"><span class="ico">!</span> Narrow pass</span><span class="chip na">modelled on ${booksOf(W.id).map((b) => esc(b.institution)).join(" and ")}</span>`;
     $("#recLead").innerHTML = `Of the ${R.top} best-scoring candidates, ${inside.length} could be checked module by module against EMI's ${D["emi modules"]} bachelor modules. Only the data science bachelor passes every condition: existing teachers only, no new lab, ${pc(R["min overlap"])} to ${pc(R["max overlap"])} already taught, at least ${n0(R["min cohort"])} first-years. It passes only just: it holds in ${winPasses.length} of ${D.sensitivity.length} rule readings.`;
     $("#kpis").innerHTML = [
-      ["First-years a year", nf(dec["first-years"]), `the minimum is ${n0(R["min cohort"])}`],
-      ["New to OTH", nf(dec["new to OTH"]), `rough range ${nf(dec["new to OTH range"][0])} to ${nf(dec["new to OTH range"][1])}`],
+      ["First-years a year", nf(dec["first-years"]), `model estimate; the minimum is ${n0(R["min cohort"])}`],
+      ["New to OTH", nf(dec["new to OTH"]), `model estimate; rough range ${nf(dec["new to OTH range"][0])} to ${nf(dec["new to OTH range"][1])}`],
       ["Already taught at EMI", `${pc(ovLo)}&ndash;${pc(ovHi)}`, `allowed ${pc(R["min overlap"])} to ${pc(R["max overlap"])}, two handbooks`],
       ["New teaching", `${n0(ntLo)}&ndash;${n0(ntHi)} credits`, `about ${nf(peLo)} to ${nf(peHi)} professors' teaching a year`],
-      ["Teachers and labs", "Existing only", "every module has a suitable EMI teacher; no new lab"],
+      ["Teachers and labs", "Existing only", `every module has a suitable EMI teacher; up to ${n0(W["new topics"])} credits are topics they would newly prepare; no new lab`],
       ["Student trend", `${W.trend > 0 ? "+" : ""}${nf(W.trend)} % a year`, `German first-years in the field, Bavaria, ${D["built from"]["statistics window"]}`],
     ].map(([k, v, s]) => `<div class="kpi"><span class="k">${k}</span><span class="v">${v}</span><span class="s">${s}</span></div>`).join("");
     const targets = ["candidates", "candidates", "candidates", "candidates", "candidates:top", "check", "modules"];
@@ -542,18 +545,20 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
     const failOne = inside.filter((c) => !c.passes && ["at least 40 % already taught", "not above 80 %", "no lab EMI lacks", "at least 20 first-years"].every((k) => c.conditions[k]));
     $("#ovFindings").innerHTML = [
       li("fact", `${inside.length} candidates from the best ${R.top}, plus an Informatik bachelor for comparison, were checked: ${D.readers.rows} modules of ${D.books.length} real module handbooks. ${D.checked.filter((c) => c.passes && !c.control).length} of the ${inside.length} passes.`),
-      li("fact", `Cybersecurity, the best-ranked of the checked candidates, fails only on one compulsory IT-law module in each handbook (${n0(cyber["no suitable teacher"])} credits) that no EMI teacher can teach.`),
+      li("fact", `Cybersecurity, the best-ranked of the checked candidates, fails, by the readers' marks, only on one compulsory IT-law module in each handbook (${n0(cyber["no suitable teacher"])} credits) that no EMI teacher can teach.`),
       li("fact", `${failOne.map((c) => c.label).join(", ")} meet every other condition; they fail only because some modules have no suitable EMI teacher.`),
       li("fact", `German first-years in the data science field in Bavaria grew by about ${nf(W.trend)} % a year (${D["built from"]["statistics window"]})${W["trend validated"] ? "; the trend passed the reliability test" : "; the trend did not pass the reliability test"}.`),
-      li("reading", `The answer depends on how strictly "existing resources" is read: data science holds in ${winPasses.length} of ${D.sensitivity.length} readings.`),
+      li("reading", `The answer depends on how the rules are read: data science holds in ${winPasses.length} of ${D.sensitivity.length} rule readings.`),
     ].join("");
     $("#ovChallenges").innerHTML = [
-      li("fact", `Only just above the minimum: ${nf(W["first-years"])} expected first-years against a minimum of ${n0(R["min cohort"])}.`),
-      li("fact", `Competition: ${n0(W["similar 150"])} similar programmes within 150 km, against ${n0(cyber["similar 150"])} for cybersecurity.`),
+      li("model", `The model expects ${nf(W["first-years"])} first-years, only just above the minimum of ${n0(R["min cohort"])}.`),
+      li("fact", `Competition: ${n0(W["similar 150"])} similar programmes within 150 km, against ${n0(cyber["similar 150"])} for cybersecurity (count not validated).`),
+      li("fact", `German first-years in the field's subjects fell by ${pc(1 - ws.values[ws.values.length - 1] / ws.values[ws.values.length - 2], 1)} from ${ws.years[ws.years.length - 2]} to ${ws.years[ws.years.length - 1]}, the last year of the series.`),
       li("reading", `Up to ${pc(W["one-programme share"])} of it is taught in ${W["one programme"] === "KI family" ? "OTH's AI programmes" : "one existing OTH programme"} today, so some students may move from there. Above ${pc(W["break-even"])} from OTH, fewer than ${n0(R["recommend if new"])} would be new.`),
     ].join("");
     $("#ovOpps").innerHTML = [
-      li("fact", `With hired teachers allowed for up to ${n0(R["assignment cap"])} credits, ${assignPassers.join(", ")} would pass; cybersecurity would expect about ${n0(cyber["first-years"])} first-years.`),
+      li("fact", `With hired teachers allowed for up to ${n0(R["assignment cap"])} credits, ${assignPassers.join(", ")} would pass.`),
+      li("model", `For cybersecurity the model expects about ${n0(cyber["first-years"])} first-years.`),
       li("fact", `A plain Informatik bachelor also passes (ranked ${control.order}th, outside the best ${R.top}).`),
       li("fact", `The EMI modules that cover the most credits of the checked handbooks are ${D.strengths.slice(0, 3).map((x) => x.title).join(", ")} (module explorer).`),
     ].join("");
@@ -562,6 +567,7 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
       li("", `The national programme catalogue: ${n0(D.stages[0].n)} programmes.`),
       li("", `Federal Employment Agency job board, counted on ${esc(D["built from"]["job ads counted on"])}.`),
       li("", `Published module handbooks of ${D.books.length} programmes at other universities, and EMI's own handbooks.`),
+      li("", `Subject names from EMI's timetables, given by the professor (no lecturer data).`),
     ].join("");
   }
 
@@ -575,7 +581,8 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
   function drawScatter() {
     const t = T(), c = chart("chScatter"); if (!c) return;
     const list = candFiltered();
-    $("#cCount").textContent = `${list.length} of ${D.candidates.length} candidates shown`;
+    const noTrend = list.filter((x) => x.trend == null).length;
+    $("#cCount").textContent = `${list.length} of ${D.candidates.length} candidates shown` + (noTrend ? `; ${noTrend} without a trend value are not drawn` : "");
     $("#cLegend").innerHTML = CATS.map(([k, n, col]) => `<span><i style="background:var(--${col === "muted" ? "mark-muted" : col})"></i>${n}</span>`).join("");
     const col = { pass: t.good, checked: t.s1, top: t.s2, other: t.muted };
     const series = CATS.map(([k, n]) => ({
@@ -669,6 +676,7 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
   function drawBooks() {
     const t = T(), c = chart("chBooks"); if (!c) return;
     $("#bookLegend").innerHTML = STAT.map(([k, n, col]) => `<span><i style="background:var(--${col === "muted" ? "mark-muted" : col})"></i>${n}</span>`).join("");
+    $("#booksNote").textContent = `Credits are scaled to the ${n0(R["taught base"])} credits of taught modules in an OTH bachelor (without thesis, internship and practical semester), so handbooks of different sizes compare.`;
     const books = D.checked.flatMap((x) => booksOf(x.id)).reverse();
     const cat = books.map((b) => b.label + "|" + b.institution);
     const colr = { s1: t.s1, muted: t.muted, s3: t.s3, bad: t.bad, s2: t.s2 };
@@ -710,7 +718,7 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
   }
   function drawModControls() {
     $("#mCand").innerHTML = D.checked.map((c) => `<option value="${c.id}" ${c.id === state.sel ? "selected" : ""}>${esc(c.label)}</option>`).join("");
-    $("#mBook").innerHTML = `<option value="all">Both handbooks</option>` + booksOf(state.sel).map((b) => `<option value="${b.ref}" ${b.ref === state.book ? "selected" : ""}>${esc(b.institution)}</option>`).join("");
+    $("#mBook").innerHTML = `<option value="all">All handbooks</option>` + booksOf(state.sel).map((b) => `<option value="${b.ref}" ${b.ref === state.book ? "selected" : ""}>${esc(b.institution)}</option>`).join("");
     if (state.book !== "all" && !booksOf(state.sel).some((b) => b.ref === state.book)) state.book = "all";
     $("#mBook").value = state.book;
     $("#mKind").value = state.kind;
@@ -724,7 +732,7 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
     list.sort((a, b) => (val[key](a) > val[key](b) ? dir : val[key](a) < val[key](b) ? -dir : a.module.localeCompare(b.module)));
     const counted = list.reduce((s, m) => s + m.counted, 0);
     const unused = list.filter((m) => m.counted === 0).length;
-    $("#mCount").textContent = `${list.length} modules shown, ${nf(counted)} counted credits.` + (unused ? ` ${unused === 1 ? "One is an elective" : `${unused} are electives`} a new programme would not need; ${unused === 1 ? "it counts" : "they count"} zero.` : "");
+    $("#mCount").textContent = `${list.length} modules shown, ${nf(counted)} counted credits (scaled to ${n0(R["taught base"])} taught credits per handbook).` + (unused ? ` ${unused === 1 ? "One is an elective" : `${unused} are electives`} a new programme would not need; ${unused === 1 ? "it counts" : "they count"} zero.` : "");
     const head = [["module", "Module"], ["book", "Handbook"], ["kind", "Type"], ["ects", "Credits"], ["counted", "Counted"], ["status", "Status"]];
     $("#tModules").innerHTML = `<thead><tr>${head.map(([k, n]) => `<th class="sort${k === "ects" || k === "counted" ? " r" : ""}" data-k="${k}">${n}${state.sort.key === k ? (dir > 0 ? " &#9650;" : " &#9660;") : ""}</th>`).join("")}</tr></thead><tbody>${list.map((m) => {
       const b = D.books.find((k) => k.ref === m.ref);
@@ -834,7 +842,7 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
     $("#tSens").innerHTML = `<thead><tr><th>If we read the rules like this</th>${cols.map((c) => `<th class="c">${esc(c.label)}</th>`).join("")}<th class="r">Passers</th></tr></thead><tbody>${D.sensitivity.map((s, i) => `<tr${i === 0 ? ' class="sel"' : ""}><td>${esc(s.text)}</td>${cols.map((c) => { const x = s.cells[c.id]; return `<td class="c"><span class="cell ${x.passes ? "ok" : "no"}" title="${esc(c.label)}: ${esc(x.reason)}">${x.passes ? "&#10003;" : "&#10007;"}</span></td>`; }).join("")}<td class="r num">${inside.filter((c) => s.cells[c.id].passes).length}</td></tr>`).join("")}</tbody>`;
     $("#sensNote").textContent = `The first row is the final decision. The passer count leaves out the Informatik control, which ranks outside the best ${R.top}. Data science passes in ${winPasses.length} of ${D.sensitivity.length} rows.`;
     const E = D.earlier, cy = E.rank.find((x) => x.id === 159), ds = E.rank.find((x) => x.id === D.winner);
-    $("#earlierBanner").innerHTML = `<b>Earlier run, not evidence for data science.</b> The two charts below come from an earlier run with looser rules (rules version four), in which cybersecurity and data science both passed on conditions. They show that cybersecurity is the stronger programme whenever it is allowed. The final decision has only one passer, so no ranking was needed there.`;
+    $("#earlierBanner").innerHTML = `<b>Earlier run, not evidence for data science.</b> The two charts below come from an earlier run with different rules (hired teaching up to ${n0(R["assignment cap"])} credits allowed, electives counted as listed), in which cybersecurity and data science both passed only on conditions. In that run cybersecurity came first in ${pc(cy.p1)} of the random draws against data science and was the only winner in the stress test. The final decision has only one passer, so no ranking was needed there.`;
     $("#mcText").textContent = `The computer drew ${n0(E.draws)} versions of all scores and weights, each within its low-to-high range, and counted how often each candidate came first. A second method (PROMETHEE) also put ${label(E["promethee first"])} first.`;
     const st = E["by combination"];
     $("#stressText").textContent = `${n0(E.specs)} combinations of stricter and looser rules. Cybersecurity came first in ${pc(E.winners["159 bachelor"], 1)} of them, data science in none; in all the others nothing passed. Under the strict reading nothing passed at all.`;
@@ -855,7 +863,7 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
       li("fact", `${n0(Rd.rows)} modules of ${D.books.length} handbooks were compared with EMI's ${D["emi modules"]} bachelor modules by AI readers (language models) following written rules.`),
       li("fact", `Two readers marked every module without seeing each other's answers. They agreed on ${n0(Rd.agree)} (${pc(Rd.agreement)}); a third reader decided the other ${n0(Rd.third)}.`),
       li("fact", `${n0(Rd.pairs)} pairs of modules with the same or a related title were then read side by side, so that the same topic gets the same answer; ${n0(Rd["consistency rows"])} rows were checked again this way.`),
-      li("reading", `No person checked the module marks; the planned check by the team was dropped.`),
+      li("fact", `No person checked the module marks; the planned check by the team was dropped.`),
     ].join("");
   }
 
@@ -863,9 +871,9 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
   function renderFindings() {
     $("#fFacts").innerHTML = [
       li("", `Of ${n0(D.stages[0].n)} programmes in Germany, ${n0(D.stages[3].n)} candidates were scored; ${inside.length} of the best ${R.top} could be checked module by module.`),
-      li("", `Under the agreed rules only the data science bachelor passes: ${pc(ovLo)} to ${pc(ovHi)} already taught, a suitable EMI teacher for every counted module, no new lab, ${nf(W["first-years"])} expected first-years.`),
-      li("", `Cybersecurity and systems engineering fail only on a single compulsory module per handbook that no EMI teacher can teach; Elektrotechnik fails on one law module and is also just above ${pc(R["max overlap"])}.`),
-      li("", `German first-years in the data science field in Bavaria grew by about ${nf(W.trend)} % a year; there are ${n0(W["similar 150"])} similar programmes within 150 km.`),
+      li("", `Under the agreed rules and the readers' marks only the data science bachelor passes: ${pc(ovLo)} to ${pc(ovHi)} already taught, a suitable EMI teacher for every counted module, no new lab.`),
+      li("", `Cybersecurity and systems engineering fail only on a single compulsory module per handbook that no EMI teacher can teach; Elektrotechnik fails on one of its handbooks, with one law module and just above ${pc(R["max overlap"])}.`),
+      li("", `German first-years in the field's subjects in Bavaria grew by about ${nf(W.trend)} % a year (${D["built from"]["statistics window"]}); there are ${n0(W["similar 150"])} similar programmes within 150 km (count not validated).`),
       li("", `Data science passes in ${winPasses.length} of ${D.sensitivity.length} rule readings; it fails with a minimum of ${n0(R["cohort variant"])} first-years, with credit-size matching, with strict marking and with electives counted as listed.`),
     ].join("");
     $("#fReading").innerHTML = [
@@ -875,16 +883,17 @@ body.present .pbar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: 
       li("", `The result depends more on how "existing resources" is read than on the student or job data.`),
     ].join("");
     $("#fOpen").innerHTML = [
-      li("", `Ask the professor to confirm the readings: the share band against all EMI modules, credits counted by content, and electives chosen by what EMI can teach.`),
-      li("", `Ask whether one module (about ${n0(cyber["no suitable teacher"])} credits) may be taught by a hired lecturer; that decides between data science and cybersecurity.`),
+      li("", `Ask the professor to confirm the readings: the share band against all EMI modules, credits counted by content, electives chosen by what EMI can teach, and a teacher counting as suitable when the module lies in a field EMI teaches, even if no EMI module has the topic.`),
+      li("", `Ask whether one module (about ${n0(cyber["no suitable teacher"])} credits) may be taught by a hired lecturer. With hired teaching up to ${n0(R["assignment cap"])} credits, ${assignPassers.join(", ")} would pass, so data science would no longer be the only answer.`),
       li("", `Check whether EMI's teachers have the hours for ${n0(ntLo)} to ${n0(ntHi)} credits of new teaching (not tested).`),
       li("", `Have a person check the modules that decide each verdict; all marks are from AI readers.`),
-      li("", `Look at the three master candidates that could not be checked because no complete handbook is published.`),
+      li("", `Look at the ${n0(D["masters not checked"])} master candidates that could not be checked because no complete handbook is published.`),
     ].join("");
     $("#fLimits").innerHTML = [
       li("", `First-years are rough model sizes; "new to OTH" is modelled from distance to OTH's nearest programme, not measured.`),
       li("", `Job ads count words in ads, not jobs for graduates; the count of similar programmes is not validated.`),
       li("", `Under the rules as first written no programme passes. Data science entered the check after a rule change, and it passes only because electives are counted as a new programme would choose them. Both choices were made after earlier results were seen and are logged with the results without them.`),
+      li("", `One Elektrotechnik handbook (Hochschule Bielefeld) is a part-time programme. Elektrotechnik fails on its other handbook, so its verdict does not change.`),
       li("", `Our reading of the professor's conditions is not yet confirmed by him in writing.`),
     ].join("");
   }
