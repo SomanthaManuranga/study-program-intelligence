@@ -1,0 +1,9 @@
+type,level,name,gate order,control,verdict,in the decision set,value demand,value labour,value fit,value feasibility,value differentiation,value regional,central score,P(rank 1),PROMETHEE net flow,specs won (share of the grid)
+159,bachelor,Cyber Security; Internet-Sicherheit; IT-Siche,2,False,conditional passer (needs lenient x size) (AI marks only),True,3.9225443205778348,4.052916461639798,3.6861102492501807,4.516352014270849,2.2,3.483059379486156,3.796174409466281,0.9161,0.07266896553231775,0.1388888888888889
+283,bachelor,data science,18,False,conditional passer (needs lenient x content) (AI marks only),True,3.2668583589608273,3.809560215128566,3.590420332355815,4.842105263157894,1.0,4.382582813564038,3.50549854733701,0.0839,-0.07266896553231775,0.0
+13,bachelor,informatik,25,True,conditional passer (needs lenient x size) (AI marks only),False,3.377486142601465,2.7635160057025434,4.702408702408703,4.672316384180791,1.0,4.831373538937324,3.5488469189766736,,,0.0
+160,bachelor,elektrotechnik,5,False,fail,False,2.009297639240014,5.0,4.7536925317245675,4.293425205750119,1.0,5.0,3.5475415789794353,,,0.0
+279,bachelor,Systems Engineering; Systems Engineering und ,10,False,fail,False,2.4596340867564246,5.0,1.2839951865222616,4.1963253588516745,3.0,1.7078234280003217,3.009529238559147,,,0.0
+342,bachelor,Business Analytics & Data Science; Data Scien,3,False,fail,False,3.0,4.528387750364217,1.1414141414141405,2.655172413793103,4.6,1.6992799166452817,2.977200236256901,,,0.0
+227,bachelor,Computational Engineering Science; Computatio,19,False,fail,False,2.5502017287097685,5.0,1.0,4.668857711003093,1.0,3.856902458048766,2.958234298165833,,,0.0
+308,bachelor,Kommunikation und Soziale Medien; Medien und ,20,False,fail,False,1.7491552705168214,5.0,1.4876893939393934,3.369675540765391,3.6297206100688353,3.4417060930975842,2.8627931567194964,,,0.0

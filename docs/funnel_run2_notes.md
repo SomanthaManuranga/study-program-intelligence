@@ -1032,3 +1032,82 @@ fields it accepts, and on the person check.
 
 ECTS that depend on the condition (outside teaching under strict marking): Informatik control 5.3, cybersecurity 10,
 data science 11.3.
+
+## Rules version 4, Step 8: which programme, and how sure?
+
+Code `analysis/funnel_rank4.py`; readings D1-D8 and criteria S1-S7 in `docs/criteria_funnel_v4_step8.md`; outputs
+`data/interim/funnel4_rank_inputs.csv`, `funnel4_conditions.csv`, `funnel4_rank.csv`, `funnel4_stress.csv`,
+`funnel4_step8.json` (copies in `results/v4_rerun/`). The person check was dropped by Soma (deviation 5): every
+module verdict is "AI marks only".
+
+**The professor's conditions, candidate by candidate** (`funnel4_conditions.csv`):
+
+| Candidate (order) | First-years | Overlap by content | Overlap by credit size | Lab EMI lacks | Outside teaching, strict / lenient (ECTS) | Verdict |
+|---|---|---|---|---|---|---|
+| Cybersecurity bachelor (2) | 30.8 | 58-76 % | 53-59 % | no | 10.0 / 0 | conditional |
+| Business analytics and data science bachelor (3) | 78.2 | 41 % | 38 % | no | 61.7 / 46.7 | fail |
+| Elektrotechnik bachelor (5) | 28.8 | 76-79 % | 71-80 % | yes | 12.7 / 1.8 | fail |
+| Business analytics and AI master (6), Elektrotechnik / renewable energy master (8), design management master (9) | | | | | | not checked: no complete public handbook |
+| Systems engineering bachelor (10) | 39.7 | 43 % | 38 % | yes | 22.9 / 8.9 | fail |
+| Data science bachelor (18) | 20.3 | 55-77 % | 38-47 % | no | 11.3 / 0 | conditional (by content only) |
+| Computational / software engineering bachelor (19) | 21.1 | 33-43 % | 26-30 % | yes | 35.0 / 10.2 | fail |
+| Communication and social media bachelor (20) | 25.5 | 43-47 % | 34-36 % | no | 32.5 / 27.8 | fail |
+| Informatik bachelor (control, 25) | 21.9 | 77 % | 67-68 % | no | 6.2 / 0 | conditional (control) |
+
+All eight checked candidates reach 20 first-years. No candidate lies above 80 % from one existing OTH programme
+(largest: Elektrotechnik 77 % by size; cybersecurity, data science and Informatik 53 %), and only Elektrotechnik
+touches 80 % overlap with all EMI modules (80.1 % by size on one handbook); it fails for its lab rows anyway. So the
+two readings of the 80 % end give the same result.
+
+**Decision set and ranking.** There is no firm passer, so the set is the conditional passers of the first 20:
+cybersecurity and data science. Central scores 3.80 and 3.51 (the six criteria with the project's weights).
+Cybersecurity is first in 91.6 % of 10,000 Monte Carlo draws (88.2 % to 92.3 % under the other sampling settings),
+PROMETHEE II agrees, and it stays first when any one criterion is left out. The Informatik control would score 3.55;
+in an information ranking of all three, cybersecurity is first in 59.5 % of the draws, Informatik in 36.3 %, data
+science in 4.2 %.
+
+**Stress grid.** 248,832 rule combinations. Cybersecurity wins 13.9 %; in the other 86.1 % no candidate passes; data
+science never wins. By combination: 0 % under strict marking (every candidate has outside teaching there), 22.2 %
+under lenient x content, 33.3 % under lenient x size. Inside the lenient combinations only two rules remove
+cybersecurity: a cap of 20 or 10 ECTS on new modules by current lecturers (it needs 33-65 by content, 56-65 by
+size), and a limit of 50 % from one existing programme (53 % from Medieninformatik on one handbook, content reading).
+The minimum cohort of 25, the other bands and "primary handbook only" never remove it. With the set of each spec taken
+as its firm, else its conditional passers (the wording of `existing_resources_set`), it wins 33.3 % of 62,208 specs.
+
+**Outcome by the decision rule: a conditional shortlist led by the cybersecurity bachelor, not a recommendation.**
+Two of the three bars are met (P(rank 1) 0.92 against 0.5, P(beats the runner-up) 0.92 against 0.8, PROMETHEE
+agrees); the win share of 0.14 misses 0.5. The reviewer's point: for a conditional set that bar is close to
+unreachable, because half of the grid uses the strict marking under which nothing passes. The rule was fixed before
+the run and is not changed.
+
+**The leading candidate in numbers** (cybersecurity bachelor; handbooks of TH Mannheim and TH Deggendorf):
+30.8 first-years, 26.2 of them new to OTH at the model's 15 % from OTH's own programmes (range 8.0 to 82.9; 20.0 at
+35 %, 15.4 at 50 %; below 15 above 51 %). EMI already teaches 58-76 % of it by content and 53-59 % by credit size;
+at most 53 % comes from one existing programme; no lab EMI lacks. New teaching: 62.7-70.0 ECTS by credit size
+(1.39-1.56 professor-equivalents a year), 39.4-70.0 by content. Under strict marking up to 10 ECTS lie on topics no
+EMI text or timetable subject has: penetration testing, digital, cloud and network forensics, reverse engineering,
+a security operations centre, hardware security, IT-security law and compliance. The condition is therefore: **the
+faculty accepts that current lecturers write these modules in their own field, and that new modules by current
+lecturers are not capped.**
+
+**Scorecard.**
+
+| # | Criterion | Target | Result | Pass |
+|---|---|---|---|---|
+| S1 | Second run, same hashes | same | same | yes |
+| S2 | Fresh reviewer recomputes scores, probabilities, PROMETHEE, win share | no wrong number | 14 of 14 items match, 0 wrong numbers; found a wrong combination named in a sentence and three gaps in the conditions table, fixed; rerun identical in every number | yes |
+| S3 | Outcome follows the decision rule | yes | shortlist (win share below the bar) | yes |
+| S4 | Sentences name condition, new teaching, first-years, break-even | all | all, after the fix of S2 | yes |
+| S5 | Every condition for every checked candidate | all | 8 checked and 3 without a handbook, each with its row | yes |
+| S6 | Tests | all pass | all pass | yes |
+| S7 | README, explainer, notebook checked claim by claim | no unsupported claim | see the commit of the write-up | open until that review |
+
+**Limits.** All module verdicts are AI marks (two blind readers, a third on every difference, a consistency pass); no
+person checked a row. The first-years are rough model sizes (band a third to three times). "New to OTH" is modelled,
+not measured. The job measure counts words in ads. Competition counts are not validated. Three masters could not be
+checked for lack of a public handbook. The supervisor has not yet confirmed the three rule readings in writing.
+
+**What we achieved.** The redo ends with a clear, conditional answer instead of an overstated one: under the strict
+reading of "existing resources" no new programme fits; if the faculty lets its current lecturers write new modules in
+their own field, a cybersecurity bachelor is the leading candidate (ahead of data science, and ahead of a plain
+Informatik bachelor in the information ranking), with about 31 first-years of whom about 26 would be new to OTH.

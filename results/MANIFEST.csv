@@ -31,3 +31,17 @@ step8_decision/listspecs.csv,list-changing specs (8b),17.0,56a02a75c6e4d669,
 step8_decision/step8b.json,8b summary,,25b2c92b1a1da53e,d02c71d
 step8_decision/gate_references_sens.csv,second-handbook check: a plain Informatik bachelor (TH Ingolstadt),1.0,4acd0992f0dd2d75,
 step8_decision/step7_sens.json,second-handbook check summary,,06443da58db28d50,97047bf
+v4_rerun/funnel4_units.csv,R1: every unit with its merged candidate,1285.0,23653926582f30e5,
+v4_rerun/funnel4_candidates.csv,R1: merged candidates with their measures,175.0,a021333db76b1b56,
+v4_rerun/funnel4_gate_order.csv,R1: gate order (job ads by the version-3 keyword rule on the merged titles),175.0,6927a82923939b75,
+v4_rerun/funnel4_gate_order_as_written.csv,R1: gate order with the union of keywords (the rule as first written),175.0,7580679b7fdeeedb,
+v4_rerun/funnel4_merge.json,R1 summary,,98abd1a19c5507cf,21157ef
+v4_rerun/funnel4_check_list.csv,"R2: the first 20 and the control, EMI-field marks, who gets a module check",21.0,73348a11790f7967,
+v4_rerun/funnel4_gate_references.csv,R3-R8: overlap and new teaching per handbook under the four combinations,56.0,7bb552396a6759b2,
+v4_rerun/funnel4_gate.csv,R3-R8: verdict per candidate,8.0,ab880da6e86ff22f,
+v4_rerun/funnel4_step7.json,R3-R8 summary,,84708e46730761d4,21157ef
+v4_rerun/funnel4_rank_inputs.csv,Step 8: low / central / high of every input,8.0,76bd28a3b0decec2,
+v4_rerun/funnel4_conditions.csv,"Step 8: the professor's conditions, candidate by candidate",11.0,b3f7c13683a3454a,
+v4_rerun/funnel4_rank.csv,"Step 8: values, scores, probabilities",8.0,a97d9d73626962ef,
+v4_rerun/funnel4_stress.csv,"Step 8: stress grid, winners by factor level",66.0,b0d85c81d2448aec,
+v4_rerun/funnel4_step8.json,"Step 8: decision, sentences, sensitivities",,e965b250386031ae,7469c2e

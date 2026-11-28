@@ -1,0 +1,132 @@
+{
+  "stamp": {
+    "commit": "7469c2e",
+    "date": "2026-11-28",
+    "clean": true
+  },
+  "weights": {
+    "demand": 0.3,
+    "labour": 0.2,
+    "fit": 0.2,
+    "feasibility": 0.15,
+    "differentiation": 0.1,
+    "regional": 0.05
+  },
+  "candidates checked": 8,
+  "decision set kind": "conditional",
+  "decision set": [
+    "159 bachelor",
+    "283 bachelor"
+  ],
+  "central scores": {
+    "159 bachelor": 3.7962,
+    "283 bachelor": 3.5055
+  },
+  "decision": {
+    "candidate": [
+      159,
+      "bachelor"
+    ],
+    "runner-up": [
+      283,
+      "bachelor"
+    ],
+    "P(rank 1)": 0.9161,
+    "P(beats the runner-up)": 0.9161,
+    "win share": 0.1388888888888889,
+    "PROMETHEE rank 1": [
+      159,
+      "bachelor"
+    ],
+    "references": 2.0,
+    "fit central": 0.6686110249250181,
+    "outcome": "shortlist (conditional passers only)"
+  },
+  "win share of the top": 0.1388888888888889,
+  "winners over the grid": {
+    "none": 0.8611111111111112,
+    "159 bachelor": 0.1388888888888889
+  },
+  "specs": 248832,
+  "winners within each combination": {
+    "strict x content": {
+      "none": 1.0
+    },
+    "strict x size": {
+      "none": 1.0
+    },
+    "lenient x content": {
+      "159 bachelor": 0.2222222222222222,
+      "none": 0.7777777777777778
+    },
+    "lenient x size": {
+      "159 bachelor": 0.3333333333333333,
+      "none": 0.6666666666666666
+    }
+  },
+  "winners with the set of each spec as its firm, else its conditional passers (no combination factor)": {
+    "specs": 62208,
+    "159 bachelor": 0.3333333333333333,
+    "none": 0.6666666666666666
+  },
+  "decision under other readings": {
+    "concentration 10": {
+      "P(rank 1) of the top": 0.8816,
+      "P(beats the runner-up)": 0.8816,
+      "outcome": "shortlist"
+    },
+    "concentration 200": {
+      "P(rank 1) of the top": 0.923,
+      "P(beats the runner-up)": 0.923,
+      "outcome": "shortlist"
+    },
+    "no widening": {
+      "P(rank 1) of the top": 0.9167,
+      "P(beats the runner-up)": 0.9167,
+      "outcome": "shortlist"
+    },
+    "offers half uniform on 1-5": {
+      "P(rank 1) of the top": 0.8976,
+      "P(beats the runner-up)": 0.8976,
+      "outcome": "shortlist"
+    },
+    "leave one criterion out: first": {
+      "demand": "159 bachelor",
+      "labour": "159 bachelor",
+      "fit": "159 bachelor",
+      "feasibility": "159 bachelor",
+      "differentiation": "159 bachelor",
+      "regional": "159 bachelor"
+    }
+  },
+  "information ranking with the control": {
+    "central scores": {
+      "159 bachelor": 3.796,
+      "283 bachelor": 3.505,
+      "13 bachelor": 3.549
+    },
+    "P(rank 1)": {
+      "159 bachelor": 0.595,
+      "283 bachelor": 0.0421,
+      "13 bachelor": 0.3629
+    }
+  },
+  "sentences": [
+    "Decision set (conditional passers of the first 20): Cyber Security; Internet-Sicherheit; IT-Siche, data science.",
+    "Outcome by the decision rule: shortlist (conditional passers only): Cyber Security; Internet-Sicherheit; IT-Siche (bachelor), verdict 'conditional passer (needs lenient x size) (AI marks only)'.",
+    "New teaching: 62.7-70.0 ECTS under strict x size (1.39-1.56 professor-equivalents), 62.7-70.0 ECTS under lenient x size (1.39-1.56); outside teaching under strict marking: up to 10.0 ECTS.",
+    "First-years: 30.8 (central), 26.2 new to OTH at the model's share of 15% (range 8.0-82.9); below 15 new if more than 51% come from OTH's own programmes."
+  ],
+  "inputs": {
+    "funnel4_candidates.csv": "a021333db76b1b56",
+    "funnel4_gate.csv": "ab880da6e86ff22f",
+    "funnel4_gate_references.csv": "7bb552396a6759b2",
+    "funnel4_check_list.csv": "73348a11790f7967"
+  },
+  "files": {
+    "funnel4_rank_inputs.csv": "76bd28a3b0decec2",
+    "funnel4_rank.csv": "a97d9d73626962ef",
+    "funnel4_stress.csv": "b0d85c81d2448aec",
+    "funnel4_conditions.csv": "b3f7c13683a3454a"
+  }
+}
