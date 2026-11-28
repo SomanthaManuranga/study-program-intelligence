@@ -975,3 +975,44 @@ the new ones are full; the marking sheet cuts every text the same way.
 **Why this matters for the result.** Eight candidates can now be compared module by module under one standard,
 instead of two EMI bachelors before. Three masters cannot be checked because their only programme publishes no
 complete handbook; they are named, not replaced (rule `version_4.gate_breadth.no_handbook`).
+
+## Rules version 4, R3-R8: module check under one standard (AI facts; person check open)
+
+Code `analysis/funnel_mark4.py` (rows, check, sample, third, consistency, verdict, person); readings K1-K9 and
+criteria W1-W8 in `docs/criteria_funnel_v4_marking.md`; reader instructions `docs/funnel_marking_rules.md` (version 4).
+
+**What was done.** 642 module rows of 14 handbooks (8 candidates, Informatik as the control) were marked blind by
+fresh AI readers, who recorded facts (covered, covering module, topic, parent field, lab, general) with the whole EMI
+catalogue (199 bachelor modules, 259 timetable subjects) at hand, not only the modules shown. Every candidate lay within
+0.10 of a band end after the first marking, so by the rule a blind second reader marked all 642 rows. The two agreed
+on the compared facts of 570 rows (89 %); a blind third reader settled the 72 others. A consistency pass put 120
+pairs of rows with the same or a related title side by side (51 equal titles); 143 rows got their facts there.
+Marks: `docs/funnel4_marks_1_*`, `_2_*`, `_3_*`, `_c_*.csv`.
+
+**Result under the four combinations (AI facts only):**
+
+| Candidate (order) | Overlap strict x content | Overlap strict x size | Outside teaching X, strict | Verdict |
+|---|---|---|---|---|
+| Cybersecurity bachelor (2) | 58-76 % | 53-58 % | 6-10 ECTS | conditional: passes only when new modules in EMI's parent field count as teachable (lenient), size reading included |
+| Business analytics and data science bachelor (3) | 41 % | 38 % | 62 ECTS | fail |
+| Elektrotechnik bachelor (5) | 76-79 % | 71-75 % | 13 ECTS, and lab rows | fail (labs EMI does not have) |
+| Systems engineering bachelor (10) | 43 % | 37 % | 23 ECTS, and lab rows | fail |
+| Data science bachelor (18) | 55-77 % | 38-47 % | 6-12 ECTS | conditional: passes only under lenient x content |
+| Computational / software engineering bachelor (19) | 33-43 % | 26-30 % | 35 ECTS | fail |
+| Communication and social media bachelor (20) | 43-47 % | 33-36 % | 33 ECTS | fail |
+| Informatik bachelor (control, 25) | 77 % | 66-68 % | 0 / 6 ECTS | conditional: passes under lenient x size; under strict it passes on TH Ingolstadt (X 0) but not on HFT Stuttgart (X 6) |
+
+**No candidate is a firm existing-resources passer** (strict marking and size reading). Every conditional verdict
+is "pending person check": 190 rows decide outside teaching; 40 of them, drawn in proportion, are on the persons'
+sheet (`reports/funnel2/v4_person_sheet.md`, answer files `docs/funnel4_person_soma.csv`, `_teammate.csv`); the rest
+stay AI-only, as the rule's cut says.
+
+**Limits.** All marks so far come from AI readers. The EMI catalogue cuts each module text at 1,500 characters, and a
+few EMI modules have no text at all, so some judgements rest on part of a description. The Informatik control can be
+recommended only from inside the first 20 (it is 25th).
+
+**What we achieved.** Eight programmes were checked module by module under one written standard, with the same EMI
+material for every row, two blind readers on every row and a third on every disagreement. Under the strict standard
+none passes; with new modules in EMI's own fields counted as teachable, cybersecurity, data science and the
+Informatik control pass. Which one the faculty could start therefore depends on how much new teaching in its own
+fields it accepts, and on the person check.
