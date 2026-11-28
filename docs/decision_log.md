@@ -620,3 +620,14 @@ the Elektrotechnik bachelor's references would have been energy and building eng
 partner type Energietechnik has one offer more than the Elektrotechnik type; a reference must be a programme of the
 candidate's own kind.
 Decided by: Soma ("do the recommended way"); proposed by Claude.
+
+## 2026-11-28: No person check; Step 8 under the professor's conditions as restated by Soma
+Decision: (1) The person check of the 40 deciding module rows is not done; all module verdicts rest on the AI
+readers and are labelled "AI marks only" (deviation 5 in `configs/funnel.yaml`). (2) Step 8 is run under rules
+version 4 with the professor's conditions as Soma restated them: the aim is more students for the EMI faculty through
+a new programme; it must match OTH's existing resources; the minimum cohort is 20 first-years; an overlap below 40 %
+is ruled out (too many new resources) and above 80 % is not a new programme. The 80 % end is reported in both
+readings (share from one existing programme, the primary reading since 14 Nov 2026, and overlap with all EMI
+modules).
+Reason: Soma: "no need the check go ahead, go for step 8", with the conditions above.
+Decided by: Soma.

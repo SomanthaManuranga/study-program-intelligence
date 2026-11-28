@@ -241,6 +241,8 @@ def main() -> None:
     # shared inputs (as Steps 3 to 6)
     smap = pd.read_csv(SUBJECT_MAP).set_index("label")["code"].to_dict()
     by, laender = destatis_bavaria(), destatis_laender()
+    from .funnel_demand import tables as demand_tables
+    foreign_by = demand_tables()[("BY", "foreign")]
     radius = t["radius_90"].to_numpy()
     dist = 1 - emb @ cent.T
     assigned, level = d["assigned_type"].to_numpy(), d["level"].to_numpy()
@@ -292,6 +294,10 @@ def main() -> None:
         w = pool_weights(a, smap)
         y = pool_series(by.loc[kind], w)
         slope, bt = slope_pct(y, y0, y1), backtest(y, last, rules["demand"])
+        windows = [x for x in (slope_pct(y, a, y1) for a in (y0 - 1, y0, y0 + 1)) if np.isfinite(x)]      # ranking.inputs.trend
+        fo = float(pool_series(foreign_by.loc[kind], w).get(last, np.nan))
+        ge = float(y.get(last, np.nan))
+        foreign_share = fo / (fo + ge) if np.isfinite(fo) and np.isfinite(ge) and fo + ge > 0 else np.nan
         inside = at_level & (np.isin(assigned, types) | (dist[:, types] <= radius[types][None, :]).any(axis=1))
         sim, far = supply & inside, far_supply & inside
         g = gap_numbers(sim, far, land, km, p_by[lv], key)
@@ -328,11 +334,14 @@ def main() -> None:
                "how": "; ".join(sorted(set(part["how"]))), "assigned offers": len(a), "institutions": int(a["institution"].nunique()),
                "central titles": str(t.at[types[0], "central titles"]),
                "pool": "; ".join(f"{k}:{v:.2f}" for k, v in sorted(w.items(), key=lambda kv: (-kv[1], kv[0]))[:4]),
-               "trend": slope, "trend validated": bool(bt["validated"]), "MASE naive": bt["naive"], "MASE drift": bt["drift"],
+               "trend": slope, "trend low": min(windows) if windows else np.nan, "trend high": max(windows) if windows else np.nan, "foreign share": foreign_share,
+               "trend validated": bool(bt["validated"]), "MASE naive": bt["naive"], "MASE drift": bt["drift"],
                "similar offers": g["similar offers"], "similar in Bavaria": g["similar in Bavaria"], "similar within 100 km": g["similar within 100 km"],
                "similar_150": g["similar within 150 km"], "quotient": g["bavarian quotient"], "quotient used": bool(g["similar offers"] >= QUOTIENT_FROM),
                "popularity tier": 2 if (g["exists elsewhere"] and slope_else >= 0) else 3, "trend elsewhere %/yr": slope_else,
-               "emi score": emi, "keywords": "; ".join(kws4), "keywords with counts": len(got4), "ads": ads, "counted on": "; ".join(sorted({day[k] for k in got4})),
+               "emi score": emi, "keywords": "; ".join(kws4), "keywords with counts": len(got4), "ads": ads,
+               "ads low": min(float(latest.at[k, "amberg_100km"]) for k in got4) if got4 and len(got4) == len(kws4) else np.nan,
+               "ads high": max(float(latest.at[k, "amberg_100km"]) for k in got4) if got4 and len(got4) == len(kws4) else np.nan, "counted on": "; ".join(sorted({day[k] for k in got4})),
                "keywords (as written)": "; ".join(kws), "ads (as written)": ads_as_written, "control": bool(lv == "bachelor" and name == CONTROL),
                "competitor sites": len(comp), "Bavarian competitor sites": int(bav.sum()), "OTH offers used": "; ".join(d.loc[own, "title"].head(3)), "OTH offers from": own_how,
                "OTH offer within a type's radius": bool((dist[np.ix_(np.where(own)[0], types)] <= radius[types][None, :]).any()),
@@ -344,7 +353,7 @@ def main() -> None:
                **{f"net-new at {x:.0%} from OTH": gross * (1 - x) for x in shares},
                "break-even share from OTH": max(0.0, 1 - 15 / gross) if gross > 0 else np.nan,
                "net-new below 15 even with none from OTH": bool(gross < 15),
-               "kept": res["central"]["c"], "below the minimum cohort": bool(gross < cohort),
+               "kept": res["central"]["c"], "kept low": res["pessimistic"]["c"], "kept high": res["optimistic"]["c"], "below the minimum cohort": bool(gross < cohort),
                "mixed": bool(any(coh.get(c, False) for c in types)), "mixed types": "; ".join(str(c) for c in types if coh.get(c, False)),
                "mixed types left out": "; ".join(str(int(x)) for x in u.loc[(u["candidate"] == cid) & (u["level"] == lv) & u["primary"] & u["mixed type"], "type"])}
         if len(types) == 1:                                                              # M3: one unit -> the version-3 values

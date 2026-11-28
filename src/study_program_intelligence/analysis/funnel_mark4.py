@@ -448,8 +448,8 @@ def verdict() -> None:
         q = qualifying(f, ce, R).get((c, lv), [])                                       # person_check.cut
         done = set(read_marks("p").index) if MARKS("p") else set()
         out["person-check rows"], out["person-check rows done"] = len(q), len(set(q) & done)
-        if out["verdict"] != "fail" and set(q) - done:
-            out["verdict"] += " pending person check"
+        if out["verdict"] != "fail" and set(q) - done:                                  # deviation 5: the person check is not done
+            out["verdict"] += " (AI marks only)"
         cands.append(out)
     C = pd.DataFrame(cands)
     R.to_csv(INTERIM / "funnel4_gate_references.csv", index=False)
