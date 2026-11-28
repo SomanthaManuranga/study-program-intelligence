@@ -35,6 +35,7 @@ GATE4, GATE_REFS4 = INTERIM / "funnel4_gate.csv", INTERIM / "funnel4_gate_refere
 INPUTS4, RANK4, STRESS4, CONDITIONS4, STEP8_4 = (INTERIM / "funnel4_rank_inputs.csv", INTERIM / "funnel4_rank.csv", INTERIM / "funnel4_stress.csv",
                                                  INTERIM / "funnel4_conditions.csv", INTERIM / "funnel4_step8.json")
 COMBOS = ["strict x content", "strict x size", "lenient x content", "lenient x size"]
+CONDITIONAL = ["strict x content", "lenient x size", "lenient x content"]      # version_4.verdict: the order in which a condition is named
 CENTRAL = "lenient x content"                 # version_4.ranking_inputs: the central value of fit and feasibility
 READ_ONE = "lower end overall, upper end on one programme"
 BASE = {"combination": None, "min_cohort": 20, "pool_trend": "unprojected", "overlap_band": (0.40, 0.80), "overlap_reading": READ_ONE, "one_programme_max": 0.80,
@@ -121,7 +122,8 @@ def passes4(c: pd.Series, spec: dict, combo: str) -> bool:
     one_max = np.inf if spec["one_programme_max"] == "none" else float(spec["one_programme_max"])
     for i in idx:
         band = ov[i] >= lo if spec["overlap_reading"] == READ_ONE else lo <= ov[i] <= hi
-        if not (band and one[i] <= one_max and lab[i] == 0 and x[i] <= 1e-9 and n[i] <= spec["N_cap"] + 1e-9):
+        cap = spec["N_cap"] * (1.0 if c["level"] == "bachelor" else 0.5)             # 20 / 10 for a bachelor, 10 / 5 for a master
+        if not (band and one[i] <= one_max and lab[i] == 0 and x[i] <= 1e-9 and n[i] <= cap + 1e-9):
             return False
     return bool(c["gross central"] >= spec["min_cohort"])
 
@@ -132,7 +134,7 @@ def base_set(cands: pd.DataFrame) -> tuple[list, str]:
     firm = [c for c in inside.index if passes4(inside.loc[c], BASE, "strict x size")]
     if firm:
         return firm, "firm"
-    cond = [c for c in inside.index if any(passes4(inside.loc[c], BASE, k) for k in COMBOS[:1] + COMBOS[2:])]
+    cond = [c for c in inside.index if any(passes4(inside.loc[c], BASE, k) for k in CONDITIONAL)]
     return cond, "conditional"
 
 
@@ -151,20 +153,26 @@ def main() -> None:
     cond_rows = []
     for c in idx:
         r = cands.loc[c]
+        allv = lambda name, ks=COMBOS: [float(x) for k in ks for x in str(r[f"{name} [{k}]"]).split("; ")]
         ov = {k: [float(x) for x in str(r[f"overlaps [{k}]"]).split("; ")] for k in COMBOS}
-        one = [float(x) for x in str(r[f"one-programme shares [{CENTRAL}]"]).split("; ")]
+        one = allv("one-programme shares")
         cond_rows.append({"candidate": r["name"][:45], "level": c[1], "gate order": int(r["gate order"]), "control": bool(r["control"]),
                           "first-years (central)": round(float(r["gross central"]), 1), "at least 20 first-years": bool(r["gross central"] >= 20),
                           "overlap by content (min-max over the handbooks)": f"{min(ov['lenient x content']):.0%}-{max(ov['lenient x content']):.0%}",
                           "overlap by credit size (min-max)": f"{min(ov['lenient x size']):.0%}-{max(ov['lenient x size']):.0%}",
                           "at least 40 % (content)": bool(min(ov["lenient x content"]) >= 0.40), "at least 40 % (size)": bool(min(ov["lenient x size"]) >= 0.40),
                           "largest share from one OTH programme": f"{max(one):.0%}", "at most 80 % from one programme": bool(max(one) <= 0.80),
-                          "at most 80 % overlap with all EMI modules": bool(max(ov["lenient x content"]) <= 0.80),
-                          "no lab EMI lacks": bool(all(float(x) == 0 for x in str(r[f"lab rows [{CENTRAL}]"]).split("; "))),
-                          "outside teaching X, strict (max ECTS)": round(max(float(x) for x in str(r["X ECTS [strict x size]"]).split("; ")), 1),
-                          "outside teaching X, lenient (max ECTS)": round(max(float(x) for x in str(r["X ECTS [lenient x size]"]).split("; ")), 1),
+                          "at most 80 % overlap with all EMI modules": bool(max(allv("overlaps")) <= 0.80),
+                          "no lab EMI lacks": bool(all(x == 0 for x in allv("lab rows"))),
+                          "outside teaching X, strict (max ECTS over both size readings)": round(max(allv("X ECTS", COMBOS[:2])), 1),
+                          "outside teaching X, lenient (max ECTS over both size readings)": round(max(allv("X ECTS", COMBOS[2:])), 1),
                           "verdict": r["verdict"]})
-    conditions = pd.DataFrame(cond_rows)
+    chk_all = pd.read_csv(LIST4)
+    for k in chk_all[chk_all["module check"]].to_dict("records"):                    # S5: the candidates without a complete public handbook
+        if (int(k["candidate"]), k["level"]) not in cands.index:
+            cond_rows.append({"candidate": str(k["name"])[:45], "level": k["level"], "gate order": int(k["gate order"]), "control": bool(k["control"]),
+                              "verdict": "not checked: no complete public module handbook"})
+    conditions = pd.DataFrame(cond_rows).sort_values("gate order").reset_index(drop=True)
     conditions.to_csv(CONDITIONS4, index=False)
 
     # D4: the stress grid
@@ -188,6 +196,21 @@ def main() -> None:
         for f in names:
             by_factor[(f, str(spec[f]), w_name)] = by_factor.get((f, str(spec[f]), w_name), 0) + 1
     assert sum(wins.values()) == total
+    # version_4.verdict.existing_resources_set, reported next to D4: without the factor "combination", a spec's set is its
+    # firm passers, else its conditional passers
+    names2 = [f for f in names if f != "combination"]
+    wins2, g2 = {}, {}
+    for levels in itertools.product(*[FACTORS[f] for f in names2]):
+        spec = dict(zip(names2, levels))
+        vk, gk = hkey(spec, VALUE_KEYS), hkey(spec, [k for k in GATE_KEYS if k != "combination"])
+        if gk not in g2:
+            firm = [c for c in inside if passes4(cands.loc[c], spec, "strict x size")]
+            g2[gk] = firm or [c for c in inside if any(passes4(cands.loc[c], spec, k) for k in CONDITIONAL)]
+        members = g2[gk]
+        feas = spec["feasibility_value"] == "included"
+        win = min(members, key=lambda c: tie(c, score(vcache[vk][c], weights, feas))) if members else None
+        wins2[win] = wins2.get(win, 0) + 1
+    total2 = sum(wins2.values())
     pd.DataFrame([{"factor": f, "level": lv, "winner": w, "specs": n} for (f, lv, w), n in by_factor.items()]).to_csv(STRESS4, index=False)
 
     # base decision
@@ -247,7 +270,7 @@ def main() -> None:
     if top is not None:
         t = cands.loc[top]
         cond = t["verdict"]
-        passing = next(k for k in COMBOS[:1] + COMBOS[2:] if passes4(t, BASE, k)) if kind == "conditional" else "strict x size"
+        passing = next(k for k in CONDITIONAL if passes4(t, BASE, k)) if kind == "conditional" else "strict x size"
         g = lambda col, combo: [float(x) for x in str(t[f"{col} [{combo}]"]).split("; ")]
         sentences = [
             f"Decision set ({kind} passers of the first 20): {', '.join(name_of(c) for c in members_idx)}.",
@@ -263,6 +286,7 @@ def main() -> None:
            "central scores": {label(c): round(float(central[c]), 4) for c in members_idx}, "decision": decision, "win share of the top": ws,
            "winners over the grid": {label(w): n / total for w, n in wins.items()}, "specs": total,
            "winners within each combination": {k: {label(w): n / sum(v.values()) for w, n in v.items()} for k, v in by_combo.items()},
+           "winners with the set of each spec as its firm, else its conditional passers (no combination factor)": {"specs": total2, **{label(w): n / total2 for w, n in wins2.items()}},
            "decision under other readings": variants, "information ranking with the control": info, "sentences": sentences,
            "inputs": {f.name: sha(f) for f in (CANDIDATES4, GATE4, GATE_REFS4, LIST4)}, "files": {f.name: sha(f) for f in (INPUTS4, RANK4, STRESS4, CONDITIONS4)}}
     STEP8_4.write_text(json.dumps(res, indent=2, ensure_ascii=False, default=float) + "\n", encoding="utf-8")
