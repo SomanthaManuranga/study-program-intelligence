@@ -1016,3 +1016,19 @@ material for every row, two blind readers on every row and a third on every disa
 none passes; with new modules in EMI's own fields counted as teachable, cybersecurity, data science and the
 Informatik control pass. Which one the faculty could start therefore depends on how much new teaching in its own
 fields it accepts, and on the person check.
+
+**Scorecard (R3-R8, before the person check).**
+
+| # | Criterion | Target | Result | Pass |
+|---|---|---|---|---|
+| W1 | Every row has all facts; every cited number exists | 100 % | 642 rows from each of two readers, 72 from the third, 143 from the consistency pass; one topic naming two modules read as its first (K5) | yes |
+| W2 | Readers blind | yes | sheets carry no candidate, institution, programme, similarity or earlier verdict; institutions, cities, Laender and codes redacted | yes |
+| W3 | sample_pass | per rule | every candidate was near a band end, so the second reader marked all rows | yes |
+| W4 | Third reader on every difference | 100 % | 72 of 72 | yes |
+| W5 | Consistency pairs: same facts or a reason | 100 % | 120 pairs; where facts differ the reason names what differs | yes |
+| W6 | Every candidate under the four combinations | all | 8 of 8 (`data/interim/funnel4_gate.csv`, `funnel4_gate_references.csv`) | yes |
+| W7 | Fresh reviewer recomputes 3 candidates | no wrong number | round 1: all verdicts matched, 20 wrong cells (KI family missing from the one-programme share; general electives not taken out of the size base). Fixed with 3 latent issues (lab rows never covered, K5 only for an empty topic, programmes of the candidate's level); round 2: all values equal the reviewer's literal recompute, no verdict changed | yes (after a fix) |
+| W8 | Tests | all pass | 246 pass | yes |
+
+ECTS that depend on the condition (outside teaching under strict marking): Informatik control 5.3, cybersecurity 10,
+data science 11.3.
