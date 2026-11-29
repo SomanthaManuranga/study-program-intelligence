@@ -23,6 +23,11 @@ REFS = {
     "inf_ba_thn": ("Informatik | BA", "TH Nürnberg, Informatik (B.Sc.)", RAW / "handbook_test" / "inf_ba_thn.pdf", "thn"),
     "inf_ma_othr": ("Informatik | MA", "OTH Regensburg, Informatik (M.Sc.)", RAW / "handbook_test" / "inf_ma_othr.pdf", "othr"),
     "inf_ma_thn": ("Informatik | MA", "TH Nürnberg, Informatik (M.Sc.)", RAW / "handbook_test" / "inf_ma_thn.pdf", "thn"),
+    # added 29 Nov 2026 for the winners under the strict Step 3 rule (decision log)
+    "mmt_ba_thd": ("Medien-, Multimediatechnik | BA", "TH Deggendorf, Medientechnik (B.Eng.)", RAW / "handbook_test" / "mmt_ba_thd.pdf", "thd_mt"),
+    "mmt_ba_ilmenau": ("Medien-, Multimediatechnik | BA", "TU Ilmenau, Medientechnologie (B.Sc.)", RAW / "handbook_test" / "mmt_ba_ilmenau.pdf", "ilmenau"),
+    "ti_ma_bht": ("Technische Informatik | MA", "BHT Berlin, Technische Informatik - Embedded Systems (M.Eng.)", RAW / "handbook_test" / "ti_ma_bht.pdf", "bht"),
+    "ti_ma_koeln": ("Technische Informatik | MA", "TH Köln, Technische Informatik (M.Sc.)", RAW / "handbook_test" / "ti_ma_koeln.pdf", "koeln"),
 }
 CONTENT_START = re.compile(r"(Lerninhalte|Inhalte der Lehrveranstaltung|Inhalte|Lehrinhalte|Qualifikationsziele des Moduls|Modulziele)")
 CONTENT_STOP = re.compile(r"(Literatur|Lehr- und Lernmethoden|Lehrmethoden|Prüfungsform|Enthaltene Lehrveranstaltungen|Empfohlene Literatur)")
@@ -153,7 +158,93 @@ def parse_thn(path):
     return rows
 
 
-PARSERS = {"thd": parse_thd, "thws": parse_thws, "aalen": parse_aalen, "othr": parse_othr, "thn": parse_thn}
+def parse_thd_mt(path):
+    """TH Deggendorf Medientechnik: same layout as the cyber handbook, module codes MT-nn."""
+    pages = _pages(path)
+    text = "\n".join(f for f, _ in pages)
+    starts = list(re.finditer(r"^(MT-\d+)\s+((?:(?!Modul Nr\.)[^\n]+\n){1,3}?)Modul Nr\.\s*\1", text, re.M))
+    rows = []
+    for i, m in enumerate(starts):
+        block = text[m.start(): starts[i + 1].start() if i + 1 < len(starts) else len(text)]
+        ects = re.search(r"^ECTS\s+(\d+(?:[.,]\d+)?)", block, re.M)
+        kind = re.search(r"Art der Lehrveranstaltungen\s+(\w+)", block)
+        rows.append({"module_no": m.group(1), "title": " ".join(m.group(2).split()),
+                     "ects": float(ects.group(1).replace(",", ".")) if ects else None,
+                     "type": "compulsory", "content": clean(block)})
+    # the 12 modules MT-28..MT-39 form two specialisations (6 each, 30 ECTS): one is chosen, so they count as electives;
+    # MT-16 (AWP) and MT-26 (FWP) are free elective slots without fixed content
+    for r in rows:
+        n = int(r["module_no"].split("-")[1])
+        if 28 <= n <= 39:
+            r["type"] = "elective"
+        elif n in (16, 26):
+            r["type"] = "slot"
+    return rows
+
+
+def parse_ilmenau(path):
+    """TU Ilmenau POS export: each module starts with 'Modul: <name>', then 'Pflichtkennz.:' and 'Leistungspunkte:'."""
+    pages = _pages(path)
+    text = "\n".join(f for f, _ in pages)
+    starts = list(re.finditer(r"^Modul: (.+)$", text, re.M))
+    rows = []
+    for i, m in enumerate(starts):
+        block = text[m.start(): starts[i + 1].start() if i + 1 < len(starts) else len(text)]
+        lp = re.search(r"Leistungspunkte:\s*(\d+(?:[.,]\d+)?)", block)
+        typ = re.search(r"Pflichtkennz\.:\s*(\S+)", block)
+        no = re.search(r"Modulnummer:\s*(\d+)", block)
+        body = re.sub(r"^(Lernergebnisse / Kompetenzen|Inhalt)$", r"Inhalte \1", block, flags=re.M)
+        body = body.split("Literatur")[0] if "Inhalt" in body else body
+        rows.append({"module_no": no.group(1) if no else f"I{i + 1:03d}", "title": m.group(1).strip(),
+                     "ects": float(lp.group(1).replace(",", ".")) if lp else None,
+                     "type": "elective" if typ and "Wahl" in typ.group(1) else "compulsory", "content": clean(body)})
+    return rows
+
+
+def parse_bht(path):
+    """BHT Berlin: a table per module starting 'Modulnummer Mnn', title line, 'Status Pflichtmodul|Wahlpflichtmodul'."""
+    pages = _pages(path)
+    text = "\n".join(f for f, _ in pages)
+    starts = list(re.finditer(r"^Modulnummer\s+(.+)\nTitel(?: \(deutsch / englisch\))?\s+(.+)$", text, re.M))
+    rows = []
+    for i, m in enumerate(starts):
+        block = text[m.start(): starts[i + 1].start() if i + 1 < len(starts) else len(text)]
+        lps = [float(x.replace(",", ".")) for x in re.findall(r"(\d+(?:,\d+)?) LP", block.split("Workload")[0])]
+        st = re.search(r"^Status\s+(\S+)", block, re.M)
+        no = m.group(1).split(" / ")[-1].strip()           # "M13 / WP01" -> WP01, "M06 / M07" -> M07
+        if " / M" in m.group(1):
+            no = m.group(1).replace(" ", "")               # "M06/M07"
+        title = m.group(2).rstrip(" /").split(" / ")[0].strip()
+        if "\uf0b4" in block.split("Workload")[0] and lps:  # "2 x 2,5 LP"
+            lps = [2 * lps[-1]]
+        lp = sum(lps) if lps else None
+        body = re.sub(r"^Qualifikationsziele / Kompe-", "Qualifikationsziele des Moduls", block, flags=re.M)
+        slot = "Studium Generale" in title
+        rows.append({"module_no": no, "title": title, "ects": lp,
+                     "type": "slot" if slot else "elective" if no.startswith("WP") else "compulsory",
+                     "content": clean(body)})
+    return rows
+
+
+def parse_koeln(path):
+    """TH Köln (F07): '6.n KÜRZEL - Name' headings, 'Art des Moduls Pflichtmodul|Wahlpflichtmodul', 'ECTS credits n'."""
+    pages = _pages(path)
+    text = "\n".join(f for f, _ in pages)
+    starts = list(re.finditer(r"^6\.(\d+) ([A-Z0-9]+)(?: \([^)]*\))? - (.+)$\nModulkürzel", text, re.M))
+    rows = []
+    for i, m in enumerate(starts):
+        block = text[m.start(): starts[i + 1].start() if i + 1 < len(starts) else len(text)]
+        lp = re.search(r"^ECTS credits\s+(\d+(?:[.,]\d+)?)", block, re.M)
+        art = re.search(r"^Art des Moduls\s+(\S+)", block, re.M)
+        body = block.replace("Learning Outcome(s)", "Lernziele Learning Outcome(s)").replace("Modulinhalte", "Inhalte")
+        body = re.sub(r"Empfohlene Literatur.*", "", body, flags=re.S)
+        rows.append({"module_no": m.group(2), "title": m.group(3).strip(), "ects": float(lp.group(1).replace(",", ".")) if lp else None,
+                     "type": "elective" if art and "Wahl" in art.group(1) else "compulsory", "content": clean(body, 1500)})
+    return [r for r in rows if r["ects"]]   # 'Gremienarbeit' carries no credits
+
+
+PARSERS = {"thd": parse_thd, "thws": parse_thws, "aalen": parse_aalen, "othr": parse_othr, "thn": parse_thn,
+           "thd_mt": parse_thd_mt, "ilmenau": parse_ilmenau, "bht": parse_bht, "koeln": parse_koeln}
 
 
 def main():
@@ -235,7 +326,8 @@ def packets(n_suggest: int = 8, max_rows: int = 32, seed: int = 2026):
 
 
 TOTAL_CREDITS = {"itsec_ba_thd": 210, "itsec_ba_thws": 210, "itsec_ma_thd": 90, "itsec_ma_aalen": 90,
-                 "inf_ba_othr": 210, "inf_ba_thn": 210, "inf_ma_othr": 90, "inf_ma_thn": 90}
+                 "inf_ba_othr": 210, "inf_ba_thn": 210, "inf_ma_othr": 90, "inf_ma_thn": 90,
+                 "mmt_ba_thd": 210, "mmt_ba_ilmenau": 210, "ti_ma_bht": 90, "ti_ma_koeln": 90}
 HSCORE = {"covered": 1.0, "partly": 0.5, "new": 0.0}
 HORDER = {"new": 0, "unclear": 1, "partly": 2, "covered": 3}
 
