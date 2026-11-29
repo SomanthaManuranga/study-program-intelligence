@@ -17,7 +17,9 @@ NAME = {"demand": "student demand", "labour": "job market", "fit": "fit with EMI
         "differentiation": "few competitors", "regional": "regional need"}
 
 scen = [
-    ("Relabel risk: drop instead of flag", "content_copy", lambda r: r["step2_relabel"].update(relabel_risk_action="drop")),
+    ("Relabel risk: flag instead of drop", "content_copy", lambda r: r["step2_relabel"].update(relabel_risk_action="flag")),
+    ("Handbook test can only remove", "menu_book", lambda r: r["step3_fit"].update(handbook_check="drop")),
+    ("Handbook test ignored", "menu_book", lambda r: r["step3_fit"].update(handbook_check="off")),
     ("Below-band subjects dropped", "filter_alt", lambda r: r["step3_fit"].update(below_band_action="drop")),
     ("Looser topic matching (tau 0.10)", "tune", lambda r: r["step3_fit"].update(tau=0.10)),
     ("Stricter topic matching (tau 0.20)", "tune", lambda r: r["step3_fit"].update(tau=0.20)),

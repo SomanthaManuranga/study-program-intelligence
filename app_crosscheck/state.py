@@ -141,6 +141,11 @@ def sidebar_rules() -> dict:
                                                        key=_key("step3_fit", "below_band_action"))
         r["step3_fit"]["above_band_action"] = st.radio("Above the band", ["flag", "drop"], horizontal=True,
                                                        key=_key("step3_fit", "above_band_action"))
+        r["step3_fit"]["handbook_check"] = st.radio(
+            "Handbook test (real module handbooks)", ["decide", "drop", "off"], horizontal=True,
+            key=_key("step3_fit", "handbook_check"),
+            help="decide: where a handbook test exists, it decides the 40-80 % check in both directions; "
+                 "drop: it can only remove; off: topic measure only")
 
     with sb.expander("Step 4 · Demand", expanded=False):
         r["step4_demand"]["alpha"] = st.slider("Cannibalisation alpha (share of overlap that are OTH students anyway)",

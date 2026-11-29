@@ -116,7 +116,7 @@ RULE_LABELS = {
     "exclude_part_time": "Leave out part-time offers", "emi_fit_share": "EMI fit share", "min_topics": "Minimum topics",
     "max_one_programme": "Max share from one EMI programme", "relabel_risk_action": "Relabel risk",
     "module_basis": "What EMI teaches", "tau": "Match threshold tau", "near_ratio": "Nearly covered share",
-    "band_low": "Coverage band, lower end", "band_high": "Coverage band, upper end", "below_band_action": "Below the band",
+    "band_low": "Coverage band, lower end", "band_high": "Coverage band, upper end", "below_band_action": "Below the band", "above_band_action": "Above the band", "handbook_check": "Handbook test",
     "alpha": "Cannibalisation alpha", "min_cohort": "Minimum new students", "demand_mix_size": "Demand: size vs trend",
     "competition_radius_km": "Competition radius (km)", "job_region": "Job ads counted in", "min_jobs": "Minimum job ads",
     "shortlist_size": "Candidates checked in depth", "mc_draws": "Monte Carlo draws",
