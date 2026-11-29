@@ -251,6 +251,20 @@ def somantha():
 
 
 @st.cache_data(show_spinner=False)
+def somantha_final():
+    """Somantha's 'final frame' (soma/funnel results/final_frame), or None if the export is missing."""
+    import json
+    import pandas as pd
+    d = SOMA / "final_frame"
+    try:
+        dec = json.loads((d / "funnel5_decision.json").read_text())
+        cand = pd.read_csv(d / "funnel5_candidates.csv")
+    except FileNotFoundError:
+        return None
+    return {"decision": dec, "candidates": cand[cand.variant == "final frame"].copy(), "all": cand}
+
+
+@st.cache_data(show_spinner=False)
 def hand_check():
     import pandas as pd
     p = E.OUT / "hand_check_sheet.csv"

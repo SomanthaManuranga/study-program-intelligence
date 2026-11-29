@@ -54,7 +54,17 @@ def sentence(lvl: str) -> tuple[str, bool]:
     if test == "pass":
         proof.append("passes the handbook test")
     tail = f": it {' and '.join(proof)}" if proof else ""
-    return f"For the {NAMES[lvl]}, <b>{ui.e(top.subject)}</b> ranks first (score {top.score:.2f} of 5){tail}.", False
+    caveat = False
+    if sweep is not None:
+        sw = sweep[sweep.level == lvl].sort_values("win_share", ascending=False)
+        if len(sw) and sw.iloc[0].winner != top.subject and ws is not None and sw.iloc[0].win_share > ws:
+            tail += (f", but <b>{ui.e(sw.iloc[0].winner)}</b> wins more of the alternative rule sets "
+                     f"({sw.iloc[0].win_share:.0%})")
+            caveat = True
+    if test is None:
+        tail += "; its handbook test has not run yet"
+        caveat = True
+    return f"For the {NAMES[lvl]}, <b>{ui.e(top.subject)}</b> ranks first (score {top.score:.2f} of 5){tail}.", caveat
 
 
 (ba, ba_c), (ma, ma_c) = sentence("BA"), sentence("MA")

@@ -59,7 +59,7 @@ for kind in H.index[H.ranked | T.ranked]:
         continue
     lost = [f"{tp[i][0]} → {prep.best_module[kind][i][0]}" for i in range(len(tp))
             if prep.best_all[kind][i] >= tau_h and prep.tt["best_all"][kind][i] < tau_t]
-    st_h = f"rank {int(HR.loc[kind, 'rank'])}" + ("" if H.loc[kind, "eligible"] else ", not eligible")
+    st_h = (f"rank {int(HR.loc[kind, 'rank'])}" + ("" if H.loc[kind, "eligible"] else ", not eligible")) if kind in HR.index else "removed"
     st_t = (f"rank {int(TR.loc[kind, 'rank'])}" + ("" if T.loc[kind, "eligible"] else ", not eligible")) if kind in TR.index else "removed"
     why = "; ".join(lost[:4]) + (f" (+{len(lost) - 4} more)" if len(lost) > 4 else "")
     if H.loc[kind, "eligible"] and not T.loc[kind, "eligible"]:

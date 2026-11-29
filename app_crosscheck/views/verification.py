@@ -12,7 +12,9 @@ from study_program_intelligence.crosscheck.verify import kappa
 v = state.ver()
 hb, t, s = v["hb"], v["topic"], v["sweep"]
 hr, tr = v["hb_rows"], v["topic_rows"]
-KINDS = ["IT-Sicherheit | BA", "IT-Sicherheit | MA", "Informatik | BA", "Informatik | MA"]
+_res = st.session_state.res
+KINDS = [f"{w} | {l}" for l, w in _res["winners"].items() if w]
+KINDS += [k for k in (list(dict.fromkeys(hb.kind)) if hb is not None else []) if k not in KINDS]
 LV = {"BA": "bachelor", "MA": "master"}
 nice = lambda k: f"{k.split(' | ')[0]} {LV[k.split(' | ')[1]]}"
 
@@ -48,7 +50,7 @@ story.page(8, answer, tone="good",
                 ("fact_check", "Are the topic matches right?", "Two AI reviewers, blind to each other, re-mark every match."),
                 ("menu_book", "Does a real degree fit?", "Real handbooks of comparable programmes, marked module by module.")])
 
-story.section("Four contenders, three checks", "Stored results, fixed in a protocol before they ran. They do not change with the sidebar.")
+story.section(f"{len(KINDS)} contenders, three checks", "Stored results, fixed in a protocol before they ran. They do not change with the sidebar.")
 items = []
 for kind in KINDS:
     g = hb[hb.kind == kind] if hb is not None else pd.DataFrame()
@@ -66,7 +68,7 @@ for kind in KINDS:
     refs = "<br>".join(f"{html.escape(r.reference.split(',')[0])}: <b>{r.overlap:.0%}</b> {'pass' if r.passes else 'fail'}"
                        for r in g.itertuples()) if len(g) else "Handbook test not run"
     items.append(dict(icon="school", title=nice(kind), body=refs, stamps=stamps, tone=tone))
-st.markdown(story.cards(items, cols=4), unsafe_allow_html=True)
+st.markdown(story.cards(items, cols=3), unsafe_allow_html=True)
 
 if hb is not None:
     story.section("The 40-80 % rule in one picture",
@@ -75,7 +77,7 @@ if hb is not None:
     fig = go.Figure()
     fig.add_shape(type="rect", x0=0.40, x1=0.80, y0=0, y1=0.80, fillcolor=ui.GREEN, opacity=0.09, line_width=0)
     fig.add_hline(y=0.80, line_dash="dash", line_color=ui.MUTED)
-    palette = dict(zip(KINDS, [ui.BLUE, "#3E8ED0", ui.RED, ui.AMBER]))
+    palette = dict(zip(KINDS, [ui.BLUE, "#3E8ED0", ui.RED, ui.AMBER, ui.GREEN, "#8C5BA8", "#6B7F94"]))
     for kind, g in hb.groupby("kind"):
         fig.add_scatter(x=g.overlap, y=g.one_programme, mode="markers+text", name=nice(kind),
                         text=g.reference.str.split(",").str[0],
@@ -107,6 +109,21 @@ if tr is not None:
 if nn:
     st.markdown(story.nums(nn, cols=len(nn)), unsafe_allow_html=True)
 
+from study_program_intelligence.crosscheck import spotcheck as SC
+sc = SC.summary()
+story.section("The human spot check", "A person marks a blind sample of the AI's module verdicts. The only check "
+                                      "that does not rely on AI.")
+if sc["status"] in ("done", "partial"):
+    st.markdown(story.nums([(f"{sc['marked']} / {sc['rows']}", "modules marked by Poovallal", ""),
+                            (f"{sc['agreement']:.0%}", "same verdict as the AI", ""),
+                            (f"{sc['kappa']:.2f}", "kappa, human vs AI", ""),
+                            (f"{sc['covered_agreement']:.0%}", "agree on 'covered' or not", "what moves the overlap")],
+                           cols=4), unsafe_allow_html=True)
+else:
+    st.markdown(story.cards([dict(icon="schedule", title="Pending: planned for the Christmas break", tone="warn",
+        body=f"{sc.get('rows', 0)} modules, blind (the AI verdicts are not in the sheet). The page fills in by itself "
+             "once the sheet is saved with verdicts.")], cols=1), unsafe_allow_html=True)
+
 with story.details("Show the numbers: handbook test"):
     if hb is not None and hr is not None:
         h = hb.copy()
@@ -137,9 +154,14 @@ with story.details("Show the numbers: topic check"):
         st.dataframe(tr[tr.kind == kind][["topic", "a", "b", "final", "final_mod", "settled_by"]].rename(
             columns={"a": "reviewer A", "b": "reviewer B", "final_mod": "EMI module"}), hide_index=True, width="stretch")
 
+if sc["status"] in ("done", "partial"):
+    with story.details("Show the numbers: human spot check"):
+        st.dataframe(sc["confusion"], width="stretch")
+        st.dataframe(sc["by_kind"].rename(columns={"mean": "agreement", "size": "rows"}), hide_index=True, width="stretch")
+
 with story.details("Known limits"):
     st.markdown("""
-- AI reviewers read module descriptions, not lectures. The human spot check is the only fully independent check.
+- AI reviewers read module descriptions, not lectures. The human spot check is the only fully independent check; it is planned for the Christmas break.
 - The third reader ran on the same model as reviewer A (Opus) and sided with A in most cases; the cautious values
   before the third reader are reported in the decision log and also pass/fail the same way.
 - Cyber-security master references (Deggendorf, Aalen) are part-time programmes: the nearest full-time ones do not
