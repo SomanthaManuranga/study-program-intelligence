@@ -8,7 +8,7 @@ step1_universe:
 
 step2_relabel:
   max_one_programme: 0.80      # topic share from ONE EMI programme above this -> dropped as relabelled
-  relabel_risk_action: flag    # flag | drop : kinds whose subject/name an OTH programme of the same level carries
+  relabel_risk_action: drop    # flag | drop : kinds whose subject/name an OTH programme of the same level carries (drop decided 29 Nov 2026)
 
 step3_fit:
   module_basis: handbook        # handbook | timetable (stricter check: only modules scheduled WS 2026/27 or SS 2026)
@@ -18,6 +18,7 @@ step3_fit:
   band_high: 0.80
   below_band_action: flag      # flag (not eligible) | drop
   above_band_action: drop      # flag (not eligible) | drop ; strict 40-80 % band (decided 29 Nov 2026, see decision log)
+  handbook_check: decide       # off | drop | decide : drop = remove kinds failing the handbook test in every reference; decide = also a passed test replaces the topic measure at the upper band end (29 Nov 2026)
 
 step4_demand:
   alpha: 0.50                  # share of overlapping students who would otherwise study at OTH

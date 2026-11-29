@@ -265,12 +265,36 @@ def run(prep: Prepared, rules: dict) -> dict:
         k["ranked"] = gate
     above = k.coverage > r3["band_high"]
     act3h = "dropped" if r3.get("above_band_action", "flag") == "drop" else "not eligible"
+    hb_mode = r3.get("handbook_check", "off")
+    hb_ok = pd.Series(False, index=k.index)
+    if hb_mode == "decide":   # a passed handbook test replaces the topic measure for the upper band end
+        from .handbooks import VDIR as _HV
+        if (_HV / "handbook_results.csv").exists():
+            _hb = pd.read_csv(_HV / "handbook_results.csv").groupby("kind").passes.any()
+            hb_ok = k.kind.map(_hb.astype(bool).to_dict()).eq(True)
+            above = above & ~hb_ok
     if r3.get("above_band_action", "flag") == "drop":
         drop(gate & ~below & above, "3 Fit", "band_high", lambda x: round(x.coverage, 3), r3["band_high"],
              lambda x: f"{act3h}: EMI already covers {pct(x.coverage)} of its topics (rule: at most "
                        f"{r3['band_high']:.0%}; above that it is not a new programme)")
         gate &= ~above
         k["ranked"] = gate
+    # handbook test (real module handbooks, blind AI reviewers): a kind whose every tested reference programme falls
+    # outside the 40-80 % band (or above 80 % for one EMI programme) is removed; kinds not tested are unaffected
+    if r3.get("handbook_check", "off") in ("drop", "decide"):
+        from .handbooks import VDIR
+        f = VDIR / "handbook_results.csv"
+        if f.exists():
+            hb = pd.read_csv(f)
+            hk = hb.groupby("kind").agg(lo=("overlap", "min"), hi=("overlap", "max"), ok=("passes", "any"), n=("ref", "size"))
+            fail = k.kind.map((~hk.ok.astype(bool)).to_dict()).eq(True)
+            drop(gate & fail, "3 Fit", "handbook_check", lambda x: f"{hk.lo[x.kind]:.0%}-{hk.hi[x.kind]:.0%}",
+                 f"{r3['band_low']:.0%}-{r3['band_high']:.0%}",
+                 lambda x: f"dropped: in the handbook test of {hk.n[x.kind]} real programmes EMI already teaches "
+                           f"{hk.lo[x.kind]:.0%}-{hk.hi[x.kind]:.0%} (rule: {r3['band_low']:.0%}-{r3['band_high']:.0%} "
+                           f"in at least one)")
+            gate &= ~fail
+            k["ranked"] = gate
     drop(gate & no_demand, "4 Demand", "destatis_mapping", lambda x: "none", "a Destatis subject",
          lambda x: "not eligible: no student statistics for this subject")
     drop(gate & ~no_demand & small, "4 Demand", "min_cohort", lambda x: round(x.new_to_oth, 1), r4["min_cohort"],
