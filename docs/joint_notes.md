@@ -31,3 +31,34 @@ copied from Poovallal's data folder; his engine runs unchanged.
   the cross-check's (a "partly" counts half there).
 - Part-time by study model: 728 of 12,069 full-time-labelled bachelor and master offers (6.0 %). IT-Sicherheit MA: 5
   of 12 offers; of its 3 offers within 150 km none is full-time.
+
+## State when the session stopped (usage limit), 30 Nov
+
+Done: branch `soma/joint` (cross-check merged), criteria, the walk (12 candidates already checked, 9 more nominated),
+8 of 10 new reference handbooks found (Sensortechnik BA and Mikrosystemtechnik BA still searching), marking sheets
+(`joint.mark`: round r1 = 6 cross-check handbooks, round r2 = 8 new handbooks, 40 calibration rows), demand with
+international students and the northern-Germany tables (`joint.demand`).
+
+Running when it stopped (their files land on disk by themselves): first readers for blocks cal_01, r1_m01, r1_m02 and
+all six r2 blocks (`docs/joint_marks_1_<block>.csv`; r1_b01, r1_b02, r1_m03 are finished); the web research on
+northern Germany (`data/interim/joint/north_research.md`); the two handbook searches.
+
+Left to do, in order:
+1. `python -m study_program_intelligence.joint.mark check 1`, then `second` (blocks for the blind second reader),
+   readers, then `third`, readers. Rows for Sensortechnik and Mikrosystemtechnik once their handbooks exist (round r3).
+2. Second references for candidates that pass or nearly pass their first one (sequential rule).
+3. `joint/frame.py` (not written yet): the final-frame conditions for every candidate from `funnel_mark4.final_facts`
+   (the funnel's 642 rows) plus `joint.mark.final_facts`, class size from `data/interim/joint/demand.csv`, decision,
+   one-rule-at-a-time table, the sweep, the cross-check's own marks side by side, calibration agreement.
+4. Fresh-context reviewer, `results/joint/`, write-up `docs/joint_analysis.md`, PDF, tests, push.
+
+Northern Germany, first numbers (official statistics; not yet reviewed):
+- First-years per full-time bachelor offer in EMI's subjects, 2024: north 49, south 47, west 52, east 57 (German
+  only: 33, 31, 33, 29). German first-years 2019-2024: north -20 %, south -10 %; foreign: north +10 %, south +46 %.
+- State universities of applied sciences with 1,000+ students: 3 of 21 northern sites grew 2019-2024 (median -11 %),
+  17 of 41 southern sites (median -1 %). The fastest growers are in Bavaria and grow through foreign students (OTH
+  Weiden +73 % with 46 % foreign; TH Ingolstadt +35 %; THWS Schweinfurt +11 % with German students -31 %).
+- By subject the north is clearly ahead per programme only in a few: Medieninformatik (66 against 24), Vermessung
+  (50 against 27), Mikrosystemtechnik (one programme).
+- So the data do not show that the north attracts more students in general; they show fewer, larger programmes in
+  some subjects, and that growth comes from international students at English-taught sites.
