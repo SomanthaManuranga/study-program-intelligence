@@ -268,7 +268,7 @@ def run(prep: Prepared, rules: dict) -> dict:
     hb_mode = r3.get("handbook_check", "off")
     hb_ok = pd.Series(False, index=k.index)
     if hb_mode == "decide":   # a passed handbook test replaces the topic measure for the upper band end
-        from .handbooks import VDIR as _HV
+        _HV = OUT / "verification"
         if (_HV / "handbook_results.csv").exists():
             _hb = pd.read_csv(_HV / "handbook_results.csv").groupby("kind").passes.any()
             hb_ok = k.kind.map(_hb.astype(bool).to_dict()).eq(True)
@@ -282,7 +282,7 @@ def run(prep: Prepared, rules: dict) -> dict:
     # handbook test (real module handbooks, blind AI reviewers): a kind whose every tested reference programme falls
     # outside the 40-80 % band (or above 80 % for one EMI programme) is removed; kinds not tested are unaffected
     if r3.get("handbook_check", "off") in ("drop", "decide"):
-        from .handbooks import VDIR
+        VDIR = OUT / "verification"
         f = VDIR / "handbook_results.csv"
         if f.exists():
             hb = pd.read_csv(f)
