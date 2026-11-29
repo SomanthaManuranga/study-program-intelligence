@@ -263,6 +263,14 @@ def run(prep: Prepared, rules: dict) -> dict:
     if r3["below_band_action"] == "drop":
         gate &= ~below
         k["ranked"] = gate
+    above = k.coverage > r3["band_high"]
+    act3h = "dropped" if r3.get("above_band_action", "flag") == "drop" else "not eligible"
+    if r3.get("above_band_action", "flag") == "drop":
+        drop(gate & ~below & above, "3 Fit", "band_high", lambda x: round(x.coverage, 3), r3["band_high"],
+             lambda x: f"{act3h}: EMI already covers {pct(x.coverage)} of its topics (rule: at most "
+                       f"{r3['band_high']:.0%}; above that it is not a new programme)")
+        gate &= ~above
+        k["ranked"] = gate
     drop(gate & no_demand, "4 Demand", "destatis_mapping", lambda x: "none", "a Destatis subject",
          lambda x: "not eligible: no student statistics for this subject")
     drop(gate & ~no_demand & small, "4 Demand", "min_cohort", lambda x: round(x.new_to_oth, 1), r4["min_cohort"],

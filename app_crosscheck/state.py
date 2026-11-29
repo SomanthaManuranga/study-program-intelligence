@@ -139,6 +139,8 @@ def sidebar_rules() -> dict:
             "Ideal coverage band (share of topics EMI already teaches)", 0.0, 1.0, step=0.05, key="band_pair")
         r["step3_fit"]["below_band_action"] = st.radio("Below the band", ["flag", "drop"], horizontal=True,
                                                        key=_key("step3_fit", "below_band_action"))
+        r["step3_fit"]["above_band_action"] = st.radio("Above the band", ["flag", "drop"], horizontal=True,
+                                                       key=_key("step3_fit", "above_band_action"))
 
     with sb.expander("Step 4 · Demand", expanded=False):
         r["step4_demand"]["alpha"] = st.slider("Cannibalisation alpha (share of overlap that are OTH students anyway)",

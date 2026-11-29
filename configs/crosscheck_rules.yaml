@@ -17,6 +17,7 @@ step3_fit:
   band_low: 0.40               # below -> costly ("will cost us a lot of resources")
   band_high: 0.80
   below_band_action: flag      # flag (not eligible) | drop
+  above_band_action: drop      # flag (not eligible) | drop ; strict 40-80 % band (decided 29 Nov 2026, see decision log)
 
 step4_demand:
   alpha: 0.50                  # share of overlapping students who would otherwise study at OTH
