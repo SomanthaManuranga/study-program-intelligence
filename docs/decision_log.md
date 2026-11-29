@@ -643,3 +643,104 @@ Reason: Soma: "no new lecturers ... we have to get those lectures with suitabili
 recommended step". (e) was proposed by Claude knowing that without it no candidate passes; the result without (e) is
 reported next to it.
 Decided by: Soma; (e) proposed by Claude.
+
+## 2026-11-16: Overlap rule for the independent cross-check (branch poovallal/dev)
+Decision: (1) Step-1 screening: a candidate is dropped if more than 80 % of its taught ECTS overlap with one existing
+OTH programme, tested at module level instead of by title (supervisor, meeting 9 Nov and email 16 Nov: too much
+overlap "is just a relabeled study program"). (2) Final programme: 40-80 % of its taught ECTS covered by lectures EMI
+already runs (supervisor's email of 16 Nov: "40-80 % overlap is ideal"); below 40 % a candidate is kept but flagged as
+costly. The team agreed on this reading on 16 Nov; the first reading from the meeting (about 20 % shared modules) is
+superseded. (3) Limits are settings in configs/overlap_rule.yaml, fixed before any candidate is scored. (4) Staff
+capability comes from the EMI timetables provided by the supervisor; the PDFs and lecturer names stay in the
+git-ignored data folder, outputs use neutral labels. (5) Poovallal runs an independent cross-check on the shared data
+with the same rules; agreement or disagreement with the funnel result is reported.
+Decided by: Soma and Poovallal (rule); Poovallal (cross-check).
+
+## 2026-11-17: Independent cross-check v1 (branch poovallal/dev)
+Decision: (1) Method fixed in docs/crosscheck/method.md before the code ran; one amendment before any run (no drop by
+subject or title; the module test decides whether a kind is already at OTH). (2) After the first run, two data-cleaning
+fixes, made by name and not by result: 14 catalogue subjects without an exact Destatis name were mapped by hand (list
+in crosscheck/common.py), and the fuzzy name match was tightened (0.8 -> 0.92) after two false matches
+(Archivwissenschaft -> Rechtswissenschaft, Angewandte Naturwissenschaft -> Angewandte Sprachwissenschaft). (3) The
+Step-2 control failed: subjects OTH already offers range from 10 % to 93 % "from one EMI programme" on catalogue focus
+lists, so the 80 % copy test is not decided from catalogue topics. Instead kinds whose subject or name an OTH programme
+of the same level carries are flagged "relabel risk" and are tested first with real module handbooks (ECTS level) in
+the hand check. (4) Known before the method was written: only the funnel's headline from its plain-English PDF; its
+tables, candidate lists and AI marks were not read. Results: docs/crosscheck/results.md (provisional).
+Decided by: Poovallal (method); corrections as stated.
+
+## 2026-11-17: Cross-check engine and a reproducibility fix
+
+- The cross-check is split into a slow part (`prepare`, cached) and a fast part (`run`, under 1 s) that applies the rules in `configs/crosscheck_rules.yaml`. The agreed rules in that file are the official ones; any other setting is a what-if.
+- Every programme kind that is removed or not eligible gets a logged reason (step, rule, value, threshold).
+- Fix: topic lists were built from a Python set, so when topics tied on frequency a different subset was kept on each run. Ties are now broken alphabetically. Effect: some coverage values moved by up to 7 points (for example Gamedesign BA 37% to 43%); the top three per level, tau (0.15) and the winners (BA Informatik, MA IT-Sicherheit) did not change. `docs/crosscheck/results.md` was regenerated.
+- Check: the engine with the agreed rules reproduces the v1 pipeline (largest score difference 0.0004).
+
+## 2026-11-17: Region and job rules made explicit (cross-check)
+
+- Added to `configs/crosscheck_rules.yaml`: `step5_region.competition_radius_km` (150), `step6_jobs.job_region` (100 km around Amberg) and `step6_jobs.min_jobs` (0 = off). The defaults equal what v1 already did, so the official result is unchanged; they only make the choices visible and testable.
+- Local app `app_crosscheck/` (Streamlit, runs only on our computers) shows the official result or a labelled what-if, the reason for every removal, and the robustness checks.
+- Robustness (one rule changed at a time, 11 changes): the winner is always Informatik or IT-Sicherheit at both levels, except tau 0.10, where matching is too loose. Which of the two wins depends on relabel handling, alpha, tau, competition radius and weights.
+
+## 2026-11-17: Module basis for the fit check (decided before any timetable run)
+
+- Official basis stays the EMI module handbooks (as in the agreed rules). The timetables (WS 2026/27, SS 2026) are shown next to it as a stated stricter check: only handbook modules that are actually scheduled count.
+- Reason: some electives run only every other year and can be missing from one year's timetable while still being an existing resource.
+- Decided by Poovallal on 2026-11-17 before the timetable variant was computed. Rule: `step3_fit.module_basis` (handbook | timetable).
+
+## 2026-11-17: Verification protocol written before the run
+
+- `docs/crosscheck/verification_protocol.md` and `configs/crosscheck_verification.yaml`: a sweep of 2,000 random rule sets decides which programmes get the handbook test (win share >= 2 %) and the topic check (eligible share >= 5 %); two blind AI reviewers mark every row, a third settles disagreements, Poovallal spot-checks 20 rows per contender.
+- Agreed by Poovallal on 2026-11-17 before the sweep, the topic check or the handbook test was run.
+
+## 2026-11-24: Topic-check packets rebuilt (input defect), first marking discarded
+
+- The first packets cut each module description after 600 characters. EMI handbooks start with a header table (module ID, ECTS, convenor, workload), so 242 of 252 shown descriptions held no content; reviewers reported judging from titles. The packets also carried lecturer names from those headers (public handbook data, but not needed).
+- Fix: each description is now the module's "Course Content" and subject/method "Learning Outcomes" (up to 1,100 characters), with names and standard wording removed; batches reduced to about 55 rows. Rows, row ids, marking rules and reviewers are unchanged.
+- All first-round verdicts are discarded (kept in `verification/reviews_v1_discarded/`). Only their format was checked; no agreement or coverage was computed from them, so the rerun is not influenced by their results.
+
+## 2026-11-24: Handbook-test references for IT-Sicherheit MA (deviation, before any marking)
+
+- The three nearest cyber-security Masters listed as full-time in the catalogue are part-time continuing-education programmes: TH Ingolstadt (Cyber Security Engineer MSc, 82 km, EUR 3,725 per semester), TH Deggendorf (Cyber Security M.Eng., 105 km, "berufsbegleitend"), Hochschule Aalen (Cyber Security MSc, 145 km, EUR 9,240-11,550). The protocol asks for full-time references.
+- Decided by Poovallal on 2026-11-24: use part-time programmes as curriculum references (TH Deggendorf, Hochschule Aalen), because the modules describe what a cyber-security Master teaches whatever the study form. TH Ingolstadt is left out because it publishes no module handbook PDF.
+- Follow-up: the catalogue's full-time label is wrong for these offers; the competition and demand figures for IT-Sicherheit MA must be re-checked.
+
+## 2026-11-24: Handbook test, counting of electives (before any marking)
+
+- Reference programmes list many electives (THWS: 30 electives with 150 credits, of which a student takes 45). Counting all listed electives would let unrelated electives dominate.
+- Rule: compulsory modules count with their credits; the elective credits a student must take (programme credits minus compulsory credits) count at the average mark of all listed electives. Best and worst elective choice are reported as a check. Placeholder modules without content ("Wahlpflichtmodul 1") are marked like any other module (usually "unclear") and excluded from the denominator.
+- Aalen: only the four core modules and the overall compulsory part are compulsory; specialisation modules count as electives; duplicates removed.
+- Decided before marking; Poovallal agreed to the handbook test on 2026-11-17.
+
+## 2026-11-25: Handbook test, one-programme share includes electives (method fix)
+
+- The one-programme share counted covered compulsory credits only. For elective-heavy Masters (TH Nürnberg Informatik: only project and thesis are compulsory) it showed 0 %, which is meaningless. Electives now count with the same weight as in the overlap (share of covered electives per EMI programme x elective credits needed).
+- Found while computing the Informatik results, before the third reader ran. The IT-Sicherheit shares are recomputed with the same rule and reported with both values.
+
+## 2026-11-28: Part-time offers labelled full-time (open decision)
+
+- Finding: the catalogue lists some part-time continuing-education programmes as "Vollzeitstudium"; their study models say "berufsbegleitend". Checked by hand for TH Ingolstadt, TH Deggendorf and Hochschule Aalen (cyber-security Masters, all part-time with fees). 728 of 12,069 offers in the universe (6 %; 507 Masters) carry the flag.
+- Rule added, default off so the agreed result is unchanged: `step1_universe.exclude_part_time`. Effect when on: winners unchanged (BA Informatik, MA IT-Sicherheit); IT-Sicherheit MA has 7 instead of 12 offers in Germany and 0 instead of 3 within 150 km; its score rises from 4.55 to 4.65.
+- To decide by Soma and Poovallal before the freeze: switch it on (it applies the agreed "full-time only" rule more correctly) or keep it off.
+
+## 2026-11-29: Step 3 upper end of the 40-80 % band enforced strictly (deviation, after results were seen)
+
+- Until now the upper end (80 %) of the Step 3 band was a label only; the lower end made a subject not eligible. Rule added: `step3_fit.above_band_action` (flag | drop), now `drop` in the agreed rules: a subject whose topics EMI already covers above 80 % is removed as "not a new programme".
+- Decided by Poovallal on 2026-11-29 ("we must strictly follow the Step 3 40-80 % overlap"), to be confirmed with Soma. This change is made after the results were known, so the result before it is reported next to it.
+- Before (upper end as label): BA Informatik (score 4.20), MA IT-Sicherheit (4.55). After: BA Medien-, Multimediatechnik (4.10, first in 98 % of weight draws), MA Technische Informatik (4.10, 98 %). IT-Sicherheit (topic coverage 91 % BA, 90 % MA) and Informatik (83 %, 84 %) leave the ranking, although the module-by-module handbook test puts IT-Sicherheit at 61-74 % (BA) and 60 % (MA).
+- The 2,000-rule-set sweep was rerun on the new agreed rules (the earlier sweep is kept in `verification/archive_v1_above_flag/`). Win shares now: BA Medien-, Multimediatechnik 31 %, IT-Sicherheit 21 %, Informatik 14 %, Mikrotechnik 13 %; MA IT-Sicherheit 39 %, Umweltinformatik 15 %, Mediendesign 10 %, Informatik 10 %, Künstliche Intelligenz 8 %, Technische Informatik 6 %.
+- Known weakness, stated: Step 3 coverage is a topic measure; for subjects with few catalogue topics (IT-Sicherheit: 7-9) it overshoots the credit-based handbook overlap by 20-30 points.
+
+## 2026-11-29: Handbook test for the new winners after the strict Step 3 rule (scope and references, before any marking)
+
+- Scope decided by Poovallal on 2026-11-29: only the two new winners get the module-by-module handbook test now (Medien-, Multimediatechnik BA; Technische Informatik MA). The other sweep contenders with at least 2 % win share (BA Mikrotechnik, Film-/Fernsehkamera, Automatisierungstechnik, Sensortechnik, Film-/Fernsehproduktion; MA Umweltinformatik, Mediendesign, Künstliche Intelligenz, Medien-, Multimediatechnik) are reported as not tested. This narrows the protocol (all contenders with at least 2 %).
+- References: the nearest full-time offers of the subject in the catalogue that publish a complete current module handbook. Medien-, Multimediatechnik BA: TH Deggendorf, Medientechnik (B.Eng., 105 km, handbook 2024); TU Ilmenau, Medientechnologie (B.Sc., 143 km, handbook 2021/WS 2023). Hochschule Mittweida (157 km) publishes no module handbook; HTWK Leipzig only a 2008 catalogue. Technische Informatik MA: Berliner Hochschule für Technik, Technische Informatik - Embedded Systems (M.Eng., 328 km, handbook 2023); TH Köln, Technische Informatik (M.Sc., 386 km, handbook 2020). Nearer offers in the same subject group are titled differently (Hof: Software Engineering for Industrial Applications; Deggendorf: High Performance Computing / Quantum Computing; Passau: Artificial Intelligence Engineering) or publish no handbook (Nordhausen).
+- Marking as before: two blind AI reviewers, a third reader on disagreements, same rules (covered / partly / new / unclear; electives at the average mark; pass = overlap 40-80 % and at most 80 % from one EMI programme).
+
+## 2026-11-29: Handbook test for the new winners: result, and three rule changes (deviation, after results were seen)
+
+- Result (two blind AI reviewers, agreement 84-100 %, kappa 0.70-1.00; third reader on 19 disagreements). Medien-, Multimediatechnik BA: overlap 83 % (TH Deggendorf; 78-86 % with best/worst electives) and 81 % (TU Ilmenau; 76-87 %), so above 80 % in both references, although the topic measure gave 68 %. Technische Informatik MA: 75 % (BHT Berlin) and 52 % (TH Köln; 10-95 %, almost all electives), passes.
+- Change 1, `step3_fit.handbook_check`: the handbook test now decides the 40-80 % check where it exists. A kind whose every tested reference fails is removed (Medien-, Multimediatechnik BA); a kind that passes in at least one reference is not removed by the topic measure's upper band end (IT-Sicherheit BA and MA: topic 91 % / 90 %, handbook 61-74 % / 60 %). Decided by Poovallal on 2026-11-29 ("handbook decides both ways"), after the alternative "only removes" was shown: it gives BA Film-/Fernsehkamera (2 offers in Germany, topic coverage exactly 40 %, near-tie with Digitale Geisteswissenschaften) and MA Mediendesign/-kunst, both untested.
+- Change 2, `step2_relabel.relabel_risk_action: drop` (was flag): subjects OTH already runs at the same level are removed (condition 1: only programmes OTH does not offer). Found because Künstliche Intelligenz BA, which OTH offers, was next in line. Removes Technische Informatik MA (same subject group as OTH's IT und Automation). Decided by Poovallal on 2026-11-29.
+- Result after the changes: BA IT-Sicherheit (score 4.05, first in 98 % of weight draws), MA IT-Sicherheit (4.40, 99.5 %). Sweep of 2,000 rule sets rerun (the drop-only sweep is kept in `verification/archive_v3_handbook_drop/`, the relabel-flag sweep in `archive_v2_relabel_flag/`): BA IT-Sicherheit 83 %, Mikrotechnik 8 %, Film-/Fernsehkamera 3 %; MA IT-Sicherheit 60 %, Informatik 27 %, Umweltinformatik 5 %.
+- Stated plainly: all three changes of 29 Nov were made after results were seen. Before them the agreed answer was BA Informatik / MA IT-Sicherheit; with only the strict band, BA Medien-, Multimediatechnik / MA Technische Informatik. To be confirmed with Soma. Under Soma's frame (a suitable EMI lecturer for every module) IT-Sicherheit fails on one compulsory IT-security law module per handbook; this is the open question for the supervisor meeting.
