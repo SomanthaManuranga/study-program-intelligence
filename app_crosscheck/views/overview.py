@@ -75,6 +75,18 @@ story.page(1, f"<p>{ba}</p><p>{ma}</p>", tone="warn" if (ba_c or ma_c) else "goo
 
 story.section("The two winners under the current rules",
               "The stamps show how the winner did in the three independent checks of chapter 8.")
+_hb = state.ver().get("hb")
+
+
+def _fit(top):
+    """Handbook overlap where the handbook test ran (it decides the 40-80 % check), else the topic measure."""
+    if _hb is not None and len(_hb) and (_hb.kind == top.kind).any():
+        o = _hb[_hb.kind == top.kind].overlap
+        txt = f"{o.min():.0%}" if round(o.min(), 2) == round(o.max(), 2) else f"{o.min():.0%}-{o.max():.0%}"
+        return txt, "of its credits EMI already teaches (handbook test)"
+    return f"{top.coverage:.0%}", "of its topics EMI already teaches"
+
+
 cells = []
 for lvl, name in [("BA", "Bachelor"), ("MA", "Master")]:
     g = R[(R.level == lvl) & R.eligible]
@@ -84,7 +96,7 @@ for lvl, name in [("BA", "Bachelor"), ("MA", "Master")]:
         continue
     top = g.iloc[0]
     facts = [(f"{top.new_to_oth:.0f}", "first-years new to OTH a year"),
-             (f"{top.coverage:.0%}", "of its topics EMI already teaches"),
+             _fit(top),
              (f"{int(top.within_150km)}", "similar offers within 150 km")]
     cells.append(ui.verdict(name, top.subject, top.score, top.p_first_eligible, facts, state.evidence(top.kind),
                             official_name=off["winners"].get(lvl)))

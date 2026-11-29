@@ -50,8 +50,10 @@ answer = (f"<p>Somantha's final frame recommends a <b>{h(s_name.lower())} {h(s_l
           f"{dec.get('first-years', 0):.0f} first-years, {dec.get('new to OTH', 0):.0f} new to OTH) and no master. "
           f"The cross-check, under the current rules, puts <b>{h(W.get('BA'))}</b> first for the bachelor and "
           f"<b>{h(W.get('MA'))}</b> for the master.</p>"
-          "<p>Both analyses find cybersecurity inside the 40-80 % band on real handbooks. It leaves Somantha's list over one "
-          "5-ECTS IT-law module with no suitable EMI lecturer, and ours over the strict Step 3 topic measure.</p>")
+          "<p>Both analyses find cybersecurity inside the 40-80 % band on real handbooks (Somantha 58-77 %, ours "
+          "60-74 %). The one real difference: Somantha also requires a suitable existing EMI lecturer for every module, and "
+          "cybersecurity fails that on one compulsory 5-ECTS IT-law module per handbook. That condition is the open "
+          "question for the supervisor.</p>")
 story.page(9, answer, tone="good" if same else "info",
            how=[("person", "Two analyses, same brief", "Same agreed goals and public data, built independently."),
                 ("call_split", "Different readings of the rules", "Lecturer test per module vs topic coverage; which handbooks."),
@@ -65,8 +67,8 @@ st.markdown(story.cards([
          meta=f"Bachelor: <b>{h(s_name)}</b>, the only passer of the top 20 (rank 18), narrow<br>"
               "Master: none checked (no complete public handbooks)<br>Person check: dropped"),
     dict(icon="hub", title="This cross-check", tone="info",
-         body="663 official subjects; six weighted criteria with Monte Carlo; strict 40-80 % on Step 3 topic coverage "
-              "and at most 80 % from one EMI programme; verified by a 2,000-rule sweep and handbook tests.",
+         body="663 official subjects; six weighted criteria with Monte Carlo; strict 40-80 % (handbook test where it ran, "
+              "otherwise topic coverage) and at most 80 % from one EMI programme; subjects OTH already runs removed; verified by a 2,000-rule sweep and handbook tests.",
          meta=f"Bachelor: <b>{h(W.get('BA'))}</b><br>Master: <b>{h(W.get('MA'))}</b><br>Human spot check: pending (Christmas break)"),
 ], cols=2), unsafe_allow_html=True)
 
@@ -101,9 +103,9 @@ st.markdown(story.cards([
               "only on one compulsory 5-ECTS IT-law module; with up to 10 ECTS hired it would pass and lead his ranking "
               "(first in 92 % of draws). The cross-check does not test lecturers per module."),
     dict(icon="percent", title="Where the 40-80 % is measured", tone="warn",
-         body="Somantha: credit overlap on real handbooks. Cross-check: topic coverage in Step 3 (strict since 29 Nov), "
-              "which runs 20-30 points above the handbook overlap for subjects with few catalogue topics such as "
-              "IT-Sicherheit (91 % topics vs 61-74 % credits)."),
+         body="Somantha: credit overlap on real handbooks. Cross-check: the same where a handbook test ran (since 29 Nov), "
+              "otherwise topic coverage, which can be 20-30 points off (IT-Sicherheit: 91 % topics vs 61-74 % credits; "
+              "Medientechnik: 68 % topics vs 81-83 % credits)."),
     dict(icon="menu_book", title="Which handbooks", tone="warn",
          body="Informatik lands on opposite sides of 80 %: 77-78 % for Somantha, 81-82 % for us, from different "
               "reference handbooks and elective counting. It is borderline in both."),

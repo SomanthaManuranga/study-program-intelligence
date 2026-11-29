@@ -38,9 +38,13 @@ if hb is not None:
         if g.passes.all():
             parts.append(f"<b>{nice(kind)}</b> passes {len(g)} of {len(g)} handbook tests ({rng} already taught at EMI)")
         elif not g.passes.any() and (g.overlap > 0.80).all():
-            parts.append(f"<b>{nice(kind)}</b> fails as a relabel ({rng} already taught, above the 80 % limit)")
+            parts.append(f"<b>{nice(kind)}</b> fails: {rng} already taught, above the 80 % limit in every handbook")
         else:
             parts.append(f"<b>{nice(kind)}</b> passes {int(g.passes.sum())} of {len(g)} ({rng})")
+        _dl = st.session_state.res["drop_log"]
+        _rl = _dl[(_dl.kind == kind) & (_dl.rule == "relabel_risk_action")] if len(_dl) else _dl
+        if g.passes.any() and len(_rl):
+            parts[-1] += f", but it is removed: {_rl.reason.iloc[0]}"
 answer = "".join(f"<p>{p_[0].upper() + p_[1:] if not p_.startswith('<') else p_}.</p>" for p_ in parts) if parts else "<p>No stored handbook-test results.</p>"
 if hr is not None:
     answer += (f"<p>Two AI reviewers marked {len(hr)} modules blind and agreed on {hr.agree.mean():.0%} of them "
