@@ -744,3 +744,15 @@ Decided by: Poovallal (method); corrections as stated.
 - Change 2, `step2_relabel.relabel_risk_action: drop` (was flag): subjects OTH already runs at the same level are removed (condition 1: only programmes OTH does not offer). Found because Künstliche Intelligenz BA, which OTH offers, was next in line. Removes Technische Informatik MA (same subject group as OTH's IT und Automation). Decided by Poovallal on 2026-11-29.
 - Result after the changes: BA IT-Sicherheit (score 4.05, first in 98 % of weight draws), MA IT-Sicherheit (4.40, 99.5 %). Sweep of 2,000 rule sets rerun (the drop-only sweep is kept in `verification/archive_v3_handbook_drop/`, the relabel-flag sweep in `archive_v2_relabel_flag/`): BA IT-Sicherheit 83 %, Mikrotechnik 8 %, Film-/Fernsehkamera 3 %; MA IT-Sicherheit 60 %, Informatik 27 %, Umweltinformatik 5 %.
 - Stated plainly: all three changes of 29 Nov were made after results were seen. Before them the agreed answer was BA Informatik / MA IT-Sicherheit; with only the strict band, BA Medien-, Multimediatechnik / MA Technische Informatik. To be confirmed with Soma. Under Soma's frame (a suitable EMI lecturer for every module) IT-Sicherheit fails on one compulsory IT-security law module per handbook; this is the open question for the supervisor meeting.
+
+## 2026-11-29: Joint analysis of the funnel and the cross-check
+Decision: the two analyses (funnel on soma/funnel: data science bachelor; cross-check on poovallal/dev: IT-Sicherheit)
+are combined on branch soma/joint. Nine changes, from Soma's four comments on the study guide and from the
+cross-check: full-time only strictly; modules instead of names; international students in the class size; at least 20
+candidates with a module check; a step on northern Germany; masters checked; two routes to the candidate list; a
+random rule-set sweep; the lecturer rule stays the main test with hired teaching reported next to it. Rules and
+criteria: docs/criteria_joint.md, committed before the code. The final frame's results stay in results/final_frame
+for comparison.
+Reason: two different answers to one question; the comments name real gaps (German students only, same-name merge,
+7 instead of 20 candidates checked).
+Decided by: Soma (go-ahead on the nine changes); rules drafted by Claude.
