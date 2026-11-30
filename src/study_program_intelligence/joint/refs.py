@@ -50,7 +50,7 @@ def registry() -> pd.DataFrame:
             rows.append({"ref": ref, "key": CROSSCHECK_REFS[ref], "level": CROSSCHECK_REFS[ref][-2:], "team": "cross-check", "institution": inst, "programme": prog,
                          "part-time": ref in CROSSCHECK_PART_TIME, "programme credits": float(CROSSCHECK_TOTAL[ref]), "elective credits required": np.nan,
                          "counted modules": int(len(g)), "complete": True, "handbook": ""})
-    for f in sorted(REFS.glob("*_[ab].json")):
+    for f in sorted(x for x in REFS.glob("*_[ab].json") if not x.name.startswith("tries_")):
         m = json.loads(f.read_text(encoding="utf-8"))
         t = pd.read_csv(f.with_suffix(".csv"))
         ok = bool(listed_share(t, m) >= COMPLETE and pd.to_numeric(t["ects"], errors="coerce").notna().all())
