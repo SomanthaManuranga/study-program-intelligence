@@ -28,6 +28,8 @@ from .common import INTERIM, LEVELS, LONG, OUT, PART_TIME, write_json
 from .walk import MIN_OFFERS, NAME_HALF, OFFERS, route_b
 
 CANDIDATES4 = INTERIM / "funnel4_candidates.csv"
+CAPTURE, DEMAND4 = INTERIM / "funnel2_capture.csv", INTERIM / "funnel2_demand.csv"
+UNIT_SHARE = 0.25
 HS = RAW / "destatis" / "21311-0002_HS.csv"
 HS_YEAR, LAST = "2024-10P6M", 2024
 RARE = 5
@@ -52,23 +54,18 @@ def k_factor() -> dict:
             "k measured (Amberg campus)": amberg / by, "k measured (both campuses)": oth / by, "k central (capped at 1)": min(amberg / by, 1.0)}
 
 
-def funnel_counterparts(b_kinds: set[str]) -> dict:
-    """joint key -> the funnel candidate (any gate position) that is the same programme: a majority of at least 3
-    full-time offers carries the subject; the candidate with the most offers wins."""
-    c = pd.read_csv(CANDIDATES4)
-    d = pd.read_csv(OFFERS, low_memory=False, dtype={"programme_id": str})
-    d["subj"] = d["subjects"].map(subjects_of)
-    best = {}
-    for r in c.to_dict("records"):
-        types = [int(t) for t in str(r["types"]).split("; ")]
-        a = d[d["assigned_type"].isin(types) & (d["level"] == r["level"]) & d["full_time"].astype(bool)]
-        if len(a) < MIN_OFFERS:
+def unit_match(subject: str, level: str, d: pd.DataFrame) -> tuple[int, float, int] | None:
+    """J3 as amended (docs/joint_notes.md, N8): the funnel unit (type x level) with the most full-time offers that carry
+    the subject; at least 3 such offers and at least a quarter of the unit's offers. Returns (type, share, offers)."""
+    a = d[d["level"] == level]
+    best = None
+    for t, g in a.groupby("assigned_type"):
+        if t < 0:
             continue
-        counts = pd.Series([x for xs in a["subj"] for x in set(xs)], dtype=object).value_counts()
-        key = f"{counts.index[0]} | {LEVELS[r['level']]}"
-        if counts.iloc[0] / len(a) > NAME_HALF and key in b_kinds and len(a) > best.get(key, (0, 0))[0]:
-            best[key] = (len(a), int(r["candidate"]))
-    return {k: v[1] for k, v in best.items()}
+        n = int(g["subj"].map(lambda xs: subject in xs).sum())
+        if n >= MIN_OFFERS and n / len(g) >= UNIT_SHARE and (best is None or (n, n / len(g)) > (best[2], best[1])):
+            best = (int(t), n / len(g), n)
+    return best
 
 
 def offers_of(u: pd.DataFrame, subject: str, level: str) -> pd.DataFrame:
@@ -82,7 +79,11 @@ def demand() -> tuple[pd.DataFrame, dict]:
         warnings.simplefilter("ignore")
         b = route_b().set_index("kind")
     c = pd.read_csv(CANDIDATES4).set_index(["candidate", "level"])
-    cp = funnel_counterparts(set(b.index))
+    cap = pd.read_csv(CAPTURE).set_index(["type", "level"])
+    dm = pd.read_csv(DEMAND4).set_index(["type", "level"])
+    du = pd.read_csv(OFFERS, low_memory=False, dtype={"programme_id": str})
+    du = du[du["full_time"].astype(bool)]
+    du["subj"] = du["subjects"].map(subjects_of)
     k = k_factor()
     u = load_universe()
     u["part"] = u["study_models"].fillna("").str.contains(PART_TIME)
@@ -91,8 +92,14 @@ def demand() -> tuple[pd.DataFrame, dict]:
     rows = []
     for r in w.to_dict("records"):
         key, lv = r["key"], r["level"]
-        cand = int(r["a candidate"]) if str(r["a candidate"]).strip() else cp.get(key)
-        rec = {"key": key, "level": lv, "funnel candidate": cand if cand is not None else ""}
+        cand = int(r["a candidate"]) if str(r["a candidate"]).strip() else None
+        um = unit_match(b.at[key, "subject"], LONG[lv], du) if cand is None and key in b.index else None
+        rec = {"key": key, "level": lv, "funnel candidate": cand if cand is not None else "", "funnel unit": f"type {um[0]} ({um[2]} offers, {um[1]:.0%} carry the subject)" if um else ""}
+        if um is not None:
+            x, f = cap.loc[(um[0], LONG[lv])], dm.loc[(um[0], LONG[lv])]
+            rec.update({"class size from": "funnel model (unit carrying the subject" + (", weak match" if um[1] <= NAME_HALF else "") + ")",
+                        "German first-years": float(x["gross central"]), "German low": float(x["gross low"]), "German high": float(x["gross high"]),
+                        "share from OTH": float(x["share from OTH (central)"]), "foreign share in Bavaria": float(f["foreign share last BY"]), "trend German %/yr": float(f["trend German BY %/yr"])})
         if cand is not None:
             x = c.loc[(cand, LONG[lv])]
             rec.update({"class size from": "funnel model" if str(r["a candidate"]).strip() else "funnel model (same programme beyond its first 20)",
@@ -109,17 +116,23 @@ def demand() -> tuple[pd.DataFrame, dict]:
             a = offers_of(u, y["subject"], lv)
             if cand is None:
                 g = float(y["size_per_programme"]) * float(y["pool_german"]) / float(y["pool"])
-                rec.update({"class size from": "cross-check measure (first-years per Bavarian programme" + ("; master: graduates)" if lv == "MA" else ")"),
-                            "German first-years": g, "German low": g * lo_ratio, "German high": g * hi_ratio, "share from OTH": 1 - float(y["new_to_oth"]) / float(y["size_per_programme"]),
-                            "foreign share in Bavaria": 1 - float(y["pool_german"]) / float(y["pool"]), "trend German %/yr": 100 * float(y["trend_german"]),
-                            "jobs within 100 km": float(y["jobs_100km"]) if pd.notna(y["jobs_100km"]) else np.nan,
+                if um is None:                                   # no funnel unit: the cross-check measure, scaled to the funnel model's level (N8)
+                    rec.update({"class size from": "cross-check measure, scaled to the funnel model", "cross-check measure unscaled": g, "German first-years": g, "German low": g * lo_ratio,
+                                "German high": g * hi_ratio, "share from OTH": 1 - float(y["new_to_oth"]) / float(y["size_per_programme"]),
+                                "foreign share in Bavaria": 1 - float(y["pool_german"]) / float(y["pool"]), "trend German %/yr": 100 * float(y["trend_german"])})
+                rec.update({"jobs within 100 km": float(y["jobs_100km"]) if pd.notna(y["jobs_100km"]) else np.nan,
                             "full-time offers in Germany": int(len(a)), "of them part-time by study model": int(a["part"].sum()),
                             "offers within 150 km": int((a["km_oth"] <= 150).sum()), "within 150 km without part-time": int(((a["km_oth"] <= 150) & ~a["part"]).sum())})
+            rec["cross-check measure (German, per Bavarian programme)"] = float(y["size_per_programme"]) * float(y["pool_german"]) / float(y["pool"])
             rec.update({"cross-check: size per Bavarian programme": float(y["size_per_programme"]), "cross-check: same-subject offers within 150 km": int(y["within_150km"]),
                         "cross-check: jobs within 100 km": float(y["jobs_100km"]) if pd.notna(y["jobs_100km"]) else np.nan,
                         "south gap (offers per first-year, rest of Germany / south)": float(y["south_gap"]) if pd.notna(y["south_gap"]) else np.nan,
                         "cross-check: trend German %/yr": 100 * float(y["trend_german"]) if pd.notna(y["trend_german"]) else np.nan,
                         "cross-check: trend foreign %/yr": 100 * float(y["trend_foreign"]) if pd.notna(y["trend_foreign"]) else np.nan})
+        rows.append(rec)
+    rows = scale(rows)
+    out = []
+    for rec in rows:
         f = rec["foreign share in Bavaria"]
         base = rec["German first-years"] * f / (1 - f) if np.isfinite(f) and f < 1 else 0.0
         rec.update({"international first-years": base * k["k central (capped at 1)"], "international low": 0.0, "international high": rec["German high"] * f / (1 - f) * k["k measured (Amberg campus)"] if np.isfinite(f) and f < 1 else 0.0})
@@ -128,8 +141,24 @@ def demand() -> tuple[pd.DataFrame, dict]:
         rec["new to OTH"] = rec["first-years"] * (1 - rec["share from OTH"])
         rec["new to OTH, German only"] = rec["German first-years"] * (1 - rec["share from OTH"])
         rec["rare (at most 5 full-time offers)"] = bool(rec["full-time offers in Germany"] - rec["of them part-time by study model"] <= RARE)
-        rows.append(rec)
-    return pd.DataFrame(rows), k
+        out.append(rec)
+    return pd.DataFrame(out), k
+
+
+def scale(rows: list[dict]) -> list[dict]:
+    """N8: the cross-check measure is about twice the funnel model for the same programme; where only the cross-check
+    measure exists it is scaled by the median ratio (funnel model / cross-check measure) of the candidates of the same
+    level that have both."""
+    for lv in ("BA", "MA"):
+        both = [r["German first-years"] / r["cross-check measure (German, per Bavarian programme)"] for r in rows
+                if r["level"] == lv and r.get("cross-check measure (German, per Bavarian programme)") and not str(r["class size from"]).startswith("cross-check")]
+        ratio = float(np.median(both)) if both else 1.0
+        for r in rows:
+            if r["level"] == lv and str(r["class size from"]).startswith("cross-check"):
+                r["scale ratio"] = ratio
+                for c in ("German first-years", "German low", "German high"):
+                    r[c] *= ratio
+    return rows
 
 
 def laender() -> pd.DataFrame:

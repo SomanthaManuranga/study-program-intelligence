@@ -24,11 +24,14 @@ copied from Poovallal's data folder; his engine runs unchanged.
 | N5 | Cross-check handbooks in the funnel's table form: thesis and practical modules left out; a general-education slot stays as a compulsory row; a subject elective slot is dropped where the handbook lists its electives | the funnel's module kinds |
 | N6 | The cross-check's handbooks are marked one at a time per candidate (first: OTH Regensburg Informatik BA and MA, both IT-Sicherheit MA, TH Deggendorf Medientechnik BA, BHT Technische Informatik MA); THWS Informationssicherheit is not marked again | sequential rule; IT-Sicherheit BA already fails on the funnel's two references |
 | N7 | k of the international part: Amberg campus (EMI's campus) against the Bavarian state universities of applied sciences, students of all subjects, winter 2024/25; central value capped at 1 | the rule's range ends at k = 1; measured 0.98 |
+| N8 | Class size: every candidate gets the funnel's distance model. A cross-check kind takes the funnel unit (type x level) with the most full-time offers carrying its subject (at least 3 offers and a quarter of the unit); where none exists, the cross-check measure is scaled by the median ratio funnel / cross-check of the same level | found after the first frame run [K]: the two measures differ by about a factor of two for the same programme (Informatik BA: 23 against 50 German first-years per programme), so mixing them favoured candidates that only had the cross-check measure (the first run put Medien-, Multimediatechnik BA first with 50 first-years; with the funnel model it has 21). The first run's decision is reported as a sensitivity |
 
 ## Things found on the way
 
 - TH Deggendorf's Cyber Security bachelor was marked by both teams: 58 % already taught by the funnel's marks, 74 % by
   the cross-check's (a "partly" counts half there).
+- Calibration (40 rows of the earlier marking, new packet format): 85 % give the same status as the earlier final facts (target 85 %).
+- First run of the frame on the first readers' marks, before N8: decision Medien-, Multimediatechnik BA (first in 98 % of weight draws). After N8: Informatik BA (94 %). Neither is final: second readers and second references are open.
 - Part-time by study model: 728 of 12,069 full-time-labelled bachelor and master offers (6.0 %). IT-Sicherheit MA: 5
   of 12 offers; of its 3 offers within 150 km none is full-time.
 

@@ -256,7 +256,10 @@ def second() -> None:
     sheet = {r["row"]: r for r in json.loads(SHEET.read_text(encoding="utf-8"))["rows"]}
     folder = BLOCKS / "2"
     n0 = len(list(folder.glob("block_*.json"))) if folder.exists() else 0
-    names = write_blocks(folder, [sheet[r] for r in todo], f"s{n0 + 1}_") if todo else []
+    names = []
+    for lv in ("bachelor", "master"):                                   # one level per block
+        part = [sheet[r] for r in todo if sheet[r]["level of the programme"] == lv]
+        names += write_blocks(folder, part, f"s{n0 + 1}{lv[0]}_") if part else []
     write_json(OUT / "second_plan.json", plan)
     print(json.dumps({"plan": plan, "new rows for the second reader": len(todo), "blocks": names}, indent=1))
 
@@ -275,7 +278,10 @@ def third() -> None:
     sheet = {r["row"]: r for r in json.loads(SHEET.read_text(encoding="utf-8"))["rows"]}
     folder = BLOCKS / "3"
     n0 = len(list(folder.glob("block_*.json"))) if folder.exists() else 0
-    names = write_blocks(folder, [sheet[r] for r in todo], f"t{n0 + 1}_") if todo else []
+    names = []
+    for lv in ("bachelor", "master"):
+        part = [sheet[r] for r in todo if sheet[r]["level of the programme"] == lv]
+        names += write_blocks(folder, part, f"t{n0 + 1}{lv[0]}_") if part else []
     print(json.dumps({"marked by both": int(second_.index.isin(first.index).sum()), "differ": len(rows_), "new rows for the third reader": len(todo), "blocks": names}, indent=1))
 
 

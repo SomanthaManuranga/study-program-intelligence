@@ -281,3 +281,6 @@ reports/final/*
 !results/
 !results/**
 !results/**/*.csv
+# joint analysis: reader marks and the reference registry (facts only, no module text)
+!docs/joint_marks_*.csv
+!docs/joint_references.csv
