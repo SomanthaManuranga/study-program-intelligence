@@ -244,6 +244,8 @@ def second() -> None:
     key = pd.read_csv(KEY)
     first, _ = split(read_marks("1"))
     done = set(split(read_marks("2"))[0].index) if MARKS("2") else set()
+    if (BLOCKS / "2").exists():                                         # rows already sent to a second reader (marks may still be coming)
+        done |= {r["row"] for f in (BLOCKS / "2").glob("block_*.json") for r in json.loads(f.read_text(encoding="utf-8"))["rows"]}
     fr = frame_of(key, first).set_index("ref")
     want, plan = set(), {}
     for ref, g in key[key["row"].isin(first.index)].groupby("ref"):
@@ -274,6 +276,8 @@ def third() -> None:
     ce = M.cat_ects()
     rows_ = sorted(r for r in second_.index if r in first.index and differs(first.loc[r], second_.loc[r], key.at[r, "ects"], ce))
     done = set(split(read_marks("3"))[0].index) if MARKS("3") else set()
+    if (BLOCKS / "3").exists():
+        done |= {r["row"] for f in (BLOCKS / "3").glob("block_*.json") for r in json.loads(f.read_text(encoding="utf-8"))["rows"]}
     todo = [r for r in rows_ if r not in done]
     sheet = {r["row"]: r for r in json.loads(SHEET.read_text(encoding="utf-8"))["rows"]}
     folder = BLOCKS / "3"

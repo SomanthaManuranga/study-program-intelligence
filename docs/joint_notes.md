@@ -65,3 +65,26 @@ Northern Germany, first numbers (official statistics; not yet reviewed):
   (50 against 27), Mikrosystemtechnik (one programme).
 - So the data do not show that the north attracts more students in general; they show fewer, larger programmes in
   some subjects, and that growth comes from international students at English-taught sites.
+
+## State when the session stopped again (usage limit), 30 Nov
+
+Done since the first stop: all 10 new handbooks plus two second handbooks (TH Augsburg and Hochschule Esslingen for
+Technische Informatik BA; Heilbronn and Esslingen for Softwaretechnik BA); first readers for rounds 1-5 and the
+calibration (85 %, target 85 %); second readers for rounds 1-3 (390 rows, 83 differ); the frame code
+(`joint/frame.py`: conditions, decision, variants, sweep); class size from the funnel model for every candidate (N8);
+northern-Germany research (`docs/joint_north_sources.md`) and draft text (`docs/joint_analysis_draft_parts.md`).
+
+Running when it stopped (files land in docs/ by themselves): third readers t1b_01, t1m_01 (t1m_02 done); second
+readers s11b_01-03, s11m_01-02 (s11b_04 done; round 4) and s17b_01-02 (round 5).
+
+Interim result (second readers in, third readers still open, so NOT final): passers Informatik BA, Technische
+Informatik BA, Datenwissenschaft BA, Softwaretechnik BA; decision Informatik BA (first in 88 % of weight draws). OTH
+has no plain Informatik bachelor (checked against the catalogue), so it counts as new; its largest share from one
+OTH programme is 57 % (Medieninformatik).
+
+Left to do:
+1. When all marks are in: `python -m study_program_intelligence.joint.mark third` (rounds 4-5 disagreements), readers,
+   then `joint.walk`, `joint.demand`, `joint.frame`.
+2. Fresh-context reviewer of the frame figures and the write-up (Q7).
+3. Write `docs/joint_analysis.md` from the draft parts and `results/joint/`, build the PDF (pypandoc, xelatex), tests,
+   commit, push.
