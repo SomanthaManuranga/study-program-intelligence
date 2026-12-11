@@ -26,6 +26,8 @@ QUBE = {
     "433": ("jobs_qube_bhg19_w8", 237, 247, 259, 242, 256, 270),
     "434": ("jobs_qube_bhg19_w8", 367, 400, 437, 377, 401, 427),
     "411": ("jobs_qube_bhg17_w8", 12, 12, 13, 12, 14, 15),
+    "414": ("jobs_qube_bhg17_w8", 49, 50, 52, 51, 51, 53),
+    "252": ("jobs_qube_bhg08_w8", 636, 622, 607, 654, 637, 612),
     "261": ("jobs_qube_bhg09_w8", 137, 135, 134, 141, 141, 139),
     "262": ("jobs_qube_bhg09_w8", 486, 467, 445, 499, 476, 451),
     "263": ("jobs_qube_bhg09_w8", 603, 602, 595, 618, 608, 602),
@@ -37,11 +39,13 @@ QUBE = {
     "234": ("jobs_qube_bhg06_w8", 76, 64, 53, 78, 67, 57),
     "921": ("jobs_qube_bhg35_w8", 544, 549, 559, 557, 566, 570),
     "922": ("jobs_qube_bhg35_w8", 46, 46, 46, 47, 49, 49),
+    "923": ("jobs_qube_bhg35_w8", 37, 36, 36, 38, 38, 38),
     "924": ("jobs_qube_bhg35_w8", 161, 166, 169, 166, 168, 172),
 }
 QUBE_URL = {
     "jobs_qube_bhg19_w8": "https://www.bibb.de/dokumente/pdf/BHG-Dossier_BP_W8_19_Informatik-,%20Informations-%20und%20Kommunikationstechnologieberufe.pdf",
     "jobs_qube_bhg17_w8": "https://www.bibb.de/dokumente/pdf/BHG-Dossier_BP_W8_17_Mathematik-,%20Biologie-,%20Chemie-%20und%20Physikberufe.pdf",
+    "jobs_qube_bhg08_w8": "https://www.bibb.de/dokumente/pdf/BHG-Dossier_BP_W8_8_Maschinen-%20und%20Fahrzeugtechnikberufe.pdf",
     "jobs_qube_bhg09_w8": "https://www.bibb.de/dokumente/pdf/BHG-Dossier_BP_W8_9_Mechatronik-,%20Energie-%20und%20Elektroberufe.pdf",
     "jobs_qube_bhg07_w8": "https://www.bibb.de/dokumente/pdf/BHG-Dossier_BP_W8_7_Metallerzeugung%20und%20-bearbeitung,%20Metallbauberufe.pdf",
     "jobs_qube_bhg37_w8": "https://www.bibb.de/dokumente/pdf/BHG-Dossier_BP_W8_37_Darstellende%20und%20unterhaltende%20Berufe.pdf",
