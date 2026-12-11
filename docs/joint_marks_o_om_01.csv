@@ -1,0 +1,10 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0028,no,,E477,no,no,yes,yes,"E477 Wissenschaftliches Arbeiten (bachelor) teaches scientific writing and E292 Forschungsseminar presenting research; research gaps/questions, research methods and a peer-review-level paper at master level are not clearly the same; cautious no"
+J0055,E2,E238+E239,E238,yes,no,no,no,"E238 Computer Vision (image analysis, recognition) plus E239 Computer Vision and AI (ML/deep learning on image data) cover most; AR tracking and large image databases (under a third) missing"
+J0085,E2,E252,E252,yes,no,no,no,"E252 Deep Reinforcement Learning covers RL basics, value/policy-based, deep and model-based RL with implementation; the focus on controlling control-engineering systems and robots is not in it"
+J0108,E1,E415,E415,yes,no,no,no,"E415 Projektarbeit 1: independent subject project with written scientific documentation and presentation, same content as this generic project module"
+J0304,no,,none,no,no,yes,no,studium plus general-education and key-qualification seminars (Studium generale); no EMI module or timetable subject teaches this
+J0323,no,,E448,no,no,no,no,"E448 Strategisches Innovationsmanagement covers the innovation-management half; change management (models of change, organisational change) is not taught at EMI"
+J0328,E2,E436+E380,E436,yes,no,no,no,"E436 Screen-Design (UI design, personas, navigation, prototyping, user testing, usability) plus E380 Mensch-Computer-Interaktion (usability, norms) cover the UX/UI content; the technical-communication framing and user-behaviour analytics are missing"
+J0527,E2,E223,E223,yes,no,no,no,"E223 Autonomous Robots covers mobile-robot navigation, mapping, localisation, SLAM, path planning and ROS implementation; cognitive/behaviour-based robotics and human-robot interaction are missing"
+J0552,no,,none,yes,no,no,no,"quantum computing (qubits, quantum gates, Shor/Grover, Qiskit) is in no EMI module or timetable subject; E398 Physik is classical physics"
