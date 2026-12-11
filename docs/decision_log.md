@@ -756,3 +756,14 @@ for comparison.
 Reason: two different answers to one question; the comments name real gaps (German students only, same-name merge,
 7 instead of 20 candidates checked).
 Decided by: Soma (go-ahead on the nine changes); rules drafted by Claude.
+
+## 2026-12-11: Joint analysis, rules version 2 (the professor's changes of the last meeting)
+Decision: four rule changes, written before any rerun (docs/criteria_joint_v2.md): (1) new lectures are allowed; the
+"suitable EMI lecturer for every module" condition is no longer a gate, the new teaching needed (N and X credits)
+becomes a main result; 40 % floor, 80 % ceiling, EMI field, no new lab and minimum class stay; (2) EMI's teaching =
+courses offered in the timetables of summer 2026 and winter 2026/27; (3) job market by the trend over the planning
+horizon, Germany-wide primary; (4) the first-years trend enters the demand score at the 2032 horizon. Three questions
+for Soma (weights for "offered widely, not near Amberg", the lab gate, how new expertise counts in feasibility) and
+two for the professor (new staff or existing staff only; Germany or the region for jobs).
+Reason: the professor's answers in the last meeting.
+Decided by: the professor (content), Soma (rerun with them); rules drafted by Claude for Soma's review.
