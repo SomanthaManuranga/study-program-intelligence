@@ -109,6 +109,23 @@ The professor: computer science has many students now, but "the numbers are shri
 - **Q2 No new lab (G4).** Keep it as a gate (proposed), or turn it into a cost like the new lectures?
 - **Q3 Feasibility.** New-expertise credits counted twice in the feasibility value (proposed), or N and X the same?
 
+## Soma's answers (amendment, committed before any rerun)
+
+Soma's answers to Q1-Q3 and to the professor's open points, with the rule each one sets. Soma asked that every limit
+we set ourselves is justified in the report.
+
+| Point | Soma's answer | Rule |
+|---|---|---|
+| (a) new lectures | current and new staff both count; set a reasonable limit ourselves | **L1** primary: new-expertise teaching (X) at most **45 credits a year, about one new professorship** (0.8 SWS per credit, 36 SWS teaching load a year). Why: one post is the smallest step beyond the existing staff; it keeps most of the programme with the current faculty, as the professor described ("reuse some of the old lectures and get up some new lectures"); and the 40 % floor already keeps the total new teaching at or below 60 %. Teaching a current lecturer could take on (N) has no cap but is reported as load on the current staff. Sensitivities: X = 0 (current staff only, the version-1 rule) and X at most 90 credits (two posts). For every candidate: modules a current lecturer could teach, modules that need new staff, and the staff this means. [K: under version 1 the candidates' X ran from 0 to 55 credits] |
+| (b) job market | the main measure is the **future** job market; historical data only as support | **L2** primary labour measure: published projections of labour demand by occupation towards the 2030s (BIBB-IAB qualification and occupation projections, and similar official forward-looking sources), Germany-wide, for the occupations mapped by the written rule. Supporting evidence, not scored: the historical employment trend by occupation, Bavaria and the region next to Germany, and the one-day job-ad counts. If the projections cannot be read without a login, this is stated as a limit and the historical trend takes their place, flagged |
+| Q1 | follow the recommendation | weights unchanged (B); the write-up explains them; a **second ranking** follows the professor's picture ("many universities offer it, none near Amberg"): passers ranked by full-time offers in Germany (more is better) and full-time offers within 150 km (fewer is better), equally weighted ranks, demand breaks ties; shown next to the main ranking |
+| Q2 | no new lab; use the existing physical facilities | G4 stays a pass/fail rule: a module that needs a lab EMI does not have fails the candidate |
+| Q3 | follow the recommendation, with a reasonable scope and limits | feasibility value = N credits + 2 x X credits; N and X counted the same is a sensitivity; the limit is L1 |
+
+The gates are therefore G1 (at least 40 % taught by offered courses), G2 (at most 80 %), G3 (EMI field), G4 (no new
+lab), G5 (at least 20 first-years) and **L1** (new-expertise teaching at most 45 credits). Soma's go-ahead covers the
+rerun; each step is reported when it ends, and the work stops for Soma only where a decision is open.
+
 ## Order of work after Soma's OK (each step with its own OK, as before)
 
 1. Finish the interrupted marking (second readers rounds 4-5, third readers), unchanged rules.

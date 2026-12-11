@@ -767,3 +767,11 @@ for Soma (weights for "offered widely, not near Amberg", the lab gate, how new e
 two for the professor (new staff or existing staff only; Germany or the region for jobs).
 Reason: the professor's answers in the last meeting.
 Decided by: the professor (content), Soma (rerun with them); rules drafted by Claude for Soma's review.
+
+## 2026-12-11: Joint analysis, rules version 2 amended with Soma's answers
+Decision: new lectures by current and new staff; new-expertise teaching limited to 45 credits a year (about one new
+professorship), sensitivities 0 and 90; the labour measure is the projected future demand by occupation (BIBB-IAB
+projections), history and job ads only as support; weights kept, with a second ranking in the professor's logic; no
+new lab (pass/fail); new-expertise credits count double in feasibility, once as a sensitivity.
+Reason: Soma's answers (text in docs/criteria_joint_v2.md); limits set by us with their reasoning, as Soma asked.
+Decided by: Soma; limit values proposed by Claude.
