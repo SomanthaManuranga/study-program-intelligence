@@ -161,6 +161,58 @@ def scale(rows: list[dict]) -> list[dict]:
     return rows
 
 
+HORIZON, LAST_STATS, CAP = 2032, 2024, 10.0
+
+
+def horizon(dem: pd.DataFrame) -> pd.DataFrame:
+    """C4 (rules version 2): first-years new to OTH at the 2032 horizon. German first-years grow by the German trend of the
+    candidate's subjects in Bavaria (the funnel's slope; low and high from its alternative windows), international
+    first-years by the foreign trend (low: no growth). Trends are capped at +-10 % a year (weak evidence, short series).
+    The funnel unit gives the trend: a route-A candidate its own, a cross-check kind the unit carrying its subject;
+    without a unit the cross-check's 2019-2024 growth rates (German range +-50 %)."""
+    c4 = pd.read_csv(CANDIDATES4).set_index(["candidate", "level"])
+    dm = pd.read_csv(DEMAND4).set_index(["type", "level"])
+    by_type = {}
+    for (cand, lv), r in c4.iterrows():
+        for t in str(r["types"]).split("; "):
+            by_type.setdefault((int(t), lv), (cand, lv))
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        b = route_b().set_index("kind")
+    cap = lambda x: float(np.clip(x, -CAP, CAP)) if pd.notna(x) else np.nan
+    out = []
+    for r in dem.to_dict("records"):
+        lv = LONG[r["level"]]
+        cand = int(r["funnel candidate"]) if str(r["funnel candidate"]).strip() not in ("", "nan") else None
+        unit = int(str(r.get("funnel unit", "")).split()[1]) if str(r.get("funnel unit", "")).startswith("type ") else None
+        if cand is None and unit is not None and (unit, lv) in by_type:
+            cand = by_type[(unit, lv)][0]
+        if cand is not None:
+            x = c4.loc[(cand, lv)]
+            g, glo, ghi = x["trend"], x["trend low"], x["trend high"]
+            t0 = int(str(x["types"]).split("; ")[0])
+            f = dm.at[(t0, lv), "trend foreign BY %/yr"] if (t0, lv) in dm.index else np.nan
+            src = "funnel candidate"
+        elif unit is not None and (unit, lv) in dm.index:
+            g = dm.at[(unit, lv), "trend German BY %/yr"]
+            glo, ghi, f, src = g * 1.5 if g < 0 else g * 0.5, g * 0.5 if g < 0 else g * 1.5, dm.at[(unit, lv), "trend foreign BY %/yr"], "funnel unit"
+        else:
+            y = b.loc[r["key"]]
+            g, f = 100 * y["trend_german"], 100 * y["trend_foreign"]
+            (glo, ghi), src = ((g * 1.5, g * 0.5) if g < 0 else (g * 0.5, g * 1.5)), "cross-check growth rate"
+        g, glo, ghi, f = cap(g), cap(min(glo, ghi)), cap(max(glo, ghi)), cap(f)
+        f = 0.0 if not np.isfinite(f) else f
+        n = HORIZON - LAST_STATS
+        grow = lambda v, t: v * (1 + t / 100) ** n if np.isfinite(t) else v
+        G, I, keep = r["German first-years"], r["international first-years"], 1 - r["share from OTH"]
+        out.append({**r, "trend source": src, "German trend %/yr": g, "German trend low": glo, "German trend high": ghi, "foreign trend %/yr": f,
+                    "first-years 2032": grow(G, g) + grow(I, f), "first-years 2032 low": grow(G, glo) + I, "first-years 2032 high": grow(G, ghi) + grow(I, max(f, 0.0)),
+                    "new to OTH 2032": (grow(G, g) + grow(I, f)) * keep, "new to OTH 2032 low": (grow(G, glo) + I) * keep,
+                    "new to OTH 2032 high": (grow(G, ghi) + grow(I, max(f, 0.0))) * keep,
+                    "new to OTH 2032, half trend": (grow(G, g / 2) + grow(I, f / 2)) * keep})
+    return pd.DataFrame(out)
+
+
 def laender() -> pd.DataFrame:
     """One table of first-years by Destatis subject, Land, year and nationality (all 16 Laender)."""
     frames = []
@@ -229,6 +281,7 @@ def north(dem: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, dict]:
 
 def main() -> None:
     dem, k = demand()
+    dem = horizon(dem)
     dem.to_csv(OUT / "demand.csv", index=False)
     L, Sj, res = north(dem)
     L.to_csv(OUT / "north_laender.csv", index=False)

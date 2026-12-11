@@ -284,3 +284,5 @@ reports/final/*
 # joint analysis: reader marks and the reference registry (facts only, no module text)
 !docs/joint_marks_*.csv
 !docs/joint_references.csv
+!docs/joint_offered_marks.csv
+!docs/joint_occupations.csv

@@ -327,6 +327,48 @@ def status() -> None:
         print(frame_of(key, first).round(3).to_string())
 
 
+# ------------------------------------------------------------------------------------- C2: re-mark (offered courses)
+
+def offered_catalogue_files(off: set[str]) -> None:
+    cat, tt = pd.read_csv(M.CAT_TABLE), pd.read_csv(M.TT_TABLE)
+    for lv in ("bachelor", "master"):
+        c = cat[(cat["level"] == lv) & cat["number"].isin(off)]
+        full = [f"# EMI modules OFFERED for a {lv} programme ({len(c)}), full descriptions", ""] + [f"## {r.number} {r.title} ({r.ects:g} ECTS)\n\n{r.text}\n" for r in c.itertuples()]
+        short = [f"# EMI modules OFFERED for a {lv} programme ({len(c)}), short list", "", "Only these modules are taught in the current timetables; cite only these (E...) or a timetable subject (T...).",
+                 f"The full descriptions are in catalogue_{lv}_offered_full.md.", ""] + [f"- **{r.number}** {r.title} ({r.ects:g} ECTS): {str(r.text)[:SHORT_CUT]}" for r in c.itertuples()] + \
+                ["", "# Timetable subjects (what current lecturers teach)", ""] + [f"- {r.number} {r.subject}" for r in tt.itertuples()]
+        (OUT / f"catalogue_{lv}_offered_full.md").write_text("\n".join(full) + "\n", encoding="utf-8")
+        (OUT / f"catalogue_{lv}_offered_short.md").write_text("\n".join(short) + "\n", encoding="utf-8")
+
+
+def remark_rows(facts: pd.DataFrame, off: set[str]) -> list[str]:
+    """Rows whose cover rests on an EMI module that is not offered (C2)."""
+    num = lambda c: [x for x in re.split(r"[+;, ]+", str(c)) if x]
+    cov = facts["covered"].isin(["E1", "E2"])
+    return sorted(facts.index[cov & facts["covering"].map(lambda c: any(x not in off for x in num(c)))])
+
+
+def remark() -> None:
+    from .offered import offered_set
+    off = offered_set()
+    offered_catalogue_files(off)
+    want = remark_rows(M.final_facts(), off) + remark_rows(final_facts(), off)
+    sheet = {r["row"]: r for r in json.loads(M.ROWS4.read_text(encoding="utf-8"))["rows"]}
+    sheet.update({r["row"]: r for r in json.loads(SHEET.read_text(encoding="utf-8"))["rows"]})
+    rows_ = []
+    for rid in want:
+        r = dict(sheet[rid])
+        r["EMI modules shown"] = [m for m in r["EMI modules shown"] if m["number"] in off]
+        r["EMI modules shown"] = [{**m, "description": m["description"][:EMI_CUT]} for m in r["EMI modules shown"]]
+        rows_.append(r)
+    folder = BLOCKS / "o"
+    names = []
+    for lv in ("bachelor", "master"):
+        part = [r for r in rows_ if r["level of the programme"] == lv]
+        names += write_blocks(folder, part, f"o{lv[0]}_") if part else []
+    print(json.dumps({"rows to re-mark": len(rows_), "blocks": names}, indent=1))
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1]
-    {"rows": lambda: rows(sys.argv[2], sys.argv[3:]), "calibration": calibration, "check": lambda: check(sys.argv[2]), "second": second, "third": third, "status": status}[cmd]()
+    {"rows": lambda: rows(sys.argv[2], sys.argv[3:]), "calibration": calibration, "check": lambda: check(sys.argv[2]), "second": second, "third": third, "status": status, "remark": remark}[cmd]()

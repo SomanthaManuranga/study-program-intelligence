@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0749,E2,E025+E035,E025,yes,no,no,no,E025 Computer Vision (classic image analysis) + E035 Deep Computer Vision (CNN detection/segmentation) cover most; generative models (VAE/GAN/diffusion) missing
+J0750,E1,E195,E195,yes,no,no,no,"E195 Web Client Technologien: Internet layers, HTTP, DOM, HTML, CSS, JavaScript - same content"
+J0751,E1,E158,E158,yes,no,no,no,"E158 Regelungstechnik: control loop, transfer functions, frequency domain, stability - same content"
+J0752,E1,E002,E002,yes,no,no,no,"E002 Algorithmen und Datenstrukturen: complexity, data structures, search/sort, graphs - same content"
+J0753,E2,E166+E167,E166,yes,no,no,no,"E166 SE1 (requirements, modularisation, design) + E167 SE2 (agile, CD pipeline) cover most; clean code / DDD bounded context not explicit"
+J0754,E1,E117,E117,yes,no,no,no,"E117 Mathematik 2 is discrete mathematics: logic, induction, relations, algebraic structures, modulo arithmetic"
+J0755,E1,E076+E011,E076,yes,no,no,no,"E076 (camera, light, sound, production process) + E011 (post-production, NLE editing) teach the video production content"
+J0756,E2,E053+E079,E053,yes,no,no,no,"E053 Embedded Systems (microcontroller structure, assembler/C, peripherals, interrupts) + E079 computer structure cover most; ISA/OS support depth partly missing"
+J0757,E1,E086,E086,yes,no,no,no,"E086 Informatik 1 (10 ECTS): C programming, data types, control structures, algorithms, info processing - same procedural content"
+J0758,E1,E026,E026,yes,no,no,no,"E026 Computernetzwerke: ISO-OSI layers, protocols - same content as computer networks with lab"
+J0759,no,,none,no,no,no,no,business psychology; no EMI module or subject has it as main topic (E071 is conversation technique only)
+J0760,no,,none,yes,no,no,yes,"software testing/QA is main topic; E167 SE2 has agile testing and test methods but only as part, not main topic"
+J0761,no,,none,no,no,yes,no,"key skills: job application training, scientific writing (E199), English test (E060); mixed, under two thirds covered"
+J0762,no,,T240,yes,no,no,no,parallel and distributed systems = timetable subject T240 Technologien verteilter Systeme; E022 covers only distributed data/cloud
+J0763,E2,E190+E073,E190,yes,no,no,no,"E190 Visual Computing (3D modelling, texturing, rendering) + E073 Compositing (After Effects) cover most; sculpting/painting basics extra"
+J0764,E2,E037+E076,E037,yes,no,no,no,"E037 Digitale Bildbearbeitung (photo editing) + E076 (camera, optics, light) cover most of digital photography"
+J0765,E1,E166+E154,E166,yes,no,no,no,"E166 SE1 (processes, requirements, OO design, versioning) + E154 project management and agile methods - same content"
+J0766,E1,E018,E018,yes,no,no,no,"E018 Betriebssysteme: components, processes, IPC, memory management with lab - same content"
+J0767,no,,none,yes,no,no,yes,physical sensor/actuator principles and sensor circuits; E030 and E134 use sensors/actuators but neither has their physics as main topic
+J0768,E1,E128+E083,E128,yes,no,no,no,"E128 MCI (norms, usability) + E083 Human Centered Design (user research, interviews, prototyping) - same content"
+J0769,E2,E113+E129,E113,yes,no,no,no,E113 ML2 (neural networks) + E129 (sensor-based smartphone apps) cover most; signal sampling for pattern recognition partly extra
+J0770,no,,none,no,no,yes,no,"same as J0761 Schluesselqualifikationen: application training, scientific writing (E199), English test; under two thirds covered"
+J0771,E2,E016,E016,yes,no,no,no,"E016 Bachelorseminar: scientific working, literature research and writing around the thesis"
+J0772,E2,E075+E043,E075,yes,no,no,no,"E075 (signals, Fourier, sampling) + E043 (system theory, transfer functions) cover most; Laplace/analog filter lab partly extra"
+J0773,E2,E090+E057,E090,no,no,no,no,"E090 Informationsethik (information ethics, technology philosophy) + E057 (AI ethics part) cover most; general moral theories partly extra"
+J0774,E1,E119,E119,yes,no,no,no,"E119 Mathematik fuer Ingenieure 1: linear systems (Gauss-Jordan), matrices, vectors, complex numbers"
+J0775,E2,E119+E120,E119,yes,no,no,no,"E119 (functions, limits, continuity, differentiation) + E120 (integration) cover most; functions of several variables extra"
+J0776,E2,E119+E120,E119,yes,no,no,no,same as J0775 Mathematik 1A: E119 + E120 cover analysis of one variable; several variables extra
+J0777,E2,E091,E091,yes,no,no,no,"E091 Informationssicherheit: protection goals, threats, attacks, mechanisms; organisational security/risk management partly extra"
+J0778,E1,E040+E079,E040,yes,no,no,no,"E040 Digitaltechnik (Boolean algebra, KV, VHDL) + E079 (number systems, computer arithmetic) - same content"
+J0779,E1,E034,E034,yes,no,no,no,"E034 Datenbanksysteme: ER modelling, normalisation, relational design - same content"
+J0780,E1,E173,E173,yes,no,no,no,"E173 Stochastik: probability, distributions, descriptive statistics - same content"
+J0781,no,,none,yes,no,no,no,C#/.NET system architecture; no EMI module or subject has .NET/C# as main topic
+J0782,E2,E135+E049,E135,yes,no,no,no,"E135 Physik (mechanics) + E049 Elektrotechnik 1 (DC networks, electric and magnetic fields) cover the content"
+J0783,E1,E179,E179,yes,no,no,no,"E179 Theoretische Informatik: formal languages, automata, Chomsky hierarchy, Turing machines, computability"
+J0784,E1,E019,E019,no,no,no,no,E019 Betriebswirtschaftliche Grundlagen: overview of general business administration - same content
+J0785,E2,E053+E079,E053,yes,no,no,no,same as J0756 Computerarchitektur: E053 microcontroller programming/peripherals + E079 computer structure; ISA/virtual memory partly extra
+J0786,E2,E039,E039,yes,no,no,no,"E039 Digitale Signalverarbeitung: sampling, z-transform, FIR design; recursive IIR filter design not listed"
+J0787,E1,E169+E154,E169,yes,no,no,no,E169 Software-Projekt (team SW project) + E154 project management and agile methods - same content
+J0788,no,,none,yes,no,no,no,numerical methods; no EMI module has numerics as main topic (E063 mentions interpolation only in passing)

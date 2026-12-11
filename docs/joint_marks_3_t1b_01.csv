@@ -1,0 +1,39 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0036,no,,none,yes,no,no,yes,"E033/E032 cover data preparation and analysis and E034 relational SQL; no data-warehouse architecture, star schema, OLAP or advanced SQL; no EMI module has data warehousing as main topic"
+J0054,no,,E081,yes,no,no,yes,Visual identity/poster design and photography: E182 typography/layout plus E037 image editing reach about 2/3 at best; borderline so cautious no; design basics topic E081
+J0056,no,,E008,yes,no,no,yes,"E008 AR/VR conceives and builds AR/VR productions but is design-oriented; XR programming, digital twin and image/audio/sensor data analysis not covered; borderline E2 so cautious no"
+J0063,no,,E009,yes,no,no,yes,"E009 audio production plus E170 sound design cover studio and DAW technique; radio drama, podcast, radio-format analysis and live broadcast not covered; borderline so cautious no"
+J0075,E2,E197,E197,yes,no,no,no,"Visible part (web programming: HTML/CSS/JS, responsive design, UX) matches E197 Websysteme; CMS/WordPress and JS libraries to add; only this sub-part is described"
+J0130,no,,E009,yes,no,no,yes,"E009 (microphones, room acoustics) and E010 (PA, loudspeakers) cover about 60%; acoustic measurement, psychoacoustics, Vertonung and seminar missing; Audio/Video lab exists"
+J0136,no,,none,yes,no,no,yes,"Mixed: embedded sensor networks (E134), Unix intro, Unity game design (E102 partly), student talks; no two modules reach 2/3 and no single main topic"
+J0168,no,,E088,yes,no,no,yes,"E088/E180 cover computer structure, formal languages, automata; E117 logic/graphs; Python, Petri nets, algorithms and complexity missing (about 55-60%); topic CS foundations E088"
+J0210,no,,T036,yes,no,no,no,"Cloud computing patterns, IaC, IAM: E022 has cloud services as one bullet only; timetable subject T036 Cloud-Computing Technologie names the main topic"
+J0211,no,,none,yes,no,no,yes,"Five areas (Python OOP, DevOps/CI-CD, cloud/edge, databases, agile): E167 covers agile and CI/CD only; no two modules reach 2/3; no single main topic"
+J0218,no,,none,yes,no,no,yes,"Four parts (CS basics E088, networks E026, digital media, linear algebra/graphics): two modules cover at most half; no part is half the content"
+J0226,no,,none,yes,no,no,yes,ERP/SAP S/4HANA and business intelligence with SAP BW: E033 has data analysis but no ERP or DW; T221 SAP application development only by name; business-informatics content
+J0228,E2,E199,E199,yes,no,yes,no,"Research, scientific writing, citing and presenting a technical topic: E199 Wissenschaftliches Arbeiten teaches writing, citation and presenting with discussion; topic research to add"
+J0233,no,,none,yes,no,yes,yes,"Work techniques/communication (E071), design thinking (not in EMI), IT and society (E090): two modules about half; mostly soft skills"
+J0254,no,,none,yes,no,no,yes,"No description; title suggests E194 Web-Anwendungsentwicklung but too thin to decide, so cautious answers"
+J0256,no,,none,yes,no,no,yes,"Four parts: logic/ML maths, cryptography (E074), signal processing, information security (E091); two modules cover half; no single main topic"
+J0268,no,,none,no,no,no,yes,"Thin text: startup concept, pitch and prototype; entrepreneurship (E023/T106 only partly); too thin to decide"
+J0273,no,,none,yes,no,no,yes,"No description; title suggests advanced databases beyond introductory E034 but too thin to decide, so cautious answers"
+J0275,no,,none,no,yes,no,no,Welding processes and welding lab; not EMI content (T089 Fertigungstechnik only a broad name); needs a welding workshop
+J0284,E2,E063+E120,E063,yes,no,no,no,"Optimisation by derivatives, least squares, interpolation (E063 Geo-Mathematik) and ODEs (E120); splines and modelling practice to add"
+J0285,no,,none,yes,no,no,yes,"Human factors and security awareness: E091 covers security goals, not human behaviour or awareness design; T045 Cybersicherheit only the wider field"
+J0287,no,,none,no,yes,no,no,"Plastics processing (extrusion, injection moulding) with machine lab; no EMI content or lab"
+J0306,E2,E129+E134,E129,yes,no,no,no,"Sensors, Raspberry Pi, mobile communication, mobile HCI (E129) and sensor/actuator microcontroller practice (E134); client-server distributed systems to add"
+J0320,no,,none,yes,no,no,no,"Four parts (A&D E002, theoretical CS E179, distributed systems, DevOps); two modules cover half; no single main topic"
+J0331,no,,E018,yes,no,no,yes,"OS part: E018 covers processes, threads, sync, memory, not file systems, RAID, containers; digital design part: E040; together about 55%"
+J0398,no,,none,no,no,no,yes,"Strength of materials (bending, torsion, buckling); not in E135 physics text; T239 Technische Mechanik (II) only by name, so cautious none"
+J0407,no,,E060,no,no,yes,yes,"Business English B1-B2 (calls, letters, business contacts); E060 Foreign Language 1 is B2/C1 English on technology texts, not business communication"
+J0411,no,,none,no,yes,no,yes,Atomic-level materials characterisation and crystallography; E198 only basics of crystal structure; needs microanalysis equipment not in EMI labs
+J0423,E2,E158+E043,E158,yes,no,no,no,"Control loops, time/frequency analysis, controller design (E158, E043); specific tuning rules and lab experiments to add; control lab exists"
+J0454,E2,E120+E173,E120,yes,no,no,no,"Integration and ODEs (E120), probability and statistics (E173); Fourier analysis and Laplace (about 1/3) to add"
+J0456,E2,E121+E006,E121,yes,no,no,no,"Series, Taylor, Fourier series, linear algebra (E121) and Laplace transform/frequency domain (E006); eigenvalue depth and Fourier transform to add"
+J0462,no,,none,yes,no,no,yes,Interdisciplinary microsystems project; E175 is an EE project but no EMI module teaches microsystems content; Mikrosystemtechnik lab exists
+J0467,no,,E198,no,yes,no,yes,"Metals and polymers, microstructure, heat treatment, metallography lab; E198 covers structure, alloys, mechanical properties only; needs a metallography lab"
+J0471,no,,E047,yes,no,no,yes,"IC design and integrability with design tools; E046/E047 teach discrete and integrated components and circuits, not IC design; thin text"
+J0478,no,,none,no,no,no,yes,FEM theory and ANSYS for mechanical design plus PCB design; no EMI module on FEM; T223 covers only the PCB part
+J0479,no,,E135,yes,no,no,yes,"Electromagnetism, fluid mechanics, heat; E135 Physik text shows mechanics, rest unknown; E049 covers fields partly; physics lab exists"
+J0480,no,,E162,yes,no,no,yes,"Homogeneous transforms, Denavit-Hartenberg, forward/inverse kinematics, Jacobian, trajectories; E162/E077 list kinematics as one of ten topics"
+J0485,no,,none,yes,no,no,yes,Thin: modelling non-electrical systems as electrical analogues; E006 system modelling and E122 mechatronics do not state analogies
