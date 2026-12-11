@@ -101,7 +101,11 @@ def ref_figures() -> pd.DataFrame:
 
 def labour_values(d: pd.DataFrame) -> pd.DataFrame:
     """Future job demand per candidate (joint.jobs); history and ads as alternatives."""
-    j = pd.read_csv(JOBS).set_index("key") if JOBS.exists() else pd.DataFrame()
+    j = pd.read_csv(JOBS) if JOBS.exists() else pd.DataFrame(columns=["programme"])
+    norm = lambda k: re.sub(r"^A\d+\s+", "", str(k)).strip().lower()             # route-A keys carry the funnel candidate number
+    j = j.assign(n=j["programme"].map(norm)).set_index("n")
+    j = j.reindex([norm(k) for k in d.index])
+    j.index = d.index
     out = pd.DataFrame(index=d.index)
     out["future"] = j["projected change %"].reindex(d.index) if "projected change %" in j else np.nan
     out["history"] = j["employment trend %/yr"].reindex(d.index) if "employment trend %/yr" in j else np.nan
