@@ -1,0 +1,623 @@
+{
+ "decision": {
+  "outcome": "recommend",
+  "rule": "first in at least 80 % of 10,000 weight draws",
+  "candidate": "Technische Informatik | BA",
+  "first in draws": 0.939,
+  "passers": [
+   "IT-Sicherheit | BA",
+   "Informatik | BA",
+   "A160 elektrotechnik | BA",
+   "Medien-, Multimediatechnik | BA",
+   "Technische Informatik | BA",
+   "A279 Systems Engineering | BA",
+   "Datenwissenschaft, Data Science | BA",
+   "A308 Kommunikation und Soziale Medien | BA"
+  ],
+  "score": {
+   "Technische Informatik | BA": 4.309,
+   "IT-Sicherheit | BA": 4.0,
+   "Informatik | BA": 3.988,
+   "Datenwissenschaft, Data Science | BA": 3.528,
+   "A160 elektrotechnik | BA": 3.35,
+   "Medien-, Multimediatechnik | BA": 2.638,
+   "A279 Systems Engineering | BA": 2.633,
+   "A308 Kommunikation und Soziale Medien | BA": 2.025
+  },
+  "first-years": 43.81993748455626,
+  "German first-years": 24.43739270724697,
+  "new to OTH": 36.116343878149365,
+  "new to OTH 2032": 56.898064412713744,
+  "new to OTH 2032 low": 37.02210364010456,
+  "new to OTH 2032 high": 56.898064412713744,
+  "overlap min": 0.7575757575757578,
+  "overlap max": 0.7972027972027973,
+  "N min": 33.46153846153846,
+  "N max": 40.0,
+  "X min": 0.0,
+  "X max": 0.0,
+  "current-staff load (prof.-eq., max)": 0.8888888888888888,
+  "new staff (prof.-eq., max)": 0.0,
+  "largest share from one programme": 0.5361305361305361
+ },
+ "by variant": {
+  "version 2 (main)": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "Informatik | BA",
+    "A160 elektrotechnik | BA",
+    "Medien-, Multimediatechnik | BA",
+    "Technische Informatik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "Technische Informatik | BA": 4.309,
+    "IT-Sicherheit | BA": 4.0,
+    "Informatik | BA": 3.988,
+    "Datenwissenschaft, Data Science | BA": 3.528,
+    "A160 elektrotechnik | BA": 3.35,
+    "Medien-, Multimediatechnik | BA": 2.638,
+    "A279 Systems Engineering | BA": 2.633,
+    "A308 Kommunikation und Soziale Medien | BA": 2.025
+   },
+   "first in draws": {
+    "Technische Informatik | BA": 0.939,
+    "IT-Sicherheit | BA": 0.049,
+    "Informatik | BA": 0.012,
+    "A160 elektrotechnik | BA": 0.0,
+    "Medien-, Multimediatechnik | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "all handbook modules (version 1 basis)": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "Informatik | BA",
+    "Medien-, Multimediatechnik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 4.325,
+    "Informatik | BA": 4.137,
+    "Datenwissenschaft, Data Science | BA": 3.57,
+    "Medien-, Multimediatechnik | BA": 2.675,
+    "A279 Systems Engineering | BA": 2.534,
+    "A308 Kommunikation und Soziale Medien | BA": 2.022
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 0.817,
+    "Informatik | BA": 0.183,
+    "Medien-, Multimediatechnik | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "current staff only (no new staff, version 1 rule)": {
+   "passers": [
+    "Informatik | BA",
+    "Technische Informatik | BA",
+    "Datenwissenschaft, Data Science | BA"
+   ],
+   "score": {
+    "Technische Informatik | BA": 4.096,
+    "Informatik | BA": 4.01,
+    "Datenwissenschaft, Data Science | BA": 1.27
+   },
+   "first in draws": {
+    "Technische Informatik | BA": 0.617,
+    "Informatik | BA": 0.383,
+    "Datenwissenschaft, Data Science | BA": 0.0
+   }
+  },
+  "new staff up to two professorships": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "Informatik | BA",
+    "A342 Business Analytics & Data Science | BA",
+    "A160 elektrotechnik | BA",
+    "Medien-, Multimediatechnik | BA",
+    "Technische Informatik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "Technische Informatik | BA": 4.309,
+    "IT-Sicherheit | BA": 4.094,
+    "Informatik | BA": 4.007,
+    "Datenwissenschaft, Data Science | BA": 3.576,
+    "A160 elektrotechnik | BA": 3.377,
+    "A342 Business Analytics & Data Science | BA": 3.148,
+    "A279 Systems Engineering | BA": 2.802,
+    "Medien-, Multimediatechnik | BA": 2.724,
+    "A308 Kommunikation und Soziale Medien | BA": 2.226
+   },
+   "first in draws": {
+    "Technische Informatik | BA": 0.878,
+    "IT-Sicherheit | BA": 0.11,
+    "Informatik | BA": 0.013,
+    "A160 elektrotechnik | BA": 0.0,
+    "A342 Business Analytics & Data Science | BA": 0.0,
+    "Medien-, Multimediatechnik | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "new expertise counted once in feasibility": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "Informatik | BA",
+    "A160 elektrotechnik | BA",
+    "Medien-, Multimediatechnik | BA",
+    "Technische Informatik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "Technische Informatik | BA": 4.309,
+    "Informatik | BA": 3.973,
+    "IT-Sicherheit | BA": 3.971,
+    "Datenwissenschaft, Data Science | BA": 3.486,
+    "A160 elektrotechnik | BA": 3.352,
+    "Medien-, Multimediatechnik | BA": 2.591,
+    "A279 Systems Engineering | BA": 2.54,
+    "A308 Kommunikation und Soziale Medien | BA": 2.065
+   },
+   "first in draws": {
+    "Technische Informatik | BA": 0.955,
+    "IT-Sicherheit | BA": 0.038,
+    "Informatik | BA": 0.007,
+    "A160 elektrotechnik | BA": 0.0,
+    "Medien-, Multimediatechnik | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "strict marking": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "Informatik | BA",
+    "Medien-, Multimediatechnik | BA",
+    "Technische Informatik | MA",
+    "Technische Informatik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "Technische Informatik | BA": 4.224,
+    "Informatik | BA": 3.879,
+    "IT-Sicherheit | BA": 3.862,
+    "Datenwissenschaft, Data Science | BA": 3.299,
+    "Technische Informatik | MA": 2.943,
+    "A279 Systems Engineering | BA": 2.574,
+    "Medien-, Multimediatechnik | BA": 2.526,
+    "A308 Kommunikation und Soziale Medien | BA": 1.903
+   },
+   "first in draws": {
+    "Technische Informatik | BA": 0.962,
+    "IT-Sicherheit | BA": 0.03,
+    "Informatik | BA": 0.008,
+    "Medien-, Multimediatechnik | BA": 0.0,
+    "Technische Informatik | MA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "electives as listed": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "Informatik | BA",
+    "Medien-, Multimediatechnik | BA",
+    "Technische Informatik | BA",
+    "Datenwissenschaft, Data Science | BA"
+   ],
+   "score": {
+    "Technische Informatik | BA": 4.217,
+    "Informatik | BA": 3.807,
+    "IT-Sicherheit | BA": 3.235,
+    "Datenwissenschaft, Data Science | BA": 2.943,
+    "Medien-, Multimediatechnik | BA": 1.654
+   },
+   "first in draws": {
+    "Technische Informatik | BA": 0.985,
+    "Informatik | BA": 0.015,
+    "IT-Sicherheit | BA": 0.0,
+    "Medien-, Multimediatechnik | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0
+   }
+  },
+  "credit-size reading": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "A160 elektrotechnik | BA",
+    "Medien-, Multimediatechnik | BA",
+    "Technische Informatik | BA"
+   ],
+   "score": {
+    "Technische Informatik | BA": 3.513,
+    "IT-Sicherheit | BA": 3.305,
+    "A160 elektrotechnik | BA": 3.301,
+    "Medien-, Multimediatechnik | BA": 1.967
+   },
+   "first in draws": {
+    "Technische Informatik | BA": 0.589,
+    "A160 elektrotechnik | BA": 0.211,
+    "IT-Sicherheit | BA": 0.2,
+    "Medien-, Multimediatechnik | BA": 0.0
+   }
+  },
+  "demand without trend (naive)": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "Informatik | BA",
+    "A160 elektrotechnik | BA",
+    "Medien-, Multimediatechnik | BA",
+    "Technische Informatik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "Technische Informatik | BA": 4.173,
+    "IT-Sicherheit | BA": 4.0,
+    "Informatik | BA": 3.82,
+    "A160 elektrotechnik | BA": 3.754,
+    "Datenwissenschaft, Data Science | BA": 3.285,
+    "A279 Systems Engineering | BA": 2.828,
+    "Medien-, Multimediatechnik | BA": 2.638,
+    "A308 Kommunikation und Soziale Medien | BA": 2.098
+   },
+   "first in draws": {
+    "Technische Informatik | BA": 0.78,
+    "IT-Sicherheit | BA": 0.208,
+    "A160 elektrotechnik | BA": 0.009,
+    "Informatik | BA": 0.004,
+    "Medien-, Multimediatechnik | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "demand with half the trend": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "Informatik | BA",
+    "A160 elektrotechnik | BA",
+    "Medien-, Multimediatechnik | BA",
+    "Technische Informatik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "Technische Informatik | BA": 4.275,
+    "IT-Sicherheit | BA": 4.0,
+    "Informatik | BA": 3.943,
+    "A160 elektrotechnik | BA": 3.481,
+    "Datenwissenschaft, Data Science | BA": 3.464,
+    "A279 Systems Engineering | BA": 2.697,
+    "Medien-, Multimediatechnik | BA": 2.638,
+    "A308 Kommunikation und Soziale Medien | BA": 2.066
+   },
+   "first in draws": {
+    "Technische Informatik | BA": 0.918,
+    "IT-Sicherheit | BA": 0.073,
+    "Informatik | BA": 0.008,
+    "A160 elektrotechnik | BA": 0.0,
+    "Medien-, Multimediatechnik | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "German students only": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "Informatik | BA",
+    "A160 elektrotechnik | BA",
+    "Medien-, Multimediatechnik | BA",
+    "Technische Informatik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "Technische Informatik | BA": 4.274,
+    "IT-Sicherheit | BA": 4.0,
+    "Informatik | BA": 3.951,
+    "Datenwissenschaft, Data Science | BA": 3.483,
+    "A160 elektrotechnik | BA": 3.312,
+    "Medien-, Multimediatechnik | BA": 2.638,
+    "A279 Systems Engineering | BA": 2.616,
+    "A308 Kommunikation und Soziale Medien | BA": 2.11
+   },
+   "first in draws": {
+    "Technische Informatik | BA": 0.913,
+    "IT-Sicherheit | BA": 0.079,
+    "Informatik | BA": 0.008,
+    "A160 elektrotechnik | BA": 0.0,
+    "Medien-, Multimediatechnik | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "labour: historical trend instead of projection": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "Informatik | BA",
+    "A160 elektrotechnik | BA",
+    "Medien-, Multimediatechnik | BA",
+    "Technische Informatik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 4.117,
+    "Technische Informatik | BA": 4.006,
+    "Informatik | BA": 3.628,
+    "A160 elektrotechnik | BA": 3.393,
+    "Datenwissenschaft, Data Science | BA": 3.393,
+    "A279 Systems Engineering | BA": 2.543,
+    "Medien-, Multimediatechnik | BA": 2.504,
+    "A308 Kommunikation und Soziale Medien | BA": 1.974
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 0.68,
+    "Technische Informatik | BA": 0.32,
+    "A160 elektrotechnik | BA": 0.0,
+    "Informatik | BA": 0.0,
+    "Medien-, Multimediatechnik | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "labour: one-day job ads": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "Informatik | BA",
+    "A160 elektrotechnik | BA",
+    "Medien-, Multimediatechnik | BA",
+    "Technische Informatik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "A160 elektrotechnik | BA": 4.15,
+    "Technische Informatik | BA": 3.676,
+    "Informatik | BA": 3.504,
+    "IT-Sicherheit | BA": 3.338,
+    "Datenwissenschaft, Data Science | BA": 2.997,
+    "A279 Systems Engineering | BA": 2.62,
+    "Medien-, Multimediatechnik | BA": 2.468,
+    "A308 Kommunikation und Soziale Medien | BA": 1.927
+   },
+   "first in draws": {
+    "A160 elektrotechnik | BA": 0.985,
+    "Technische Informatik | BA": 0.013,
+    "IT-Sicherheit | BA": 0.002,
+    "Informatik | BA": 0.0,
+    "Medien-, Multimediatechnik | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "minimum class 15": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "Informatik | BA",
+    "A160 elektrotechnik | BA",
+    "Datenwissenschaft, Data Science | MA",
+    "Medien-, Multimediatechnik | BA",
+    "Softwaretechnik | MA",
+    "Technische Informatik | BA",
+    "Medien-, Multimediatechnik | MA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "Technische Informatik | BA": 4.14,
+    "IT-Sicherheit | BA": 3.853,
+    "Informatik | BA": 3.803,
+    "Softwaretechnik | MA": 3.443,
+    "Datenwissenschaft, Data Science | BA": 3.396,
+    "A160 elektrotechnik | BA": 3.289,
+    "Datenwissenschaft, Data Science | MA": 3.086,
+    "A279 Systems Engineering | BA": 2.616,
+    "Medien-, Multimediatechnik | BA": 2.591,
+    "Medien-, Multimediatechnik | MA": 2.478,
+    "A308 Kommunikation und Soziale Medien | BA": 2.033
+   },
+   "first in draws": {
+    "Technische Informatik | BA": 0.942,
+    "IT-Sicherheit | BA": 0.053,
+    "Informatik | BA": 0.005,
+    "A160 elektrotechnik | BA": 0.0,
+    "Datenwissenschaft, Data Science | MA": 0.0,
+    "Medien-, Multimediatechnik | BA": 0.0,
+    "Softwaretechnik | MA": 0.0,
+    "Medien-, Multimediatechnik | MA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "minimum class 25": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "Informatik | BA",
+    "A160 elektrotechnik | BA",
+    "Technische Informatik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "Technische Informatik | BA": 4.325,
+    "IT-Sicherheit | BA": 4.047,
+    "Informatik | BA": 3.984,
+    "Datenwissenschaft, Data Science | BA": 3.395,
+    "A160 elektrotechnik | BA": 3.206,
+    "A279 Systems Engineering | BA": 2.566,
+    "A308 Kommunikation und Soziale Medien | BA": 1.771
+   },
+   "first in draws": {
+    "Technische Informatik | BA": 0.9,
+    "IT-Sicherheit | BA": 0.094,
+    "Informatik | BA": 0.006,
+    "A160 elektrotechnik | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "80 % end on one existing programme": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "Informatik | BA",
+    "A160 elektrotechnik | BA",
+    "Medien-, Multimediatechnik | BA",
+    "Technische Informatik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "Softwaretechnik | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "Technische Informatik | BA": 4.221,
+    "Softwaretechnik | BA": 4.039,
+    "IT-Sicherheit | BA": 3.905,
+    "Informatik | BA": 3.877,
+    "Datenwissenschaft, Data Science | BA": 3.449,
+    "A160 elektrotechnik | BA": 3.35,
+    "A279 Systems Engineering | BA": 2.621,
+    "Medien-, Multimediatechnik | BA": 2.595,
+    "A308 Kommunikation und Soziale Medien | BA": 1.992
+   },
+   "first in draws": {
+    "Technische Informatik | BA": 0.888,
+    "Softwaretechnik | BA": 0.078,
+    "IT-Sicherheit | BA": 0.032,
+    "Informatik | BA": 0.001,
+    "A160 elektrotechnik | BA": 0.0,
+    "Medien-, Multimediatechnik | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "version 1 rules together": {
+   "passers": [
+    "Informatik | BA",
+    "Datenwissenschaft, Data Science | BA"
+   ],
+   "score": {
+    "Informatik | BA": 4.6,
+    "Datenwissenschaft, Data Science | BA": 1.4
+   },
+   "first in draws": {
+    "Informatik | BA": 1.0,
+    "Datenwissenschaft, Data Science | BA": 0.0
+   }
+  }
+ },
+ "professor's ranking (top 5)": {
+  "Medien-, Multimediatechnik | BA": {
+   "offers in Germany (full-time)": 17,
+   "offers within 150 km (full-time)": 2,
+   "rank: offered widely": 5.0,
+   "rank: none near Amberg": 2.0,
+   "professor's score": 7.0,
+   "demand value": 11.78
+  },
+  "A160 elektrotechnik | BA": {
+   "offers in Germany (full-time)": 34,
+   "offers within 150 km (full-time)": 4,
+   "rank: offered widely": 3.0,
+   "rank: none near Amberg": 5.0,
+   "professor's score": 8.0,
+   "demand value": 48.07
+  },
+  "A279 Systems Engineering | BA": {
+   "offers in Germany (full-time)": 2,
+   "offers within 150 km (full-time)": 0,
+   "rank: offered widely": 8.0,
+   "rank: none near Amberg": 1.0,
+   "professor's score": 9.0,
+   "demand value": 63.38
+  },
+  "Informatik | BA": {
+   "offers in Germany (full-time)": 280,
+   "offers within 150 km (full-time)": 51,
+   "rank: offered widely": 1.0,
+   "rank: none near Amberg": 8.0,
+   "professor's score": 9.0,
+   "demand value": 59.43
+  },
+  "Datenwissenschaft, Data Science | BA": {
+   "offers in Germany (full-time)": 53,
+   "offers within 150 km (full-time)": 20,
+   "rank: offered widely": 2.0,
+   "rank: none near Amberg": 7.0,
+   "professor's score": 9.0,
+   "demand value": 50.32
+  }
+ },
+ "sweep (top 8)": {
+  "IT-Sicherheit | BA": {
+   "pass share": 0.632,
+   "win share": 0.274
+  },
+  "Technische Informatik | BA": {
+   "pass share": 0.554,
+   "win share": 0.209
+  },
+  "A160 elektrotechnik | BA": {
+   "pass share": 0.25,
+   "win share": 0.12
+  },
+  "Informatik | BA": {
+   "pass share": 0.266,
+   "win share": 0.044
+  },
+  "Medien-, Multimediatechnik | BA": {
+   "pass share": 0.458,
+   "win share": 0.03
+  },
+  "A342 Business Analytics & Data Science | BA": {
+   "pass share": 0.168,
+   "win share": 0.024
+  },
+  "Softwaretechnik | MA": {
+   "pass share": 0.114,
+   "win share": 0.014
+  },
+  "Technische Informatik | MA": {
+   "pass share": 0.084,
+   "win share": 0.01
+  }
+ },
+ "labour measure available": {
+  "future": 21,
+  "history": 21,
+  "ads": 17
+ },
+ "candidates": 21
+}

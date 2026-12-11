@@ -1,0 +1,25 @@
+turn,list,rank in its list,key,level,name,a candidate,status,found by
+1,A,2,IT-Sicherheit | BA,BA,Cyber Security; Internet-Sicherheit; IT-Sicherheit; Informat,159,checked,both routes
+2,B BA,1,Informatik | BA,BA,Informatik,,checked,route B
+3,B MA,1,IT-Sicherheit | MA,MA,IT-Sicherheit,,checked,route B
+4,A,3,A342 Business Analytics & Data Science | BA,BA,Business Analytics & Data Science; Data Science: Business An,342,checked,route A
+5,B BA,3,Sensortechnik | BA,BA,Sensortechnik,,checked,route B
+6,B MA,2,Informatik | MA,MA,Informatik,,checked,route B
+7,A,5,A160 elektrotechnik | BA,BA,elektrotechnik,160,checked,route A
+8,B BA,4,"Mikrotechnik, Mikrosystemtechnik | BA",BA,"Mikrotechnik, Mikrosystemtechnik",,checked,route B
+9,B MA,3,"Datenwissenschaft, Data Science | MA",MA,"Datenwissenschaft, Data Science",,checked,route B
+10,A,6,A425 Business Analytics & AI | MA,MA,Business Analytics & AI; Analytics and Artificial Intelligen,425,no handbook,route A
+11,B BA,5,"Medien-, Multimediatechnik | BA",BA,"Medien-, Multimediatechnik",,checked,route B
+12,B MA,4,Technische Informatik | MA,MA,Technische Informatik,,checked,route B
+13,A,8,A736 Elektrotechnik - Erneuerbare Energien und Systemtechnik (dt.-frz. Studiengang) | MA,MA,Elektrotechnik - Erneuerbare Energien und Systemtechnik (dt.,736,no handbook,route A
+14,B BA,6,Automatisierungstechnik | BA,BA,Automatisierungstechnik,,checked,route B
+15,B MA,6,Softwaretechnik | MA,MA,Softwaretechnik,,checked,route B
+16,A,9,A662 Design Management | MA,MA,Design Management; Designmanagement,662,no handbook,route A
+17,B BA,7,Technische Informatik | BA,BA,Technische Informatik,,checked,route B
+18,B MA,7,"Medien-, Multimediatechnik | MA",MA,"Medien-, Multimediatechnik",,checked,route B
+19,A,10,A279 Systems Engineering | BA,BA,Systems Engineering; Systems Engineering und Management; Sys,279,checked,route A
+20,B BA,8,"Datenwissenschaft, Data Science | BA",BA,"Datenwissenschaft, Data Science",,checked,both routes
+21,B MA,8,"Druck-, Medientechnik | MA",MA,"Druck-, Medientechnik",,checked,route B
+22,A,19,A227 Computational Engineering Science | BA,BA,Computational Engineering Science; Computational Engineering,227,checked,route A
+23,B BA,10,Softwaretechnik | BA,BA,Softwaretechnik,,checked,route B
+,A,20,A308 Kommunikation und Soziale Medien | BA,BA,Kommunikation und Soziale Medien; Medien und Kommunikation; ,308,checked,"already checked, a nominee"
