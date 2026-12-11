@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0488,E2,E166,E166,yes,no,no,no,"E166 Software Engineering 1 covers processes, requirements, design, test; metrics, ergonomics, effort estimation and economics are missing"
+J0489,no,,E091,yes,no,no,no,"E091 Informationssicherheit is introductory security; the protocol-level network security (IPsec, TLS, Kerberos, firewalls, IDS) is not in E091 or E026"
+J0491,E2,E119,E119,yes,no,no,no,"E119 Mathematik fuer Ingenieure 1 has vectors, complex numbers, polynomials, limits, derivatives; the integral calculus is only in E120"
+J0492,no,,none,yes,no,no,no,"No EMI module is about functional programming (Haskell, monads, lazy evaluation); E146 only mentions the functional paradigm in a list"
+J0493,E2,E025,E025,yes,no,no,no,"E025 Computer Vision covers digital image characteristics, filtering, analysis and recognition; the pattern-recognition depth is not confirmed"
+J0494,no,,T221,yes,no,no,no,No EMI module teaches ABAP/SAP; timetable subject T221 SAP-Anwendungsentwicklung fuer Logistik 4.0 has the topic
+J0495,E1,E060,E060,no,no,yes,no,E060 Foreign Language 1 is an English/German language course with general and technical texts and discussion; a foreign-language course
+J0497,E1,E112+E113,E112,yes,no,no,no,"E112 Machine Learning 1 (regression, classification, evaluation, unsupervised) plus E113 Machine Learning 2 (neural nets, CNN) cover the content"
+J0499,E1,E169,E169,yes,no,no,no,"E169 Software-Projekt is a team software project with OOA/OOD, test, project management, as here"
+J0500,no,,E091,yes,no,no,no,"E091 Informationssicherheit is the topic, but formal security models and security policies of critical systems are not in it"
+J0501,no,,none,yes,no,no,no,No EMI module is about data/sensor fusion or Kalman filtering; E032 only mentions fusion as a data-preparation step
+J0503,E1,E049,E049,yes,no,no,no,"E049 Elektrotechnik 1 covers DC networks linear and nonlinear, energy, magnetic circuits, switching of L/C, measurement lab"
+J0504,E2,E127,E127,yes,no,no,yes,"E127 Medienprojekte runs media projects by current task; the description of the workshop is thin, so E2 not E1"
+J0506,E1,E090,E090,yes,no,no,no,E090 Informationsethik und Technikphilosophie covers ethical questions of information systems and dilemmas
+J0507,no,,none,yes,no,no,no,"No EMI module is about numerical mathematics (LU/QR, Newton, splines, numerical ODEs); E063 has only parts"
+J0508,E2,E147,E147,yes,no,no,no,"Content is C/C++ programming; E147 Programmieren fuer KI 2 (C/C++) covers it, the .NET framework part is missing"
+J0509,no,,none,yes,no,no,no,"No EMI module on programming-language concepts and compilation (semantic analysis, code generation, VMs)"
+J0512,no,,none,no,yes,no,yes,"3D printing, CNC milling and laser cutting need a fabrication workshop not in the EMI lab list; no EMI module or subject on digital fabrication"
+J0516,E1,E128+E017,E128,yes,no,no,no,"E128 Mensch-Computer-Interaktion plus E017 Benutzeroberflaechen-Programmierung (GUI, dialog systems, ergonomics) cover it"
+J0517,no,,E079,yes,no,no,no,"E079 Grundlagen digitaler Systeme is the introductory topic; advanced architecture (multicore, caches, GPU/TPU, FPGAs) is not covered"
+J0518,no,,T212,yes,no,no,no,"E009 Audioproduktion has basic acoustics only; psychoacoustics, transducers, speech are in timetable subject T212 Psychoakustik und Audiokommunikation"
+J0519,E1,E152+E153,E152,no,no,no,no,"E152 Projektmanagement & Agile plus E153 Projektmanagement (organisation, controlling, tools) cover it; management, so not parent field"
+J0521,no,,T239,no,no,no,no,E135 Physik has only a statics part; strength of materials missing; timetable subject T239 Technische Mechanik has the topic
+J0522,E2,E112+E113,E112,yes,no,no,no,E112 and E113 cover ML and neural networks; the neuroinformatics and probabilistic parts are not confirmed
+J0523,no,,none,yes,no,no,no,Graph algorithms appear only as one example in E117 Mathematik 2; no EMI module is about algorithmic graph theory
+J0525,E1,E179,E179,yes,no,no,no,"E179 Theoretische Informatik: formal languages, automata, Chomsky hierarchy, Turing machines, computability"
+J0526,E1,E050+E049,E050,yes,no,no,no,E050 Elektrotechnik 2 covers AC circuits and components; the induction law is in E049 Elektrotechnik 1
+J0528,E2,E150,E150,yes,no,no,no,"E150 Programmierung 2 covers OOP, class libraries, exceptions; dynamic data structures/linked lists not stated"
+J0529,E2,E046+E047,E046,yes,no,no,no,"E046/E047 Elektronische Bauelemente und Schaltungstechnik cover components and analog circuits; advanced network theory (nullors, supernodes) missing"
+J0530,E1,E143,E143,no,no,yes,no,"E143 Praxisseminar & Praxismeeting presents internship reports; content is presentation and report writing, a soft-skills module"
+J0531,no,,none,yes,no,no,no,No EMI module on content management systems; web modules E194/E197 teach web basics only
+J0533,E1,E195+E194,E195,yes,no,no,no,"E195 Web Client Technologien (HTML, CSS, JS, HTTP) plus E194 Web-Anwendungsentwicklung (server side, frameworks) cover full-stack web apps"
+J0534,no,,none,no,no,no,yes,"No EMI module on financial mathematics; interest, investment appraisal and bonds are business finance, though it is mathematics"
+J0536,E2,E009+E170,E009,yes,no,no,no,"E009 Audioproduktion (acoustics, studio technique) plus E170 Sounddesign cover the sound-design variant; the second variant is not described"
+J0540,E2,E128+E083,E128,yes,no,no,no,"E128 Mensch-Computer-Interaktion (norms, usability) plus E083 Human Centered Design (UCD, user testing); medical style guides missing"
+J0541,E2,E053,E053,yes,no,no,no,"E053 Embedded Systems covers microcontroller structure, programming, peripherals, buses; SoC/IP cores and USB/CAN specifics missing"
+J0542,E1,E018,E018,yes,no,no,no,"E018 Betriebssysteme: tasks, structure, processes, synchronisation, memory management, system programming"
+J0543,E1,E053,E053,yes,no,no,no,"E053 Embedded Systems: microcontroller structure, C programming, peripherals, interrupts, as here"
+J0544,E2,E078,E078,yes,no,no,no,"E078 Grundlagen digitaler Medien covers graphics, typography, video/animation, sound, compression formats; the JS/Python programming part is missing"
+J0547,no,,E132,yes,no,no,no,"E132 Optoelektronische Systeme has optics basics; geometric optics, optical instruments and photometry are not covered"
