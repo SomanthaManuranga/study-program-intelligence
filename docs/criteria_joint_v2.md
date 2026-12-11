@@ -149,3 +149,21 @@ login; if not, the job trend is a stated limit and the job-ad counts stay the la
 | V4 | The occupation mapping is committed before any employment number is read | commit order |
 | V5 | Each of the professor's four changes and his two open points is visible in the write-up with its effect on the answer | 4 of 4, 2 of 2 |
 | V6 | Every version-1 rule that changes is reported as a sensitivity (version-1 answer next to the version-2 answer) | all |
+
+## Side analysis: emerging technologies (added after the main run, at Soma's request)
+
+Why: the main ranking weights student numbers and today's student trend; programmes in fast-moving fields have small
+student pools by definition and never reached the module check (robotics master 30th, embedded systems 35th and 48th,
+quantum engineering 88th of the funnel's gate order). Soma asked whether AI, robotics and similar fields were
+considered. AI itself is at OTH already (KI bachelor and master). This side analysis tests the others with the same
+tests as the main set. It is chosen by topic after the main result was known [K], so it is reported next to the main
+result and never merged into its ranking or its decision.
+
+- Nominees: funnel candidates (any gate position) whose central titles name robotics or autonomous systems, embedded
+  systems or the internet of things, AI engineering, quantum engineering, games engineering, visual computing or
+  virtual and augmented reality; in EMI's field, not at OTH, at least 20 first-years in the funnel's model.
+- Reference handbooks, marking (first, second and third reader, then the offered-courses re-mark), class size at 2032,
+  future job demand (occupations mapped by the committed rule before any number is read) and the gates G1-G5 and L1:
+  exactly as for the main set.
+- Reported: pass or fail with the reason, new teaching (N, X), first-years 2032, job demand; and how each passer would
+  rank if it were added to the main passers (for information only).
