@@ -45,6 +45,8 @@ VARIANTS = {
     "credit-size reading": {"size": "size"},
     "demand without trend (naive)": {"demand": "naive"},
     "demand with half the trend": {"demand": "half"},
+    "demand trend capped at 5 %/yr": {"demand": "cap5"},
+    "demand trend without a cap": {"demand": "nocap"},
     "German students only": {"german_only": True},
     "labour: historical trend instead of projection": {"labour": "history"},
     "labour: one-day job ads": {"labour": "ads"},
@@ -121,10 +123,10 @@ def check(h: pd.DataFrame, spec: dict, size: float) -> dict:
 
 
 def demand_value(r: pd.Series, spec: dict) -> float:
-    if spec["german_only"]:
-        base = r["new to OTH, German only"]
-        return base * (r["new to OTH 2032"] / r["new to OTH"]) if spec["demand"] == "2032" else base
-    return {"2032": r["new to OTH 2032"], "half": r["new to OTH 2032, half trend"], "naive": r["new to OTH"]}[spec["demand"]]
+    if spec["german_only"]:                                            # review fix: German first-years grow by the German trend only
+        return r["new to OTH 2032, German only"] if spec["demand"] == "2032" else r["new to OTH, German only"]
+    return {"2032": r["new to OTH 2032"], "half": r["new to OTH 2032, half trend"], "naive": r["new to OTH"],
+            "cap5": r["new to OTH 2032, cap 5"], "nocap": r["new to OTH 2032, no cap"]}[spec["demand"]]
 
 
 def scores(c: pd.DataFrame, spec: dict) -> pd.DataFrame:
@@ -169,7 +171,7 @@ def evaluate(R: pd.DataFrame, cands: pd.DataFrame, reg: pd.DataFrame, D: pd.Data
     return pd.DataFrame(rows)
 
 
-def rank(C: pd.DataFrame, spec: dict, rng, draws: int = DRAWS) -> tuple[pd.Series, pd.Series]:
+def rank(C: pd.DataFrame, spec: dict, rng, draws: int = DRAWS, conc: float = 50.0) -> tuple[pd.Series, pd.Series]:
     ok = C[C["passes"] == True].set_index("key")
     if len(ok) == 0:
         return pd.Series(dtype=float), pd.Series(dtype=float)
@@ -177,7 +179,7 @@ def rank(C: pd.DataFrame, spec: dict, rng, draws: int = DRAWS) -> tuple[pd.Serie
     base = (sc[list(WEIGHTS)] * pd.Series(WEIGHTS)).sum(axis=1).sort_values(ascending=False)
     if len(ok) == 1:
         return base, pd.Series({ok.index[0]: 1.0})
-    w = rng.dirichlet(np.array(list(WEIGHTS.values())) * 50, draws)
+    w = rng.dirichlet(np.array(list(WEIGHTS.values())) * conc, draws)
     tot = w @ sc[list(WEIGHTS)].to_numpy().T
     first = pd.Series(np.bincount(tot.argmax(axis=1), minlength=len(sc)) / draws, index=sc.index).sort_values(ascending=False)
     return base, first
@@ -216,6 +218,8 @@ def main() -> None:
     main_ = A[A["variant"] == "version 2 (main)"]
     main_.to_csv(OUT / "v2_candidates.csv", index=False)
     A.to_csv(OUT / "v2_sensitivities.csv", index=False)
+    _, first20 = rank(allC[0], dict(BASE), np.random.default_rng(SEED), conc=CONC)        # review: the sweep's concentration 20 as a check
+    firsts["version 2 (main)"]["first in draws, concentration 20"] = first20.round(3).to_dict()
     m = firsts["version 2 (main)"]
     first = pd.Series(m["first in draws"])
     if first.empty:
@@ -224,8 +228,10 @@ def main() -> None:
     else:
         top = first.index[0]
         r = main_.set_index("key").loc[top]
-        decision = {"outcome": "recommend" if first.iloc[0] >= CLEAR else "shortlist", "rule": "first in at least 80 % of 10,000 weight draws", "candidate": top,
-                    "first in draws": float(first.iloc[0]), "passers": m["passers"], "score": m["score"],
+        f20 = float(m["first in draws, concentration 20"].get(top, 0.0))
+        decision = {"outcome": "recommend" if first.iloc[0] >= CLEAR else "shortlist", "rule": "first in at least 80 % of 10,000 weight draws (Dirichlet concentration 50, as in the cross-check's agreed Monte Carlo)", "candidate": top,
+                    "first in draws": float(first.iloc[0]), "first in draws, concentration 20": f20, "robust at both concentrations": bool(first.iloc[0] >= CLEAR and f20 >= CLEAR),
+                    "passers": m["passers"], "score": m["score"],
                     **{k: r[k] for k in ("first-years", "German first-years", "new to OTH", "new to OTH 2032", "new to OTH 2032 low", "new to OTH 2032 high", "overlap min", "overlap max",
                                          "N min", "N max", "X min", "X max", "current-staff load (prof.-eq., max)", "new staff (prof.-eq., max)", "largest share from one programme")}}
     prof = professor_ranking(main_)

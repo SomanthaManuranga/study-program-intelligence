@@ -200,16 +200,22 @@ def horizon(dem: pd.DataFrame) -> pd.DataFrame:
             y = b.loc[r["key"]]
             g, f = 100 * y["trend_german"], 100 * y["trend_foreign"]
             (glo, ghi), src = ((g * 1.5, g * 0.5) if g < 0 else (g * 0.5, g * 1.5)), "cross-check growth rate"
+        g_raw, f_raw = float(g), float(f) if pd.notna(f) else 0.0
         g, glo, ghi, f = cap(g), cap(min(glo, ghi)), cap(max(glo, ghi)), cap(f)
         f = 0.0 if not np.isfinite(f) else f
         n = HORIZON - LAST_STATS
         grow = lambda v, t: v * (1 + t / 100) ** n if np.isfinite(t) else v
         G, I, keep = r["German first-years"], r["international first-years"], 1 - r["share from OTH"]
+        c5 = lambda x: float(np.clip(x, -5.0, 5.0))
+        extra = {"German trend uncapped %/yr": g_raw, "foreign trend uncapped %/yr": f_raw,
+                 "new to OTH 2032, German only": grow(G, g) * keep,                                   # review fix: German students grow by the German trend only
+                 "new to OTH 2032, cap 5": (grow(G, c5(g_raw)) + grow(I, c5(f_raw))) * keep,
+                 "new to OTH 2032, no cap": (grow(G, g_raw) + grow(I, f_raw)) * keep}
         out.append({**r, "trend source": src, "German trend %/yr": g, "German trend low": glo, "German trend high": ghi, "foreign trend %/yr": f,
                     "first-years 2032": grow(G, g) + grow(I, f), "first-years 2032 low": grow(G, glo) + I, "first-years 2032 high": grow(G, ghi) + grow(I, max(f, 0.0)),
                     "new to OTH 2032": (grow(G, g) + grow(I, f)) * keep, "new to OTH 2032 low": (grow(G, glo) + I) * keep,
                     "new to OTH 2032 high": (grow(G, ghi) + grow(I, max(f, 0.0))) * keep,
-                    "new to OTH 2032, half trend": (grow(G, g / 2) + grow(I, f / 2)) * keep})
+                    "new to OTH 2032, half trend": (grow(G, g / 2) + grow(I, f / 2)) * keep, **extra})
     return pd.DataFrame(out)
 
 
