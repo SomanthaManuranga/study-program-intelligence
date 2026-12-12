@@ -1,0 +1,51 @@
+{
+ "nominees": 11,
+ "with a handbook": 10,
+ "passers": [
+  "E235 Embedded Systems | MA",
+  "E235 Embedded Systems | BA",
+  "E221 Robotik und Automatisierung | BA",
+  "E507 Visual Computing | MA",
+  "E513 Elektromobilität und autonomes Fahren | BA"
+ ],
+ "fails": {
+  "E757 Games Engineering | BA": "fails: G4 no lab EMI lacks",
+  "E195 Game Design | MA": "fails: G1 at least 40 % taught by offered courses",
+  "E199 Game Design | BA": "fails: G1 at least 40 % taught by offered courses",
+  "E527 Quantum Engineering | MA": "fails: G1 at least 40 % taught by offered courses",
+  "E527 Quantum Engineering | BA": "fails: G4 no lab EMI lacks",
+  "E757 Games Engineering | MA": "no complete full-time handbook"
+ },
+ "if added to the main passers (information only)": {
+  "score": {
+   "Technische Informatik | BA": 4.235,
+   "IT-Sicherheit | BA": 3.966,
+   "Informatik | BA": 3.922,
+   "E507 Visual Computing | MA": 3.823,
+   "E235 Embedded Systems | BA": 3.776,
+   "Datenwissenschaft, Data Science | BA": 3.474,
+   "E513 Elektromobilität und autonomes Fahren | BA": 3.38,
+   "A160 elektrotechnik | BA": 3.287,
+   "E235 Embedded Systems | MA": 2.96,
+   "E221 Robotik und Automatisierung | BA": 2.894,
+   "A279 Systems Engineering | BA": 2.633,
+   "Medien-, Multimediatechnik | BA": 2.601,
+   "A308 Kommunikation und Soziale Medien | BA": 2.036
+  },
+  "first in draws": {
+   "Technische Informatik | BA": 0.919,
+   "IT-Sicherheit | BA": 0.067,
+   "Informatik | BA": 0.013,
+   "A160 elektrotechnik | BA": 0.0,
+   "Medien-, Multimediatechnik | BA": 0.0,
+   "A279 Systems Engineering | BA": 0.0,
+   "Datenwissenschaft, Data Science | BA": 0.0,
+   "A308 Kommunikation und Soziale Medien | BA": 0.0,
+   "E235 Embedded Systems | MA": 0.0,
+   "E235 Embedded Systems | BA": 0.0,
+   "E221 Robotik und Automatisierung | BA": 0.0,
+   "E507 Visual Computing | MA": 0.0,
+   "E513 Elektromobilität und autonomes Fahren | BA": 0.0
+  }
+ }
+}

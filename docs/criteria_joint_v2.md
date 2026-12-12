@@ -167,3 +167,8 @@ result and never merged into its ranking or its decision.
   exactly as for the main set.
 - Reported: pass or fail with the reason, new teaching (N, X), first-years 2032, job demand; and how each passer would
   rank if it were added to the main passers (for information only).
+
+Deviation (Soma, 12 Dec: "do not use so much agents and quickly finish"): the emerging-technology handbooks are marked
+by one reader only (no second or third reader), and a cover that rests on an EMI module not offered is read as not
+covered (the cautious reading) instead of being re-marked. Stated as a limit of the side analysis; the main set keeps
+the full procedure.

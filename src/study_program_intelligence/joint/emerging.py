@@ -36,7 +36,7 @@ def main() -> None:
             D[c] = np.nan                                              # the cross-check's columns (south gap and others) do not exist for funnel-only candidates
     D.to_csv(OUT / "emerging_demand.csv")
     L = F2.labour_values(D)
-    R = pd.read_csv(OUT / "v2_refs.csv")
+    R = F2.ref_figures()                                               # all marked references, the emerging ones included
     keys = list(D.index)
     reg = registry()
     C = F2.evaluate(R, keys, reg, D, L, dict(F2.BASE))

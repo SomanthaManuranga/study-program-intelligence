@@ -775,3 +775,9 @@ projections), history and job ads only as support; weights kept, with a second r
 new lab (pass/fail); new-expertise credits count double in feasibility, once as a sensitivity.
 Reason: Soma's answers (text in docs/criteria_joint_v2.md); limits set by us with their reasoning, as Soma asked.
 Decided by: Soma; limit values proposed by Claude.
+
+## 2026-12-12: Emerging-technology side analysis shortened
+Decision: one reader per row and the cautious reading for covers on modules not offered (no re-mark) for the 10
+emerging-technology handbooks; the main set keeps the full procedure.
+Reason: Soma asked to finish quickly with fewer agents.
+Decided by: Soma.
