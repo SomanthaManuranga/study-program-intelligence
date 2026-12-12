@@ -1,0 +1,55 @@
+\chapter{Data and Evidence}
+\label{ch:data}
+
+All data are public. Table~\ref{tab:data} lists the sources and what each one is used for. Every web request
+followed the sites' robots.txt rules; documents that were blocked or behind a login were not used and are named as
+limits.
+
+\begin{table}[htbp]\centering\small
+\caption{Data sources and their use.}\label{tab:data}
+\begin{tabularx}{\textwidth}{p{4.6cm}Xp{3.0cm}}
+\toprule
+Source & What it gives & Used for\\
+\midrule
+Study programme catalogue (Hochschulkompass / BA Studiensuche) \cite{hochschulkompass} & every programme in Germany with university, place, degree, study form and subjects & candidates, competition\\
+Destatis student statistics \cite{destatis21311,destatis21321} & first-years and graduates by subject, Land, nationality, 2019--2025; students by university & class size, trends, north--south\\
+Module handbooks of 46 programmes at other universities \cite{handbooks} & every module with credits and content & module check\\
+EMI module handbooks and the timetables of summer 2026 and winter 2026/27 & what EMI teaches and offers & module check\\
+BIBB-IAB qualification and occupation projections, wave 8 \cite{qube8} & labour demand by occupation group, 2023, 2030, 2040 & future job market\\
+Federal Employment Agency employment statistics \cite{baemployment} & employees by occupation group, 2021--2025 & job history (support)\\
+Federal Employment Agency job board & job advertisements on one day & job ads (support)\\
+DAAD/DZHW, CHE, Bavarian parliament papers \cite{daad2026,che16,landtag7884} & international students, study distance & northern Germany\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{What the Data Can and Cannot Show}
+
+\begin{itemize}
+  \item \textbf{No intake figures per programme.} Universities do not publish how many first-years each programme
+        has. Class sizes are therefore model estimates built from subject statistics (Section~\ref{sec:demand}).
+  \item \textbf{Subjects, not programmes.} Destatis counts students by subject (for example ``Informatik''), not by
+        programme. A new programme draws from a subject pool.
+  \item \textbf{Occupations, not graduate jobs.} The labour projections count everyone employed in an occupation,
+        not only graduates.
+  \item \textbf{Two semesters of timetables.} A course that runs every other year may be missing.
+\end{itemize}
+
+\section{The Two Earlier Analyses}
+
+Both earlier analyses are reused, not discarded. Table~\ref{tab:twoanalyses} shows what each contributed.
+
+\begin{table}[htbp]\centering\small
+\caption{The two earlier analyses and what the joint analysis keeps from each.}\label{tab:twoanalyses}
+\begin{tabularx}{\textwidth}{p{3.4cm}XX}
+\toprule
+ & Funnel (team member 1) & Cross-check (team member 2)\\
+\midrule
+Grouping of programmes & by meaning of titles and focus areas (824 kinds) & by official subject (663 kinds)\\
+Test of ``existing resources'' & every module of real programmes checked & share of topics covered\\
+Students counted & German only & German and international\\
+Robustness & one rule changed at a time & 2{,}000 random rule sets\\
+Kept in the joint analysis & module marking standard, distance model, final conditions & second route to candidates, masters, rule sweep\\
+\bottomrule
+\end{tabularx}
+\end{table}
