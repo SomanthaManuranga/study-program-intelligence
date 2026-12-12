@@ -1,17 +1,17 @@
 ,pass share,win share
-IT-Sicherheit | BA,0.6325,0.274
-Technische Informatik | BA,0.554,0.209
-A160 elektrotechnik | BA,0.2495,0.12
-Informatik | BA,0.2655,0.044
-"Medien-, Multimediatechnik | BA",0.458,0.03
+IT-Sicherheit | BA,0.6325,0.2725
+Technische Informatik | BA,0.554,0.2085
+A160 elektrotechnik | BA,0.2495,0.118
+Informatik | BA,0.2655,0.0465
+"Medien-, Multimediatechnik | BA",0.458,0.0295
 A342 Business Analytics & Data Science | BA,0.1685,0.0245
 Softwaretechnik | MA,0.1135,0.0135
 Technische Informatik | MA,0.0845,0.01
-Softwaretechnik | BA,0.116,0.008
+Softwaretechnik | BA,0.116,0.009
 Informatik | MA,0.041,0.0065
+A279 Systems Engineering | BA,0.2045,0.0035
 A308 Kommunikation und Soziale Medien | BA,0.274,0.003
-A279 Systems Engineering | BA,0.2045,0.003
-"Medien-, Multimediatechnik | MA",0.1915,0.002
+"Medien-, Multimediatechnik | MA",0.1915,0.0025
 "Datenwissenschaft, Data Science | BA",0.375,0.001
 "Datenwissenschaft, Data Science | MA",0.096,0.0005
 IT-Sicherheit | MA,0.018,0.0
