@@ -1,0 +1,20 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J1088,no,,none,no,no,yes,yes,"Portfolio presentation, artist statement and career planning for fine-art practice; no EMI module or subject (E406 Praxisseminar is company-practice, not this); field-specific self-presentation counted as soft skills"
+J1089,no,,none,yes,no,no,yes,"Art-science works (bioart, art technology, ethics of technology); E375 Medienkunst touches media-art history and experimental forms only in part, so main topic not matched"
+J1090,E2,E397,E397,yes,no,no,no,"E397 Physical Computing teaches sensors, actuators, microcontrollers (Arduino) and their programming; JS/node.js and PD and artistic context would be added; Physical Computing lab exists"
+J1091,no,,none,no,yes,no,yes,"Artistic collection/inventory/exhibition practice and museography; no EMI module has it; building exhibits and vitrines needs the professorship's workshops, not in the EMI lab list"
+J1092,no,,E352,yes,no,no,no,"E352 Klangerzeugung und Klanggestaltung has sound synthesis and processing as main topic, but not the programmable environments Max/MSP, SuperCollider, CSound or algorithmic composition"
+J1093,no,,E352,yes,no,no,yes,"E352 Klangerzeugung und Klanggestaltung (multichannel, effects) and E443 Sounddesign cover part; live transmission, interactive sound models, Ambisonics and VR sound are missing at master level"
+J1094,E2,E456,E456,yes,no,no,no,"E456 TV-Produktion und Redaktion teaches production, camera, editing, storytelling, journalistic forms and distribution channels; cinema/DVD formats would be added"
+J1095,E2,E214+E352,E214,yes,no,no,no,"E214 Audioproduktion (microphones, mixing console, DAW, room acoustics) plus E352 (dynamics/effects processors, instrument sound generation) cover studio recording and mixing; concert recording added"
+J1096,no,,E380,yes,no,no,no,"E380 Mensch-Computer-Interaktion has interaction design as main topic; E318 and E218 cover design methods and AR in part, but interactive installations and artistic research are missing"
+J1097,no,,none,yes,no,no,no,"Artistic electroacoustic composition project (acousmatic works, live electronics, sound installations); E352 and E215 touch sound and PA technique only in part"
+J1098,no,,E238,yes,no,no,no,E238 Computer Vision has computer vision as main topic; motion tracking for spatial interaction and the media-art evaluation (about half the module) are not in it
+J1099,no,,none,yes,no,no,yes,Thin description: semester-specific specialisation in electroacoustic composition and computer music; no EMI module or subject has it as main topic
+J1100,no,,E215,yes,no,no,no,"E215 Audioproduktion für Veranstaltungen teaches organising, promoting, running and documenting a media event; radio art forms, sponsoring, legal and broadcaster cooperation are missing"
+J1101,no,,none,yes,no,no,yes,Sensor/tracking-based interactive media environments in artistic and socio-political context; E380 and E238 touch interaction and tracking only in part
+J1102,no,,none,yes,no,no,no,"Radio art and radio practice (radio play, feature, programme profiles, radio editorial routine); no EMI module has radio as main topic; E456 is TV, E214 audio production only in part"
+J1103,E2,E465,E465,yes,no,no,no,"E465 Visual Computing teaches 3D modelling, texturing, animation and rendering; real-time game-engine work and aesthetic discourse would be added"
+J1104,no,,none,yes,no,no,yes,Thin description: experimental sound-and-space art with interactive technologies; E352 and E215 touch sound technique only in part
+J1105,E2,E436+E471,E436,yes,no,no,no,"E436 Screen-Design (interface concept, prototyping, touch) plus E471 Web Client Technologien (HTML/CSS/JavaScript) cover the module; AR spatial interaction would be added"
+J1106,no,,none,yes,no,no,yes,"Staging media events (PR/art actions, festivals) with event dramaturgy and journalistic documentation; E243 Cross Media, E241 and E215 cover parts only"

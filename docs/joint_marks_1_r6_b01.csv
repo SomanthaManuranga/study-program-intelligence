@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0790,no,,E121,yes,no,no,yes,"E121 (multivariable differential calculus, linear algebra) + E120 (eigenvalues) cover linear algebra and multivariable differentiation; curve/surface/volume integrals (about 45 %) not in EMI texts; E2 vs no borderline"
+J0791,no,,none,yes,no,no,yes,"Individual design research on playful systems (game design); no EMI module teaches game design; E127 Medienprojekte is a generic media project, E102 is AI in games"
+J0792,E2,E173,E173,yes,no,no,no,"E173 Stochastik covers probability, distributions, descriptive and inferential statistics, estimation, tests; error analysis/propagation to add"
+J0793,E2,E179,E179,yes,no,no,no,"E179 covers automata, formal languages, grammars, computability (Turing machines); complexity theory/NP-completeness (about one third) to add"
+J0794,no,,E058,yes,no,no,no,"E058 Fahrzeugautomatisierung is about automated driving but teaches system architecture and safety, not vehicle dynamics models, Kalman filter, trajectory planning"
+J0795,no,,E177,yes,no,no,yes,"E177/E178 teach propositional and predicate logic for symbolic AI; formal calculi (Herbrand, completeness) and computability/Goedel part not covered; E2 by E177+E178 also arguable"
+J0796,E2,E040+E079,E040,yes,no,no,no,"E040 Digitaltechnik (Boolean functions, Quine-McCluskey) + E079 (number representation, computer arithmetic, computer structure); design of a small computer from gates partly to add"
+J0797,no,,E155,yes,no,no,no,"E155 Quantum Computing teaches quantum algorithms only; lecture series overview of hardware, applications, ethics/legal aspects and research landscape not covered"
+J0798,no,,E051,yes,no,no,yes,"Transfer functions and transients in E051, transformers in E050, computer science part (number systems) in E079; no two modules cover two thirds; CS part truncated"
+J0799,no,,none,yes,no,no,yes,"Oscillations and waves; E135 Physik text shows mechanics only (truncated), E009 Schwingungslehre is acoustics for audio; main topic not found in EMI texts"
+J0800,E2,E169,E169,yes,no,no,no,"Generic project module (plan, carry out, document, present; content project-dependent); E169 Software-Projekt teaches the same project process"
+J0802,E2,E112,E112,yes,no,no,no,"E112 Machine Learning 1 covers supervised/unsupervised learning, regression, classification, model evaluation; IoT cloud platforms and RL overview to add"
+J0803,no,,none,yes,no,no,no,"Linux command line, Bash, editors, Git, Makefile, virtualization; E018 has only shell commands as a small part; no EMI module on developer tools"
+J0804,E2,E060,E060,no,no,yes,no,Foreign language (technical English B2.1 / other languages / German as foreign language); E060 Foreign Language 1 offers technical English/German B2/C1 and other languages via language centre
+J0805,no,,none,yes,no,no,no,"Blockchain and cryptocurrencies; EMI only has cryptography basics (E074) and security (E091), no blockchain module"
+J0806,E1,E040,E040,yes,no,no,no,"E040 Digitaltechnik: Boolean algebra, logic minimisation, combinational and sequential circuits, VHDL design and simulation - same content"
+J0808,no,,none,yes,no,no,yes,EV charging infrastructure and hydrogen/fuel cells; E044/E097/E098 are energy systems without charging or hydrogen; T111 Grundlagen Elektromobilitaet only partly the topic
+J0809,no,,none,yes,no,no,no,"Colour and form perception (optics, visual physiology, colour theories); E036/E078 have colour models as one item, E081 forms; no EMI module has perception as main topic"
+J0810,no,,E102,yes,no,no,no,Team game project; E102 KI Projekt Gaming is a team game development project but game system design and analog prototyping are not taught
+J0811,no,,none,yes,no,no,no,"Solid state physics (lattices, phonons, electrons in crystals); E135 Physik and E198 Werkstofftechnik do not have this content"
+J0813,no,,E190,yes,no,no,yes,Advanced 3D modelling for game engines; E190 Visual Computing teaches 3D modelling/texturing/animation at introductory level; advanced real-time part missing
+J0814,no,,none,yes,no,no,no,"Game design (progression, mechanics, balancing); no EMI module teaches game design"
+J0817,E2,E175,E175,yes,no,no,no,Team project with project management and documentation; E175 Studiengangspezifisches Projekt teaches the same project process (topic domain differs)
+J0818,E2,E110,E110,yes,no,no,no,"E110 Leistungselektronik covers components and basic converter topologies; packaging/thermal management and AC/AC, isolating topologies to add"
+J0820,E2,E119+E120,E119,yes,no,no,no,"E119 (vectors, complex numbers, functions, limits, differentiability) + E120 (integration) cover the engineering mathematics 1 content; rest of description truncated"
+J0821,no,,none,no,no,no,no,"Biology for engineers (cells, genetics, human body); no EMI module, biology is not an EMI field"
+J0822,E2,E132+E130,E132,yes,no,no,no,"E132 Optoelektronische Systeme (optics, light sources, optical sensors, fibres) + E130 (elementary sensors, distance, positioning); piezo/magnetic sensor effects to add"
+J0824,no,,T233,yes,no,no,no,Dramaturgy and story/script development for games; E027 has fictional storytelling as one of three parts; timetable subject T233 Story- und Drehbuchentwicklung
+J0825,E1,E002,E002,yes,no,no,no,"E002 Algorithmen und Datenstrukturen: complexity, O-notation, data structures, sorting, searching, trees, graphs - same content"
+J0828,no,,E121,yes,no,no,no,"E121 (multivariable differentiation, extrema) and E120 (simple ODEs) cover about one third; ODE systems, line/surface integrals, integral theorems, vector analysis not covered"
+J0829,no,,T184,yes,no,no,no,"Model-based controller design per V-cycle, parameter identification, real-time testing; E165/E158 teach simulation and controller design basics only; T184 Modellbasierte Entwicklung"
+J0831,no,,E165,yes,no,no,yes,E165 Simulation dynamischer Systeme teaches modelling and simulation of technical systems; physics models and medical applications missing; E2 also arguable
+J0832,E2,E190,E190,yes,no,no,no,"E190 Visual Computing: 3D modelling, texturing, lighting, shading, animation, rendering; game-engine export and real-time optimisation to add"
+J0833,E1,E003,E003,yes,no,no,no,Free elective slot without content; EMI offers elective modules at bachelor level (E003 Allgemeines Wahlpflichtmodul 1)
+J0834,E2,E071,E071,no,no,yes,no,"Presentation techniques and rhetoric (soft skill); E071 Gespraechsfuehrung und Vortragstechnik covers rhetoric, presentation structure, media, feedback"
+J0836,E2,E116+E118,E116,yes,no,no,no,"E116 Mathematik 1 (analysis, proofs) + E118 Mathematik 3 (series, Taylor); logic, induction, field axioms to add"
+J0839,E2,E034,E034,yes,no,no,no,"E034 Datenbanksysteme: ER model, relational DB, SQL, normalisation; relational algebra, query optimisation, transactions to add"
+J0842,E2,E018,E018,yes,no,no,no,"E018 Betriebssysteme: processes, scheduling, synchronisation, deadlocks, memory management, shell; file systems/secondary storage not shown in E018"
+J0844,no,,none,yes,no,no,no,Formal program verification with logic and automated reasoning; no EMI module (E177 only logic basics for AI)
+J0845,no,,T093,yes,no,no,yes,"Seminar with student talks on programme topics; E016 Bachelorseminar is thesis writing, E071 presentation; E2 by E016+E071 also arguable; T093 Forschungsseminar"

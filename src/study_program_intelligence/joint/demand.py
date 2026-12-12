@@ -72,9 +72,10 @@ def offers_of(u: pd.DataFrame, subject: str, level: str) -> pd.DataFrame:
     return u[(u["level"] == level) & u["subj"].map(lambda xs: subject in xs) & ~u["is_oth"].astype(bool)]
 
 
-def demand() -> tuple[pd.DataFrame, dict]:
-    w = pd.read_csv(OUT / "walk.csv", keep_default_na=False)
-    w = w[w["status"] == "checked"]
+def demand(w: pd.DataFrame | None = None) -> tuple[pd.DataFrame, dict]:
+    if w is None:
+        w = pd.read_csv(OUT / "walk.csv", keep_default_na=False)
+    w = w[w["status"] == "checked"].astype({"a candidate": str})
     with warnings.catch_warnings():
         warnings.simplefilter("ignore")
         b = route_b().set_index("kind")

@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0846,E1,E046+E047,E046,yes,no,no,no,"E046+E047 Elektronische Bauelemente und Schaltungstechnik 1+2 cover diodes, transistors, analog circuits, op-amp circuits"
+J0848,no,,T116,yes,no,no,no,"T116 Grundlagen der Informationssicherheit & Funktionalen Sicherheit names the topic; E166 covers only process, versioning and test basics, not MISRA/CERT-C, safe architectures or verification"
+J0849,no,,E123,yes,no,no,no,E123 Medien/UX-UI Projekte is a team media project module without fixed content; game/playful-system design content is not in any EMI module
+J0851,E1,E112,E112,yes,no,no,no,"E112 Machine Learning 1 covers supervised/unsupervised learning, regression, classification, model evaluation with libraries"
+J0852,E1,E018,E018,yes,no,no,no,"E018 Betriebssysteme covers structure, processes, threads, IPC, memory management with Linux practical"
+J0853,E1,E087,E087,yes,no,no,no,E087 Informatik 2 teaches object-oriented modelling and C++ incl. standard library
+J0854,no,,E045,yes,no,no,yes,"E045 Elektrische Messtechnik covers measurement chains, errors and ADC but not sensor correction and sensor types; E2 with E045+E030 also defensible"
+J0855,no,,E198,no,no,no,yes,"E198 Werkstofftechnik (3 ECTS) covers structure-property basics, not metals/glass/ceramics/plastics classes for vehicles; materials science is not clearly an EMI field"
+J0856,no,,none,yes,no,no,no,"no EMI module is about quantum mechanics; E155 Quantum Computing covers only algorithms, E135 Physik classical physics"
+J0857,no,,E173,yes,no,no,yes,"E173 Stochastik covers the probability half; numerics (stability, integration, root finding) only partly in E063; E2 with E173+E063 defensible"
+J0858,E1,E003,E003,yes,no,no,no,free elective slot; EMI offers elective modules (E003 Allgemeines Wahlpflichtmodul 1)
+J0859,E1,E003,E003,yes,no,no,no,free elective slot; EMI offers elective modules (E003 Allgemeines Wahlpflichtmodul 1)
+J0860,no,,E083,yes,no,no,yes,"thin description; E083 Human Centered Design covers user-centred UX design but not experience design of services, events, environments"
+J0861,E2,E178,E178,yes,no,no,no,"E178 Symbolische KI 2 covers agents, search, logic, knowledge representation, planning; uncertainty and ML would be added"
+J0862,E1,E053,E053,yes,no,no,no,"E053 Embedded Systems covers microcontroller structure, assembler and C programming, peripherals, interrupts"
+J0863,E1,E001,E001,yes,no,no,no,"E001 Algorithmen & Datenstrukturen covers complexity, design techniques, data structures, sorting, trees, graphs"
+J0865,no,,E190,yes,no,no,no,"E190 Visual Computing teaches 3D modelling, texturing, lighting, rendering but not game environment design"
+J0866,no,,T010,yes,yes,no,yes,"T010 Anwendungsorientierte 3D-Modellierung und Animation names the topic; motion capture, IK and Unreal animation are not in E190/E073; optical MoCap system not in the lab list"
+J0868,E1,E128,E128,yes,no,no,no,"E128 Mensch-Computer-Interaktion covers HCI, usability, human perception, norms and guidelines"
+J0869,E2,E087,E087,yes,no,no,no,"E087 Informatik 2 covers OOP in C++, STL, tools, version control, TDD; building libraries, make, packaging, profiling to add"
+J0870,E1,E049,E049,yes,no,no,no,"E049 Elektrotechnik 1 covers DC networks, network analysis, energy and power, fields and capacitors"
+J0872,E2,E043+E075,E043,yes,no,no,no,"E043 Systemtheorie (LTI, transfer functions, frequency response) plus E075 (Fourier, spectra) cover most; Laplace/Bode depth to add"
+J0873,E2,E081+E193,E081,yes,no,no,yes,E081 Grundlagen Gestaltung and E193 Visuelle Konzeption und Skizze cover design process and analog sketching; plastic modelling may need adding; E1 also defensible
+J0874,no,,none,yes,no,no,yes,"medical robotics (surgical robots, patient models) is in no EMI module; E162 Robotik is general robotics, topic E162 also defensible"
+J0875,no,,E019,no,no,no,no,E019 Betriebswirtschaftliche Grundlagen covers accounting and finance only as one part; bookkeeping and investment calculation in depth are missing
+J0876,E1,E060,E060,no,no,yes,no,technical English B2; E060 Foreign Language 1 is an English/German course B2/C1 with technical texts
+J0877,no,,none,yes,no,no,no,"no EMI module or subject on linear optimisation, simplex or duality"
+J0878,E1,E087,E087,yes,no,no,no,"E087 Informatik 2 covers modern C++, standard library, design patterns, OOP"
+J0879,E2,E051+E050,E051,yes,no,no,no,"E051 Elektrotechnik 3 (transfer functions, two-ports, transients) and E050 (transformers) cover most; state-space and signal flow to add"
+J0880,no,,E116,yes,no,no,yes,E116 Mathematik 1 has linear algebra as half; analytic geometry and full LA not in one or two EMI modules; E2 with E119+E121 defensible
+J0881,no,,none,yes,no,no,yes,"thin description; methods and discourses of art, science and play are in no EMI module (E090, E056 are ethics)"
+J0883,no,,T094,yes,no,no,yes,"T094 Fotodesign names the topic; E076 and E037 cover camera, light and image editing but not studio photography; E2 defensible"
+J0884,no,,E155,yes,no,no,no,"E155 Quantum Computing is an introduction to quantum algorithms; QUBO, QAOA, annealing and QML are advanced additions"
+J0886,E1,E086,E086,yes,no,no,no,"E086 Informatik 1 teaches C programming with data types, control structures, functions"
+J0888,no,,E198,yes,no,no,no,"E198 Werkstofftechnik covers atomic structure, bands, crystals, semiconductors at basic level; phonons, superconductivity, topological materials missing"
+J0889,E2,E045,E045,yes,no,no,no,"E045 Elektrische Messtechnik covers measurement methods, errors, instruments, circuits; the op-amp design emphasis would be added"
+J0890,no,,E155,yes,no,no,no,"E155 Quantum Computing covers quantum algorithms only; qubit hardware, error correction and architectures are missing"
+J0891,E1,E120+E121,E120,yes,no,no,no,"E120 (integration, ODEs, eigenvalues) plus E121 (series, Taylor, Fourier, linear algebra) cover the content"
+J0892,E2,E102,E102,yes,no,no,no,E102 KI Projekt Gaming covers game AI theory and implementing intelligent agents in games; classical movement/decision algorithms partly to add
+J0893,E1,E003,E003,yes,no,no,no,free elective slot; EMI offers elective modules (E003 Allgemeines Wahlpflichtmodul 1)

@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0894,no,,none,no,no,yes,no,"Study-skills/self-organisation course (time planning, learning methods); no EMI module teaches this; soft skill so general"
+J0895,no,,E049,yes,no,no,yes,"Electrodynamics part (fields, induction) in E049 Elektrotechnik 1 and optics basics in E132, but Maxwell equations, EM waves, interference not shown; physics-level experimental course; E2 E049+E132 equally defensible so cautious no"
+J0897,no,,E135,yes,no,no,yes,E135 Physik covers mechanics incl. rigid bodies but its text is cut; coupled oscillations/waves/acoustics and thermodynamics not shown in any EMI module
+J0898,E2,E046+E047,E046,yes,no,no,no,"E046/E047 Elektronische Bauelemente und Schaltungstechnik 1+2 cover components, diodes/transistors, analog circuit design and analysis; feedback amplifier/Miller detail not shown"
+J0899,no,,E162,yes,no,no,no,"E162 Robotik covers robot kinematics and programming but not arm dynamics, motion/force/impedance control; advanced second course"
+J0900,no,,none,yes,no,no,no,"Finite element method and numerical PDE solution; E165 Simulation dynamischer Systeme is Matlab/Simulink ODE simulation, not FEM; no EMI module has FEM as main topic"
+J0901,no,,E092,yes,no,no,yes,"Lossless coding (Huffman, LZW) in E092 Informationstheorie und Codierung, formats in E078; JPEG/MPEG implementation and media security not covered; E2 E092+E078 equally defensible so cautious no"
+J0902,no,,none,yes,no,no,no,"Game level design with level editor and scripting; E102 KI Projekt Gaming is a game project with AI opponents, not level design"
+J0903,E1,E037,E037,yes,no,no,no,"E037 Digitale Bildbearbeitung teaches professional image editing, retouching, alienation and compositing with editing tools; same content"
+J0904,E2,E199,E199,yes,no,yes,yes,"Proseminar content is reading/researching literature, citing, presenting; E199 Wissenschaftliches Arbeiten covers citing, writing, presenting and discussing; topic-specific embedded part varies; academic-skills module so general"
+J0905,no,,none,yes,no,no,no,"Game mechanics, progression, balancing and reward systems; no EMI module or timetable subject on game design"
+J0906,E2,E135,E135,yes,no,no,yes,"E135 Physik covers technical mechanics statics and dynamics (point-mass dynamics); oscillation part not visible because E135 text is cut, so E2 not E1"
+J0907,E2,E122+E107,E122,yes,no,no,no,"E122 Mechatronische Systeme covers definition, components and holistic development of mechatronic systems; E107 Konstruktion covers design basics, construction materials and 2D/3D drawings; deep material load limits only partly"
+J0908,no,,none,no,no,no,yes,"Medical device regulation (MPG, ISO 13485), risk analysis, clinical studies, radiation/MRI safety; only laser protection passes in E132; regulatory medical field so parent_field no (arguable)"
+J0909,E2,E195,E195,yes,no,no,no,"E195 Web Client Technologien covers HTML, CSS, JavaScript, HTTP and web design; database integration and web techniques for games not included"
+J0910,no,,T240,yes,no,no,no,"Theoretical distributed algorithms (global states, agreement, fault tolerance, impossibility); E022 and E148 only touch distributed data/apps; timetable T240 Technologien verteilter Systeme has the main topic"
+J0911,no,,none,no,no,no,no,General and inorganic chemistry; E198 Werkstofftechnik only touches atom model and bonding; chemistry is another science
+J0913,E2,E158,E158,yes,no,no,no,"E158 Regelungstechnik covers frequency response, stability, frequency-response and root-locus controller design; digital control basics not shown"
+J0916,no,,E102,yes,no,no,yes,Game-play prototyping with a game engine; E102 KI Projekt Gaming has computer-game programming in a team but centred on AI opponents; description thin
+J0917,no,,E012,yes,no,no,yes,"Building automation (automation pyramid, PLC, KNX/BACnet/DALI, building management); E012 Automatisierungstechnik Grundlagen has automation systems and control levels but not building-specific buses; KNX/BACnet lab kit not in EMI lab list (lab marked no, uncertain)"
+J0918,E2,E116+E118,E116,yes,no,no,no,"E116 Mathematik 1 covers sets, functions, sequences, differentiation, integration with proofs; E118 Mathematik 3 covers series and Taylor; parameter integrals and some proof depth not shown"
+J0919,E1,E043,E043,yes,no,no,no,"E043 Einführung in die Systemtheorie und Regelungstechnik covers block diagrams, ODE/transfer functions, control structures, stability and simple controller design"
+J0921,E1,E026,E026,yes,no,no,no,E026 Computernetzwerke covers ISO/OSI layers and protocols of each layer with lab; same content
+J0922,no,,none,yes,no,no,no,"Game design documents, narrative, characters, mechanics; no EMI module or timetable subject on game design"
+J0923,E1,E120,E120,yes,no,no,no,E120 Mathematik fuer Ingenieure 2 covers integration of harder integrands and solution methods for ordinary differential equations
+J0925,E2,E180+E002,E180,yes,no,no,no,"E180 Theoretische Informatik fuer Ingenieure covers information representation, number systems, coding, automata and formal languages; E002 covers algorithms and data structures; compiling and software development overview missing"
+J0926,no,,E175,no,no,no,yes,"Content-free interdisciplinary concept/realisation project; E175 Studiengangspezifisches Projekt is project work in EIT, not interdisciplinary; field not stated so parent_field no"
+J0928,no,,E002,yes,no,no,yes,"Competitive programming practice; algorithm patterns and design techniques in E002 Algorithmen und Datenstrukturen, paradigms in E146/E150, but contest-style practice and optimisation methods not taught as such"
+J0929,no,,none,no,no,yes,yes,"Mostly learning strategies, self/time management, creativity techniques; robotics intro part is in E161 Robotics Starter but under half; study-skills module so general"
+J0930,E2,E080,E080,yes,no,no,no,"E080 Grundlagen elektrischer Maschinen und Antriebe covers magnetic circuits, DC/three-phase machines and operating behaviour; speed and torque control not shown"
+J0932,E2,E030+E031,E030,yes,no,no,no,E030 Cyberphysische Systeme 1 builds sensor/actuator/microcontroller systems tested on a robot; E031 adds system design of complex CPS in teams; vehicle mechanics and competition not included
+J0933,E1,E049+E050,E050,yes,no,no,no,"E049 Elektrotechnik 1 covers magnetic fields and induction; E050 Elektrotechnik 2 covers AC quantities, complex calculation, AC networks and power with lab"
+J0934,E2,E060,E060,no,no,yes,no,Technical-language course B2/C1; E060 Foreign Language 1 offers German or English B2/C1 with technical texts; French/Russian/Spanish options not offered by EMI
+J0935,E2,E086+E146,E146,yes,no,no,no,"E086 Informatik 1 covers C programming, data structures, algorithms and runtime; E146 Programmieren fuer KI 1 covers Python, recursion, OOP and runtime analysis; propositional logic and finite automata missing"
+J0936,E2,E028,E028,yes,no,no,yes,"E028 Creative Coding covers informatics basics, programming of graphics, animation and interaction; simple games not explicit; description thin"
+J0938,no,,none,yes,no,no,no,"Event-based architectures, complex event processing, publish-subscribe; no EMI module or timetable subject on this"
+J0940,E1,E043,E043,yes,no,no,no,"Same topic as Regelungstechnik 1: E043 Einfuehrung in die Systemtheorie und Regelungstechnik covers block diagrams, linearisation, stability, controller design and frequency responses"
+J0942,no,,T057,yes,no,no,no,"Broad digital production overview (process modelling, CAD, OPC UA/MQTT, EtherCAT, ERP/MES/PLC, industrial robots); spread over E012/E171/E077 but no one or two cover two thirds; timetable T057 Digitale Modellfabrik has the main topic"
+J0943,E2,E166,E166,yes,no,no,no,"E166 Software Engineering 1 covers process models, versioning, requirements, OOA/OOD, patterns and testing; formal methods and program verification emphasis missing"
+J0944,E1,E169,E169,yes,no,no,no,E169 Software-Projekt is a team software development project following a process with all roles taken by students; same content

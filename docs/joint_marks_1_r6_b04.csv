@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0945,E1,E016,E016,yes,no,yes,no,"E016 Bachelorseminar teaches scientific working, structure and time planning of a bachelor thesis, research and writing: same content; academic-writing module so general"
+J0947,no,,E193,yes,no,no,no,Main topic is developing visual concepts (E193 Visuelle Konzeption und Skizze); application to game genres / production design not taught at EMI
+J0948,E2,E175,E175,yes,no,no,no,Team project module with scientific documentation and presentation = E175 Studiengangspezifisches Projekt (EIT field); embedded-systems topic and literature research need adapting
+J0949,E2,E158+E165,E158,yes,no,no,no,"E158 Regelungstechnik (root locus, state space description) + E165 Simulation dynamischer Systeme (Matlab/Simulink, discrete systems) cover most; switching controllers and state-feedback design missing"
+J0950,E2,E175,E175,yes,no,no,no,"Generic team project with plan, documentation and presentation = E175 Studiengangspezifisches Projekt; topics come from the programme so part must change"
+J0951,no,,T240,yes,no,no,no,"Main topic distributed systems = timetable T240 Technologien verteilter Systeme; E148 (client-server, distributed Java apps) and E026 (OSI) cover only parts, consistency models and P2P missing"
+J0952,no,,E158,yes,no,no,no,"Advanced control (MIMO, observers, Riccati/Kalman, MPC) beyond introductory E158 Regelungstechnik, which is the topic"
+J0953,E2,E061,E061,no,no,yes,yes,AWP general elective slot (languages and other general areas); EMI offers language electives E061 Foreign Language 2 (courses of language centre / VHB) but not the other AWP areas
+J0955,E1,E040,E040,yes,no,no,no,"E040 Digitaltechnik: Boolean algebra, KV/minimisation, Moore/Mealy automata, VHDL on FPGAs, simulation and test - same content and level"
+J0956,E2,E053+E041,E053,yes,no,no,no,"Microcomputer/embedded programming in C, peripherals = E053 Embedded Systems; real-time OS = E041 Echtzeitbetriebssysteme; C++ OOP and IoT parts missing; second part (EMI5102) truncated in the text"
+J0958,E2,E152,E152,no,no,no,no,"E152 Projektmanagement & Agile Entwicklungsmethoden: classical PM, Netzplantechnik, initiation, risks, planning, Scrum; PMBoK, cost/personnel management and utility analysis missing; management field"
+J0959,no,,none,yes,no,no,no,"Quantum sensing and quantum communication (metrology, QKD) is not the main topic of any EMI module; E155 Quantum Computing is about quantum algorithms"
+J0960,no,,E190,yes,no,no,no,"Main topic 3D computer graphics = E190 Visual Computing (CGI, shading, rendering) but E190 is tool-based production; OpenGL pipeline and shader programming in C++ not taught"
+J0961,no,,none,yes,no,no,no,Analysis of digital games as sign systems (game studies); no EMI module or timetable subject has this main topic
+J0962,E2,E034,E034,yes,no,no,no,"E034 Datenbanksysteme: relational DB, ER design, SQL, normalisation, data security; transaction management and physical data organisation missing"
+J0964,no,,none,no,no,yes,yes,"Service learning: civic/community work with reflective report, studium-generale type; no EMI module (E140 Praxismodul is industry practice)"
+J0966,no,,none,yes,no,no,yes,"Medical imaging physics (CT, MRI, ultrasound, nuclear medicine); no EMI module has it as main topic; E025/E037 image processing only a small part; practicals may need imaging equipment"
+J0967,no,,none,yes,no,no,no,"Continuous optimisation (convexity, LP/QP, gradient methods) is not the main topic of any EMI module or timetable subject"
+J0968,no,,none,yes,no,no,yes,"Electromagnetic compatibility (coupling, standards, EMC design) not in any EMI module or timetable subject; emission/immunity tests may need EMC test equipment"
+J0969,no,,E102,yes,no,no,no,"Game development with a game engine; E102 KI Projekt Gaming (team game development, AI opponents) is the topic but does not teach engine components systematically"
+J0970,E2,E025,E025,yes,no,no,no,"E025 Computer Vision: digital image, filtering, analysis, choice of cameras, lighting and software for image-processing systems; lighting photometry and lens calculations only partly (E132 optics)"
+J0971,no,,E013,yes,no,no,yes,"E013 Autonome Mobile Systeme covers mobile robot structure and path planning/control; vehicle space requirement (tugger trains) and safety engineering/standards missing, about half to two thirds"
+J0972,no,,none,yes,no,no,yes,"Gamification and serious games in healthcare (game design, didactics, study design); no EMI module has it as main topic; mixed field"
+J0974,no,,E102,yes,no,no,yes,"Group game project with Unity/Unreal; E102 KI Projekt Gaming is a team game project but centred on AI opponents, so E2 and no equally defensible"
+J0975,E2,E045,E045,yes,no,no,no,"E045 Elektrische Messtechnik: measurement basics, errors, measuring circuits, time/frequency, AD/DA, electrical and non-electrical quantities; sensor detail and signals/systems theory partly extra"
+J0976,no,,E173,yes,no,no,yes,"Probability theory part = E173 Stochastik; random processes, autocorrelation, PSD, ergodicity, Markov processes not taught (about half covered)"
+J0977,no,,none,yes,yes,no,yes,"Cleanroom course (PVD, CVD, lithography, etching) needs a microsystems cleanroom; EMI lab list has Mikrosystemtechnik but not stated as cleanroom"
+J0978,E2,E117,E117,yes,no,no,no,"E117 Mathematik 2: discrete maths, relations, algebraic structures, graphs, graph algorithms, modular arithmetic; counting methods and computational geometry missing"
+J0979,no,,E198,no,no,no,yes,"E198 Werkstofftechnik (3 ECTS) covers atomic structure, crystals, alloys, conductivity, magnetism; steels, plastics, ceramics processing, thermodynamics and corrosion missing; materials science is borderline to EMI fields"
+J0980,E2,E061,E061,no,no,yes,yes,AWP general elective slot (same as AWP 2); EMI language electives E061 Foreign Language 2 match only the language part
+J0981,E2,E149+E150,E149,yes,no,no,no,"E149 Programmierung 1 (procedural) + E150 Programmierung 2 (OO, inheritance, polymorphism) cover the core; functional style, regex/automata/parsers/interpreters and ethics missing"
+J0982,no,,E026,yes,no,no,no,"Automotive networks (CAN, automotive Ethernet, TSN, LIN); E026 Computernetzwerke (OSI, IP/UDP/TCP) is the topic but vehicle bus systems are not taught"
+J0983,E2,E046+E198,E046,yes,no,no,no,"E046 Elektronische Bauelemente und Schaltungstechnik 1 (structure, properties of active/passive devices) + E198 Werkstofftechnik (band model, semiconductors, PN junction); detailed carrier-transport physics partly missing"
+J0984,no,,none,yes,no,no,no,"Game design fundamentals (gameplay, mechanics, game history); no EMI module has it as main topic"
+J0987,E2,E152,E152,no,no,no,no,"E152 Projektmanagement & Agile Entwicklungsmethoden: Pflichtenheft, planning, Netzplan, milestones, documentation; cost calculation and offer preparation missing; management field"
+J0989,E1,E043,E043,yes,no,no,no,"E043 Einfuehrung in die Systemtheorie und Regelungstechnik: dynamic systems by DE, transfer function, block diagrams, stability, controller synthesis - same content and level"
+J0990,no,,none,yes,no,no,yes,Experimental game design; description too thin; no EMI module has game design as main topic
+J0991,no,,E102,yes,no,no,no,Game engines and prototype development; E102 KI Projekt Gaming is the topic (team game development) but engine technology is not taught systematically
+J0992,E1,E041,E041,yes,no,no,no,"E041 Echtzeitbetriebssysteme: RTOS structure, hard real-time scheduling, synchronisation and communication, implementation on embedded systems - same content"
+J0993,E2,E124+E182,E124,yes,no,no,no,"E124 Mediengestaltung (colour, gestalt, typography basics, UI design) + E182 Typografie und Layout (typography, Illustrator); icons/logo for games extra"
