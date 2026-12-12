@@ -76,7 +76,8 @@ of a real programme of that kind at another German university. The offer is chos
 the subject, it is full-time, it is at a university of applied sciences where possible, and it lies as close to OTH
 as possible; at most five offers are tried. A handbook is usable if it is current, public and describes at least
 80\,\% of the programme's credits. Candidates that pass on their first handbook get a second one from a different
-university and must pass on both. The main set uses 36 handbooks (Appendix, Table~\ref{tab:references}).
+university where a public handbook exists, and must then pass on both. The main set uses 36 handbooks (Appendix,
+Table~\ref{tab:references}); Systems Engineering and Business Analytics rest on one handbook each.
 
 \begin{decision}{judge programmes by real module handbooks}
 \textbf{Why:} similar names can hide different content; two programmes called ``Medientechnik'' can be mostly
@@ -97,8 +98,10 @@ module whose topic EMI already teaches counts).
 
 \begin{itemize}
   \item 1{,}430 module rows in the main set: 642 from the funnel's earlier marking and 788 new rows.
-  \item A first reader marks every row; a second, blind reader marks every row of handbooks near a pass and 10 drawn
-        rows of the others (659 rows); a third reader settles the 107 rows on which the two differed.
+  \item The funnel's 642 rows were marked earlier by two readers, a third reader and a consistency pass. Of the 788
+        new rows, a first reader marks every row; a second, blind reader marks every row of handbooks near a pass, 10
+        drawn rows of the others and every row the first reader flagged as unsure (659 rows); a third reader settles the
+        107 rows on which the two differed.
   \item Calibration: 40 rows of the earlier marking were marked again in the new format; 85\,\% gave the same result
         (the target set beforehand was 85\,\%).
 \end{itemize}
@@ -165,17 +168,22 @@ No university publishes first-year numbers per programme, so class size is estim
   \item \textbf{German first-years} come from the funnel's distance model: the German first-years of the programme's
         subjects in Bavaria per Bavarian programme, adjusted for where competing programmes lie relative to the
         school leavers around Amberg and Weiden (a Huff model \cite{huff1963}).
-  \item \textbf{International first-years} do not choose by distance from home. They are added as the German number times
-        the foreign share of first-years in the same subjects in Bavaria, corrected by OTH's attractiveness to foreign
-        students. At OTH's Amberg campus there are 0.25 foreign students per German student, about the same as at the 30
-        Bavarian state universities of applied sciences (0.26), so the correction factor is 0.98.
+  \item \textbf{International first-years} do not choose by distance from home. With $f$ the foreign share of first-years
+        in the same subjects in Bavaria, they are added as German first-years $\times f/(1-f)\times k$, where $k$ corrects
+        for OTH's attractiveness to foreign students. EMI teaches at the Amberg campus, which has 0.25 foreign students per
+        German student, about the same as the 30 Bavarian state universities of applied sciences (0.26), so $k=0.98$.
+        Counting both OTH campuses (Weiden has many international students) would give 0.58 and $k=2.25$; we use the
+        Amberg value because the new programme would be taught there.
   \item \textbf{New to OTH} subtracts the share that would otherwise have studied at an existing OTH programme.
 \end{enumerate}
 
 Following the supervisor, the number is projected to 2032, when the first graduates would finish: German and
 international first-years each grow by their own yearly trend of 2019--2024 in Bavaria. Trends are capped at
 $\pm$10\,\% a year, because the series are short; the range runs from the low German trend with no international
-growth to the high trend.
+growth to the high trend. The range therefore covers the trend only, not the uncertainty of today's model value, and
+the central value lies at its top because most trends hit the cap. For Technische Informatik about 60\,\% of the 2032
+value comes from international growth held at the cap; counting German students only, it expects about 23 new to OTH
+in 2032.
 
 \begin{decision}{class size with international students, projected to 2032}
 \textbf{Why:} international students are a large and growing share of first-years in EMI's subjects, and the
@@ -238,12 +246,15 @@ is stable against reasonable changes of the weights.
 Many steps contain a choice that could have been made differently. We test them in three ways:
 \begin{enumerate}
   \item \textbf{One rule at a time:} 18 alternative rules (Table~\ref{tab:sensitivities}).
-  \item \textbf{All rules at once:} 2{,}000 random rule sets that change marking reading, offered or all modules, staff
-        limit, band ends, minimum class, demand trend, job measure, students counted and weights together.
+  \item \textbf{All rules at once:} 2{,}000 random rule sets that change marking reading, credit reading, electives,
+        offered or all modules, staff limit, band ends, the upper-end test, minimum class, demand trend, job measure,
+        students counted, the weight of new expertise and the weights together.
   \item \textbf{Independent review:} a reviewer with no part in the analysis recomputed every candidate's figures, gates,
-        scores and weight draws from the result tables and found no mismatch; one bug it found (German-only demand) was
-        fixed and two settings it found unwritten (the draw concentration and the trend cap) were written down and are
-        reported with alternatives.
+        scores and weight draws from the result tables and found no mismatch. One bug it found (German-only demand) was
+        fixed. Two settings were in the code but not in the written rules: the concentration of the weight draws (50, as
+        in the cross-check's Monte Carlo; with 20, the value written for the sweep, Technische Informatik is first in
+        80.3\,\%) and the trend cap of 10\,\%; both were recorded in the decision log after the review and are reported with
+        alternatives. Its other remarks are discussed as limitations (Section~\ref{sec:limits}).
 \end{enumerate}
 
 \section{Two Side Questions}
@@ -252,6 +263,7 @@ Many steps contain a choice that could have been made differently. We test them 
 asked whether there is something to learn from them. We compared first-years per programme by region and looked for
 published evidence on why students choose a distant university (Section~\ref{sec:north}).
 
-\textbf{Emerging technologies.} Fast-moving fields such as robotics or embedded systems have small student pools today
-and did not reach the 21 candidates. At the team's request we tested them with the same gates in a side analysis,
+\textbf{Emerging technologies.} Fast-moving fields such as robotics or embedded systems did not reach the 21 candidates:
+they stood between positions 35 and 132 of the funnel's order, because their pre-scores on trend, competition or
+regional gap were lower, not always because their pools are small. At the team's request we tested them with the same gates in a side analysis,
 reported apart from the main decision (Section~\ref{sec:emerging}).

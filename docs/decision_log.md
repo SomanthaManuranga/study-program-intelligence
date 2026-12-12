@@ -781,3 +781,12 @@ Decision: one reader per row and the cautious reading for covers on modules not 
 emerging-technology handbooks; the main set keeps the full procedure.
 Reason: Soma asked to finish quickly with fewer agents.
 Decided by: Soma.
+
+## 2026-12-12: Two settings of the version-2 decision written down after the review
+Decision: (1) the 10,000 weight draws use a Dirichlet concentration of 50, as in the cross-check's agreed Monte Carlo
+(configs/crosscheck_rules.yaml); the written rule did not name a value, and the sweep's 20 is reported next to it
+(Technische Informatik 93.9 % at 50, 80.3 % at 20). (2) The 2032 projection caps the yearly trends at +-10 %; it was
+in the code only; caps of 5 % and no cap are reported as sensitivities. Both were set before the results, but written
+down only after the independent review found them unwritten.
+Reason: the review of the version-2 results.
+Decided by: Claude, reported to Soma.
