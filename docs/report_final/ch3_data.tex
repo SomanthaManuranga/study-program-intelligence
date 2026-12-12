@@ -1,0 +1,44 @@
+\chapter{Data}
+\label{ch:data}
+
+\section{Data Sources}
+
+All data are publicly available (Table~\ref{tab:data}). Web documents were retrieved in accordance with the sites'
+robots.txt rules; documents behind a login or excluded by robots.txt were not used.
+
+\begin{table}[htbp]\centering\small
+\caption{Data sources and their use in the analysis.}\label{tab:data}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.0cm}}
+\toprule
+Source & Content & Use\\
+\midrule
+National catalogue of study programmes \cite{hochschulkompass} & all programmes with university, location, degree, study form and subjects & candidate generation, competition\\
+Destatis student statistics \cite{destatis21311,destatis21321} & first-years and graduates by subject, federal state and nationality, 2019--2024; students by university & demand, trends, regional comparison\\
+Module handbooks of other universities \cite{handbooks} & modules with credits and content & curriculum fit\\
+EMI module handbooks; EMI timetables, summer 2026 and winter 2026/27 & courses taught and actually offered by EMI & curriculum fit\\
+BIBB-IAB projections, wave 8 \cite{qube8} & labour demand by occupation group, 2023, 2030, 2040 & labour-market prospects\\
+Employment statistics of the Federal Employment Agency \cite{baemployment} & employees by occupation group, 2021--2025 & supporting evidence\\
+Job board of the Federal Employment Agency & job advertisements on one day & supporting evidence\\
+DAAD/DZHW, CHE, Bavarian parliament \cite{daad2026,che16,landtag7884} & international students, distance to place of study & regional comparison\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The catalogue contains 12{,}069 full-time bachelor and master offers in Germany after teacher-training programmes are
+excluded. Of these, 728 (6.0\,\%) are labelled full-time but list a study model for students in employment
+(``berufsbegleitend''); they are treated as part-time.
+
+\section{Data Quality and Limitations}
+
+Four properties of the data shape the design of the analysis:
+
+\begin{itemize}
+  \item \textbf{No programme-level intake data.} First-year numbers exist only by subject, so class sizes are model
+        estimates.
+  \item \textbf{Subject pools.} A new programme draws from the students of one or more statistical subjects (for example
+        ``Informatik''), which also feed other programmes.
+  \item \textbf{Occupations, not graduate jobs.} The labour projections cover all persons employed in an occupation,
+        regardless of qualification, and are available for Germany only.
+  \item \textbf{Two semesters of timetables.} Courses taught every other year may be missing from the list of offered
+        courses.
+\end{itemize}
