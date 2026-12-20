@@ -797,3 +797,10 @@ How: `joint.frame2` run with the version 2 rules unchanged, the candidate list i
 Result: 5 of 7 pass; IT-Sicherheit BA is first (4.35; Data Science BA 3.40, Elektrotechnik BA 3.34), first in over 99 % of the weight draws (97.8 % at concentration 20), clearly first in 15 of 18 single-rule changes and in 51 % of 2,000 rule sets (no passer in 31 %). With no new staff it fails (5 credits of IT law) and Data Science BA is the only passer.
 Difference to the report: Technische Informatik BA was nominated by route B only, so it is not in this list; with both routes it is first (4.31 against 4.00). The last slide says so.
 Decided by: Soma.
+
+## 2026-12-20: Route A counts international students from Step 1
+Decision: the trend, the first-years and the students new to OTH in Step 1 of route A are German plus international, because the target group is both. Rules in `docs/criteria_route_a_total.md`, code `joint.route_a_total` and `joint.route_a_total_rank`, outputs `results/joint_v2_route_a_total/`. This replaces the entry above for the slides; the report is unchanged.
+Result: 175 kinds, first 20, 13 in EMI's field, 7 checked module by module, 5 pass. IT-Sicherheit BA 4.02, Embedded Systems BA 3.84, Elektrotechnik BA 2.92, Systems Engineering BA 2.40, Robotik und Automatisierung BA 2.23. IT-Sicherheit is first in 86.5 % of the weight draws (76.2 % at concentration 20), clearly first in 13 of 18 single-rule changes and in 40 % of 2,000 rule sets (no passer in 25 %).
+Embedded Systems BA leads with no new staff, under strict marking and, narrowly, without the student trend. Technische Informatik BA is at place 25 and not in the list.
+Limits: Embedded Systems and Robotik rest on one handbook and one AI reader each. Two candidates have no usable handbook. Four were not checked by module; none reaches first place in the best-case test, but Informations- und Elektrotechnik BA comes within 0.001 points (3.834 against 3.835), so its exclusion is the weakest one.
+Decided by: Soma.

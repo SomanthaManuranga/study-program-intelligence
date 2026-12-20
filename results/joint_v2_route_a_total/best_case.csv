@@ -1,0 +1,17 @@
+added,first,score,second,second score,best added,IT-Sicherheit first in draws,Embedded first,added first
+none,IT-Sicherheit | BA,4.022908525331535,E235 Embedded Systems | BA,3.8390761478038873,,0.8649,0.1351,0.0
+N332 Elektromobilität | BA,IT-Sicherheit | BA,3.834796951641112,E235 Embedded Systems | BA,3.5985987717254746,2.8796925217360823,0.9164,0.0788,0.0048
+N187 Wirtschaftsingenieurwesen Elektrotechnik | BA,IT-Sicherheit | BA,3.834796951641112,E235 Embedded Systems | BA,3.5985987717254746,3.3912831464036484,0.8547,0.0364,0.1089
+N368 Informations- und Elektrotechnik | BA,IT-Sicherheit | BA,3.834796951641112,E235 Embedded Systems | BA,3.5985987717254746,3.550127143573969,0.7715,0.0141,0.2144
+N438 Mechatronische Systeme | MA,IT-Sicherheit | BA,3.834796951641112,E235 Embedded Systems | BA,3.7226933771133224,2.8181454384564586,0.7883,0.2097,0.002
+N332 Elektromobilität | BA; N187 Wirtschaftsingenieurwesen Elektrotechnik | BA,IT-Sicherheit | BA,3.834796951641112,E235 Embedded Systems | BA,3.5985987717254746,3.3912831464036484,0.8547,0.0364,0.1089
+N332 Elektromobilität | BA; N368 Informations- und Elektrotechnik | BA,IT-Sicherheit | BA,3.834796951641112,E235 Embedded Systems | BA,3.5985987717254746,3.550127143573969,0.7715,0.0141,0.2144
+N332 Elektromobilität | BA; N438 Mechatronische Systeme | MA,IT-Sicherheit | BA,3.834796951641112,E235 Embedded Systems | BA,3.7226933771133224,3.1796516513831365,0.7816,0.1987,0.0197
+N187 Wirtschaftsingenieurwesen Elektrotechnik | BA; N368 Informations- und Elektrotechnik | BA,IT-Sicherheit | BA,3.834796951641112,E235 Embedded Systems | BA,3.5985987717254746,3.550127143573969,0.7685,0.0134,0.2181
+N187 Wirtschaftsingenieurwesen Elektrotechnik | BA; N438 Mechatronische Systeme | MA,IT-Sicherheit | BA,3.834796951641112,E235 Embedded Systems | BA,3.7226933771133224,3.616513605415693,0.673,0.0821,0.2449
+N368 Informations- und Elektrotechnik | BA; N438 Mechatronische Systeme | MA,IT-Sicherheit | BA,3.834796951641112,N368 Informations- und Elektrotechnik | BA,3.834301634057525,3.834301634057525,0.4856,0.0162,0.4982
+N332 Elektromobilität | BA; N187 Wirtschaftsingenieurwesen Elektrotechnik | BA; N368 Informations- und Elektrotechnik | BA,IT-Sicherheit | BA,3.834796951641112,E235 Embedded Systems | BA,3.5985987717254746,3.550127143573969,0.7685,0.0134,0.2181
+N332 Elektromobilität | BA; N187 Wirtschaftsingenieurwesen Elektrotechnik | BA; N438 Mechatronische Systeme | MA,IT-Sicherheit | BA,3.834796951641112,E235 Embedded Systems | BA,3.7226933771133224,3.616513605415693,0.673,0.0821,0.2449
+N332 Elektromobilität | BA; N368 Informations- und Elektrotechnik | BA; N438 Mechatronische Systeme | MA,IT-Sicherheit | BA,3.834796951641112,N368 Informations- und Elektrotechnik | BA,3.834301634057525,3.834301634057525,0.4856,0.0162,0.4982
+N187 Wirtschaftsingenieurwesen Elektrotechnik | BA; N368 Informations- und Elektrotechnik | BA; N438 Mechatronische Systeme | MA,IT-Sicherheit | BA,3.834796951641112,N368 Informations- und Elektrotechnik | BA,3.834301634057525,3.834301634057525,0.4844,0.0158,0.4998
+N332 Elektromobilität | BA; N187 Wirtschaftsingenieurwesen Elektrotechnik | BA; N368 Informations- und Elektrotechnik | BA; N438 Mechatronische Systeme | MA,IT-Sicherheit | BA,3.834796951641112,N368 Informations- und Elektrotechnik | BA,3.834301634057525,3.834301634057525,0.4844,0.0158,0.4998

@@ -19,3 +19,19 @@ Informatik BA led (4.32 against 4.05 for IT-Sicherheit BA). The rule is the same
 
 Done when: the first score with German numbers reproduces the stored order exactly; every nominee is checked or has a
 recorded reason; the decision is run with the unchanged version 2 code.
+
+## Amendment before the decision run (20 Dec 2026)
+
+Step 1 gave 13 programmes in EMI's field among the first 20. Two have no usable public handbook. Seven were already
+checked module by module (five in the main analysis; Embedded Systems BA and Robotik und Automatisierung BA in the
+emerging-technology analysis, one handbook each). Four are new: Elektromobilität BA, Wirtschaftsingenieurwesen
+Elektrotechnik BA, Informations- und Elektrotechnik BA, Mechatronische Systeme MA.
+
+T4 is changed for these four: instead of the module check they get a best-case test. Each is given the best figures the
+tests allow (80 % already taught, 20 credits of new teaching, no new staff, no laboratory) with its own student estimate
+and its occupation groups by docs/joint_occupations_rule.md. If it still does not reach first place in any combination,
+the module check cannot change the winner, and the programme is reported as "not checked, cannot come first". If it
+does, it has to be checked. Seen before this amendment: the point scores of the seven and a first version of this test.
+
+Field marks set by the same AI reader rule, from titles only: Elektromobilität BA yes; Nachhaltige Materialtechnologie
+und Produktentwicklung BA no.

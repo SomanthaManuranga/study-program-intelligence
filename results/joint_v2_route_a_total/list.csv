@@ -1,0 +1,21 @@
+place,before,candidate,level,name,first-years,trend,validated,marks,field,reason
+1,11,211,BA,Umwelt- und Georessourcenmanagement; Georessourcenmanagement; Umweltmanagement; Umweltsysteme und Ressourcenmanagement; Climate Change Management and Engineering,52.7,3.7,True,no,False,outside EMI's field
+2,5,160,BA,elektrotechnik,51.1,-0.8,False,yes; no; yes,True,
+3,10,279,BA,Systems Engineering; Systems Engineering und Management; Systems Engineering (praxis- und berufsintegrierend); Systems Engineering for Manufacturing,71.5,2.4,False,partly,True,
+4,23,332,BA,Elektromobilität; Elektrotechnik und Elektromobilität; Elektrotechnik - Elektromobilität; Elektrotechnik; Elektromobilität und Fahrzeugelektrifizierung,46.6,-0.5,False,not marked,,field not marked
+5,1,256,BA,Stadtplanung; Stadtplanung und Städtebau; Stadt- und Regionalentwicklung; Architektur und Stadtplanung; Stadt- und Regionalplanung,77.9,7.2,False,no,False,outside EMI's field
+6,31,187,BA,Wirtschaftsingenieurwesen Elektrotechnik; Wirtschaftsingenieurwesen/Elektrotechnik; Wirtschaftsingenieurwesen - Elektrotechnik; Wirtschaftsingenieurwesen Elektrotechnik und Informationstechnik; Wirtschaftsingenieurwesen Elektro- und Informationstechnik,47.8,0.2,False,partly,True,
+7,2,159,BA,Cyber Security; Internet-Sicherheit; IT-Sicherheit; Informatik; Cyber Security Management,55.9,6.8,False,yes,True,
+8,3,342,BA,Business Analytics & Data Science; Data Science: Business Analytics; Data Science und Business Analytics (berufsbegleitend); Management and Data Science; Data Science & Business,108.4,-1.4,False,partly,True,
+9,4,193,BA,bauingenieurwesen,49.7,0.8,False,no; no,False,outside EMI's field
+10,8,736,MA,Elektrotechnik - Erneuerbare Energien und Systemtechnik (dt.-frz. Studiengang); Elektrotechnik (Dualer Studiengang); Elektrotechnik,40.0,-1.3,False,yes,True,
+11,36,659,BA,Maschinenbau Produktion; Produktionstechnik,50.9,2.2,False,no,False,outside EMI's field
+12,39,368,BA,"Electrical and Electronic Engineering, ISE; Electrical Engineering and Information Technology; Electrical Engineering; Electrical and Computer Engineering; Electronics Engineering",41.5,0.8,False,not marked; yes,True,
+13,7,22,BA,architektur,43.1,1.2,False,no,False,outside EMI's field
+14,15,438,MA,Mechatronische Systeme; Mechatronische Systementwicklung; Mechatronische und cyberphysische Systeme; Elektronische und Mechatronische Systeme; Mechatronische Systeme - Kooperatives Ingenieurstudium,21.0,-1.4,False,partly,True,
+15,48,235,BA,Embedded Systems; Embedded Systems Engineering; Embedded Systems - Aerospace Engineering; Embedded Systems - Automotive Engineering; Embedded and Autonomous Systems,75.3,2.0,False,yes,True,
+16,19,227,BA,Computational Engineering Science; Computational Engineering; Computational Methods in Engineering; Computational Science and Engineering (CSE); Computational Sciences in Engineering (CSE),37.6,5.4,False,partly; yes,True,
+17,6,425,MA,Business Analytics & AI; Analytics and Artificial Intelligence; Business Analytics & Econometrics; KI & Business Analytics; Analytics in Business and Financial Markets,45.7,6.0,False,partly,True,
+18,53,221,BA,Robotik und Automatisierung; Autonome Systeme; Automation and Robotics; Robotics; Robotik,37.1,0.4,False,not marked; yes; not marked,True,
+19,12,789,MA,Projektmanagement Bau; Projektmanagement,73.9,-0.9,False,no,False,outside EMI's field
+20,68,761,BA,Nachhaltige Materialtechnologie und Produktentwicklung; Materialien für Nachhaltigkeit; Nachhaltige Werkstofftechnik; Nachhaltige Materialien und verfahrenstechnische Prozesse,63.3,1.2,False,not marked,,field not marked
