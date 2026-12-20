@@ -790,3 +790,10 @@ in the code only; caps of 5 % and no cap are reported as sensitivities. Both wer
 down only after the independent review found them unwritten.
 Reason: the review of the version-2 results.
 Decided by: Claude, reported to Soma.
+
+## 2026-12-20: Presentation to the supervisor uses route A only
+Decision: the slides for the meeting on 21 Dec show one way of finding candidates, route A (grouping by meaning), because one route is easier to explain. The written report keeps both routes and its recommendation.
+How: `joint.frame2` run with the version 2 rules unchanged, the candidate list in `walk.csv` restricted to the 7 checked candidates nominated by route A (two of them also by route B). Outputs: `results/joint_v2_route_a/`.
+Result: 5 of 7 pass; IT-Sicherheit BA is first (4.35; Data Science BA 3.40, Elektrotechnik BA 3.34), first in over 99 % of the weight draws (97.8 % at concentration 20), clearly first in 15 of 18 single-rule changes and in 51 % of 2,000 rule sets (no passer in 31 %). With no new staff it fails (5 credits of IT law) and Data Science BA is the only passer.
+Difference to the report: Technische Informatik BA was nominated by route B only, so it is not in this list; with both routes it is first (4.31 against 4.00). The last slide says so.
+Decided by: Soma.

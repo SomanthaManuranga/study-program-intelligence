@@ -1,0 +1,522 @@
+{
+ "decision": {
+  "outcome": "recommend",
+  "rule": "first in at least 80 % of 10,000 weight draws (Dirichlet concentration 50, as in the cross-check's agreed Monte Carlo)",
+  "candidate": "IT-Sicherheit | BA",
+  "first in draws": 1.0,
+  "first in draws, concentration 20": 0.978,
+  "robust at both concentrations": true,
+  "passers": [
+   "IT-Sicherheit | BA",
+   "A160 elektrotechnik | BA",
+   "A279 Systems Engineering | BA",
+   "Datenwissenschaft, Data Science | BA",
+   "A308 Kommunikation und Soziale Medien | BA"
+  ],
+  "score": {
+   "IT-Sicherheit | BA": 4.354,
+   "Datenwissenschaft, Data Science | BA": 3.404,
+   "A160 elektrotechnik | BA": 3.344,
+   "A279 Systems Engineering | BA": 2.596,
+   "A308 Kommunikation und Soziale Medien | BA": 1.783
+  },
+  "first-years": 55.51298888142449,
+  "German first-years": 30.807563404766213,
+  "new to OTH": 47.19354972586105,
+  "new to OTH 2032": 77.00597519087438,
+  "new to OTH 2032 low": 49.85581606600536,
+  "new to OTH 2032 high": 77.1406366497637,
+  "overlap min": 0.5757575757575758,
+  "overlap max": 0.6114552114552118,
+  "N min": 59.10989010989014,
+  "N max": 65.0,
+  "X min": 5.0,
+  "X max": 5.000000000000002,
+  "current-staff load (prof.-eq., max)": 1.4444444444444444,
+  "new staff (prof.-eq., max)": 0.11111111111111115,
+  "largest share from one programme": 0.4532356532356534
+ },
+ "by variant": {
+  "version 2 (main)": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "A160 elektrotechnik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 4.354,
+    "Datenwissenschaft, Data Science | BA": 3.404,
+    "A160 elektrotechnik | BA": 3.344,
+    "A279 Systems Engineering | BA": 2.596,
+    "A308 Kommunikation und Soziale Medien | BA": 1.783
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 1.0,
+    "A160 elektrotechnik | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   },
+   "first in draws, concentration 20": {
+    "IT-Sicherheit | BA": 0.978,
+    "A160 elektrotechnik | BA": 0.021,
+    "Datenwissenschaft, Data Science | BA": 0.001,
+    "A279 Systems Engineering | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "all handbook modules (version 1 basis)": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 4.885,
+    "Datenwissenschaft, Data Science | BA": 3.607,
+    "A279 Systems Engineering | BA": 2.488,
+    "A308 Kommunikation und Soziale Medien | BA": 1.803
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 1.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "current staff only (no new staff, version 1 rule)": {
+   "passers": [
+    "Datenwissenschaft, Data Science | BA"
+   ],
+   "score": {
+    "Datenwissenschaft, Data Science | BA": 3.0
+   },
+   "first in draws": {
+    "Datenwissenschaft, Data Science | BA": 1.0
+   }
+  },
+  "new staff up to two professorships": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "A342 Business Analytics & Data Science | BA",
+    "A160 elektrotechnik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 4.439,
+    "Datenwissenschaft, Data Science | BA": 3.431,
+    "A160 elektrotechnik | BA": 3.344,
+    "A342 Business Analytics & Data Science | BA": 3.202,
+    "A279 Systems Engineering | BA": 2.776,
+    "A308 Kommunikation und Soziale Medien | BA": 2.004
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 1.0,
+    "A342 Business Analytics & Data Science | BA": 0.0,
+    "A160 elektrotechnik | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "new expertise counted once in feasibility": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "A160 elektrotechnik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 4.319,
+    "Datenwissenschaft, Data Science | BA": 3.354,
+    "A160 elektrotechnik | BA": 3.344,
+    "A279 Systems Engineering | BA": 2.487,
+    "A308 Kommunikation und Soziale Medien | BA": 1.829
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 0.999,
+    "A160 elektrotechnik | BA": 0.001,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "strict marking": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 4.555,
+    "Datenwissenschaft, Data Science | BA": 3.619,
+    "A279 Systems Engineering | BA": 2.628,
+    "A308 Kommunikation und Soziale Medien | BA": 1.647
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 1.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "electives as listed": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "Datenwissenschaft, Data Science | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 3.6,
+    "Datenwissenschaft, Data Science | BA": 2.4
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 0.985,
+    "Datenwissenschaft, Data Science | BA": 0.015
+   }
+  },
+  "credit-size reading": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "A160 elektrotechnik | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 3.5,
+    "A160 elektrotechnik | BA": 2.5
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 0.967,
+    "A160 elektrotechnik | BA": 0.033
+   }
+  },
+  "demand without trend (naive)": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "A160 elektrotechnik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 4.354,
+    "A160 elektrotechnik | BA": 3.843,
+    "Datenwissenschaft, Data Science | BA": 3.017,
+    "A279 Systems Engineering | BA": 2.837,
+    "A308 Kommunikation und Soziale Medien | BA": 1.783
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 0.966,
+    "A160 elektrotechnik | BA": 0.034,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "demand with half the trend": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "A160 elektrotechnik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 4.354,
+    "A160 elektrotechnik | BA": 3.488,
+    "Datenwissenschaft, Data Science | BA": 3.291,
+    "A279 Systems Engineering | BA": 2.665,
+    "A308 Kommunikation und Soziale Medien | BA": 1.783
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 0.998,
+    "A160 elektrotechnik | BA": 0.002,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "demand trend capped at 5 %/yr": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "A160 elektrotechnik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 4.354,
+    "A160 elektrotechnik | BA": 3.458,
+    "Datenwissenschaft, Data Science | BA": 3.342,
+    "A279 Systems Engineering | BA": 2.576,
+    "A308 Kommunikation und Soziale Medien | BA": 1.783
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 0.999,
+    "A160 elektrotechnik | BA": 0.001,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "demand trend without a cap": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "A160 elektrotechnik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 4.354,
+    "Datenwissenschaft, Data Science | BA": 3.445,
+    "A160 elektrotechnik | BA": 3.229,
+    "A279 Systems Engineering | BA": 2.402,
+    "A308 Kommunikation und Soziale Medien | BA": 1.783
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 1.0,
+    "A160 elektrotechnik | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "German students only": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "A160 elektrotechnik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 4.354,
+    "Datenwissenschaft, Data Science | BA": 3.264,
+    "A160 elektrotechnik | BA": 2.922,
+    "A279 Systems Engineering | BA": 2.245,
+    "A308 Kommunikation und Soziale Medien | BA": 1.783
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 1.0,
+    "A160 elektrotechnik | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "labour: historical trend instead of projection": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "A160 elektrotechnik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 4.354,
+    "A160 elektrotechnik | BA": 3.387,
+    "Datenwissenschaft, Data Science | BA": 3.172,
+    "A279 Systems Engineering | BA": 2.49,
+    "A308 Kommunikation und Soziale Medien | BA": 1.691
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 1.0,
+    "A160 elektrotechnik | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "labour: one-day job ads": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "A160 elektrotechnik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "A160 elektrotechnik | BA": 4.144,
+    "IT-Sicherheit | BA": 3.554,
+    "Datenwissenschaft, Data Science | BA": 2.755,
+    "A279 Systems Engineering | BA": 2.547,
+    "A308 Kommunikation und Soziale Medien | BA": 1.626
+   },
+   "first in draws": {
+    "A160 elektrotechnik | BA": 0.965,
+    "IT-Sicherheit | BA": 0.035,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "minimum class 15": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "A160 elektrotechnik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 4.354,
+    "Datenwissenschaft, Data Science | BA": 3.404,
+    "A160 elektrotechnik | BA": 3.344,
+    "A279 Systems Engineering | BA": 2.596,
+    "A308 Kommunikation und Soziale Medien | BA": 1.783
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 1.0,
+    "A160 elektrotechnik | BA": 0.0,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "minimum class 25": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "A160 elektrotechnik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 4.354,
+    "Datenwissenschaft, Data Science | BA": 3.404,
+    "A160 elektrotechnik | BA": 3.344,
+    "A279 Systems Engineering | BA": 2.596,
+    "A308 Kommunikation und Soziale Medien | BA": 1.783
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 0.999,
+    "A160 elektrotechnik | BA": 0.001,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "80 % end on one existing programme": {
+   "passers": [
+    "IT-Sicherheit | BA",
+    "A160 elektrotechnik | BA",
+    "A279 Systems Engineering | BA",
+    "Datenwissenschaft, Data Science | BA",
+    "A308 Kommunikation und Soziale Medien | BA"
+   ],
+   "score": {
+    "IT-Sicherheit | BA": 4.354,
+    "Datenwissenschaft, Data Science | BA": 3.404,
+    "A160 elektrotechnik | BA": 3.344,
+    "A279 Systems Engineering | BA": 2.596,
+    "A308 Kommunikation und Soziale Medien | BA": 1.783
+   },
+   "first in draws": {
+    "IT-Sicherheit | BA": 0.999,
+    "A160 elektrotechnik | BA": 0.001,
+    "A279 Systems Engineering | BA": 0.0,
+    "Datenwissenschaft, Data Science | BA": 0.0,
+    "A308 Kommunikation und Soziale Medien | BA": 0.0
+   }
+  },
+  "version 1 rules together": {
+   "passers": [
+    "Datenwissenschaft, Data Science | BA"
+   ],
+   "score": {
+    "Datenwissenschaft, Data Science | BA": 3.0
+   },
+   "first in draws": {
+    "Datenwissenschaft, Data Science | BA": 1.0
+   }
+  }
+ },
+ "professor's ranking (top 5)": {
+  "IT-Sicherheit | BA": {
+   "offers in Germany (full-time)": 15,
+   "offers within 150 km (full-time)": 3,
+   "rank: offered widely": 3.5,
+   "rank: none near Amberg": 2.5,
+   "professor's score": 6.0,
+   "demand value": 77.01
+  },
+  "A279 Systems Engineering | BA": {
+   "offers in Germany (full-time)": 2,
+   "offers within 150 km (full-time)": 0,
+   "rank: offered widely": 5.0,
+   "rank: none near Amberg": 1.0,
+   "professor's score": 6.0,
+   "demand value": 63.38
+  },
+  "Datenwissenschaft, Data Science | BA": {
+   "offers in Germany (full-time)": 53,
+   "offers within 150 km (full-time)": 20,
+   "rank: offered widely": 1.0,
+   "rank: none near Amberg": 5.0,
+   "professor's score": 6.0,
+   "demand value": 50.32
+  },
+  "A160 elektrotechnik | BA": {
+   "offers in Germany (full-time)": 34,
+   "offers within 150 km (full-time)": 4,
+   "rank: offered widely": 2.0,
+   "rank: none near Amberg": 4.0,
+   "professor's score": 6.0,
+   "demand value": 48.07
+  },
+  "A308 Kommunikation und Soziale Medien | BA": {
+   "offers in Germany (full-time)": 15,
+   "offers within 150 km (full-time)": 3,
+   "rank: offered widely": 3.5,
+   "rank: none near Amberg": 2.5,
+   "professor's score": 6.0,
+   "demand value": 25.64
+  }
+ },
+ "sweep (top 8)": {
+  "IT-Sicherheit | BA": {
+   "pass share": 0.634,
+   "win share": 0.508
+  },
+  "A160 elektrotechnik | BA": {
+   "pass share": 0.244,
+   "win share": 0.09
+  },
+  "Datenwissenschaft, Data Science | BA": {
+   "pass share": 0.374,
+   "win share": 0.048
+  },
+  "A342 Business Analytics & Data Science | BA": {
+   "pass share": 0.174,
+   "win share": 0.027
+  },
+  "A308 Kommunikation und Soziale Medien | BA": {
+   "pass share": 0.278,
+   "win share": 0.01
+  },
+  "A279 Systems Engineering | BA": {
+   "pass share": 0.2,
+   "win share": 0.005
+  },
+  "A227 Computational Engineering Science | BA": {
+   "pass share": 0.0,
+   "win share": 0.0
+  },
+  "no passer": {
+   "pass share": NaN,
+   "win share": 0.311
+  }
+ },
+ "labour measure available": {
+  "future": 21,
+  "history": 21,
+  "ads": 17
+ },
+ "candidates": 7
+}
