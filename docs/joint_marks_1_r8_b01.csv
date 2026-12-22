@@ -1,0 +1,62 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J1107,no,,none,no,no,no,no,"Health economics, radiology and nuclear medicine; no EMI module or subject"
+J1108,E1,E003,E003,yes,no,no,no,Open elective slot; EMI offers elective modules
+J1109,no,,none,no,no,no,no,Materials science and manufacturing processes; no offered EMI module (E198 is not offered)
+J1110,E2,E199+E169,E199,yes,no,no,no,Supervised project with scientific method; E199 scientific work and E169 team project
+J1111,E2,E150+E087,E150,yes,no,no,no,"Second programming course with GUI, threads and tests; other language"
+J1112,no,,none,yes,no,no,no,"Design, operation and monitoring of intelligent systems, digital twin; E112 teaches the methods only"
+J1113,E1,E169,E169,yes,no,no,no,Team software project from requirements to tested code
+J1114,E1,E003,E003,yes,no,no,no,Open elective slot; EMI offers elective modules
+J1115,no,,none,no,no,yes,no,Studium-generale slot
+J1116,no,,T239,yes,no,no,no,"Statics, kinematics and kinetics; timetable subject T239 Technische Mechanik"
+J1117,E1,E002,E002,yes,no,no,no,"Same content: complexity, design methods, standard data structures"
+J1118,no,,none,no,no,no,yes,Decision psychology and nudging; usability tools are a small part
+J1119,E1,E116+E117,E116,yes,no,no,no,"Linear algebra, logic and analysis taught in the two mathematics modules"
+J1120,E2,E112+E032,E112,yes,no,no,no,"Classification, dimension reduction and neural networks in E112, data preparation in E032"
+J1121,E1,E049,E049,yes,no,no,no,Direct-current networks and basic quantities
+J1122,E1,E135,E135,yes,no,no,no,"Electricity, waves, optics"
+J1123,E2,E079+E088,E079,yes,no,no,no,Logic circuits and number formats in E079; processor structure partly in E088
+J1124,E1,E003,E003,yes,no,no,no,Open elective slot; EMI offers elective modules
+J1125,E2,E086,E086,yes,no,no,no,Programming basics and object orientation; other language
+J1126,E1,E119,E119,yes,no,no,no,"Vectors, functions, differentiation and integration"
+J1127,E2,E045+E135,E045,yes,no,no,no,"Measurement errors and electrical measurement in E045, physics experiments in E135"
+J1128,E2,E045+E030,E045,yes,no,no,no,"Measuring chain in E045, sensors with a small computer in E030; data quality added"
+J1129,E2,E173,E173,yes,no,no,no,"Probability, descriptive and inferential statistics; medical study designs added"
+J1130,E2,E121+E006,E121,yes,no,no,no,"Differential equations, Fourier and Laplace transform; Matlab lab added"
+J1131,E1,E034,E034,yes,no,no,no,"Relational model, SQL, transactions"
+J1132,no,,none,no,no,no,no,"Mechanical product development, production and quality management"
+J1133,E2,E153,E153,no,no,yes,no,"Communication, project management and presentation"
+J1134,no,,none,no,no,no,yes,Medical documentation; the handbook gives no content
+J1135,no,,E107,no,no,no,no,Machine elements named in E107; strength of materials is missing
+J1136,E1,E179,E179,yes,no,no,no,"Formal languages, automata, computability"
+J1137,E1,E119+E120,E120,yes,no,no,no,"Linear equations, matrices, complex numbers, several variables"
+J1138,no,,E129,yes,no,no,no,"IoT devices and protocols in E129; provisioning, low code and dashboards are not taught"
+J1139,no,,none,no,no,no,no,"Medical terminology, anatomy, physiology"
+J1140,no,,T174,yes,no,no,no,Medical devices and biosignals; timetable subject T174 Medical Systems Engineering
+J1141,E2,E169+E030,E169,yes,no,no,no,Team project for a digital or mechatronic system with plan and documentation
+J1142,E1,E174+E023,E174,no,no,no,no,"Innovation management in E174, business models in E023"
+J1143,E1,E026,E026,yes,no,no,no,"Layer model, application, transport and network protocols"
+J1144,E2,E173+E165,E173,yes,no,no,no,"Statistics in E173, dynamic systems in E165"
+J1145,E1,E135,E135,yes,no,no,no,"Mechanics, waves, thermodynamics"
+J1146,E1,E003,E003,yes,no,no,no,Open elective slot; EMI offers elective modules
+J1147,E2,E041+E085,E085,yes,no,no,no,"Real-time operating systems in E041, machine communication in E085"
+J1148,E1,E003,E003,yes,no,no,no,Open elective slot; EMI offers elective modules
+J1149,E2,E152+E153,E152,no,no,no,no,"Project organisation, Scrum, roles, communication; the plant example would be added"
+J1150,E2,E046+E040,E046,yes,no,no,no,"Analogue circuits in E046, logic circuits in E040"
+J1151,no,,none,no,no,no,no,Investment calculation; business modules of EMI treat innovation and business models
+J1152,E1,E050,E050,yes,no,no,no,"Alternating-current networks, complex calculation, frequency response"
+J1153,no,,none,yes,no,no,no,"eHealth standards (HL7, DICOM, IHE) and telematics infrastructure"
+J1154,no,,none,yes,no,no,no,Hospital information systems; no EMI module
+J1155,E1,E149+E150,E149,yes,no,no,no,Two programming courses with the same content
+J1156,E2,E169+E030,E169,yes,no,no,no,Same as the other project row
+J1157,E1,E166+E167,E166,yes,no,no,no,"Process models, requirements, UML, architecture, tests"
+J1158,no,,none,no,no,yes,no,Studium-generale slot
+J1159,E1,E018,E018,yes,no,no,no,"Processes, memory, files"
+J1160,E1,E128,E128,yes,no,no,no,User-centred design and usability
+J1161,E2,E025+E112,E112,yes,no,no,no,Features and classifiers in both modules; medical examples added
+J1162,no,,none,no,no,no,no,Medical law; no EMI module or subject
+J1163,no,,none,no,yes,no,no,Practical work in clinical departments; needs a clinic
+J1164,E2,E132+E025,E132,yes,no,no,no,"Optics in E132, machine vision in E025"
+J1165,no,,E090,no,no,no,yes,The handbook gives no content; E090 has ethics of technology
+J1166,E2,E025,E025,yes,no,no,no,"Filters, edges and segmentation in E025; imaging procedures added"
+J1167,E2,E107,E107,no,no,no,no,Technical drawing and parts lists in E107; library and learning tutorial added

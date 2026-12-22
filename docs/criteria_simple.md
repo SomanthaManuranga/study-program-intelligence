@@ -49,3 +49,51 @@ first each time. The recommendation is called clear if the same programme is fir
 
 **Done when:** every kind of the list has a value or a stated gap; every kind above the third passer has a feasibility
 result or a recorded reason; the old and the new result are compared.
+
+## Result (22 Dec 2026)
+
+175 kinds, 74 in EMI's field, 66 of them new to OTH. Walk from the top; "taught" is the share taught by courses offered
+today, over the handbooks used.
+
+| Place | Programme | Students new to OTH 2032 (no trend to full trend) | Jobs to 2035 | Score | Feasible |
+|---|---|---|---|---|---|
+| 1 | Business Analytics & Data Science BA | 73 (71 to 76) | +7.6 % | 4.02 | no: 55 credits need new staff, limit 45 |
+| 2 | Digital Engineering BA | 93 (80 to 113) | +1.8 % | 3.99 | no: the second of two handbooks needs a materials-testing laboratory |
+| 3 | **IT-Sicherheit BA** | 61 (48 to 78) | +9.7 % | 3.89 | **yes**, 58 to 61 % taught, 5 credits of new staff |
+| 4 | Games Engineering BA | 59 (46 to 76) | +9.2 % | 3.81 | no: animation laboratory |
+| 5 | Informatik BA | 42 (33 to 54) | +11.8 % | 3.59 | yes, 66 to 77 % |
+| 6 | Medizinische Informatik BA | 48 (39 to 61) | +9.4 % | 3.54 | no: practical part in a clinic |
+| 7 | Technische Informatik BA | 46 (37 to 58) | +8.8 % | 3.41 | yes, 76 to 80 % |
+
+IT-Sicherheit BA is first in 10 of 11 single changes (91 %, bar 80 %). Only without any new staff is Informatik BA first
+(5 credits of IT law are missing). Tables: `results/simple/`.
+
+**The two results that decide it, both close:**
+
+- Digital Engineering BA passes on one handbook (Hochschule Esslingen, 76 % taught, 20 credits of new staff) and fails on
+  the other (Ostfalia, 56 %) only because of one course with a materials-testing laboratory. If that laboratory may be
+  shared with OTH's mechanical engineering faculty, Digital Engineering BA is feasible and first (3.99 against 3.89).
+- Business Analytics & Data Science BA is 10 credits over the limit for new staff, on one handbook.
+
+**Order of work, disclosed:** the second Digital Engineering handbook was read after the first one had passed, because one
+handbook is too little for first place. It was taken by the fixed order (title, university of applied sciences, distance).
+The laboratory mark follows three earlier readers' marks for the same topic. These three new handbooks (105 modules) have
+one AI reader, who knew the programme; the second reader and a person are missing. Medizinische Informatik and the second
+Digital Engineering handbook have open slots or modules without a description, which are marked cautiously.
+
+## Compared with the analysis before
+
+| | Before | Now |
+|---|---|---|
+| Rankings | two, with different criteria | one |
+| Ranking criteria | six | two |
+| EMI's field | checked after the first 20 were chosen | checked before ranking |
+| Programmes that wasted a place | 7 of 20 | none |
+| Elektrotechnik BA | third | out, OTH has it |
+| Students of IT-Sicherheit in 2032 | 77 | 61, range 48 to 78 |
+| First | IT-Sicherheit BA (4.02) | IT-Sicherheit BA (3.89) |
+| Second | Embedded Systems BA (3.84) | Informatik BA (3.59) |
+| Distance to the second | 0.18 | 0.30 |
+| Not checked by module in the top | 4, best-case test | none |
+
+Scores are not comparable between the columns: the scales differ.

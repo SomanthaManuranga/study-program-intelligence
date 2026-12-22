@@ -1,0 +1,45 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J1168,E1,E158,E158,yes,no,no,no,"Same content: models, frequency range, controller design"
+J1169,E1,E149,E149,yes,no,no,no,First programming course
+J1170,no,,none,no,yes,no,no,"Metals and polymers with a materials-testing laboratory (tensile, hardness, impact test, heat treatment); same as the earlier row ""Werkstoffkunde mit Labor"""
+J1171,E2,E166+E022,E166,yes,no,no,no,"Software engineering in E166, cloud in E022; GPU computing added"
+J1172,no,,T239,yes,no,no,no,Kinematics and kinetics; timetable subject T239 Technische Mechanik
+J1173,no,,none,no,no,no,no,Forming simulation with finite elements
+J1174,no,,none,no,no,no,no,Strength of materials; same as the earlier rows on this topic
+J1175,no,,none,yes,no,no,no,"Production data, assistance systems and agents; no EMI module"
+J1176,E1,E135,E135,yes,no,no,no,"Oscillations, waves, optics"
+J1177,no,,none,no,no,no,no,Fluid mechanics
+J1178,no,,none,no,no,no,no,Non-linear finite-element methods
+J1179,E2,E060,E060,no,no,yes,no,English course
+J1180,no,,none,yes,no,no,no,Assembly planning; robots are a part only
+J1181,E2,E152+E199,E152,no,no,no,no,Project management and scientific work
+J1182,no,,none,no,no,no,no,Thermodynamics; E135 has only its basics
+J1183,no,,E107,no,no,no,no,Strength calculation of machine elements; E107 names the elements only
+J1184,E2,E152,E152,no,no,no,no,"Project phases, stakeholders, risks, planning"
+J1185,E2,E034+E026,E034,yes,no,no,no,"Databases in E034, networks in E026; security basics added"
+J1186,no,,E199,yes,no,no,yes,The handbook gives no content; E199 has scientific work
+J1187,no,,T239,yes,no,no,no,Statics; timetable subject T239 Technische Mechanik
+J1188,no,,T089,no,no,no,no,Forming and cutting processes; timetable subject T089 Fertigungstechnik
+J1189,no,,T157,no,no,no,no,Multi-body simulation; timetable subject T157 Maschinendynamik
+J1190,no,,E129,yes,no,no,no,IoT devices and protocols; same as the earlier rows on this topic
+J1191,E1,E046,E046,yes,no,no,no,"Diodes, transistors, amplifier circuits"
+J1192,no,,E158,yes,no,no,no,State-space and networked control; beyond E158
+J1193,E1,E053,E053,yes,no,no,no,Microcontroller programming and peripherals
+J1194,no,,none,no,no,no,no,Finite-element analysis
+J1195,no,,T089,no,no,no,no,Sheet-metal production
+J1196,no,,none,no,no,no,no,Quality and environmental management
+J1197,no,,none,no,no,no,no,Production metrology
+J1198,E1,E120+E121,E120,yes,no,no,no,"Matrices, equation systems, differential equations"
+J1199,E1,E119,E119,yes,no,no,no,"Vectors, functions, differentiation, complex numbers"
+J1200,E2,E050,E050,yes,no,no,no,"Network calculation, fields, alternating current"
+J1201,E1,E049,E049,yes,no,no,no,"Direct current, fields, induction"
+J1202,no,,none,yes,no,no,yes,The handbook gives no content
+J1203,E1,E019,E019,no,no,no,no,Introductory business course; same as the earlier rows
+J1204,no,,E107,no,no,no,no,Design method; E107 has the basics only
+J1205,no,,none,no,no,no,no,Flow simulation
+J1206,E2,E107,E107,no,no,no,no,"Technical drawing, tolerances and 3D view in E107; CAD added"
+J1207,E2,E112+E032,E112,yes,no,no,no,"Regression, classification, clustering, data preparation"
+J1208,E2,E045,E045,yes,no,no,no,"Measurement errors, bridge circuits, conversion; filters added"
+J1209,E1,E120+E121,E121,yes,no,no,no,"Several variables, Fourier series, Laplace transform"
+J1210,no,,none,no,no,no,no,Additive manufacturing processes
+J1211,E2,E150+E152,E150,yes,no,no,no,"Object orientation and interfaces in E150, Scrum in E152"

@@ -804,3 +804,9 @@ Result: 175 kinds, first 20, 13 in EMI's field, 7 checked module by module, 5 pa
 Embedded Systems BA leads with no new staff, under strict marking and, narrowly, without the student trend. Technische Informatik BA is at place 25 and not in the list.
 Limits: Embedded Systems and Robotik rest on one handbook and one AI reader each. Two candidates have no usable handbook. Four were not checked by module; none reaches first place in the best-case test, but Informations- und Elektrotechnik BA comes within 0.001 points (3.834 against 3.835), so its exclusion is the weakest one.
 Decided by: Soma.
+
+## 2026-12-22: Simplified analysis with two ranking criteria
+Decision: after a check for loopholes (12 found, docs/criteria_simple.md) the analysis is redone from Step 1 with three filters (new to OTH, EMI's field, feasible with existing resources) and two ranking criteria (students new to OTH in 2032, 60 %; change of labour demand to 2035, 40 %). Removed: overlap score, teaching effort score, competition, supply gap in the south, trend filter, job ads, minimum of 20 first-years, first-20 cut, best-case test. Rules committed before the run; the earlier results were known.
+Result: IT-Sicherheit BA stays first (3.89), then Informatik BA (3.59) and Technische Informatik BA (3.41); first in 10 of 11 single changes. Above it stand Business Analytics & Data Science BA (10 credits over the limit for new staff) and Digital Engineering BA (fails on one of two handbooks because of a materials-testing laboratory).
+Limits: three new handbooks have one AI reader; Digital Engineering BA would be first if the laboratory of another faculty may be used.
+Decided by: Soma (fewer criteria, new run); Claude (which criteria, reported to Soma).
