@@ -1,0 +1,47 @@
+\chapter{Methodological Background}
+\label{ch:background}
+
+The choice of a new programme combines four questions that call for different methods: which programmes are possible,
+whether a faculty can teach them, how many students they would attract, and whether their graduates will find
+employment. This chapter outlines the methods used for each and the reasons for choosing them.
+
+\section{Assessing Curriculum Fit}
+
+Programmes with similar titles can differ substantially in content, and programmes with different titles can be nearly
+identical. A comparison at the level of titles or subject classifications is therefore insufficient to decide whether a
+faculty can teach a programme. This study compares the module handbooks of existing programmes at other universities
+with the faculty's own courses, module by module and weighted by credits. The comparison is performed by blind readers
+who record observable facts about each module (whether an existing course covers it, which course has its main topic,
+whether it requires a laboratory); feasibility verdicts are then derived from these facts by fixed rules. Separating
+facts from verdicts keeps the judgement reproducible and allows stricter and more lenient readings to be computed from
+the same marks.
+
+\section{Estimating Student Demand}
+
+No German university publishes first-year numbers per programme, so demand must be estimated from subject statistics.
+The share of prospective students that a new site attracts is modelled with the Huff model of spatial competition
+\cite{huff1963}, in which the probability that a student from district $i$ chooses site $j$ is proportional to the
+site's attractiveness divided by a power of the distance:
+\begin{equation}
+  P_{ij} = \frac{A_j\, d_{ij}^{-\beta}}{\sum_k A_k\, d_{ik}^{-\beta}} .
+\end{equation}
+The model is appropriate for German students, most of whom study close to home \cite{che16}. International students
+choose primarily by programme content, language of instruction and cost \cite{daadsurvey}, and are therefore estimated
+separately. Short statistical time series make trend projections uncertain; their reliability was assessed with a
+rolling-origin backtest using the mean absolute scaled error \cite{hyndman2006}.
+
+\section{Assessing Labour-Market Prospects}
+
+Current job advertisements reflect present demand and depend strongly on the search terms used. Because the first
+graduates of a new programme would enter the labour market in the early 2030s, this study relies on the official
+BIBB-IAB qualification and occupation projections \cite{qube8}, which project labour demand and supply for the 144
+occupation groups of the German classification of occupations (KldB 2010) \cite{kldb2010}. Historical employment
+statistics \cite{baemployment} and job advertisements serve only as supporting evidence.
+
+\section{Multi-Criteria Ranking under Uncertain Weights}
+
+The candidates are compared on several criteria with an additive weighted score, the most common form of
+multi-criteria decision analysis \cite{belton2002}. Because the weights express a judgement, the ranking is tested by
+drawing random weight vectors around the agreed weights and recording how often each candidate ranks first, following
+the logic of stochastic multi-criteria acceptability analysis \cite{lahdelma1998}. A recommendation is made only if a
+candidate ranks first in a large majority of draws.

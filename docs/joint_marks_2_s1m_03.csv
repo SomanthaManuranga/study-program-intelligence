@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0140,no,,E258,yes,no,no,yes,E258 Digitale Regelungstechnik has state space observer/controller only as one part and E429 only state-space description; master deepening not covered (E2 with E258+E429 defensible)
+J0141,no,,E309,yes,no,no,no,"E309 covers security norms and risk analysis; ICS security, car IT security, security lifecycle and business continuity management not in EMI"
+J0143,E2,E233+E232,E233,yes,no,no,no,"E233 Big Data Technologie (architectures, massively parallel) + E232 (distributed data, Map-Reduce, NoSQL) cover most; stream processing and data lakes to add"
+J0144,no,,none,no,no,no,no,organisation theory (structure/process organisation) is business; E229 lists Organisation only in passing
+J0145,E2,E202,E202,yes,no,no,no,"E202 AI project: AI/data project with data preparation, model design, evaluation; infrastructure/urban application domain to add"
+J0147,no,,E309,yes,no,no,no,"E309 security/safety norms and risk analysis, E246 attack vectors; OT-specific security, IEC 62443, NIST 800-82 not in EMI"
+J0148,no,,none,no,no,no,no,"business process optimisation, supply chain, SCOR, Six Sigma: no EMI module has this topic"
+J0149,no,,E204,yes,no,no,no,"E204 Algorithmen und Datenstrukturen is introductory; approximation, randomized, online, parallel algorithms are advanced"
+J0150,E1,E415,E415,yes,no,no,no,generic subject project with documentation and presentation; E415 Projektarbeit 1 is the same kind of project module
+J0151,no,,none,no,no,no,no,"IT governance, CobiT, IT outsourcing are IT management; no EMI module has this topic"
+J0154,no,,E259,yes,no,no,no,"E259/E308 teach DSP basics (Fourier, FIR); adaptive/optimal filters, parametric spectra, ICA/PCA, biosignals are advanced"
+J0157,no,,none,yes,no,no,yes,"IT security management (organisation, BWL, law); E328/E309 are technical security, management view not their main topic"
+J0158,no,,E384,yes,no,no,no,"E384 covers IoT protocols, sensors, microcontrollers; edge AI/TinyML, stream analytics (Kafka/Flink), federated learning not in EMI"
+J0161,no,,E386,yes,no,no,no,"E386/E249 teach relational and NoSQL basics; in-memory database internals (columnar layout, compression, merge) not covered"
+J0163,no,,E246,yes,no,no,no,"E246 Cybersicherheit covers attack vectors and penetration testing; automotive standards, IDS, side channels, CPS security not covered"
+J0164,E2,E446+E247,E446,yes,no,no,no,"E446 Stochastik (descriptive and inferential statistics) + E247 Data Analytics (data quality, exploratory analysis, visualisation); R to add"
+J0165,no,,none,yes,no,no,no,"BPMN, Petri nets, temporal logic and model checking: E454 (automata) and E438 (OO modelling) do not have this topic"
+J0166,no,,none,yes,no,no,yes,"corporate cyber defense organisation; E246 is technical attack/defence, organisational cyber defense not its main topic"
+J0167,no,,E384,yes,no,no,yes,E384 covers IoT protocols and sensor prototypes but master-level IoT architectures/platforms only partly; description thin
+J0171,no,,none,yes,no,no,no,XML-based technical documentation systems: XML only mentioned in passing in E474; no EMI module has this topic
+J0173,no,,E247,yes,no,no,yes,E247 Data Analytics covers data mining and exploratory analysis; decision theory and cyber threat perspective not covered (E2 defensible)
+J0175,no,,E215,yes,no,no,yes,"E215 covers event sound, lighting, safety; DMX, video, rigging, networks, power only possibly in E213 which has no description"
+J0177,no,,none,no,no,no,no,digital military operations and leadership; no EMI module has this topic
+J0178,E1,E447,E447,yes,no,no,no,"E447 Story- und Drehbuchentwicklung teaches dramatic film narration and script development, same content"
+J0179,E2,E393+E388,E393,yes,no,no,no,"E393 Onlinekursentwicklung A (storytelling, Captivate authoring) + E388 Multimedia-Didaktik A (didactics); LMS requirements partly to add"
+J0182,no,,E241,yes,no,no,no,"E241 Content-Entwicklung teaches writing for media; web text linguistics, SEO, web usability not covered"
+J0183,no,,none,no,no,no,no,health technology assessment and health economics; no EMI module has this topic
+J0184,no,,none,yes,no,no,yes,"E228 Betriebssysteme covers processes, threads, synchronisation; GPU/CUDA/OpenCL parallel programming not an EMI topic"
+J0185,no,,E200,yes,no,no,no,"E200 3D-Modellierung und Animation includes real-time 3D; Unreal Engine, performance capture, virtual cameras not covered"
+J0186,E2,E282+E327,E282,yes,no,no,no,E282 Ethik & KI part + E327 Informationsethik cover AI ethics and dilemmas; AI Act regulation to add
+J0188,no,,none,no,no,no,no,"philosophy of science and sociology of knowledge; E327 is information ethics, not this topic"
+J0190,no,,none,yes,no,no,yes,"virtual production with game engines and motion tracking; E310/E216 studio basics, E200 real-time 3D only in parts"
+J0191,no,,none,no,no,no,yes,digital transformation of companies; E234 business model innovation covers only a part
+J0192,no,,none,yes,no,no,yes,E347 KI Sicherheit covers adversarial robustness only; bias/fairness and explainable AI not in EMI
+J0194,E2,E392+E456,E392,yes,no,no,no,E392 Nonfiktionaler Film (AV projects) + E456 TV-Produktion (concept to finished piece); instructional-didactic aspect to add
+J0195,no,,E425,yes,no,no,no,"E425 Quantum Computing covers quantum algorithms without physics; quantum information theory, QKD, error correction not covered"
+J0197,E1,E335+E379,E335,no,no,no,no,"E335 (business model innovation, BM tools, sustainability) + E379 (design thinking, value proposition canvas) same content"
+J0198,no,,E328,yes,no,no,yes,"E328 secure software principles and E246 pentesting cover parts; master-level application security (hardening, static/dynamic analysis) beyond them"
+J0199,no,,none,no,no,no,no,general psychology; no EMI module has this topic
+J0200,no,,none,yes,no,no,yes,"biometric recognition (fingerprint, face, iris); E238 Computer Vision has image recognition but not biometrics"

@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0548,no,,E091,yes,no,no,no,"E091 Informationssicherheit has the field and mentions standards; ISMS per ISO 27001/BSI, risk and incident management are not taught"
+J0551,no,,T212,yes,no,no,no,"T212 Psychoakustik und Audiokommunikation names the main topic; E009 has only studio basics, no spatial hearing, codecs or quality assessment"
+J0553,no,,none,yes,no,no,yes,"Software quality, metrics, static analysis and clean-code tools are no main topic of EMI; E166/E167 touch testing and patterns only in part"
+J0555,E1,E002,E002,yes,no,no,no,"E002 Algorithmen und Datenstrukturen: data structures, complexity, design techniques at the same level"
+J0556,no,,T209,no,no,no,no,Media law; only timetable subject T209 Projektmanagement und Medienrecht names it; law is outside EMI's field
+J0559,no,,none,no,no,no,yes,"Empirical survey methods of communication science; no EMI module, T082 empirical research is pedagogical"
+J0560,E1,E026,E026,yes,no,no,no,"E026 Computernetzwerke: OSI layers, protocols, IP/TCP, security of protocols"
+J0561,E1,E152,E152,no,no,no,no,"E152 Projektmanagement & Agile Entwicklungsmethoden: planning, network planning, milestones, control, agile"
+J0562,no,,none,yes,no,no,no,XML/XSD/XPath/XSLT is only a passing item in E195/E197 and E194; no module has it as main topic
+J0564,E2,E075,E075,yes,no,no,no,"E075 Grundlagen der digitalen Signalverarbeitung: Fourier series/transform, convolution, DFT; LTI system view partly to add"
+J0566,no,,E121,yes,no,no,no,E121 Mathematik fuer Ingenieure 3 has multivariable differential calculus; multiple integrals and Gauss/Stokes missing
+J0569,E2,E040+E079,E079,yes,no,no,no,"E079 Grundlagen digitaler Systeme (computer structure, arithmetic) plus E040 Digitaltechnik (logic, automata, FPGA); processor detail to add"
+J0571,E2,E032,E032,yes,no,no,no,"E032 Data Analytics: data mining tools and methods, use cases, quality of results; marketing/finance cases to add"
+J0573,no,,E102,yes,no,no,no,"E102 KI Projekt Gaming builds a computer game; game design, history and production planning not covered"
+J0574,E2,E135,E135,yes,no,no,no,"E135 Physik covers mechanics (statics, dynamics) with lab; deformable bodies may need adding"
+J0575,no,,E190,yes,no,no,no,E190 Visual Computing has 3D animation and rendering as tool work; animation algorithms in OpenGL not taught
+J0577,no,,E167,yes,no,no,no,E167 Software Engineering 2 teaches testing methods in part; full ISTQB foundation content not covered
+J0578,E2,E053,E053,yes,no,no,no,"E053 Embedded Systems: microcontroller HW/SW, programming, real time; modelling paradigms to add"
+J0579,E2,E034,E034,yes,no,no,no,"E034 Datenbanksysteme: relational model, ER design, SQL, program connection; transactions/recovery and distributed DBs to add"
+J0581,no,,E091,yes,no,no,no,"E091 Informationssicherheit is the intro (threats, attack vectors); SOC, SIEM, threat intelligence not taught"
+J0582,no,,E047,yes,no,no,no,E047 Elektronische Bauelemente und Schaltungstechnik 2 is introductory; analog CMOS IC design and layout are advanced
+J0585,E1,E045,E045,yes,no,no,no,"E045 Elektrische Messtechnik: measurement methods, errors, measuring circuits, ADC/DAC, instruments"
+J0587,E1,E083,E083,yes,no,no,no,"E083 Human Centered Design: user research by interviews, ideation, prototyping, user testing"
+J0588,no,,E167,yes,no,no,no,Same facts as J0577 (same ISTQB content); E167 Software Engineering 2 teaches testing only in part
+J0589,E2,E026,E026,yes,no,no,no,"E026 Computernetzwerke: layers, protocols, Internet; circuit switching, mobile and backbone networks to add"
+J0590,no,,none,no,no,no,yes,Digital Government / e-government; no EMI module or subject; field between administration and IT
+J0597,E2,E117,E117,yes,no,no,no,"E117 Mathematik 2 (Diskrete Mathematik): logic, sets, relations, combinatorics, modulo arithmetic, algebraic structures; complex numbers to add"
+J0600,no,,E167,yes,no,no,no,"E167 Software Engineering 2 covers basic and agile testing; penetration, fuzz, mutation, performance testing are new"
+J0601,no,,E190,yes,no,no,no,"E190 Visual Computing has CGI rendering, shading, texturing as tool work; render pipeline and illumination algorithms not taught"
+J0602,no,,E091,yes,no,no,no,"E091 Informationssicherheit is the intro (attack vectors, secure development); OWASP attacks and WAFs not taught"
+J0606,no,,E196,yes,no,no,yes,"E196 Web-Technologies covers HTML/JS/DOM/HTTP/XML; interactive 3D content, scene graphs and projections (about 4 of 9 items) missing"
+J0609,E2,E023,E023,no,no,no,no,"E023 Business Model Innovation: customer needs, value propositions, Business Model Canvas; lean-startup experiments to add"
+J0611,E1,E149,E149,yes,no,no,no,"E149 Programmierung 1: procedural concepts, data types, control structures, functions, testing"
+J0614,no,,E039,yes,no,no,yes,"E039 Digitale Signalverarbeitung programs DSP algorithms (FIR, quantisation); video, IIR and ML parts unclear from thin text"
+J0615,no,,none,no,no,no,yes,"IT in the construction industry (BI, IoT, machine guidance); no EMI module; field between construction and IT"
+J0616,E2,E189,E189,yes,no,no,no,"E189 Virtual / Augmented Reality: VR/AR basics, devices, interaction, 3D worlds; Unity programming to add"
+J0618,no,,E091,yes,no,no,no,"E091 Informationssicherheit is the intro; intelligence-driven incident response, kill chain, TTPs not taught"
+J0619,E2,E074+E091,E091,yes,no,no,no,"E091 Informationssicherheit (protection goals, mechanisms, threat analysis) plus E074 (symmetric and public-key crypto); access-control models, TLS to add"
+J0622,no,,T240,yes,no,no,no,"T240 Technologien verteilter Systeme names the topic; E148/E022 only touch distributed apps, no clocks, consensus, replication"
+J0623,no,,E118,yes,no,no,no,"E118 Mathematik 3 has analysis and linear algebra; E173 statistics; optimisation, Bayes, Markov processes for ML missing"

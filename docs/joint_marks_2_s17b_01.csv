@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0709,E2,E046,E046,yes,no,no,no,"E046 covers semiconductor components, circuit design, SPICE simulation and lab; op-amp circuits not named in E046"
+J0710,E2,E173,E173,yes,no,no,no,"E173 Stochastik covers probability, distributions, correlation, descriptive and inferential statistics; Python statistics lab and regression to add"
+J0711,no,,none,yes,no,no,yes,"Software architecture (styles, patterns, REST, microservices, integration) is no EMI module's main topic; E194 MVC web apps and E168 pattern list only partial"
+J0712,no,,none,yes,no,no,yes,"Same title and content as J0711: architecture patterns, REST, OAuth, microservices; E194 and E034 cover only parts"
+J0713,E1,E087,E087,yes,no,no,no,"E087 Informatik 2 teaches object-oriented programming in C++ with standard library and design patterns, as here"
+J0714,no,,T116,yes,no,no,no,"Safety (SIL, fail-safe, AS-i) plus V2X security; E091 covers only security; timetable T116 Informationssicherheit & Funktionale Sicherheit has the main topic"
+J0715,E2,E150,E150,yes,no,no,no,"E150 Programmierung 2 covers OOP concepts (classes, inheritance, polymorphism, generics); data structures, ADTs and GUI event handling to add"
+J0716,E2,E199,E199,yes,no,no,no,E199 Wissenschaftliches Arbeiten covers research and scientific writing methods; independent field deepening is open-topic
+J0717,E1,E003,E003,yes,no,no,no,Free elective slot; EMI offers bachelor elective modules such as E003 Allgemeines Wahlpflichtmodul on current technologies
+J0718,no,,E040,yes,no,no,yes,"E040 covers FSM and VHDL part only; memories, bus systems, CPU architecture, cache, pipeline beyond E040 and introductory E079"
+J0719,E1,E166,E166,yes,no,no,no,"E166 Software Engineering 1: processes, iterative/agile vs waterfall, requirements, OOA/OOD, testing, version and configuration management"
+J0720,no,,E058,yes,no,no,no,"E058 Fahrzeugautomatisierung covers sensors and assistance/automation; drive systems, brakes, stability systems and driving physics not covered"
+J0721,no,,none,yes,no,no,yes,"Social engineering and AI manipulation; E091 Informationssicherheit covers attack vectors generally, social engineering not its main topic"
+J0722,E1,E009,E009,yes,no,no,no,"E009 Audioproduktion: microphones, acoustics, DAW production and postproduction, as in this audio trailer module"
+J0723,no,,none,yes,no,no,no,"LLM-assisted software development (agents, MCP, code generation) is no EMI main topic; E089 treats LLMs within NLP only"
+J0724,no,,T212,yes,no,no,no,E170 Sounddesign and E009 cover sound design and acoustics only; perception and learning psychology missing; T212 Psychoakustik und Audiokommunikation
+J0725,E1,E112,E112,yes,no,no,no,"E112 Machine Learning 1: supervised/unsupervised learning, regression, classification, evaluation with software libraries"
+J0726,no,,none,yes,no,no,yes,"Secure software development (DevSecOps, security patterns, SAST/DAST); E091 names secure development as one point, E166/E167 process only"
+J0727,E2,E130+E030,E130,yes,no,no,no,"E130 sensors, microcontroller prototypes, IoT protocols plus E030 embedded programming and data processing; automata and AI context to add"
+J0728,E2,E034,E034,yes,no,no,no,"E034 Datenbanksysteme covers relational models and SQL; concurrency control, isolation levels and privileges to add"
+J0729,E1,E119,E119,yes,no,no,no,"E119 Mathematik fuer Ingenieure 1 covers linear systems (Gauss-Jordan), matrices, vectors and complex numbers"
+J0730,E2,E175,E175,yes,no,no,no,E175 Studiengangspezifisches Projekt: independent engineering project with scientific documentation; field here is informatics
+J0731,E2,E120+E121,E120,yes,no,no,no,E120 ordinary differential equations plus E121 power and Fourier series; difference equations not covered
+J0732,E2,E018,E018,yes,no,no,no,"E018 Betriebssysteme: processes, threads, IPC, synchronisation, memory management; file systems, shell scripting, containers to add"
+J0733,E1,E087,E087,yes,no,no,no,Same title and content as J0713: C++ OOP; E087 Informatik 2 covers it
+J0734,no,,E165,yes,no,no,no,E165 Simulation dynamischer Systeme is tool-based Simulink simulation; numerical ODE/PDE methods and discrete optimisation missing
+J0735,no,,none,yes,no,no,no,"Automotive radar (FMCW, range-Doppler, CFAR) is no EMI main topic; E082 Hochfrequenztechnik covers RF components only"
+J0736,E2,E079,E079,yes,no,no,no,"E079 Grundlagen digitaler Systeme: number systems, data representation, digital circuits, computer structure; embedded design steps to add"
+J0737,E2,E120+E121,E120,yes,no,no,no,Same content as J0731: E120 differential equations plus E121 power and Fourier series
+J0738,E1,E026,E026,yes,no,no,no,"E026 Computernetzwerke: OSI layers and protocols, as in this networks module; Rechnernetze lab exists"
+J0739,E1,E002,E002,yes,no,no,no,"E002 Algorithmen und Datenstrukturen: complexity, data structures, algorithm design, as here"
+J0740,E1,E086,E086,yes,no,no,no,"E086 Informatik 1 (10 ECTS): procedural C programming, data structures, algorithms, development tools"
+J0741,E2,E175,E175,yes,no,no,no,Same title and content as J0730: E175 Studiengangspezifisches Projekt
+J0742,E2,E050,E050,yes,no,no,no,"E050 Elektrotechnik 2: AC complex calculation, power, reactive power, resonance, RLC circuits; transients and Bode plots to add"
+J0743,no,,E158,yes,no,no,no,"Advanced control: state controller, observer, nonlinear and discrete control beyond introductory E158 Regelungstechnik"
+J0744,E2,E013+E058,E013,yes,no,no,no,"E013 mobile robots, localisation, SLAM, path planning plus E058 automated vehicle architecture and sensors; ROS lab to add"
+J0745,no,,E034,yes,no,no,no,"DB internals: storage, index structures, query optimisation, cost models beyond introductory E034 Datenbanksysteme"
+J0746,E2,E011+E192,E011,yes,no,no,no,E011 digital postproduction and nonlinear editing plus E192 VFX integration; advanced HDR color grading to add
+J0747,no,,T125,yes,no,no,yes,"CAN, TSN, OPC UA, IoT radio; E085 Industrielle Kommunikationstechnik has no description to verify; T125 by name"
+J0748,E2,E091,E091,yes,no,no,no,"E091 Informationssicherheit: protection goals, threats, attacks, mechanisms, standards; risk management and economic aspects to add"

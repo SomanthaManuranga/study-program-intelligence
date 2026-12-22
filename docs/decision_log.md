@@ -428,3 +428,379 @@ on main, 124 on soma/rescope); only the trailer lines are gone. A backup bundle 
 the repository. This is a one-time exception to "never rewrite or force-push main"; the rule stands. Collaborators
 must re-clone or reset their local branches to the new history.
 Decided by: Soma.
+
+## 2026-11-07: Restart as a data-driven funnel; rules pre-registered
+Decision: Soma judged that starting from programmes we chose ourselves biased the analysis, and asked to start again step by step, correcting the known failures, with a written reasoning part at every step. New branch soma/funnel; earlier results stay as the baseline. Rules in configs/funnel.yaml and docs/funnel_preregistration.md, committed before any programme type was computed (9cf9072); amended after a fresh-context attack, still before any result (895c10f); label-to-Destatis table reviewed blind to results and committed before clustering (66487a9). Deviation after seeing the step 3 list: 27 mainly teacher-training candidates are excluded from the ranking, because they lead to state qualifications a faculty cannot open with existing staff alone; they stay in the stress list. Job-ad snapshot run on 7 Nov as the pre-registered fallback for the missed 1 Nov date.
+Decided by: Soma (restart and instruction); rules and implementation by Claude, for Soma's review.
+
+## 2026-11-07: Robots slips while collecting reference curricula
+Decision: agents collecting reference handbooks for the funnel gate made one GET to module.hof-university.de although the robots check had returned False (a helper script printed the result without stopping); nothing from the reply was used and the row needs a manual download instead. Three WebFetch calls went out before the robots check; those hosts were allowed when checked. Later agents were instructed to check before every fetch, including WebFetch. The Kiel cyber handbook was replaced by Esslingen under a rule applied to all candidates: a reference must list at least 80 % of its total ECTS.
+Decided by: Claude, reported to Soma.
+
+## 2026-11-14: Funnel rules version 3: supervisor's input and the run-1 fixes
+Decision: (1) The supervisor's meeting and reply email are taken into the rules: an entire new degree not yet at OTH; bachelor or master; an overlap of 40-80 % with existing lectures (email, replacing the 50-80 % of the meeting); no minimum cohort from him; uniqueness or a regional gap (popular elsewhere, nothing comparable in the south) as valid arguments; EMI timetables for summer 2026 and winter 2026/27 provided as the one internal source. (2) The overlap band replaces the project's own caps (80 % covered, 10 ECTS of new modules) as the gate. The scope "no new professorships, no new labs" stays: the recommendation is taken first from candidates whose new modules lie on topics a current lecturer already teaches; the best candidate that needs new expertise is reported second. Kill rule 1 (at most 50 % from one programme) is unchanged. (3) Both ends of the band are measured against all EMI modules; the reading "upper end on one programme" is a stress spec. Two questions go to the supervisor: whether new teaching beyond existing staff is acceptable inside the band, and which reading of the 80 % end he means. (4) Competition is counted by content similarity to a type's centre and is no longer a cut in the primary list; the former cut is a stress spec. (5) The minimum cohort of 20 stays as the project's own assumption. (6) No level correction is applied to the first-year estimate; every candidate gets the wide range. (7) A trend counts as validated only if extrapolating it has beaten "no change" in the backtest. (8) Every problem of docs/funnel_run1_review.md has a rule; the mapping and the rules written knowing a run-1 number are in docs/funnel_preregistration.md. (9) The timetable PDFs and any table with lecturers stay outside the repository; lecturers appear only as neutral labels.
+Reason: run 1 was not a result, and the supervisor's answers change the feasibility rule and the role of competition. Rules are fixed before any run-2 code runs (criteria in docs/criteria_funnel_rules.md, committed first).
+Decided by: Soma (go-ahead on the proposed rule changes); rules by Claude after three rounds of fresh-context review, for Soma's review.
+
+## 2026-11-14: Funnel rules: existing facilities only; the 80 % end means one programme
+Decision: after reviewing the version 3 rules Soma settled the two open points. (1) Only the university's existing facilities count: the recommendation comes only from candidates whose new modules lie on topics a current lecturer already teaches and that need no new lab; a candidate that needs new expertise is reported for information, never recommended. (2) "Too much overlap (then it is just a relabeled study program)" means a copy of one existing programme: the band's 80 % end applies to the share from one existing OTH programme, the 40 % end to the overlap with all EMI modules. This replaces the 50 % of kill rule 1 in the funnel gate; the 50 % limit and the reading with both ends on all EMI modules stay as stress specs. Soma accepted Step 0 with two criteria failing on their wording (C3: some own-judgement numbers have no stress value; C9: one test that predates the step). A progress notebook (notebooks/funnel_progress.ipynb) is kept step by step for the progress meetings.
+Reason: Soma's reading of the supervisor's email and of the binding scope. Written in before any run-2 code ran.
+Decided by: Soma.
+
+## 2026-11-14: Funnel step 1 (data inventory): what was fixed for the later steps
+Decision: (1) The offer list of the funnel is built by one function (analysis/funnel_common.py, universe): of several variants of an offer the full-time one is kept, then the one with the lowest programme id, so the list does not depend on the order of the file. (2) First-years by subject were downloaded for the 15 Laender other than Bavaria (Destatis 21311-0015, 2018-2025) for the regional-gap rule. (3) The matching threshold of the feasibility gate is 0.285, the value the existing calibration gives on the EMI module set; it is written into configs/funnel.yaml before any programme type exists. Its quality is moderate and it is calibrated on the baseline's cybersecurity and robotics references only, so every match stays subject to the hand check. (4) The supervisor's timetables are read by transform/timetables.py; lecturers get labels whose order comes from a random salt kept with the PDFs outside the repository. (5) The baseline tie-break is pinned to the job-ad snapshot its evidence document describes (SNAPSHOT_UNTIL in analysis/tie_break.py, 17 Oct), to be moved at the freeze together with JOB_SNAPSHOT; the test that compared it with the newest snapshot now checks the pinned one. (6) The catalogue has no language-of-instruction field, so the rule labour.english cannot pair keywords; stated limit. (7) Wording correction in the pre-registration's data table: the published first-year numbers are "3 documents and the two baseline anchors", not "four rows".
+Reason: criteria in docs/criteria_funnel_step1.md; findings of two fresh-context check rounds.
+Decided by: Claude, for Soma's review.
+
+## 2026-11-14: Funnel step 1b: matching threshold calibrated on EMI's own handbooks
+Decision: the threshold for "an EMI module covers this reference module" is no longer the 0.285 that was calibrated on the baseline's cybersecurity and robotics references. It is calibrated on EMI's own handbooks only (same-title modules in two handbooks as true matches, copies left out; the most similar module with no shared title word as the hardest wrong match; Youden). Procedure and criteria were committed before the value was computed (docs/criteria_funnel_step1b.md). Result: 0.463, bootstrap interval 0.382 to 0.538, AUC 0.627, flagged weak. The value is written into configs/funnel.yaml as pre-registered; 0.285 is kept as a stress value. The weakness and its causes are reported in docs/funnel_run2_notes.md: the matcher ranks well (the true partner is among the top 3 for 74 % of the test modules) but no single cut-off is reliable, the value does not carry over to handbooks of other universities, and the test set contains thesis and placeholder modules and synonyms. Neither 0.285 nor 0.463 should decide which candidates reach the hand check. Two ways out are put to Soma for a decision before Step 7: the computer only shows the three most similar EMI modules and a person decides every row, or a labelled cross-university calibration set.
+Reason: Soma asked that the method carries no bias towards the earlier candidates.
+Decided by: Soma (remove the bias); procedure and run by Claude.
+
+## 2026-11-14: Funnel step 7: no threshold decides a module match; an AI reviewer marks, Soma checks a sample
+Decision: the automatic overlap no longer decides which candidates are checked (`feasibility_gate.eligible`: a tried candidate with at least one complete reference, in the order of the pre-gate ranking). For every module of a reference curriculum the three most similar EMI modules are shown without a similarity value. A fresh-context reviewer (an AI agent) marks every row from the texts by marking rules committed first (docs/funnel_marking_rules.md). Soma checks 10 rows per candidate and every row flagged unsure; if 2 or more of the 10 change between covered and not covered, Soma marks all rows of that candidate. The second team member's blind repetition of one candidate per level stays. The thresholds 0.463 and 0.285 only produce automatic overlaps that are reported next to the marked ones.
+Reason: Step 1b showed that the matcher ranks well but no cut-off is reliable, and 0.285 was tuned on the earlier candidates. Marking about 400 rows by hand was more than Soma wanted to do; a labelled calibration set would have needed downloads and labelling now. Stated limits: the first marking is made by an AI, and Soma's check is not blind to it.
+Decided by: Soma ("do the recommended way without me"); rule text by Claude.
+
+## 2026-11-14: Funnel step 2: choices the rules left open, and rule wording made exact
+Decision: (1) A boilerplate string is dropped only where it is a whole focus item; `text.check` is worded accordingly (the first wording, "contains", cannot hold for a string such as "international"). Dropped strings: international, forschung, interdisziplinaritaet, forschungsmethoden (rule of thumb: the string could stand in a programme of any field). (2) The level marker is removed in its long forms too ("(grundständig außer Staatsexamen)"), and the text check looks for them. (3) Title cleaning: standard degrees go as a whole; of any other "Master of <name>" only the degree words go; a doubled name is dropped only across a removed degree word. (4) Focus items: the note is cut first, also where the catalogue cut its heading; items are split at commas and semicolons outside brackets; a last item cut by the catalogue stays. (5) Selection: noise and largest cluster are those of the clustering as fitted, on unrounded shares. (6) Rare-path cut-off: the median over all within-type pairs of the stable types (the first run had used at most 60 members per type, as run 1 did). (7) Cross-check: k is the number of stable types and only stable types are tested; the figure on the typed offers only is reported next to it. (8) Stability: 10 refits per setting on 80 % samples, the three UMAP seeds in turn; UMAP is fitted once per seed. (9) Old lists are matched on titles; offers of a list outside any type count against it.
+Reason: two fresh-context code reviews (round 1: 3 blockers, 8 majors; round 2: 0 blockers, 3 majors). The first complete run (commit e578105) is void because of (2).
+Decided by: Claude, for Soma's review.
+
+## 2026-11-14: Funnel step 2 does not pass its quality bar; no type list is accepted yet
+Decision: the types of the pre-registered procedure (50/eom: 63 stable and 229 rare types) are not carried into Step 3. In the reader's check (criterion G9) 17 of 30 types hold one kind of programme (57 %; stable types only: 14 of 30); the bar is 80 %. Diagnostics outside the selection rule, each with its own independent reader: 20/eom 19 and 20 of 30; 10/eom 21 and 21 of 30; the catalogue's own subject labels as types 10 and 13 of 30. Two further weaknesses are recorded: the selection between 50/eom and 30/eom is fragile (1.4 points), and 30 mid-sized left-over groups (2,513 full-time offers) are dropped because they are too large for the rare path. The criterion is not loosened. Options put to Soma: redo with the finest setting as a logged deviation, mid-sized groups kept with a flag, and the reader's check repeated on the screened types in Step 3; or another attempt to improve the grouping.
+Reason: docs/criteria_funnel_step2.md says that a failed G9 stops the step and is not repaired by hand.
+Decided by: Soma chose the first option on 14 Nov 2026 (next entry).
+
+## 2026-11-14: Funnel step 2 is redone with the finest setting; mid-sized groups kept; coherence check moved to Step 3
+Decision: (1) `discovery.selection` now takes the smallest min_cluster_size of the grid (10), between the two methods the one with the higher share of offers in stable clusters; the former rule (highest share over the whole grid, 50/eom) becomes the stress spec "clustering". (2) A left-over group above the rare path's size limit with offers of at least 2 institutions is kept as a mid-sized type, flagged "mid-sized, not stability-tested", with a radius like a stable type. (3) Step 3 reads every type that survives the primary screen (10 titles, fresh-context reader, bar 80 %); a failing type is flagged "mixed" and cannot take a gate slot without a full reading of its titles (`screen.type_coherence`). The reader's check on all types (criterion G9) is measured again on the redo and reported; its bar is not changed.
+Reason: the pre-registered procedure gave types that are too broad (17 of 30 in the reader's check; bar 24); finer settings did better (10/eom: 21 of 30) but none reached the bar; 30 mid-sized groups (2,513 full-time offers) were dropped. This is a deviation from the pre-registration made after seeing Step 2's types and before any type was screened or scored; the setting was chosen by the reader's check, not by a candidate.
+Decided by: Soma ("Yes, redo finer"); rule text by Claude.
+
+## 2026-11-14: Funnel step 2 redo: result, and the types go to Step 3 with the coherence check
+Decision: the types of the redo (10/eom: 233 stable, 130 mid-sized, 461 rare) are the type list for Step 3. The reader's check on all types was measured again: 22 of 30 in both samples, below the bar of 24; criterion G9 stays recorded as not passed and the bar is not changed. As decided in the entry above, Step 3 reads every type that survives the screen and flags mixed types. Written down in addition: a setting counts for the selection only if it has at least one stable group (the code's third limit since the first run; the yaml named only two limits when the redo ran, and its wording was completed afterwards, with no effect on the selection because all 10 settings are inside the limits); a mid-sized type can contain a group that was stability-tested and fell below the bar, so its flag "not stability-tested" means "not shown to be stable"; the minor points of the last code review (diagnostic mode, report formatting, tests for some new numbers) are not changed in the code.
+Reason: Soma's decision of the same day; review of the redo with 0 blockers and 0 majors.
+Decided by: Soma (decision), Claude (run and record).
+
+## 2026-11-15: Funnel step 3: two rules did not work in the first run and are changed (confirmed by Soma)
+Decision: (1) Merged candidates: units of one level form a candidate only if every pair of them has centroids inside each other's radius_90 (complete linkage), not through chains. As first written (connected groups) the rule put 411 of 613 bachelor units and 448 of 672 master units into one group each (Mechatronik with Asian studies), and because a group with a unit "at OTH" is dropped as a whole, 840 units were dropped that way. (2) EMI-field screen: the score is now the cosine of an offer's title and focus items to the titles of EMI's modules on centred vectors, and its bar is set on 300 units that a fresh-context reader marked from titles only (28 inside, 21 partly, 251 outside; docs/funnel_emi_labels.csv): the highest score that keeps 95 % of the marked field units. The score as first written (raw cosine to full handbook texts; bar from 11 EMI and 30 other OTH offers) reached AUC 0.71 on these units: Informatik (type 13) and 30 of the 49 marked field units fell outside, and 55 of the 251 marked outside units were inside, among them Philosophie (2 Fächer) and Kunstgeschichte (2-Fächer). Eight measures were compared on the marked units; the changed score had the highest AUC for "yes or partly against no" (0.948; after the two fixes of the second review 0.965). The first run's lists (43 primary units) are void.
+Reason: both rules produced results that are plainly wrong, and the first run's primary list followed from them. Both changes were chosen by checks that do not look at any candidate (group sizes; AUC against labels made blind to all scores). The former rules stay as stress specs or as reported numbers.
+Decided by: proposed by Claude; confirmed by Soma on 15 Nov 2026 ("Yes, confirm").
+
+## 2026-11-15: Funnel step 3: choices the rules left open
+Decision: an offer without a Land or coordinates counts for Germany only (1 offer). Teacher-training share: subject labels without the level marker ("grundständig außer Staatsexamen" is no state examination). Trend: positive yearly values only; the backtest of first-years ends in 2024 (2025 is the Bavarian G9 gap year), graduates in 2025; a unit without a slope is not dropped. Unit score of the EMI screen without OTH's own offers. Competition: each institution and cleaned title once; similar distance-learning offers counted apart; Bavaria's base share over all offers of the level. Merged groups: all counts and flags also for the union. Validity sample: only units with at least 5 similar offers inside the radius; the unit is described by 5 central titles and offers with these titles are not shown; "outside" is every supply offer beyond the radius. Order of the screens: all four in Step 3 (the trend screen needs the pools' backtests, which are therefore computed here); Step 4 reports the demand numbers in full. The reader's verdicts on coherence are kept in docs/funnel_type_coherence.csv and joined to the lists; the frozen lists themselves do not change.
+Reason: fresh-context code review of the first run (2 blockers, 12 majors, 12 minors).
+Decided by: Claude, for Soma's review.
+
+## 2026-11-15: Funnel step 3: after the second review, the "already at OTH" test and three details are changed (confirmed by Soma)
+Decision: (1) A unit is "already at OTH" if an OTH offer of its level is assigned to the type or lies within the type's median member distance of its centroid. As first written (median distance only) 24 of OTH's 46 offers dropped no unit, 7 of the 12 EMI offers among them, because many of the finer types have a very small median distance. A merged group is no longer dropped as a whole: which units share a group depends on the order of merging (other valid groupings give between 0 and at least 52 such drops). A type that only resembles an OTH programme stays; the capture model and the one-programme limit of the gate deal with it. (2) Similar offers are counted once per institution and cleaned title inside the set that is counted; the second run had marked duplicates over the whole file and lost 349 offers in 176 units. (3) The EMI-field score is measured against module titles that name a subject (a handbook's change table, theses, internships and elective placeholders are left out: 15 of 293 titles; "Change History" alone had put one unit on the list), and the unit score is the mean over all offers of the unit, not only those with focus items (206 units had rested on a single offer). (4) The second run's lists (372 primary units) are void.
+Reason: second fresh-context review (2 blockers, 6 majors, 9 minors; every number recomputed without mismatch). The changes were chosen by checks that look at no candidate: the share of OTH's own offers that trigger the test, the dependence on the order of merging, and the reviewer's recomputation.
+Decided by: proposed by Claude; confirmed by Soma on 15 Nov 2026 ("Yes, confirm").
+
+## 2026-11-15: Funnel step 3: the check of "similar" is marked by three AI readers, not by Soma
+Decision: the 100 offers of the validity check (`screen.competition.validity_check`) are marked by three fresh-context AI readers, each alone, without the side and without the key; an offer counts as "yes" if at least two say yes. The pass rule (at least 70 % yes inside the radius, at most 30 % yes outside) and the fallback stay as written. Each reader's own result and the agreement between them are reported.
+Reason: Soma did not mark the sheet and asked that the work is done by agents without him. Limit: the check is no longer a person's judgement; wherever the competition counts are called validated, the text says "by three independent AI readers".
+Decided by: Soma ("I did not do any marks you have to use your agents and do the work without me"); rule text by Claude.
+
+## 2026-11-15: Funnel step 3: the check of "similar" failed in both rounds; competition counts are flagged "not validated"
+Decision: as `screen.competition.validity_check.second_failure` says, the per-type radius_90 stays in force, all competition counts carry the flag "not validated", and the offers half of the differentiation value takes the range 1 to 5 in the ranking. Round 1 (each type's own radius): 46 % "same kind" among the 50 offers inside the radius, 40 % among the 50 outside. Round 2 (the fallback: one common radius of 0.0494, new sample with seed 43): 64 % and 46 %. Needed: at least 70 % and at most 30 %.
+Reason: the pre-registered rule. Limits: the marks come from three AI readers of the same model (identical on all 100 offers in round 1, 2 differences in round 2), so they are one judgement and no person has marked the offers; the samples hold only offers at the edge of the radius.
+Decided by: the rule; applied by Claude.
+
+## 2026-11-15: Funnel step 5: first counts void (wrong Amberg); three points of the keyword rule settled
+Decision: (1) The first counts of 15 Nov 2026 are void: the job board resolved the place "Amberg" to Amberg bei Buchloe (Unterallgäu, 177 km from Amberg in der Oberpfalz), so every "within 100 km" count was for the wrong place. The place is now sent as "Amberg, Oberpfalz", and every reply's coordinates are checked. (2) Hyphens stay in phrases as the rule says ("elektro-"); the first code had stripped them. (3) In the 5 % rule a phrase tied with the third-highest share counts as being among the three; with that reading "management" (42 of 824 types) is dropped. (4) A list is counted on one day: a run stops if the day changes. All keywords and counts are made again.
+Reason: fresh-context review of Step 5 (1 blocker, 3 majors). The same error is in the baseline's job snapshots (docs/jobsuche_snapshots.json: the regions amberg_50km and amberg_100km of 15 and 17 Oct 2026 resolve to Amberg bei Buchloe; on 7 Nov the resolution was mixed), so the baseline numbers "within 100 km" and "within 50 km" are not valid; this is a follow-up for the baseline, outside the funnel.
+Decided by: Claude, for Soma's review.
+
+## 2026-11-15: Funnel step 6: first table void (anchor formula); choices the rule does not state
+Decision: (1) The first capture table (commit 2c89355) is void: its anchor was the mean of per-subject ratios (the reading of run 1); the rule says the pool's students over the pool's Bavarian offers. The code now does that; the Germany-wide value is taken only when the whole pool has no Bavarian offer. The per-subject value is kept as a column for information. (2) Flags added, no rule changed: fewer than 2 weighted Bavarian offers in the pool, pool weight on subjects with offers but no German student in the statistics, one Bavarian comparator, OTH offer within the type's radius. (3) Choices the rule does not state: one distance decay (1.6, the baseline's central value); scale and gross at w central; one site per institution and city at the median coordinates, weight 1 whatever the number of offers; OTH's assigned offers of the unit's level only, one site per city; the anchor's denominator holds offers of all forms, OTH's included; master graduates are all passed exams of the subject (the table has no split by degree); the upper end of the international corridor is gross x share / (1 - share); "in OTH's own region" needs a Bavarian site (analysis/options.py does not ask for that; the baseline's share (c) counts sites outside Bavaria as in the region); capture is per unit, not per merged group (similarity.which_set); the level check uses the five published numbers of the baseline typed into the code, compares the anchor, bachelor only, and leaves out an offer that belongs to no type. (4) The share from OTH is not always larger with w 1.0 than with 0.5 (one unit on neither list, 414 master, where OTH's own offer of the type sits at the new site); the test asks for the order of net-new and of pessimistic against optimistic.
+Reason: fresh-context review of Step 6 (2 blockers, 5 majors); all 1,285 units recomputed by the reviewer without mismatch. Open for Soma before Step 8: a floor for the anchor's denominator, a scale shrunk towards 1 with fewer than 3 comparator sites, and whether net-new is scored where the OTH site is a placeholder (all 365 primary units).
+Decided by: Claude, for Soma's review.
+
+## 2026-11-15: Funnel step 7: the sample check of the marked rows is done by a second AI reviewer, not by Soma
+Decision: In `feasibility_gate.hand_check` the sample check (10 drawn rows per eligible candidate and every "unsure" row) is done by a second fresh-context AI reviewer who does not see the first verdicts. With 2 or more of the 10 rows differing between covered and not covered, the second reviewer marks all rows of the candidate and a third reader settles the rows on which the two differ. Where the two differ and no third reader looked, the more cautious verdict (not covered) holds. The second rater of the rule (the other team member, blind, Cohen's kappa) is unchanged and still open.
+Reason: Soma does no hand work (15 Nov 2026) and confirmed this replacement when starting Step 7. The change is made before any Step 7 row exists. Consequence stated in the notes: no person has checked a module verdict; the overlap figures rest on AI readers.
+Decided by: Soma (confirmed), proposed by Claude.
+
+## 2026-11-15: Funnel step 7: how the gate list was walked, and a first marking made void
+Decision: (1) Gate list: a level with 3 eligible candidates skips its later candidates without looking for their references; they are not counted as tried (the rule's "a 4th eligible candidate of one level is skipped and not counted", read so that no handbook is fetched for a candidate that cannot take a slot). The limit of 20 counts tried candidates, so the list of offers to try reaches beyond position 20 (the first version stopped at position 20; the rows of positions 1-20 are unchanged). (2) A mixed type whose Step 3 reading already showed all its fitted-member titles counts as read in full (573 master: 1 of 2 titles in the main kind; 726 bachelor: 3 of 4); both are "mixed, not a candidate". (3) References: collectors find the handbook on the institution's own site; every request goes through the project fetcher (robots.txt, User-Agent, delay) and is logged (docs/funnel_refs_manifest.json); a handbook behind robots.txt, a login or a request form is a failed try. For TH Mannheim (cybersecurity, reference A) the module texts come from the module detail pages (86 pages), because the overview page has one or two sentences per module. (4) Blind rows: institution names, their distinctive words, cities and acronyms are replaced by "[university]" in the module title and text (4 rows named their university). (5) The first marking is void: the sheet showed the first 1,200 characters of each EMI module, which in EMI's handbooks are form fields (credits, workload, persons), not the content; two markers reported it. The sheet now shows EMI's content and learning outcomes as prepared for module matching (funnel_modules.cleaned), persons removed, and the marking was started again on the new sheet. The void marks are kept outside the repository and not used.
+Reason: rule readings and fixes found while running Step 7, before any verdict was computed.
+Decided by: Claude, for Soma's review.
+
+## 2026-11-15: Funnel step 7: all module rows are marked again on a fuller sheet
+Decision: The rows show the 5 most similar EMI modules plus every other allowed EMI module whose title shares a content word with the module's title (up to 5 more), copies of one module shown once, each EMI text up to 3,000 characters. All 357 rows are marked again by fresh AI markers; the second reviewer marks the drawn and unsure rows blind as before; a third blind reader marks every row on which the two differ, and that verdict holds (before: differing rows counted as not covered). The first pass is kept as a sensitivity and is not the result.
+Reason: the review of the first pass found real EMI partners missing from the rows ("Software Engineering", "Mathematik 1", "Theoretical Computer Science" not shown their EMI modules of the same name); the matcher has the true partner in its top 3 for 74 % of modules (Step 1b). Cybersecurity missed the 40 % bar by less than one module per handbook, so the verdicts rested on what the matcher happened to show. Written knowing the first-pass result.
+Decided by: Soma ("Yes, re-mark"), proposed by Claude.
+
+## 2026-11-15: Funnel step 7: content counts, not credit points; AI readers are the check; third marking
+Decision: (1) A module is covered (E1 or E2) when one EMI module, or two EMI modules together, cover its content as the marking rules say; credit points do not decide. (2) No person repeats the marking; the second rater of the rule (the other team member, Cohen's kappa) is dropped; the agreement of the first and second AI reader is reported. (3) The second reviewer also marks every row of a candidate whose first-marking overlap on any reference lies within 0.10 of a band end. (4) Title matching on the sheet also crosses English and German (a word list), and region names and handbook module codes are removed from the sheet. All 357 rows are marked again on these rules; the second pass is kept as a sensitivity. (5) "Existing resources" needs no new rule: by the supervisor's measure an overlap of at least 40 % with existing lectures is acceptable ("less costs too many resources"), and new modules by current lecturers are not capped (Soma, 14 Nov 2026); every passer states its new teaching in ECTS and professor-equivalents as the condition the faculty has to accept.
+Reason: the review of the second pass found that the readers treated credit points in opposite ways and that this decided both key verdicts (computer science passed with 5-ECTS modules covering 8-ECTS modules; cybersecurity failed because a 10-ECTS module was split over two 5-ECTS EMI modules). Soma: "most of the time our EMI do 5 ECTS modules"; a hand check "will be error prone", the AI check goes ahead. Written knowing the second-pass result.
+Decided by: Soma (1, 2, 5 from the documents), proposed by Claude (3, 4).
+
+## 2026-11-16: Funnel step 7: the gate walk applies the minimum cohort; communication and media master leaves the gate
+Decision: The rule capture.min_cohort says a candidate whose central gross first-years lie below 20 is dropped ("gate"); the Step 7 walk had not applied it. Corrected: such a candidate takes no slot and is not counted as tried. Only communication and media master (gate order 22, gross 12.2) is affected among the tried candidates; it had failed the gate anyway. 438 master (gate order 24, gross 13.5) would not take a slot either. Its master slot goes to the next valid candidate down the order (architecture master, gate order 25; then the walk continues as the rule says). The rows already marked keep their numbers; rows of a new candidate are added after them (`rows --add`), and rows of a candidate that left the walk stay in the files but are not used.
+Reason: found while building Step 8 (the stress grid applies the minimum cohort). Correction of an error against the pre-registered rule, not a rule change.
+Decided by: Claude, for Soma's review.
+
+## 2026-11-16: Funnel step 8: how the ranking and stress rules were read
+Decision: Choices the rule does not state, made in the code of Step 8 and reported: (1) fit "flat from 0.40 upwards" is the value 5 at or above 0.40 and 1 below; (2) "anchor interval widened" moves the outer anchors by a quarter of the interval, half each way (on the log scale for labour), inner anchors stay; (3) under the reading "upper end on one programme" the one-programme limit alone is the upper end; (4) "projected" uses the Step 4 model choice (naive), so it equals unprojected; "foreign added flat" multiplies net-new by 1/(1 - foreign share of the pool's last year); (5) master trend windows end in 2025; (6) the offers half of differentiation is drawn triangular over 1 to 5 with its central value as the mode (rule second_failure; a uniform draw is reported as a reading); (7) the "primary" reference is reference a; (8) tier 2 is shown when the pool's trend in the Laender elsewhere is at least 0; (9) the recommended unit is also measured as the plain Informatik types 13 and 242; (10) 8b reports how many of the six gate candidates stay in the first 20 and the bachelor slot of the recommended unit; the radius specs change only the competition input; four specs need Steps 2, 3 or 5 again and were not run.
+Reason: needed to compute Step 8; each choice is stated in the notes with its effect.
+Decided by: Claude, for Soma's review.
+
+## 2026-11-16: Funnel step 8: existing resources, one handbook, and the stress values not run
+Decision: (1) New modules written and taught by current lecturers count as existing resources: no new professorship, no new lab; the supervisor's own measure (at least 40 % overlap with existing lectures, "less costs too many resources") accepts up to 60 % new content. They are not capped; every result states them in ECTS and professor-equivalents as the condition the faculty has to accept (as settled on 14 Nov 2026). (2) One handbook is what the rule allows for the recommended candidate: the only other offer of its type at a university of applied sciences (Hochschule Hof) blocks scripts in robots.txt. As a check with public data only, the recommendation is also tested against one plain Informatik bachelor handbook (type 242, the largest Informatik type; the offer nearest its centre whose handbook is public and complete), marked the same way in its own files (`funnel_feasibility sens ...`, `docs/funnel_module_marks_sens_*.csv`). The check is reported next to the result and never changes the gate or the decision. (3) The 7 stress values of Step 8b that need Steps 2, 3 or 5 again are not run; they are stated as a limit.
+Reason: Soma: "we have to go with our existing resources only and use only publicly available data; you can decide which approach is better".
+Decided by: Soma (frame), Claude (approach).
+
+## 2026-11-27: Independent re-check of the funnel; three decisions for the rerun
+Decision: The funnel result (Steps 0-8) is preliminary. README, `docs/funnel_explained.md` and the progress notebook
+state what an independent re-check (tables, module marking, rule history) confirmed and what it did not. For the
+rerun (rules version 4, written and shown to Soma before any rerun): (1) gate breadth: every EMI-field candidate among
+the top 20 of the gate order gets a module check, instead of at most 3 per level; (2) marking standard: every module
+row is marked so that a strict reading (a current lecturer can write it only when an EMI module or timetable subject
+on that topic is shown) and a lenient reading (EMI teaches the parent field) can both be computed, and each candidate
+is reported as passing under strict, lenient, both or neither; (3) person check: Soma and the second team member check
+the 20-30 rows that decide outside teaching (T/X), reversing the earlier decision against hand checks for these rows
+only. How "report both" turns into a verdict is proposed in rules version 4 for Soma to confirm.
+Reason: the re-check found that only two plausible EMI bachelors were checked, that N against "new" followed which EMI
+modules the sheet showed, and that several deciding rules were set after earlier results.
+Decided by: Soma.
+
+## 2026-11-27: Funnel rules version 4
+Decision: Rules version 4 (`docs/funnel_rules_v4.md`, block `version_4` in `configs/funnel.yaml`, marking rules
+version 4 in `docs/funnel_marking_rules.md`), committed before any step runs again: R1 one candidate per normalised
+programme title (Informatik types merged by rule, applied to every unit); R2 module check for every EMI-field
+candidate among the first 20 of the gate order, no cap per level (automation and robotics, order 38, stays outside
+unless the merged order moves it up); R3-R7 readers record facts (covered, topic, parent field, lab, general) with the
+whole EMI module and timetable lists, verdicts computed under a strict and a lenient reading and under a content and
+a size reading, language and general-studies modules apart, one set of facts per topic; R8 Soma and the second team
+member check up to 40 rows that carry T, X or lab; R9 "new to OTH" as scenarios (model share, 35 %, 50 %) with the
+break-even share; R10 a firm existing-resources passer passes under the strict and the size reading, a conditional
+passer only under the lenient or the content reading, and the recommendation comes from firm passers only.
+Reason: the fixes of the independent re-check (`docs/funnel_recheck.md`).
+Decided by: Soma ("Approve as drafted"); drafted by Claude.
+Addendum (same day): a fresh review of the approved draft found 26 places where the wording was loose or
+contradicted version 3; the binding text in `configs/funnel.yaml` was made exact before any rerun. Four points go a
+little beyond wording and are shown to Soma with the commit: a candidate is dropped as a whole only if a title-matched
+unit is at OTH; the person check also takes 5 covered or N rows per candidate and shows no AI citations; if the
+supervisor rejects a point, the stricter reading becomes primary; the "new to OTH" scenarios do not change the
+ranking or the decision. Listed in `docs/funnel_rules_v4.md`.
+
+## 2026-11-27: Rules version 4, R1 merge: exact readings and code fixes
+Decision: The merge rule is applied with the exact readings E1-E9 of `docs/criteria_funnel_v4_merge.md`, written
+before the run (a title match needs a second unit of the same level with the same title; a partner of one title
+group joins it, a partner of two or more joins none; a dropped title group frees its partners; screens stay on single
+units). After the fresh review (85 of 85 values recomputed and matching), three code-to-rule differences were fixed:
+square brackets are removed like round ones, the candidate number is the lowest type number of all its units, and a
+break-even share below 0 is shown as 0 with the flag "net-new below 15 even with none from OTH". No rule was changed.
+The job-ad artefact for merged candidates (median over the union of keywords; Informatik 0 ads) is reported and not
+changed: a change now would be a deviation after the result.
+Reason: rule version 4 committed before the run; the review found no wrong number.
+Decided by: Claude (readings and code fixes); the job-ad artefact goes to Soma.
+
+## 2026-11-27: Rules version 4: job-ad measure of merged candidates (deviation) and Informatik as a control
+Decision: (1) The keywords of a merged candidate are made by the version-3 keyword rule (labour.keywords, 3 phrases)
+applied to the fitted members of all its types, instead of the union of its types' keywords; keywords committed in
+`docs/funnel4_keywords.csv` before any request; counts of 15 Nov 2026 where they exist, keywords never counted are
+counted once and flagged with their date. (2) The Informatik bachelor gets a module check as a control whatever its
+gate order; it competes for the recommendation only if it is among the first 20. Both are deviations after the R1
+result; the gate order as written is kept as a sensitivity (`version_4.deviations` in `configs/funnel.yaml`).
+Reason: as written, rare variant phrases pulled the median of the union to 0 (Informatik bachelor: "informatik" 685
+ads within 100 km, median 0); the control shows how the earlier answer fares under the same marking as the others.
+Decided by: Soma ("Fix it and check Informatik too").
+
+## 2026-11-27: Rules version 4: mixed types leave singly; references from the title type (deviations 3 and 4)
+Decision: (3) A type flagged mixed leaves its merged candidate singly, like every other screen; the rest of the
+candidate stays and is measured without it. (4) A merged candidate's reference curricula come from the centre of its
+title-matched type with the most offers; partner types count only for a candidate without a title match. The check
+list as written is kept as a sensitivity.
+Reason: (3) as written, data science (type 283, 39 offers, one kind of programme) was left out only because two small
+partner types (3 and 4 offers) are mixed, which contradicts reading E6 (screens act on single units). (4) As written,
+the Elektrotechnik bachelor's references would have been energy and building engineering programmes, because its
+partner type Energietechnik has one offer more than the Elektrotechnik type; a reference must be a programme of the
+candidate's own kind.
+Decided by: Soma ("do the recommended way"); proposed by Claude.
+
+## 2026-11-28: No person check; Step 8 under the professor's conditions as restated by Soma
+Decision: (1) The person check of the 40 deciding module rows is not done; all module verdicts rest on the AI
+readers and are labelled "AI marks only" (deviation 5 in `configs/funnel.yaml`). (2) Step 8 is run under rules
+version 4 with the professor's conditions as Soma restated them: the aim is more students for the EMI faculty through
+a new programme; it must match OTH's existing resources; the minimum cohort is 20 first-years; an overlap below 40 %
+is ruled out (too many new resources) and above 80 % is not a new programme. The 80 % end is reported in both
+readings (share from one existing programme, the primary reading since 14 Nov 2026, and overlap with all EMI
+modules).
+Reason: Soma: "no need the check go ahead, go for step 8", with the conditions above.
+Decided by: Soma.
+
+## 2026-11-28: The final frame (Soma's answers to the open questions)
+Decision: (a) no new and no hired lecturers: every module of the new programme needs a suitable existing EMI lecturer;
+(b) suitable = same field (lenient marking); (c) overlap at least 40 % and at most 80 % against all EMI modules;
+(d) content counts, two 5-ECTS EMI modules may cover one module; (e) electives are filled first from those an EMI
+lecturer can teach, compulsory modules cannot be avoided. The timetables are not used for free hours (incomplete;
+the university plans hours later); the public module handbooks are the basis. Deviation 6 in `configs/funnel.yaml`.
+Reason: Soma: "no new lecturers ... we have to get those lectures with suitability", "40 % is right ... above 80 %
+... can not be considered as a new program", "EMI has mostly 5 ECTS modules so we consider that pathway", "take the
+recommended step". (e) was proposed by Claude knowing that without it no candidate passes; the result without (e) is
+reported next to it.
+Decided by: Soma; (e) proposed by Claude.
+
+## 2026-11-16: Overlap rule for the independent cross-check (branch poovallal/dev)
+Decision: (1) Step-1 screening: a candidate is dropped if more than 80 % of its taught ECTS overlap with one existing
+OTH programme, tested at module level instead of by title (supervisor, meeting 9 Nov and email 16 Nov: too much
+overlap "is just a relabeled study program"). (2) Final programme: 40-80 % of its taught ECTS covered by lectures EMI
+already runs (supervisor's email of 16 Nov: "40-80 % overlap is ideal"); below 40 % a candidate is kept but flagged as
+costly. The team agreed on this reading on 16 Nov; the first reading from the meeting (about 20 % shared modules) is
+superseded. (3) Limits are settings in configs/overlap_rule.yaml, fixed before any candidate is scored. (4) Staff
+capability comes from the EMI timetables provided by the supervisor; the PDFs and lecturer names stay in the
+git-ignored data folder, outputs use neutral labels. (5) Poovallal runs an independent cross-check on the shared data
+with the same rules; agreement or disagreement with the funnel result is reported.
+Decided by: Soma and Poovallal (rule); Poovallal (cross-check).
+
+## 2026-11-17: Independent cross-check v1 (branch poovallal/dev)
+Decision: (1) Method fixed in docs/crosscheck/method.md before the code ran; one amendment before any run (no drop by
+subject or title; the module test decides whether a kind is already at OTH). (2) After the first run, two data-cleaning
+fixes, made by name and not by result: 14 catalogue subjects without an exact Destatis name were mapped by hand (list
+in crosscheck/common.py), and the fuzzy name match was tightened (0.8 -> 0.92) after two false matches
+(Archivwissenschaft -> Rechtswissenschaft, Angewandte Naturwissenschaft -> Angewandte Sprachwissenschaft). (3) The
+Step-2 control failed: subjects OTH already offers range from 10 % to 93 % "from one EMI programme" on catalogue focus
+lists, so the 80 % copy test is not decided from catalogue topics. Instead kinds whose subject or name an OTH programme
+of the same level carries are flagged "relabel risk" and are tested first with real module handbooks (ECTS level) in
+the hand check. (4) Known before the method was written: only the funnel's headline from its plain-English PDF; its
+tables, candidate lists and AI marks were not read. Results: docs/crosscheck/results.md (provisional).
+Decided by: Poovallal (method); corrections as stated.
+
+## 2026-11-17: Cross-check engine and a reproducibility fix
+
+- The cross-check is split into a slow part (`prepare`, cached) and a fast part (`run`, under 1 s) that applies the rules in `configs/crosscheck_rules.yaml`. The agreed rules in that file are the official ones; any other setting is a what-if.
+- Every programme kind that is removed or not eligible gets a logged reason (step, rule, value, threshold).
+- Fix: topic lists were built from a Python set, so when topics tied on frequency a different subset was kept on each run. Ties are now broken alphabetically. Effect: some coverage values moved by up to 7 points (for example Gamedesign BA 37% to 43%); the top three per level, tau (0.15) and the winners (BA Informatik, MA IT-Sicherheit) did not change. `docs/crosscheck/results.md` was regenerated.
+- Check: the engine with the agreed rules reproduces the v1 pipeline (largest score difference 0.0004).
+
+## 2026-11-17: Region and job rules made explicit (cross-check)
+
+- Added to `configs/crosscheck_rules.yaml`: `step5_region.competition_radius_km` (150), `step6_jobs.job_region` (100 km around Amberg) and `step6_jobs.min_jobs` (0 = off). The defaults equal what v1 already did, so the official result is unchanged; they only make the choices visible and testable.
+- Local app `app_crosscheck/` (Streamlit, runs only on our computers) shows the official result or a labelled what-if, the reason for every removal, and the robustness checks.
+- Robustness (one rule changed at a time, 11 changes): the winner is always Informatik or IT-Sicherheit at both levels, except tau 0.10, where matching is too loose. Which of the two wins depends on relabel handling, alpha, tau, competition radius and weights.
+
+## 2026-11-17: Module basis for the fit check (decided before any timetable run)
+
+- Official basis stays the EMI module handbooks (as in the agreed rules). The timetables (WS 2026/27, SS 2026) are shown next to it as a stated stricter check: only handbook modules that are actually scheduled count.
+- Reason: some electives run only every other year and can be missing from one year's timetable while still being an existing resource.
+- Decided by Poovallal on 2026-11-17 before the timetable variant was computed. Rule: `step3_fit.module_basis` (handbook | timetable).
+
+## 2026-11-17: Verification protocol written before the run
+
+- `docs/crosscheck/verification_protocol.md` and `configs/crosscheck_verification.yaml`: a sweep of 2,000 random rule sets decides which programmes get the handbook test (win share >= 2 %) and the topic check (eligible share >= 5 %); two blind AI reviewers mark every row, a third settles disagreements, Poovallal spot-checks 20 rows per contender.
+- Agreed by Poovallal on 2026-11-17 before the sweep, the topic check or the handbook test was run.
+
+## 2026-11-24: Topic-check packets rebuilt (input defect), first marking discarded
+
+- The first packets cut each module description after 600 characters. EMI handbooks start with a header table (module ID, ECTS, convenor, workload), so 242 of 252 shown descriptions held no content; reviewers reported judging from titles. The packets also carried lecturer names from those headers (public handbook data, but not needed).
+- Fix: each description is now the module's "Course Content" and subject/method "Learning Outcomes" (up to 1,100 characters), with names and standard wording removed; batches reduced to about 55 rows. Rows, row ids, marking rules and reviewers are unchanged.
+- All first-round verdicts are discarded (kept in `verification/reviews_v1_discarded/`). Only their format was checked; no agreement or coverage was computed from them, so the rerun is not influenced by their results.
+
+## 2026-11-24: Handbook-test references for IT-Sicherheit MA (deviation, before any marking)
+
+- The three nearest cyber-security Masters listed as full-time in the catalogue are part-time continuing-education programmes: TH Ingolstadt (Cyber Security Engineer MSc, 82 km, EUR 3,725 per semester), TH Deggendorf (Cyber Security M.Eng., 105 km, "berufsbegleitend"), Hochschule Aalen (Cyber Security MSc, 145 km, EUR 9,240-11,550). The protocol asks for full-time references.
+- Decided by Poovallal on 2026-11-24: use part-time programmes as curriculum references (TH Deggendorf, Hochschule Aalen), because the modules describe what a cyber-security Master teaches whatever the study form. TH Ingolstadt is left out because it publishes no module handbook PDF.
+- Follow-up: the catalogue's full-time label is wrong for these offers; the competition and demand figures for IT-Sicherheit MA must be re-checked.
+
+## 2026-11-24: Handbook test, counting of electives (before any marking)
+
+- Reference programmes list many electives (THWS: 30 electives with 150 credits, of which a student takes 45). Counting all listed electives would let unrelated electives dominate.
+- Rule: compulsory modules count with their credits; the elective credits a student must take (programme credits minus compulsory credits) count at the average mark of all listed electives. Best and worst elective choice are reported as a check. Placeholder modules without content ("Wahlpflichtmodul 1") are marked like any other module (usually "unclear") and excluded from the denominator.
+- Aalen: only the four core modules and the overall compulsory part are compulsory; specialisation modules count as electives; duplicates removed.
+- Decided before marking; Poovallal agreed to the handbook test on 2026-11-17.
+
+## 2026-11-25: Handbook test, one-programme share includes electives (method fix)
+
+- The one-programme share counted covered compulsory credits only. For elective-heavy Masters (TH Nürnberg Informatik: only project and thesis are compulsory) it showed 0 %, which is meaningless. Electives now count with the same weight as in the overlap (share of covered electives per EMI programme x elective credits needed).
+- Found while computing the Informatik results, before the third reader ran. The IT-Sicherheit shares are recomputed with the same rule and reported with both values.
+
+## 2026-11-28: Part-time offers labelled full-time (open decision)
+
+- Finding: the catalogue lists some part-time continuing-education programmes as "Vollzeitstudium"; their study models say "berufsbegleitend". Checked by hand for TH Ingolstadt, TH Deggendorf and Hochschule Aalen (cyber-security Masters, all part-time with fees). 728 of 12,069 offers in the universe (6 %; 507 Masters) carry the flag.
+- Rule added, default off so the agreed result is unchanged: `step1_universe.exclude_part_time`. Effect when on: winners unchanged (BA Informatik, MA IT-Sicherheit); IT-Sicherheit MA has 7 instead of 12 offers in Germany and 0 instead of 3 within 150 km; its score rises from 4.55 to 4.65.
+- To decide by Soma and Poovallal before the freeze: switch it on (it applies the agreed "full-time only" rule more correctly) or keep it off.
+
+## 2026-11-29: Step 3 upper end of the 40-80 % band enforced strictly (deviation, after results were seen)
+
+- Until now the upper end (80 %) of the Step 3 band was a label only; the lower end made a subject not eligible. Rule added: `step3_fit.above_band_action` (flag | drop), now `drop` in the agreed rules: a subject whose topics EMI already covers above 80 % is removed as "not a new programme".
+- Decided by Poovallal on 2026-11-29 ("we must strictly follow the Step 3 40-80 % overlap"), to be confirmed with Soma. This change is made after the results were known, so the result before it is reported next to it.
+- Before (upper end as label): BA Informatik (score 4.20), MA IT-Sicherheit (4.55). After: BA Medien-, Multimediatechnik (4.10, first in 98 % of weight draws), MA Technische Informatik (4.10, 98 %). IT-Sicherheit (topic coverage 91 % BA, 90 % MA) and Informatik (83 %, 84 %) leave the ranking, although the module-by-module handbook test puts IT-Sicherheit at 61-74 % (BA) and 60 % (MA).
+- The 2,000-rule-set sweep was rerun on the new agreed rules (the earlier sweep is kept in `verification/archive_v1_above_flag/`). Win shares now: BA Medien-, Multimediatechnik 31 %, IT-Sicherheit 21 %, Informatik 14 %, Mikrotechnik 13 %; MA IT-Sicherheit 39 %, Umweltinformatik 15 %, Mediendesign 10 %, Informatik 10 %, Künstliche Intelligenz 8 %, Technische Informatik 6 %.
+- Known weakness, stated: Step 3 coverage is a topic measure; for subjects with few catalogue topics (IT-Sicherheit: 7-9) it overshoots the credit-based handbook overlap by 20-30 points.
+
+## 2026-11-29: Handbook test for the new winners after the strict Step 3 rule (scope and references, before any marking)
+
+- Scope decided by Poovallal on 2026-11-29: only the two new winners get the module-by-module handbook test now (Medien-, Multimediatechnik BA; Technische Informatik MA). The other sweep contenders with at least 2 % win share (BA Mikrotechnik, Film-/Fernsehkamera, Automatisierungstechnik, Sensortechnik, Film-/Fernsehproduktion; MA Umweltinformatik, Mediendesign, Künstliche Intelligenz, Medien-, Multimediatechnik) are reported as not tested. This narrows the protocol (all contenders with at least 2 %).
+- References: the nearest full-time offers of the subject in the catalogue that publish a complete current module handbook. Medien-, Multimediatechnik BA: TH Deggendorf, Medientechnik (B.Eng., 105 km, handbook 2024); TU Ilmenau, Medientechnologie (B.Sc., 143 km, handbook 2021/WS 2023). Hochschule Mittweida (157 km) publishes no module handbook; HTWK Leipzig only a 2008 catalogue. Technische Informatik MA: Berliner Hochschule für Technik, Technische Informatik - Embedded Systems (M.Eng., 328 km, handbook 2023); TH Köln, Technische Informatik (M.Sc., 386 km, handbook 2020). Nearer offers in the same subject group are titled differently (Hof: Software Engineering for Industrial Applications; Deggendorf: High Performance Computing / Quantum Computing; Passau: Artificial Intelligence Engineering) or publish no handbook (Nordhausen).
+- Marking as before: two blind AI reviewers, a third reader on disagreements, same rules (covered / partly / new / unclear; electives at the average mark; pass = overlap 40-80 % and at most 80 % from one EMI programme).
+
+## 2026-11-29: Handbook test for the new winners: result, and three rule changes (deviation, after results were seen)
+
+- Result (two blind AI reviewers, agreement 84-100 %, kappa 0.70-1.00; third reader on 19 disagreements). Medien-, Multimediatechnik BA: overlap 83 % (TH Deggendorf; 78-86 % with best/worst electives) and 81 % (TU Ilmenau; 76-87 %), so above 80 % in both references, although the topic measure gave 68 %. Technische Informatik MA: 75 % (BHT Berlin) and 52 % (TH Köln; 10-95 %, almost all electives), passes.
+- Change 1, `step3_fit.handbook_check`: the handbook test now decides the 40-80 % check where it exists. A kind whose every tested reference fails is removed (Medien-, Multimediatechnik BA); a kind that passes in at least one reference is not removed by the topic measure's upper band end (IT-Sicherheit BA and MA: topic 91 % / 90 %, handbook 61-74 % / 60 %). Decided by Poovallal on 2026-11-29 ("handbook decides both ways"), after the alternative "only removes" was shown: it gives BA Film-/Fernsehkamera (2 offers in Germany, topic coverage exactly 40 %, near-tie with Digitale Geisteswissenschaften) and MA Mediendesign/-kunst, both untested.
+- Change 2, `step2_relabel.relabel_risk_action: drop` (was flag): subjects OTH already runs at the same level are removed (condition 1: only programmes OTH does not offer). Found because Künstliche Intelligenz BA, which OTH offers, was next in line. Removes Technische Informatik MA (same subject group as OTH's IT und Automation). Decided by Poovallal on 2026-11-29.
+- Result after the changes: BA IT-Sicherheit (score 4.05, first in 98 % of weight draws), MA IT-Sicherheit (4.40, 99.5 %). Sweep of 2,000 rule sets rerun (the drop-only sweep is kept in `verification/archive_v3_handbook_drop/`, the relabel-flag sweep in `archive_v2_relabel_flag/`): BA IT-Sicherheit 83 %, Mikrotechnik 8 %, Film-/Fernsehkamera 3 %; MA IT-Sicherheit 60 %, Informatik 27 %, Umweltinformatik 5 %.
+- Stated plainly: all three changes of 29 Nov were made after results were seen. Before them the agreed answer was BA Informatik / MA IT-Sicherheit; with only the strict band, BA Medien-, Multimediatechnik / MA Technische Informatik. To be confirmed with Soma. Under Soma's frame (a suitable EMI lecturer for every module) IT-Sicherheit fails on one compulsory IT-security law module per handbook; this is the open question for the supervisor meeting.
+
+## 2026-11-29: Joint analysis of the funnel and the cross-check
+Decision: the two analyses (funnel on soma/funnel: data science bachelor; cross-check on poovallal/dev: IT-Sicherheit)
+are combined on branch soma/joint. Nine changes, from Soma's four comments on the study guide and from the
+cross-check: full-time only strictly; modules instead of names; international students in the class size; at least 20
+candidates with a module check; a step on northern Germany; masters checked; two routes to the candidate list; a
+random rule-set sweep; the lecturer rule stays the main test with hired teaching reported next to it. Rules and
+criteria: docs/criteria_joint.md, committed before the code. The final frame's results stay in results/final_frame
+for comparison.
+Reason: two different answers to one question; the comments name real gaps (German students only, same-name merge,
+7 instead of 20 candidates checked).
+Decided by: Soma (go-ahead on the nine changes); rules drafted by Claude.
+
+## 2026-12-11: Joint analysis, rules version 2 (the professor's changes of the last meeting)
+Decision: four rule changes, written before any rerun (docs/criteria_joint_v2.md): (1) new lectures are allowed; the
+"suitable EMI lecturer for every module" condition is no longer a gate, the new teaching needed (N and X credits)
+becomes a main result; 40 % floor, 80 % ceiling, EMI field, no new lab and minimum class stay; (2) EMI's teaching =
+courses offered in the timetables of summer 2026 and winter 2026/27; (3) job market by the trend over the planning
+horizon, Germany-wide primary; (4) the first-years trend enters the demand score at the 2032 horizon. Three questions
+for Soma (weights for "offered widely, not near Amberg", the lab gate, how new expertise counts in feasibility) and
+two for the professor (new staff or existing staff only; Germany or the region for jobs).
+Reason: the professor's answers in the last meeting.
+Decided by: the professor (content), Soma (rerun with them); rules drafted by Claude for Soma's review.
+
+## 2026-12-11: Joint analysis, rules version 2 amended with Soma's answers
+Decision: new lectures by current and new staff; new-expertise teaching limited to 45 credits a year (about one new
+professorship), sensitivities 0 and 90; the labour measure is the projected future demand by occupation (BIBB-IAB
+projections), history and job ads only as support; weights kept, with a second ranking in the professor's logic; no
+new lab (pass/fail); new-expertise credits count double in feasibility, once as a sensitivity.
+Reason: Soma's answers (text in docs/criteria_joint_v2.md); limits set by us with their reasoning, as Soma asked.
+Decided by: Soma; limit values proposed by Claude.
+
+## 2026-12-12: Emerging-technology side analysis shortened
+Decision: one reader per row and the cautious reading for covers on modules not offered (no re-mark) for the 10
+emerging-technology handbooks; the main set keeps the full procedure.
+Reason: Soma asked to finish quickly with fewer agents.
+Decided by: Soma.
+
+## 2026-12-12: Two settings of the version-2 decision written down after the review
+Decision: (1) the 10,000 weight draws use a Dirichlet concentration of 50, as in the cross-check's agreed Monte Carlo
+(configs/crosscheck_rules.yaml); the written rule did not name a value, and the sweep's 20 is reported next to it
+(Technische Informatik 93.9 % at 50, 80.3 % at 20). (2) The 2032 projection caps the yearly trends at +-10 %; it was
+in the code only; caps of 5 % and no cap are reported as sensitivities. Both were set before the results, but written
+down only after the independent review found them unwritten.
+Reason: the review of the version-2 results.
+Decided by: Claude, reported to Soma.
+
+## 2026-12-20: Presentation to the supervisor uses route A only
+Decision: the slides for the meeting on 21 Dec show one way of finding candidates, route A (grouping by meaning), because one route is easier to explain. The written report keeps both routes and its recommendation.
+How: `joint.frame2` run with the version 2 rules unchanged, the candidate list in `walk.csv` restricted to the 7 checked candidates nominated by route A (two of them also by route B). Outputs: `results/joint_v2_route_a/`.
+Result: 5 of 7 pass; IT-Sicherheit BA is first (4.35; Data Science BA 3.40, Elektrotechnik BA 3.34), first in over 99 % of the weight draws (97.8 % at concentration 20), clearly first in 15 of 18 single-rule changes and in 51 % of 2,000 rule sets (no passer in 31 %). With no new staff it fails (5 credits of IT law) and Data Science BA is the only passer.
+Difference to the report: Technische Informatik BA was nominated by route B only, so it is not in this list; with both routes it is first (4.31 against 4.00). The last slide says so.
+Decided by: Soma.
+
+## 2026-12-20: Route A counts international students from Step 1
+Decision: the trend, the first-years and the students new to OTH in Step 1 of route A are German plus international, because the target group is both. Rules in `docs/criteria_route_a_total.md`, code `joint.route_a_total` and `joint.route_a_total_rank`, outputs `results/joint_v2_route_a_total/`. This replaces the entry above for the slides; the report is unchanged.
+Result: 175 kinds, first 20, 13 in EMI's field, 7 checked module by module, 5 pass. IT-Sicherheit BA 4.02, Embedded Systems BA 3.84, Elektrotechnik BA 2.92, Systems Engineering BA 2.40, Robotik und Automatisierung BA 2.23. IT-Sicherheit is first in 86.5 % of the weight draws (76.2 % at concentration 20), clearly first in 13 of 18 single-rule changes and in 40 % of 2,000 rule sets (no passer in 25 %).
+Embedded Systems BA leads with no new staff, under strict marking and, narrowly, without the student trend. Technische Informatik BA is at place 25 and not in the list.
+Limits: Embedded Systems and Robotik rest on one handbook and one AI reader each. Two candidates have no usable handbook. Four were not checked by module; none reaches first place in the best-case test, but Informations- und Elektrotechnik BA comes within 0.001 points (3.834 against 3.835), so its exclusion is the weakest one.
+Decided by: Soma.

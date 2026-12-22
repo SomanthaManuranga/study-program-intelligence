@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0001,E2,E328+E387,E328,yes,no,no,no,"E328 Informationssicherheit covers security models, standards, secure software development; E387 covers cryptographic primitives and protocols; secure OS/network configuration only partly"
+J0002,E2,E451+E452,E452,yes,no,no,no,"E451+E452 Symbolische KI 1/2 teach logic formalisms, inference, ontologies and Semantic Web, knowledge-based systems; graph databases and neurosymbolic AI to add; bachelor modules but same content"
+J0005,no,,E277,yes,no,no,yes,Description only says current topics deepening embedded systems; main topic in E277 Embedded Systems but content too thin to judge coverage of a master deepening module
+J0006,no,,E328,yes,no,no,no,"Advanced cryptography (pairing-based, ABE, lattice, post-quantum, lightweight) and hardware security not in E387 or E328; threat and risk modelling only part (E328)"
+J0009,no,,E390,yes,no,no,yes,"Text mining methods partly in E390 NLP and prediction models in E247; business-context forecasting, web analytics and Prolog not; E2 and no equally defensible"
+J0011,no,,none,no,no,no,no,"Accounting, balance-sheet policy and controlling are business; E231 mentions Rechnungswesen/Controlling only as part of a BWL overview"
+J0012,E2,E260+E277,E260,yes,no,no,no,"E260 Digitaler Systementwurf (spec, modelling, validation, FPGA/VHDL, SystemC) plus E277 microcontroller interfaces; architecture exploration and HW/SW interfacing of accelerators to add"
+J0014,E2,E229,E229,no,no,no,no,"E229 Betriebswirtschaftliche Grundlagen gives the overview of general BWL (constitutive decisions, functions, decision theory); business field"
+J0018,no,,E325,yes,no,no,yes,"Advanced NLP: language levels and neural models in E325/E390, but multimodal speech data and audio/video coordination not; introductory EMI NLP vs advanced module"
+J0019,no,,none,yes,no,no,no,"E-health applications, telematics infrastructure, HL7/IHE, telemedicine: no EMI module or subject has this; T174 Medical Systems Engineering is a different topic"
+J0024,no,,none,no,no,no,no,Service management and service marketing are business; no EMI module has this topic
+J0026,E2,E328+E246,E328,yes,no,no,no,"E328 Informationssicherheit (vulnerabilities, mechanisms, secure software development) and E246 Cybersicherheit (attacks, security testing) cover application vulnerabilities and assessment"
+J0028,E2,E435+E477,E435,no,no,yes,no,Academic writing and research methods: E435 Scientific Research and Methods plus E477 Wissenschaftliches Arbeiten; peer-review publishing level to add; soft-skill module
+J0031,no,,E409,yes,no,no,yes,Python part matches E409 PK1 (imperative/functional/OO); R language and performance optimisation not in EMI; E2 and no equally defensible
+J0034,no,,E437,yes,no,no,yes,Thin text: mathematical models of technical systems in Matlab as in E437 Simulation dynamischer Systeme; modern numerical methods at master level not shown
+J0035,E2,E438+E439,E438,yes,no,no,no,"E438+E439 Software Engineering 1/2 teach process models, requirements, configuration management, architecture/design, testing; master-level depth and quality topics to add"
+J0037,E2,E247+E358,E247,yes,no,no,no,"E247 Data Analytics (data prep, exploration, visualisation) plus E358 Machine Learning; industrial context and hypothesis tests to add"
+J0039,E2,E418+E419,E418,no,no,no,no,"E418 PM (planning, risks, milestones, documentation) plus E419 PM (controlling, risk management, communication); management field"
+J0041,no,,none,yes,no,no,yes,"Description is only a header; title splits between expert systems (E452) and ML (E358), no single module checkable; cautious none"
+J0043,no,,E320,yes,no,no,no,"E320 Industrielle Kommunikationssysteme and E240 cover industrial networks/OSI, but automotive protocols, SDN/NFV, Car-IT security, forensics and cybercrime are not covered"
+J0044,no,,E425,yes,no,no,yes,Description is only a header; title Quanteninformatik is the topic of E425 Quantum Computing; coverage cannot be judged
+J0045,E2,E264,E264,yes,no,no,no,"E264 Einfuehrung in die Informatik: number systems, OS, networks, data types, OOP; algorithms and SE methods overview to add"
+J0047,no,,E385,yes,no,no,yes,"Model-based design in E385 and safety analysis in E309, but specification-language semantics, virtual integration, tool interoperability not; E2 and no equally defensible"
+J0049,E2,E328+E309,E328,yes,no,no,no,"E328 (protection goals, threat modelling, mechanisms, standards) plus E309 (risk analysis, norms); privacy law and incident management to add"
+J0052,no,,none,yes,no,no,no,"Incident response process, roles and authorities: no EMI module has incident response as main topic; E246/E328 only touch defence"
+J0055,E2,E238+E253,E238,yes,no,no,no,"E238 Computer Vision (image processing, recognition) plus E253 Deep Vision (deep learning on images); AR tracking to add"
+J0057,no,,none,yes,no,no,no,"Requirements engineering and product development planning; E438/E439 touch requirements only as one part, no EMI module has RE as main topic"
+J0058,no,,none,yes,no,no,no,"SIEM/SOC, incident response, BCM, IDS, forensics, fuzzing: no EMI module has security incident management as main topic"
+J0059,no,,none,no,no,no,no,"Production planning, lot sizing and scheduling optimisation is production logistics/operations research; no EMI module has it"
+J0060,no,,none,no,no,no,yes,"Marketing management (strategy, marketing mix); E377 Medienmarketing covers media communication concepts only; business field"
+J0061,no,,none,no,no,yes,yes,Studium Generale with changing interdisciplinary content; E339 Interdisziplinaeres Modul only similar in kind; cautious no
+J0062,E1,E415,E415,yes,no,no,no,"Independent scientific project work with written report, same format as E415 Projektarbeit 1"
+J0065,E2,E246+E328,E246,yes,no,no,no,"E246 Cybersicherheit (attacks, defence) plus E328 (mechanisms, crypto use); legal basics to add"
+J0066,no,,none,no,no,no,no,"Strategic management, controlling, corporate culture: business; E338 touches change management only"
+J0067,E2,E415+E416,E415,yes,no,no,no,"Supervised project in cyber security, format of E415+E416 Projektarbeit 1/2; security-specific supervision and methods differ"
+J0068,E2,E246+E328,E246,yes,no,no,no,"E246 Cybersicherheit (penetration testing tools, attack scenarios) plus E328 (vulnerabilities, standards); audit report per norms to add"
+J0069,E2,E247+E331,E247,yes,no,no,no,"E247 Data Analytics (data mining process, exploration) plus E331 Informationsvisualisierung; visual analytics process to add"
+J0070,no,,E386,yes,no,no,no,"HDFS/MapReduce in E232 and NoSQL/SQL in E386, but advanced SQL, geodatabases and temporal data not; about half covered"
+J0077,no,,none,yes,no,no,no,"Secure coding in C/C++/Java (overflows, memory, code audit); E328 mentions secure development only in passing, no module has it as main topic"
+J0078,no,,none,no,no,no,no,"IS strategy, enterprise architecture, IT governance and sourcing are IT management; no EMI module has this topic"

@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0011,no,,none,no,no,no,no,Accounting/controlling is only a list item in general BWL modules (E229/E231); no EMI module has it as main topic
+J0018,no,,E391,yes,no,no,yes,"E391 NLP covers language levels, rule/statistical/neural methods and annotation, but not multimodal speech/audio-video processing; advanced follow-up module, cautious no"
+J0028,E2,E435+E292,E435,no,no,yes,no,E435 research questions and methods with extended abstract plus E292 working with sources; peer-review paper writing and publishing is the missing part; academic writing = general
+J0041,no,,none,yes,no,no,yes,"Description holds only admin data (no content); title expert systems and ML, too thin to decide; cautious no and none"
+J0055,E2,E239+E218,E239,yes,no,no,no,E239 deep learning for image recognition and feature extraction plus E218 camera-based AR tracking; classic large-image-database algorithms partly missing
+J0057,no,,E439,yes,no,no,no,"E439 teaches agile requirements analysis and E438 Anforderungsanalyse, but as parts of SE; product development planning and RE quality/spec work missing"
+J0060,no,,E377,no,no,no,no,"E377 Medienmarketing has marketing basics and strategies; marketing mix, market research and operative planning missing; business field"
+J0066,no,,none,no,no,no,no,"Strategic/general management; E293 is leadership, BWL modules list Controlling only in passing; business field"
+J0077,no,,E328,yes,no,no,no,E328 Informationssicherheit includes vulnerabilities and principles of secure software development; C/C++ memory flaws and code audit not covered
+J0080,no,,none,yes,no,no,yes,"Fault-tolerant real-time systems; E263 is RTOS/scheduling and E309 functional safety, neither has fault tolerance as main topic; cautious none"
+J0082,no,,none,yes,no,no,yes,"Data warehousing, ETL, OLAP appear in no EMI module; E247 covers only the data mining part; cautious none"
+J0088,no,,E358,yes,no,no,no,"Statistical learning theory (VC dimension, Rademacher) is advanced ML theory; E358 Machine Learning is the introductory topic module"
+J0092,no,,E328,yes,no,no,no,"Same content as J0077 Secure Programming: E328 secure software principles only, C/C++ flaws and code audit missing"
+J0107,no,,none,yes,no,no,yes,Ray/path tracing implementation; E465 Visual Computing lists rendering and shading only as CGI production items; cautious none
+J0110,no,,E454,yes,no,no,no,"Advanced complexity, randomised algorithms, derandomisation; E454 Theoretische Informatik is the introductory topic module, E425 only quantum part"
+J0111,no,,E258,yes,no,no,no,"E258 digital control design and E385 Matlab/Simulink modelling; model-free tuning, HIL and system identification missing; EMI control lab exists"
+J0115,no,,none,no,no,no,no,Corporate finance; Investition/Finanzierung only list items in general BWL (E229/E230); business field
+J0122,E2,E364+E292,E364,yes,no,no,yes,"E364 Masterseminar written work plus E292 Forschungsseminar presenting; description very thin, cautious E2"
+J0126,no,,E328,yes,no,no,no,"Security operations for automation/IoT; E328 information security and E320 industrial communication cover parts; IAM, remote maintenance, aptitude diagnostics missing"
+J0144,no,,none,no,no,no,no,Organisation theory; E231/E235 mention Organisationsformen only in passing; business field
+J0157,no,,E328,yes,no,no,no,"IT security management (ISMS, security officer, legal/economic aspects); E328 covers protection goals and security standards only"
+J0164,E2,E446+E247,E446,yes,no,no,no,"E446 Stochastik descriptive and inductive statistics plus E247 data quality, exploratory analysis and visualisation; R-specific part missing"
+J0166,no,,E328,yes,no,no,no,"Organisational cyber defence with state bodies and checklists; E328/E246 are technical security, organisational part missing"
+J0182,no,,none,yes,no,no,yes,"Web texts, web usability, SEO; E241 Content-Entwicklung writing style only, E380 usability partly; cautious none"
+J0186,E2,E282+E327,E282,yes,no,no,no,E282 part Ethik & KI plus E327 Informationsethik cover ethics basics and AI dilemmas; AI governance and regulation (AI Act) missing
+J0191,no,,none,no,no,no,no,Digital transformation management; E448/E234 mention digitalisation and business models only in part; management field
+J0197,E2,E234,E234,no,no,no,no,"E234 Business Model Innovation: business model canvas, value propositions, revenue models; design-thinking intro missing"
+J0202,no,,E466,yes,no,no,yes,"E466 information visualisation (visual variables, D3, interaction) covers part; scientific/volume/vector-field and large-data visualisation missing"
+J0203,no,,none,yes,no,no,no,"Technical writing profession and documentation standards (VDI 4500, DIN EN 82079); no EMI module on technical documentation"
+J0217,no,,none,no,no,yes,yes,"Mix of leadership (E293), communication (E304), PM, survey statistics and research techniques; no single main topic; soft skills"
+J0222,no,,E200,yes,yes,no,yes,3D scanning/modelling of human forms (E200 topic) plus additive and subtractive own production; no fabrication/3D-scan lab in EMI list
+J0231,no,,E290,no,no,yes,no,German as foreign language (E290 FL2 allows German) is half; scientific writing and advised studying not covered; language/writing = general
+J0237,no,,E241,yes,no,no,no,"E241 has writing for advertising and E304 rhetoric; formal logic, framing effects and numbers-to-language missing"
+J0242,no,,E390,yes,no,no,yes,"Text information extraction; E390 NLP covers IR, NER, embeddings, but knowledge structures and data management part unclear; description thin"
+J0259,E2,E241,E241,yes,no,no,no,"E241 teaches journalistic forms (Nachricht, Bericht, headline, Bildunterschrift) and style; press code/ethics missing"
+J0267,no,,none,yes,no,no,yes,"IT governance/IT management plus security management; E328 covers security only, IT management half has no EMI module; cautious none"
+J0283,no,,T147,yes,no,no,no,Architectural lighting planning; timetable subject T147 Beleuchtungstechnik is the topic; E395 only light physics; norms and planning missing
+J0307,E2,E452+E431,E452,yes,no,no,no,E452 symbolic AI problem solving/search plus E431 RL with Markov processes; cybersecurity applications missing
+J0308,no,,none,yes,no,no,no,"Technical communication basics (communication models, text structure, XML, proofreading); E457 typography only a small part"
+J0319,no,,none,yes,no,no,yes,Perception and design psychology for immersive media; E374/E318 list Gestaltgesetze and Farbenlehre only within design process; cautious none

@@ -1,0 +1,17 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0472,E2,E053,E053,yes,no,no,no,"E053 Embedded Systems teaches microcontroller hard/software structure, assembler and C, peripherals, buses, memory, interrupts and tools; the row goes deeper into ARM ISA/pipelining, so E2 not E1"
+J0473,E2,E021+E019,E021,no,no,no,no,"E021 covers BWL functions, production, marketing, finance and project management; E019 adds decision theory and inter-firm cooperation; only utility/price theory left to add"
+J0474,E2,E060,E060,no,no,yes,no,Language course (Technical English B2 or business French/Spanish/Russian or German C1); E060 Foreign Language 1 is a B2/C1 English or German course on technical texts with other languages on request
+J0475,no,,E060,no,no,yes,no,"English for job applications (CV, cover letter, interview phrases); E060 teaches English B2 but not application writing, so not covered; topic English language"
+J0476,no,,E107,no,no,no,yes,"E107 Konstruktion covers technical drawing, machine elements and design basics, but not the dimensioning with technical mechanics and 3D-CAD practice; mechanical design is outside EMI's fields"
+J0477,E1,E076,E076,yes,no,no,no,"E076 Grundlagen der Medienproduktion und Medientechnik covers camera, sound, lighting, optics, recording and the production process to postproduction with device use"
+J0478,no,,none,no,no,no,yes,Main topic FEM for mechanical design (ANSYS); no EMI module teaches FEM (E165 is Matlab/Simulink); only the PCB-design part matches timetable subject T223
+J0479,no,,E135,yes,no,no,yes,"E135 Physik is the physics module but its description is cut off after mechanics; electromagnetism partly in E049, fluid mechanics and heat not visible, so not covered"
+J0480,no,,E077,yes,no,no,yes,"E077 Grundlagen der Robotik lists robot kinematics and coordinate systems as one of ten topics; DH, inverse kinematics and Jacobian in depth not shown, so less than two thirds"
+J0481,no,,E198,yes,no,no,no,"E198 Werkstofftechnik covers Bohr model, crystal lattices, band model, conduction and magnetism, but not quantum mechanics, X-ray diffraction, superconductivity; 3 ECTS"
+J0482,no,,none,yes,no,no,no,Microsystem fabrication technologies and packaging; no EMI module or timetable subject on microsystem technology (E198 only materials basics); Mikrosystemtechnik lab exists
+J0483,no,,none,yes,no,no,yes,Thin description of microsystem and process-engineering basics; no EMI module or timetable subject on microsystem technology
+J0484,no,,T113,no,no,no,no,IHK trainer qualification (vocational training law and practice); timetable subject T113 Grundlagen der Berufspaedagogik und Didaktik has vocational training as main topic; no EMI module
+J0485,no,,E006,yes,no,no,yes,Thin description: modelling technical systems and electrical analogies of non-electrical parts; E006 Angewandte Systemtechnik models static/dynamic technical systems but no analogy method shown
+J0486,E1,E061,E061,no,no,yes,no,"Free-choice language module from the language centre; E061 Foreign Language 2 consists of individually assigned language courses of about 4 SWS, so elective slot of that kind exists"
+J0487,no,,E061,no,no,yes,yes,"French for beginners A1-A2; E061 Foreign Language 2 is mainly German/English, other languages only in exceptional cases, so not covered"

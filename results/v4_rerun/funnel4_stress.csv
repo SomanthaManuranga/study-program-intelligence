@@ -1,0 +1,67 @@
+factor,level,winner,specs
+combination,strict x content,none,62208
+min_cohort,20,none,107136
+pool_trend,unprojected,none,71424
+overlap_band,"(0.4, 0.8)",none,71424
+overlap_reading,"lower end overall, upper end on one programme",none,107136
+one_programme_max,0.8,none,69120
+N_cap,inf,none,48384
+references,both inside,none,107136
+fit_value,rising,none,107136
+feasibility_value,included,none,107136
+differentiation,both halves anchor 10,none,71424
+labour_measure,median keyword,none,107136
+value_anchors,as written,none,107136
+widenings,as written,none,107136
+widenings,none,none,107136
+value_anchors,widened,none,107136
+labour_measure,largest keyword,none,107136
+differentiation,anchor 20,none,71424
+differentiation,quotient half left out,none,71424
+feasibility_value,left out,none,107136
+fit_value,flat,none,107136
+references,primary only,none,107136
+N_cap,20.0,none,82944
+N_cap,10.0,none,82944
+one_programme_max,0.5,none,76032
+one_programme_max,none,none,69120
+overlap_reading,both ends on all EMI modules,none,107136
+overlap_band,"(0.5, 0.8)",none,71424
+overlap_band,"(0.3, 0.9)",none,71424
+pool_trend,projected,none,71424
+pool_trend,foreign added flat,none,71424
+min_cohort,25,none,107136
+combination,strict x size,none,62208
+combination,lenient x content,159 bachelor,13824
+min_cohort,20,159 bachelor,17280
+pool_trend,unprojected,159 bachelor,11520
+overlap_band,"(0.4, 0.8)",159 bachelor,11520
+overlap_reading,"lower end overall, upper end on one programme",159 bachelor,17280
+one_programme_max,0.8,159 bachelor,13824
+N_cap,inf,159 bachelor,34560
+references,both inside,159 bachelor,17280
+fit_value,rising,159 bachelor,17280
+feasibility_value,included,159 bachelor,17280
+differentiation,both halves anchor 10,159 bachelor,11520
+labour_measure,median keyword,159 bachelor,17280
+value_anchors,as written,159 bachelor,17280
+widenings,as written,159 bachelor,17280
+widenings,none,159 bachelor,17280
+value_anchors,widened,159 bachelor,17280
+labour_measure,largest keyword,159 bachelor,17280
+differentiation,anchor 20,159 bachelor,11520
+differentiation,quotient half left out,159 bachelor,11520
+feasibility_value,left out,159 bachelor,17280
+fit_value,flat,159 bachelor,17280
+references,primary only,159 bachelor,17280
+combination,lenient x content,none,48384
+one_programme_max,none,159 bachelor,13824
+overlap_reading,both ends on all EMI modules,159 bachelor,17280
+overlap_band,"(0.5, 0.8)",159 bachelor,11520
+overlap_band,"(0.3, 0.9)",159 bachelor,11520
+pool_trend,projected,159 bachelor,11520
+pool_trend,foreign added flat,159 bachelor,11520
+min_cohort,25,159 bachelor,17280
+combination,lenient x size,159 bachelor,20736
+combination,lenient x size,none,41472
+one_programme_max,0.5,159 bachelor,6912

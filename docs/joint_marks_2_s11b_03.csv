@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0628,E2,E016,E016,yes,no,no,no,"E016 Bachelorseminar teaches research, scientific working and ongoing discussion of a topic; the subject-specific seminar topic and presentation are only partly covered"
+J0629,no,,E166,yes,no,no,no,"E166 Software Engineering 1 has modularisation, coupling and OO design (software design) but no design/architecture patterns, idioms or clean code; E087 only introduces patterns"
+J0631,E2,E076+E011,E076,yes,no,no,no,"E076 (camera, optics, light, codecs, AV norms) plus E011 (studio technology, post-production, coding, distribution) cover most; displays, sensor noise, 3D and quality assessment missing"
+J0632,E1,E040,E040,yes,no,no,no,"E040 Digitaltechnik: Boolean algebra, minimisation, Moore/Mealy automata, synthesis and PLD/FPGA design - same content"
+J0634,no,,none,yes,no,no,no,"No EMI module or timetable subject has linear/nonlinear optimisation (simplex, KKT) as main topic; E118 has only multidimensional extrema"
+J0637,E1,E169,E169,yes,no,no,no,"E169 Software-Projekt: team software development project with planning, design, implementation and presentation - same content"
+J0639,no,,E025,yes,no,no,yes,"E025 Computer Vision (2D image processing) is the introductory topic; E133 Photogrammetrie adds stereo/orientation, but SfM, correspondences, registration and 3D reconstruction are not clearly covered"
+J0640,no,,E091,yes,no,no,no,"E091 Informationssicherheit covers attack vectors, vulnerabilities and lab tools at an introductory level; hands-on offensive security (MITM, exploits, shellcode, buffer overflows) is not covered"
+J0642,E2,E079,E079,yes,no,no,no,"E079 Grundlagen digitaler Systeme: number systems, computer arithmetic, digital circuits, computer structure; MIPS assembler programming not clearly covered"
+J0643,E2,E173,E173,yes,no,no,no,"E173 Stochastik covers probability, random variables, limit theorems, descriptive and inferential statistics; delta method, asymptotics and multivariate statistics at this depth missing"
+J0644,no,,none,yes,no,no,no,"No EMI module has bio-inspired algorithms (evolutionary algorithms, swarm intelligence) as main topic; neural nets (E113) and sentiment analysis (E089) are only parts"
+J0646,no,,E135,yes,no,no,yes,"E135 Physik (10 ECTS) is the physics module but its available text does not list thermodynamics, waves or quantum basics; cautious no"
+J0649,no,,E091,yes,no,no,no,"E091 Informationssicherheit mentions secure software development and vulnerabilities; fuzzing, static analysis, CWE, ROP and formal methods are not covered"
+J0650,E2,E164+E093,E164,yes,no,no,no,"E164 Screen-Design (UI design, usability, gestalt, colour, typography) plus E093 Informationsvisualisierung cover most; art/image theory and visual communication missing"
+J0653,E1,E003,E003,no,no,yes,no,Free general elective (any university course); EMI offers general elective slots (E003 Allgemeines Wahlpflichtmodul)
+J0654,no,,none,no,no,no,no,"Introduction to law (state principles, civil law); E111 deals with cadastre/land-register law only, not the main topic"
+J0655,no,,E020,no,no,no,no,"E020 BWL und Innovationsmanagement teaches management basics and BWL models/instruments; the specific methods (SWOT, scoring, OKR, maturity models) are not covered"
+J0656,no,,E074,yes,no,no,no,"Advanced cryptography (elliptic curves, provable security, homomorphic); E074 Grundlagen der Codierungstheorie und Kryptologie is only the introductory topic"
+J0657,E1,E134,E134,yes,no,no,no,E134 Physical Computing: team prototype project on microcontrollers/Raspberry Pi from concept to working product with schedule and budget - same content
+J0658,E1,E076,E076,yes,no,no,no,"E076 Grundlagen der Medienproduktion und Medientechnik: AV perception, recording, storage, codecs, AV devices and software practice - same content"
+J0659,no,,E166,yes,no,no,no,"E166 Software Engineering 1 includes requirements analysis and OO analysis, E167 user stories; elicitation/inspection techniques, SysML, BPMN, DOORS and CPRE preparation missing"
+J0660,E1,E002+E149,E002,yes,no,no,no,"E002 Algorithmen und Datenstrukturen (algorithms, complexity, data structures) plus E149 Programmierung 1 (programming basics) cover the content"
+J0661,no,,none,yes,no,no,no,No EMI module or timetable subject has mathematical game theory as main topic
+J0662,no,,E083,yes,no,no,no,"E083 Human Centered Design (user research, user testing) and E128 cover usability; Quality of Experience and survey evaluation methods missing"
+J0664,E2,E075,E075,yes,no,no,no,"E075 Grundlagen der digitalen Signalverarbeitung: sampling, Fourier/DFT, FIR filters, audio applications; video-specific colour transforms and coding chain not covered"
+J0665,E1,E174,E174,no,no,no,no,"E174 Strategisches Innovationsmanagement: tasks, processes and types of innovation management in companies - same content"
+J0666,no,,E091,yes,no,no,no,E091 Informationssicherheit and E026 Computernetzwerke touch protocol attacks and protection; dedicated security protocols and architectures across layers not covered
+J0667,no,,none,yes,no,no,no,"No EMI module has combinatorial optimisation / operations research (branch and bound, metaheuristics) as main topic"
+J0673,no,,E058,yes,no,no,no,"E058 Fahrzeugautomatisierung (architecture of automated driving) and E013 are related; ML in the Carla simulator, lane detection and scenario building not covered"
+J0674,E2,E119+E120,E119,yes,no,no,no,"E119 (linear algebra, functions, limits, differentiation) plus E120 (integration, ODEs, eigenvalues); series and difference equations not clearly covered"
+J0676,no,,E079,yes,no,no,no,"Advanced computer architecture (pipelining, superscalar, cache coherence); E079 Grundlagen digitaler Systeme is only the introductory topic"
+J0677,no,,none,yes,no,no,no,No EMI module has digitalisation and sustainability as main topic; E090 and E097 touch parts only
+J0678,no,,E022,yes,no,no,no,"E022 Big Data, Cloud und NoSQL covers cloud services; containers, orchestration, microservices, DevOps/IaC and monitoring not covered (E167 has CD only)"
+J0679,no,,none,no,no,no,yes,"Mechanical CAx product development (CAD/CAE); E107 Konstruktion and timetable T034 CAD cover only parts, not the main topic"
+J0681,no,,T139,yes,no,no,no,Research seminar on educational technology with GenAI; timetable T139 KI in der Lehre und Bildungstechnologien has the main topic; no EMI module covers it
+J0682,E2,E021,E021,no,no,no,no,"E021 Betriebswirtschaftslehre und Projektmanagement: BWL basics, accounting, production, project planning; cost accounting depth and lot-size optimisation less clear"
+J0683,E2,E120+E121,E121,yes,no,no,no,"E121 (linear algebra, Fourier series) plus E120 (ODEs, eigenvalues) cover most; Gauss-Jordan/determinants basics only in E119"
+J0684,no,,E091,yes,no,no,no,"Practical cybersecurity project with external partners (pentests, vulnerability analysis); E091 Informationssicherheit is the topic, no EMI module covers it"
+J0685,E2,E020,E020,no,no,no,no,"E020 lists foundations of economics, VWL and BWL, constitutive decisions, accounting; macroeconomic policy part covered only briefly"
+J0687,E2,E089,E089,yes,no,no,no,"E089 Information Retrieval und NLP: tokenisation, NER, transformers, BERT/GPT, fine-tuning; RAG, systematic evaluation and agentic AI less covered"

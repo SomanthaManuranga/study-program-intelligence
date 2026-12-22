@@ -1,0 +1,97 @@
+number,decision,timetable,reason
+E005,not offered,,No assisted-living course in the timetable list
+E008,not offered,,T017 is AR/VR for further education (different course); no media AR/VR course
+E009,offered,T014,Audioproduktion (Grundlagen): same microphones/DAW production course
+E013,not offered,,T022 Autonomous robots is related but not clearly the same course
+E021,not offered,,"T028 pairs business admin with innovation management, not project management"
+E023,offered,T106,Geschaeftsmodellinnovation is the German name of Business Model Innovation
+E024,not offered,,No business admin and project management course; T028 is BWL with innovation management
+E028,not offered,,No Creative Coding course; intro programming courses are other programmes' courses
+E054,not offered,,No building energy efficiency course
+E080,offered,T071,Same course with 'Grundlagen' dropped from the name
+E083,not offered,,No Human Centered Design course; T180 HCI is a different course
+E084,not offered,,No Industrie-4.0 project in the list
+E092,offered,T132,"Part of the combined entry Informationstheorie, Codierung und Digitale Kommunikationssysteme"
+E096,not offered,,No racing-car course
+E097,not offered,,No integrated energy systems course; T083 is a different course
+E098,not offered,,No smart grids course
+E103,offered,T143,Spring School is part of the combined entry Kolloquium und Spring School
+E104,not offered,,No AI and media course; T140 KI-Projekt Gaming is different
+E105,not offered,,Elective container; no timetable subject is clearly this module
+E106,not offered,,Elective container; no timetable subject is clearly this module
+E109,not offered,,"Study-direction heading, not a course; no Landmanagement subject"
+E114,not offered,,T051/T218 reinforcement learning courses are related but not robotics-specific ML
+E123,offered,T029,Media project module; media project subjects run (Bewegtbild-Projekte)
+E127,offered,T029,Media project module; media project subjects run (Bewegtbild-Projekte)
+E135,offered,T198,Physik 1 is the first part of the Physik module (Physik 2 not in list)
+E136,not offered,,T195 is the optoelectronics lecture; the practical training is not listed
+E138,not offered,,T071 is the lecture; the lab course is not listed
+E145,not offered,,"Elective pool heading, not a single course"
+E155,not offered,,No quantum computing course
+E168,offered,T227,Handbook marks it SEK=SWE1; Software Engineering 1 is in the list
+E170,offered,T230,Sounddesign bei AV-Medien: same sound design for audiovisual media
+E172,not offered,,No urban land management course
+E174,offered,T136,Innovationsmanagement: same course under a shortened name
+E175,not offered,,No E&IT programme project subject in the list
+E178,offered,T236,"Same course, subtitle dropped"
+E180,not offered,,"T241/T121 are related courses, not this engineers' combined module"
+E189,not offered,,Geoinformatics VR/AR not listed; T017 is for further education
+E191,not offered,,No visualisations and explanations course; T133/T181 are different
+E198,not offered,,No materials engineering course
+E200,offered,T010,Anwendungsorientierte 3D-Modellierung und Animation: same course with prefix
+E207,not offered,,No assisted-living course in the timetable list
+E212,not offered,,T017 is AR/VR for further education (different course); no media AR/VR course
+E214,offered,T014,Audioproduktion (Grundlagen): same microphones/DAW production course
+E218,not offered,,"T017 is AR/VR for further education, not this AR/VR topics course"
+E222,not offered,,T022 Autonomous robots is related but not clearly the same course
+E231,not offered,,"T028 pairs business admin with innovation management, not project management"
+E234,offered,T106,Geschaeftsmodellinnovation is the German name of Business Model Innovation
+E235,not offered,,No business admin and project management course; T028 is BWL with innovation management
+E236,not offered,,"Change-history page of a handbook, not a course"
+E242,not offered,,No Creative Coding course; intro programming courses are other programmes' courses
+E266,offered,T080,Embedded Intelligence is the English name of Eingebettete Intelligenz
+E267,not offered,,No electric drive systems course; T071/T215 are different courses
+E279,not offered,,No building energy efficiency course
+E291,not offered,,Taught at partner universities; no such subject in the list
+E293,not offered,,No leadership and decision-making course
+E314,offered,T071,Same course with 'Grundlagen' dropped from the name
+E318,not offered,,No Human Centered Design course; T180 HCI is a different course
+E319,not offered,,No Industrie-4.0 project in the list
+E330,offered,T132,"Part of the combined entry Informationstheorie, Codierung und Digitale Kommunikationssysteme"
+E334,not offered,,No racing-car course
+E336,not offered,,No integrated energy systems course; T083 is a different course
+E337,not offered,,No smart grids course
+E338,not offered,,No leadership/change-management course; T137 is a different course
+E339,not offered,,No leadership practice course in the list
+E345,offered,T004,AI Project is the English name of the same module
+E347,offered,T005,AI Security and Privacy: same attacks and defences on AI models
+E348,offered,T143,Spring School is part of the combined entry Kolloquium und Spring School
+E349,not offered,,No AI and media course; T140 KI-Projekt Gaming is different
+E350,not offered,,Elective container; no timetable subject is clearly this module
+E351,not offered,,Elective container; no timetable subject is clearly this module
+E355,not offered,,"Study-direction heading, not a course; no Landmanagement subject"
+E361,not offered,,T051/T218 reinforcement learning courses are related but not robotics-specific ML
+E362,not offered,,Thesis is not a timetable course; T159 Masterseminar is a different course
+E373,offered,T029,Media project module; media project subjects run (Bewegtbild-Projekte)
+E378,offered,T029,Media project module; media project subjects run (Bewegtbild-Projekte)
+E379,not offered,,No media theory/innovation management course of this content
+E398,offered,T198,Physik 1 is the first part of the Physik module (Physik 2 not in list)
+E399,not offered,,T195 is the optoelectronics lecture; the practical training is not listed
+E401,not offered,,T071 is the lecture; the lab course is not listed
+E408,not offered,,"Elective pool heading, not a single course"
+E422,offered,T159,Programme seminar type; a master seminar subject exists
+E423,offered,T159,Programme seminar type; a master seminar subject exists
+E425,not offered,,No quantum computing course
+E435,not offered,,T224 Scientific Writing and T258 are related but not this research methods course
+E440,offered,T227,Handbook marks it SEK=SWE1; Software Engineering 1 is in the list
+E441,not offered,,No automotive software course; T087 is different
+E443,offered,T230,Sounddesign bei AV-Medien: same sound design for audiovisual media
+E445,not offered,,No urban land management course
+E448,offered,T136,Innovationsmanagement: same course under a shortened name
+E449,not offered,,No E&IT programme project subject in the list
+E452,offered,T236,"Same course, subtitle dropped"
+E455,not offered,,"T241/T121 are related courses, not this engineers' combined module"
+E464,not offered,,Geoinformatics VR/AR not listed; T017 is for further education
+E466,not offered,,No visualisations and explanations course; T133/T181 are different
+E469,offered,T017,Augmented/Virtual Reality in der Weiterbildung: same course
+E476,not offered,,No materials engineering course

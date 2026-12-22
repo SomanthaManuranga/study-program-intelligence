@@ -1,0 +1,28 @@
+{
+  "stamp": {
+    "commit": "21157ef",
+    "date": "2026-11-28",
+    "clean": true
+  },
+  "rows": 642,
+  "basis": {
+    "first two agree": 442,
+    "first two agree; consistency pass": 128,
+    "third reader": 57,
+    "third reader; consistency pass": 15
+  },
+  "verdicts": {
+    "informatik (bachelor)": "conditional passer (needs lenient x size) (AI marks only)",
+    "Cyber Security; Internet-Sicherheit; IT-Siche (bachelor)": "conditional passer (needs lenient x size) (AI marks only)",
+    "elektrotechnik (bachelor)": "fail",
+    "Computational Engineering Science; Computatio (bachelor)": "fail",
+    "Systems Engineering; Systems Engineering und  (bachelor)": "fail",
+    "data science (bachelor)": "conditional passer (needs lenient x content) (AI marks only)",
+    "Kommunikation und Soziale Medien; Medien und  (bachelor)": "fail",
+    "Business Analytics & Data Science; Data Scien (bachelor)": "fail"
+  },
+  "files": {
+    "funnel4_gate_references.csv": "7bb552396a6759b2",
+    "funnel4_gate.csv": "ab880da6e86ff22f"
+  }
+}

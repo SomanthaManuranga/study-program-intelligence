@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0206,no,,E079,yes,no,no,no,"E079 Grundlagen digitaler Systeme has computer structure and performance at intro level; pipelines, ISA, parallelism, memory hierarchy missing"
+J0208,no,,none,yes,no,no,no,"Point clouds, meshes, CT volume data; E190 Visual Computing is CGI production, E065 mentions point clouds only in passing"
+J0210,E2,E022,E022,yes,no,no,no,"E022 Big Data, Cloud & NoSQL teaches cloud concepts, architecture and public-cloud infrastructure; IaC and permission policies to add"
+J0211,no,,none,yes,no,no,no,"Mix of Python OOP, DevOps/CI-CD, cloud/edge, databases, Scrum; E146 and E167 together cover about half, no single main topic"
+J0215,E1,E112,E112,yes,no,no,no,"E112 Machine Learning 1: supervised/unsupervised models, regression, classification, evaluation, as here"
+J0218,no,,none,yes,no,no,yes,"Four parts (intro informatics, networks, digital media, linear algebra/graphics); only the first matches E088, two modules reach at most half"
+J0220,no,,none,yes,no,no,yes,SEO not taught; E126 Medienmarketing and E197 Websysteme touch it only; parent field read as web/media marketing
+J0226,no,,none,yes,no,no,no,"ERP/SAP S/4HANA and business intelligence; E033 covers only the data part, nothing on ERP"
+J0228,E2,E199,E199,yes,no,no,no,"E199 Wissenschaftliches Arbeiten teaches research, writing and citing; presenting and debating a technology topic to add"
+J0230,E2,E175,E175,yes,no,no,yes,"Project in an R&D project; E175 Studiengangspezifisches Projekt is a team project with planning and documentation, content depends on the project"
+J0233,no,,none,yes,no,yes,yes,"Communication/working techniques, Design Thinking, IT and society; E071 and E083 cover parts, IT and society and SE human aspects remain"
+J0234,E1,E158+E165,E158,yes,no,no,no,"E158 Regelungstechnik (time, frequency, state space, stability, controller design) plus E165 Simulink practice"
+J0235,E1,E006+E075,E006,yes,no,no,no,"E006 Angewandte Systemtechnik (Laplace, LTI systems) plus E075 (Fourier, convolution, sampling)"
+J0236,E1,E053,E053,yes,no,no,no,"E053 Embedded Systems: microcontroller architecture, assembler/C, peripherals, interrupts"
+J0238,E2,E023,E023,no,no,no,no,"E023 Business Model Innovation: value propositions, Business Model Canvas, team project; own start-up idea from A to Z to add"
+J0239,E1,E169,E169,yes,no,no,no,E169 Software-Projekt: realistic team software development project with all roles taken by students
+J0241,no,,T113,no,no,yes,no,"Didactics for student tutors; T113 Grundlagen der Berufspaedagogik und Didaktik has the main topic, no EMI module teaches it"
+J0244,no,,none,no,no,no,yes,"Engineering thermodynamics; E097 lists thermodynamics only as one item, E135 Physik has no heat theory"
+J0245,no,,T186,yes,no,no,no,"PKI, signatures, key management and trust models are applications of cryptography (T186); E074 covers primitives only"
+J0247,no,,T061,yes,no,no,no,FPGA/VHDL design at RTL and architecture level; T061 Digitaler Systementwurf; E040 Digitaltechnik covers only intro VHDL
+J0251,E2,E190,E190,yes,no,no,no,"E190 Visual Computing: 3D modelling, texturing, shading, animation; Blender game assets and engine integration to add"
+J0253,E1,E086,E086,yes,no,no,no,"E086 Informatik 1: information processing and C programming with data types, control structures"
+J0254,no,,none,yes,no,no,yes,"No description; title matches E194 Web-Anwendungsentwicklung but content cannot be judged, cautious answer"
+J0256,no,,none,yes,no,no,no,"Four parts (logic/ML maths, cryptography, signal processing, information security); E074+E091 cover half, title is applied maths"
+J0260,E2,E041+E053,E041,yes,no,no,no,E041 Echtzeitbetriebssysteme (RTOS on embedded systems) plus E053 microcontroller software; libraries and energy efficiency to add
+J0261,E1,E116,E116,yes,no,no,no,"E116 Mathematik 1: sets, mappings, proofs, linear algebra, differential calculus"
+J0264,E1,E071,E071,no,no,yes,no,"E071 Gespraechsfuehrung und Vortragstechnik: communication theory, presentation, moderation, nonverbal signals"
+J0265,no,,none,no,no,yes,yes,Studium generale slot without content; no EMI Studium-generale module in the list
+J0268,no,,none,no,no,no,yes,Too thin: start-up prototype with latest technologies; E023 only partly related
+J0271,E2,E166+E128,E166,yes,no,no,no,"E166 Software Engineering 1 (process, requirements, OOA/OOD) plus E128 Mensch-Computer-Interaktion; SE2 UML depth partly missing"
+J0272,no,,E026,yes,no,no,no,"E026 Computernetzwerke gives OSI and protocol basics; routing, VLAN, WAN, SDN and device configuration are advanced"
+J0273,no,,none,yes,no,no,yes,"No description; a third databases module is advanced beyond E034 Datenbanksysteme, cautious answer"
+J0274,E2,E053+E030,E053,yes,no,no,yes,"Thin: system on embedded hardware, assembler/C, sensors, actuators; E053 plus E030 Cyberphysische Systeme 1"
+J0275,no,,none,no,yes,no,no,Welding technology with welding practical; needs a welding workshop not in the EMI labs
+J0281,no,,none,no,no,no,yes,"Lean IT and enterprise architecture management; IT management, no EMI module or subject"
+J0284,no,,none,yes,no,no,no,"Modelling, regression, splines, ODEs; E120 covers ODEs only, T019 Ausgleichsrechnung one part, no main-topic match"
+J0285,no,,none,yes,no,no,yes,"Security awareness and human factors; E091 is technical security, T045 Cybersicherheit only the general field"
+J0287,no,,none,no,yes,no,no,"Plastics processing (extrusion, injection moulding) with practical; machines not in the EMI labs"
+J0292,no,,none,no,no,no,no,"Mostly quality management (ISO 9001, FMEA, QFD); T210/T211 are project management only"
+J0296,E1,E175,E175,yes,no,no,no,E175 Studiengangspezifisches Projekt: team project on an engineering task with documentation and presentation

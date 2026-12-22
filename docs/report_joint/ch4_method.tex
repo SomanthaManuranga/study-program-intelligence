@@ -1,0 +1,269 @@
+\chapter{Method: Step by Step}
+\label{ch:method}
+
+\section{Overview}
+
+The method narrows the set of possible programmes in steps (Figure~\ref{fig:pipeline}). Early steps are cheap and
+remove what clearly cannot be the answer; later steps are expensive and are applied only to a short list. Each step
+below has a box that states the decision, the reason, the evidence and the assumption, and how it serves the final
+question.
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[node distance=4mm and 4mm, font=\footnotesize,
+  box/.style={draw, rounded corners=2pt, fill=SteelBlue!8, align=center, minimum width=3.9cm, minimum height=9mm},
+  arr/.style={-{Stealth[length=2mm]}, thick}]
+\node[box] (a) {All bachelor and master\\offers in Germany};
+\node[box, right=of a] (b) {Full-time only,\\not at OTH, EMI field};
+\node[box, right=of b] (c) {Two routes nominate\\candidates (21 checked)};
+\node[box, below=of c] (d) {Reference handbooks\\(36 in the main set)};
+\node[box, left=of d] (e) {Module check against\\offered EMI courses};
+\node[box, left=of e] (f) {Gates: 40--80\,\%, field,\\no new lab, staff, 20 students};
+\node[box, below=of f] (g) {Class size 2032\\(German + international)};
+\node[box, right=of g] (h) {Future job demand\\(projection to 2035)};
+\node[box, right=of h, fill=DarkOrange!12] (i) {Ranking, weight draws,\\sensitivities, rule sweep};
+\draw[arr] (a)--(b); \draw[arr] (b)--(c); \draw[arr] (c)--(d); \draw[arr] (d)--(e); \draw[arr] (e)--(f);
+\draw[arr] (f)--(g); \draw[arr] (g)--(h); \draw[arr] (h)--(i);
+\end{tikzpicture}
+\caption{The steps of the joint analysis.}\label{fig:pipeline}
+\end{figure}
+
+\section{Step 1: The Universe of Programmes}
+\label{sec:universe}
+
+We start from every bachelor and master programme in the national catalogue, not from a list of ideas. The catalogue
+lists 12{,}069 full-time bachelor and master offers once teacher training is removed. 728 of them (6.0\,\%) are
+labelled full-time but list ``berufsbegleitend'' (alongside work) as a study model; we treat these as part-time.
+
+\begin{decision}{start from all programmes in Germany}
+\textbf{Why:} a list of programmes we already had in mind can only confirm one of them; starting from all offers lets
+the data nominate candidates. \textbf{Evidence:} the public catalogue. \textbf{Assumption:} the catalogue is complete
+and its study form is mostly correct; the 6\,\% mislabelled part-time offers are removed from competition counts.
+\textbf{Contribution:} no promising programme is missed because nobody thought of it.
+\end{decision}
+
+\section{Step 2: Two Independent Routes to Candidates}
+\label{sec:routes}
+
+The same subject has many names, so programmes must be grouped before they can be compared. The two earlier analyses
+grouped them in different ways, and we use both:
+
+\begin{itemize}
+  \item \textbf{Route A (funnel):} programmes grouped by the meaning of their titles and focus areas, screened for EMI's
+        field, for being absent at OTH and for clearly falling student numbers, then scored and ordered. Its first 20
+        positions were marked for EMI's field by a reader; 10 are in EMI's field with at least 20 expected first-years.
+  \item \textbf{Route B (cross-check):} programmes grouped by the official subject used by the statistics office, at
+        bachelor and master level separately; 18 bachelor and 15 master kinds are eligible.
+\end{itemize}
+
+The lists take turns (A, B bachelor, B master) and each turn adds the list's next candidate, until 20 candidates have a
+complete module handbook. A candidate found by both routes counts once. The main set has 21 candidates with a module
+check. A candidate whose name OTH already offers at the same level is not a candidate; this removes artificial
+intelligence (OTH runs Künstliche Intelligenz as a bachelor and a master).
+
+\begin{decision}{two routes instead of one}
+\textbf{Why:} each grouping has blind spots; meaning-based groups can mix different programmes, official subjects are
+coarse. A candidate that survives either route deserves a look. \textbf{Evidence:} the two earlier analyses reached
+different answers partly because they looked at different candidates. \textbf{Assumption:} the next candidates beyond
+the 21 would not beat them; this is tested for emerging technologies in Section~\ref{sec:emerging}.
+\textbf{Contribution:} the result does not depend on one way of grouping programmes.
+\end{decision}
+
+\section{Step 3: Reference Module Handbooks}
+\label{sec:handbooks}
+
+A programme's name says little about what students learn. For each candidate we therefore take the module handbook
+of a real programme of that kind at another German university. The offer is chosen by a written rule: its title names
+the subject, it is full-time, it is at a university of applied sciences where possible, and it lies as close to OTH
+as possible; at most five offers are tried. A handbook is usable if it is current, public and describes at least
+80\,\% of the programme's credits. Candidates that pass on their first handbook get a second one from a different
+university where a public handbook exists, and must then pass on both. The main set uses 36 handbooks (Appendix,
+Table~\ref{tab:references}); Systems Engineering and Business Analytics rest on one handbook each.
+
+\begin{decision}{judge programmes by real module handbooks}
+\textbf{Why:} similar names can hide different content; two programmes called ``Medientechnik'' can be mostly
+engineering or mostly production. \textbf{Evidence:} published handbooks. \textbf{Assumption:} one or two handbooks
+represent the kind of programme; where a handbook is part-time or thin, this is flagged. \textbf{Contribution:} the
+overlap with EMI is measured on content, which is what decides whether EMI can teach it.
+\end{decision}
+
+\section{Step 4: Module Marking}
+\label{sec:marking}
+
+Every module of every handbook is compared with EMI's module catalogue. A reader records \emph{facts}, not verdicts:
+whether one or two EMI modules teach essentially the same content (covered), which EMI module or timetable subject has
+the module's main topic, whether the module lies in a field EMI teaches, whether it needs a laboratory EMI does not
+have, and whether it is a general module (languages, soft skills). The verdicts are then computed by code under two
+readings: \emph{lenient} (a module in EMI's field counts as teachable by a current lecturer) and \emph{strict} (only a
+module whose topic EMI already teaches counts).
+
+\begin{itemize}
+  \item 1{,}430 module rows in the main set: 642 from the funnel's earlier marking and 788 new rows.
+  \item The funnel's 642 rows were marked earlier by two readers, a third reader and a consistency pass. Of the 788
+        new rows, a first reader marks every row; a second, blind reader marks every row of handbooks near a pass, 10
+        drawn rows of the others and every row the first reader flagged as unsure (659 rows); a third reader settles the
+        107 rows on which the two differed.
+  \item Calibration: 40 rows of the earlier marking were marked again in the new format; 85\,\% gave the same result
+        (the target set beforehand was 85\,\%).
+\end{itemize}
+
+\begin{decision}{facts marked by blind readers, verdicts computed by rules}
+\textbf{Why:} a reader who records facts cannot steer a verdict, and the same facts can be read strictly or leniently
+without marking again. \textbf{Evidence:} the readers' agreement and the calibration. \textbf{Assumption:} the readers
+are AI models working from written rules; no person checked the marks, which is a limit.
+\textbf{Contribution:} every candidate is judged by one standard, so the comparison between candidates is fair.
+\end{decision}
+
+\section{Step 5: Only Courses EMI Actually Offers}
+\label{sec:offered}
+
+Following the supervisor (Section~\ref{sec:changes}), a module counts as already taught only if the covering EMI module
+appears in the timetables of summer 2026 or winter 2026/27. Of 478 entries in EMI's module catalogue, 349 were matched
+to the timetables automatically, 33 are structural modules (theses, projects, elective slots), and a reader compared the
+remaining 96 with the timetable subjects: 31 are offered under another name, 65 are not. In 64 module rows the cover
+rested on a module that is not offered; these rows were marked again with only offered modules shown, and 26 of them
+are still covered by another offered course.
+
+\begin{decision}{count only offered courses}
+\textbf{Why:} a course that exists only on paper cannot carry a new programme. \textbf{Evidence:} the two timetables.
+\textbf{Assumption:} two semesters show what is offered; a course run every other year is missed. All results are also
+reported with every handbook module counted. \textbf{Contribution:} the overlap measures what EMI can really reuse.
+\end{decision}
+
+\section{Step 6: The Gates}
+\label{sec:gates}
+
+A candidate passes only if every reference handbook passes all gates:
+
+\begin{description}[style=nextline,leftmargin=1.2cm]
+  \item[G1 At least 40\,\% already taught] by offered EMI courses. Below this the programme needs too much new teaching.
+  \item[G2 At most 80\,\% already taught.] Above this it is an existing programme with a new name. The share taught by
+        \emph{one} existing OTH programme is reported as a second test.
+  \item[G3 In EMI's field.] Guaranteed by the candidate search (Step 2).
+  \item[G4 No new laboratory.] Any module that needs a laboratory EMI does not have fails the candidate.
+  \item[G5 At least 20 first-years] in the model (German and international).
+  \item[L1 New staff within the limit.] Teaching that needs new expertise is at most 45 credits a year.
+\end{description}
+
+The limit L1 follows from the professor's answer that new lectures are allowed, and from the team's decision to count
+both current and potential new staff. One professorship teaches about 18 teaching hours a week per semester, 36 a
+year; a module needs about 0.8 weekly hours per credit; so one professorship carries about 45 credits of teaching a
+year. Teaching that a current lecturer could take on (in a field EMI teaches) is not capped but is reported as extra
+load on current staff.
+
+\begin{decision}{allow new staff up to about one professorship; no new laboratory}
+\textbf{Why:} one post is the smallest step beyond the existing staff and keeps most of the programme with the current
+faculty, as the supervisor described (``reuse some of the old lectures and get up some new lectures''). A laboratory is
+a capability and an investment, not a lecture; the team decided to use existing facilities only. \textbf{Evidence:}
+the module marks, the EMI lab list. \textbf{Assumption:} the 45-credit limit is our own; results are also given for no
+new staff and for two posts. \textbf{Contribution:} the recommendation stays within what the faculty can realistically
+staff and house.
+\end{decision}
+
+\section{Step 7: How Many Students Would Come?}
+\label{sec:demand}
+
+No university publishes first-year numbers per programme, so class size is estimated in three parts.
+
+\begin{enumerate}
+  \item \textbf{German first-years} come from the funnel's distance model: the German first-years of the programme's
+        subjects in Bavaria per Bavarian programme, adjusted for where competing programmes lie relative to the
+        school leavers around Amberg and Weiden (a Huff model \cite{huff1963}).
+  \item \textbf{International first-years} do not choose by distance from home. With $f$ the foreign share of first-years
+        in the same subjects in Bavaria, they are added as German first-years $\times f/(1-f)\times k$, where $k$ corrects
+        for OTH's attractiveness to foreign students. EMI teaches at the Amberg campus, which has 0.25 foreign students per
+        German student, about the same as the 30 Bavarian state universities of applied sciences (0.26), so $k=0.98$.
+        Counting both OTH campuses (Weiden has many international students) would give 0.58 and $k=2.25$; we use the
+        Amberg value because the new programme would be taught there.
+  \item \textbf{New to OTH} subtracts the share that would otherwise have studied at an existing OTH programme.
+\end{enumerate}
+
+Following the supervisor, the number is projected to 2032, when the first graduates would finish: German and
+international first-years each grow by their own yearly trend of 2019--2024 in Bavaria. Trends are capped at
+$\pm$10\,\% a year, because the series are short; the range runs from the low German trend with no international
+growth to the high trend. The range therefore covers the trend only, not the uncertainty of today's model value, and
+the central value lies at its top because most trends hit the cap. For Technische Informatik about 60\,\% of the 2032
+value comes from international growth held at the cap; counting German students only, it expects about 23 new to OTH
+in 2032.
+
+\begin{decision}{class size with international students, projected to 2032}
+\textbf{Why:} international students are a large and growing share of first-years in EMI's subjects, and the
+programme serves the students of the early 2030s, not of today. \textbf{Evidence:} Destatis first-years by subject and
+nationality, students by university. \textbf{Assumption:} the past trend continues; a backtest showed that ``same as last
+year'' predicted better on average, so the trend is weak evidence. Results are also given with no trend, half the trend,
+a 5\,\% cap, no cap and German students only. \textbf{Contribution:} class size is comparable across candidates and
+reflects the horizon the supervisor asked for.
+\end{decision}
+
+\section{Step 8: Will Graduates Find Jobs in the 2030s?}
+\label{sec:jobs}
+
+Each programme is mapped to the occupation groups of the official classification (KldB 2010) in which its graduates
+typically work, using the Federal Employment Agency's list of occupation titles \cite{kldb2010}. The rule and the mapping
+were written and fixed before any employment number was looked at, so the mapping could not be chosen to favour a
+candidate. The labour measure is the projected change of labour demand in these occupations from 2023 to 2035 in the
+official BIBB-IAB projection, wave 8 \cite{qube8}; the published values for 2030 and 2040 give 2035 as their midpoint.
+The employment trend of 2021--2025 \cite{baemployment} and the number of job advertisements on one day are reported
+as supporting evidence and used only in sensitivities.
+
+\begin{decision}{future labour demand as the main job measure}
+\textbf{Why:} the supervisor asked for the job market at the time of the first graduates; today's advertisements count
+words in ads on one day. \textbf{Evidence:} the official projection by occupation group. \textbf{Assumption:} the
+occupations of the graduates are those the mapping names; the projection covers everyone employed in them, not only
+graduates, and is for Germany only. \textbf{Contribution:} the ranking rewards programmes whose graduates will be in
+demand, not only those that are popular today.
+\end{decision}
+
+\section{Step 9: Ranking and Decision Rule}
+\label{sec:ranking}
+
+The candidates that pass all gates are ranked on six criteria, each scaled from 1 (worst passer) to 5 (best passer):
+demand (first-years new to OTH in 2032, weight 0.30), labour (projected demand change, 0.20), fit (share already taught,
+0.20), feasibility (new teaching, with teaching that needs new staff counted twice, 0.15), differentiation (fewer
+full-time competitors within 150\,km, 0.10) and regional gap (fewer programmes per first-year in the south than in the
+rest of Germany, 0.05). The weights are the project's agreed weights; students and jobs together carry half of the
+score because they are the purpose of a new programme.
+
+Because any weights are a judgement, they are varied: in 10{,}000 random draws around the agreed weights (a Dirichlet
+distribution, as in the agreed Monte Carlo of the cross-check \cite{lahdelma1998}), we count how often each passer comes
+first. \textbf{Decision rule (fixed beforehand):} recommend the first passer if it is first in at least 80\,\% of the
+draws; otherwise report a shortlist.
+
+The supervisor described the method as looking for ``prospective degrees that a lot of universities have, but not
+necessarily in the area around Amberg''. In our weights this logic is only differentiation and regional gap (0.15
+together). As decided by the team, the weights stay, and a \emph{second ranking} follows the supervisor's picture: many
+full-time offers in Germany and few within 150\,km, equally weighted.
+
+\begin{decision}{weighted ranking with weight draws and a fixed decision rule}
+\textbf{Why:} several criteria must be combined, and the answer must not hinge on one set of weights.
+\textbf{Evidence:} all criteria come from the steps above. \textbf{Assumption:} the criteria are independent enough to
+add; scores are relative to the passers, not absolute grades. \textbf{Contribution:} a recommendation is made only if it
+is stable against reasonable changes of the weights.
+\end{decision}
+
+\section{Step 10: Testing Our Own Choices}
+\label{sec:robustness}
+
+Many steps contain a choice that could have been made differently. We test them in three ways:
+\begin{enumerate}
+  \item \textbf{One rule at a time:} 18 alternative rules (Table~\ref{tab:sensitivities}).
+  \item \textbf{All rules at once:} 2{,}000 random rule sets that change marking reading, credit reading, electives,
+        offered or all modules, staff limit, band ends, the upper-end test, minimum class, demand trend, job measure,
+        students counted, the weight of new expertise and the weights together.
+  \item \textbf{Independent review:} a reviewer with no part in the analysis recomputed every candidate's figures, gates,
+        scores and weight draws from the result tables and found no mismatch. One bug it found (German-only demand) was
+        fixed. Two settings were in the code but not in the written rules: the concentration of the weight draws (50, as
+        in the cross-check's Monte Carlo; with 20, the value written for the sweep, Technische Informatik is first in
+        80.3\,\%) and the trend cap of 10\,\%; both were recorded in the decision log after the review and are reported with
+        alternatives. Its other remarks are discussed as limitations (Section~\ref{sec:limits}).
+\end{enumerate}
+
+\section{Two Side Questions}
+
+\textbf{Northern Germany.} The supervisor observed that universities in northern Germany attract more students and
+asked whether there is something to learn from them. We compared first-years per programme by region and looked for
+published evidence on why students choose a distant university (Section~\ref{sec:north}).
+
+\textbf{Emerging technologies.} Fast-moving fields such as robotics or embedded systems did not reach the 21 candidates:
+they stood between positions 35 and 132 of the funnel's order, because their pre-scores on trend, competition or
+regional gap were lower, not always because their pools are small. At the team's request we tested them with the same gates in a side analysis,
+reported apart from the main decision (Section~\ref{sec:emerging}).

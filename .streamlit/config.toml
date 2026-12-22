@@ -1,0 +1,32 @@
+# Local settings for the Streamlit apps in this repo (start them from the repo folder).
+[server]
+runOnSave = true          # reload automatically when a code file changes (no "Rerun" button needed)
+address = "localhost"     # local only: the app is not reachable from other computers
+enableStaticServing = true  # serves app_crosscheck/static (three.js for the 3D background) without the internet
+
+[browser]
+gatherUsageStats = false
+
+[logger]
+level = "info"
+
+[theme]
+base = "light"
+primaryColor = "#1F4E79"
+backgroundColor = "#F5F7FA"
+secondaryBackgroundColor = "#EDF1F5"
+textColor = "#1B2533"
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+headingFont = "IBM Plex Sans Condensed:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&display=swap"
+baseRadius = "0.6rem"
+buttonRadius = "0.5rem"
+borderColor = "#DCE3EB"
+dataframeBorderColor = "#E3E9F0"
+dataframeHeaderBackgroundColor = "#EAF0F6"
+dataframeHeaderTextColor = "#1B2533"
+showWidgetBorder = true
+chartCategoricalColors = ["#1F4E79", "#3E8ED0", "#2E7D5B", "#B7791F", "#8C5BA8", "#B23A48", "#6B7F94"]
+
+[theme.sidebar]
+backgroundColor = "#EDF1F5"
+secondaryBackgroundColor = "#FFFFFF"

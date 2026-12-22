@@ -1,0 +1,139 @@
+{
+  "stamp": {
+    "commit": "6d4a3d0",
+    "date": "2026-11-28",
+    "clean": true
+  },
+  "frame": {
+    "marking": "lenient",
+    "size": "content",
+    "electives": "teachable first",
+    "assignments": 0.0,
+    "min_cohort": 20.0,
+    "upper": "all EMI modules"
+  },
+  "decision": {
+    "outcome": "recommend",
+    "rule": "decision.rule.one: one passer, recommend if new to OTH >= 15",
+    "candidate": "data science",
+    "level": "bachelor",
+    "first-years": 20.3,
+    "new to OTH": 17.4,
+    "new to OTH range": [
+      5.4,
+      54.6
+    ],
+    "share from OTH (model)": 0.143,
+    "break-even share from OTH": 0.263,
+    "new to OTH at 35 % / 50 % from OTH": [
+      13.2,
+      10.2
+    ],
+    "overlap (min-max)": "0.548-0.787",
+    "largest share from one programme": 0.538,
+    "new teaching ECTS (min-max)": "35.2-74.5",
+    "professor-equivalents (min-max)": "0.78-1.66"
+  },
+  "control (Informatik, 25th, never in the set)": {
+    "passes": true,
+    "reason": "passes"
+  },
+  "passers by variant": {
+    "final frame": [
+      "data science"
+    ],
+    "electives split as all listed electives (rule as written)": [],
+    "credit-size reading": [],
+    "strict marking (topic must exist at EMI)": [],
+    "teaching assignments up to 10 ECTS allowed": [
+      "Cyber Security; Internet-Sicherheit; IT-Siche",
+      "Systems Engineering; Systems Engineering und ",
+      "data science"
+    ],
+    "minimum cohort 25": [],
+    "80 % end on one existing programme": [
+      "data science"
+    ]
+  },
+  "verdicts by variant": {
+    "final frame": {
+      "Cyber Security; Internet-Sicherheit; IT-Siche": "fails: every module has a suitable EMI lecturer",
+      "Business Analytics & Data Science; Data Scien": "fails: every module has a suitable EMI lecturer",
+      "elektrotechnik": "fails: not above 80 %; every module has a suitable EMI lecturer",
+      "Systems Engineering; Systems Engineering und ": "fails: every module has a suitable EMI lecturer",
+      "data science": "passes",
+      "Computational Engineering Science; Computatio": "fails: at least 40 % already taught; every module has a suitable EMI lecturer; no lab EMI lacks",
+      "Kommunikation und Soziale Medien; Medien und ": "fails: every module has a suitable EMI lecturer",
+      "informatik": "passes"
+    },
+    "electives split as all listed electives (rule as written)": {
+      "Cyber Security; Internet-Sicherheit; IT-Siche": "fails: every module has a suitable EMI lecturer",
+      "Business Analytics & Data Science; Data Scien": "fails: every module has a suitable EMI lecturer",
+      "elektrotechnik": "fails: every module has a suitable EMI lecturer; no lab EMI lacks",
+      "Systems Engineering; Systems Engineering und ": "fails: every module has a suitable EMI lecturer; no lab EMI lacks",
+      "data science": "fails: every module has a suitable EMI lecturer",
+      "Computational Engineering Science; Computatio": "fails: at least 40 % already taught; every module has a suitable EMI lecturer; no lab EMI lacks",
+      "Kommunikation und Soziale Medien; Medien und ": "fails: every module has a suitable EMI lecturer",
+      "informatik": "fails: every module has a suitable EMI lecturer"
+    },
+    "credit-size reading": {
+      "Cyber Security; Internet-Sicherheit; IT-Siche": "fails: every module has a suitable EMI lecturer",
+      "Business Analytics & Data Science; Data Scien": "fails: at least 40 % already taught; every module has a suitable EMI lecturer",
+      "elektrotechnik": "fails: not above 80 %; every module has a suitable EMI lecturer",
+      "Systems Engineering; Systems Engineering und ": "fails: at least 40 % already taught; every module has a suitable EMI lecturer",
+      "data science": "fails: at least 40 % already taught",
+      "Computational Engineering Science; Computatio": "fails: at least 40 % already taught; every module has a suitable EMI lecturer; no lab EMI lacks",
+      "Kommunikation und Soziale Medien; Medien und ": "fails: at least 40 % already taught; every module has a suitable EMI lecturer",
+      "informatik": "passes"
+    },
+    "strict marking (topic must exist at EMI)": {
+      "Cyber Security; Internet-Sicherheit; IT-Siche": "fails: every module has a suitable EMI lecturer",
+      "Business Analytics & Data Science; Data Scien": "fails: every module has a suitable EMI lecturer",
+      "elektrotechnik": "fails: not above 80 %; every module has a suitable EMI lecturer",
+      "Systems Engineering; Systems Engineering und ": "fails: every module has a suitable EMI lecturer",
+      "data science": "fails: every module has a suitable EMI lecturer",
+      "Computational Engineering Science; Computatio": "fails: at least 40 % already taught; every module has a suitable EMI lecturer; no lab EMI lacks",
+      "Kommunikation und Soziale Medien; Medien und ": "fails: every module has a suitable EMI lecturer",
+      "informatik": "fails: not above 80 %; every module has a suitable EMI lecturer"
+    },
+    "teaching assignments up to 10 ECTS allowed": {
+      "Cyber Security; Internet-Sicherheit; IT-Siche": "passes",
+      "Business Analytics & Data Science; Data Scien": "fails: every module has a suitable EMI lecturer",
+      "elektrotechnik": "fails: not above 80 %",
+      "Systems Engineering; Systems Engineering und ": "passes",
+      "data science": "passes",
+      "Computational Engineering Science; Computatio": "fails: at least 40 % already taught; every module has a suitable EMI lecturer; no lab EMI lacks",
+      "Kommunikation und Soziale Medien; Medien und ": "fails: every module has a suitable EMI lecturer",
+      "informatik": "passes"
+    },
+    "minimum cohort 25": {
+      "Cyber Security; Internet-Sicherheit; IT-Siche": "fails: every module has a suitable EMI lecturer",
+      "Business Analytics & Data Science; Data Scien": "fails: every module has a suitable EMI lecturer",
+      "elektrotechnik": "fails: not above 80 %; every module has a suitable EMI lecturer",
+      "Systems Engineering; Systems Engineering und ": "fails: every module has a suitable EMI lecturer",
+      "data science": "fails: at least 25 first-years",
+      "Computational Engineering Science; Computatio": "fails: at least 40 % already taught; every module has a suitable EMI lecturer; no lab EMI lacks; at least 25 first-years",
+      "Kommunikation und Soziale Medien; Medien und ": "fails: every module has a suitable EMI lecturer",
+      "informatik": "fails: at least 25 first-years"
+    },
+    "80 % end on one existing programme": {
+      "Cyber Security; Internet-Sicherheit; IT-Siche": "fails: every module has a suitable EMI lecturer",
+      "Business Analytics & Data Science; Data Scien": "fails: every module has a suitable EMI lecturer",
+      "elektrotechnik": "fails: every module has a suitable EMI lecturer",
+      "Systems Engineering; Systems Engineering und ": "fails: every module has a suitable EMI lecturer",
+      "data science": "passes",
+      "Computational Engineering Science; Computatio": "fails: at least 40 % already taught; every module has a suitable EMI lecturer; no lab EMI lacks",
+      "Kommunikation und Soziale Medien; Medien und ": "fails: every module has a suitable EMI lecturer",
+      "informatik": "passes"
+    }
+  },
+  "inputs": {
+    "funnel4_candidates.csv": "a021333db76b1b56",
+    "funnel4_check_list.csv": "73348a11790f7967",
+    "funnel4_emi_catalogue.csv": "d53786649a0ddc95"
+  },
+  "files": {
+    "funnel5_frame.csv": "ec10b6a5b658f4c7",
+    "funnel5_candidates.csv": "24a78797df2ed5f3"
+  }
+}

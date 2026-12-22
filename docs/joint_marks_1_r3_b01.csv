@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0392,E1,E087,E087,yes,no,no,no,"E087 Informatik 2: object-oriented modelling and implementation in C++ with IDE and tools, same content"
+J0393,no,,none,no,no,yes,yes,"Studium-generale slot (social/communicative skills, humanities thinking, intercultural); E099 and E090 touch parts but the actual course content is open"
+J0394,E2,E060,E060,no,no,yes,no,E060 Foreign Language 1: English course at B2/C1 with technical texts; C1/C2 level and French/Spanish/Russian options not fully covered
+J0395,no,,none,no,no,yes,yes,"International intensive week developing technical visions in teams; E099 covers intercultural teamwork only, no EMI module has the vision project"
+J0396,E1,E043,E043,yes,no,no,no,"E043 Einfuehrung in die Systemtheorie und Regelungstechnik: LTI systems in time/frequency domain, control loops, stability; same content"
+J0397,E1,E086+E147,E086,yes,no,no,no,"E086 Informatik 1 (C, data structures) plus E147 Programmieren fuer KI 2 (C arrays, pointers, structs, files, advanced C elements) cover the advanced C content"
+J0398,no,,none,no,no,no,yes,"Strength of materials (bending, torsion, buckling); E135 Physik has only statics, E198 only material properties; T239 Technische Mechanik (II) may be it but the name does not say so"
+J0399,E1,E046+E047,E046,yes,no,no,no,"E046+E047 Elektronische Bauelemente und Schaltungstechnik 1+2: diodes, transistors, FETs, op-amps and their circuits"
+J0400,E1,E086,E086,yes,no,no,no,"E086 Informatik 1: computer structure, number systems, C language, data structures and algorithms"
+J0401,no,,none,yes,no,no,no,Heat transfer and thermal design of microsystem components; no EMI module or timetable subject has thermal design as main topic
+J0402,no,,T034,no,no,no,no,"CAD modelling (Siemens NX) with PDM/PLM/ERP overview; timetable subject T034 CAD has the main topic, E107 Konstruktion only technical drawing"
+J0403,E2,E175,E175,yes,no,yes,no,E175 Studiengangspezifisches Projekt: team project on a set engineering task with English presentation and report; international partner-university setting not covered
+J0404,no,,none,yes,no,no,no,"Energy harvesting for microsystems; E044/E097/E098 treat large-scale energy systems, not micro-scale harvesting"
+J0405,E2,E016,E016,yes,no,yes,no,E016 Bachelorseminar: structuring scientific work and the thesis; labour-law and job-application part not covered
+J0406,no,,none,yes,no,no,no,"Mix of project management (E152/E154 partly), FEM and thermal system design; FEM and thermal design not taught, under two thirds covered"
+J0407,E2,E060,E060,no,no,yes,no,E060 Foreign Language 1: English course B2/C1; business-correspondence and telephoning specifics partly missing
+J0408,no,,none,yes,no,no,no,"Numerical methods in MATLAB (integration, regression, root finding); E165 uses MATLAB only for system simulation, no numerics module"
+J0409,no,,E135,yes,no,no,yes,"Thermodynamics, atomic and quantum physics with physics lab; E135 Physik shows mechanics, E198 the atom model; coverage of the rest unclear"
+J0410,E1,E086,E086,yes,no,no,no,"E086 Informatik 1: computer basics, imperative programming in C, structograms/flowcharts, data structures"
+J0411,no,,none,no,yes,no,yes,Materials microanalysis and crystallography; E198 Werkstofftechnik only introductory crystal structure; needs analytical instruments not in the EMI lab list
+J0412,no,,none,no,no,no,no,Nanotechnology production and characterisation; no EMI module or timetable subject on nanotechnology
+J0413,no,,none,no,yes,no,no,"General and electrochemistry with titration and electroplating lab; no EMI module, needs a chemistry wet lab"
+J0414,no,,T157,yes,no,no,yes,"Kinematics, kinetics, oscillations; timetable subject T157 Maschinendynamik has the topic; E135 Physik mechanics and E122 equations of motion may cover part"
+J0415,E1,E116,E116,yes,no,no,no,"E116 Mathematik 1: functions, sequences, limits, linear algebra/matrices, differentiation and integration"
+J0416,no,,T223,yes,no,no,no,"Schematic design and PCB layout/fabrication project; timetable subject T223 Schaltplanerstellung und Platinenlayout, no EMI module of that content"
+J0417,no,,none,yes,no,no,no,Microsensor principles and sensor design; E030 and E134 use sensors but none has microsensors as main topic
+J0418,no,,T174,yes,no,no,no,"Microsystems in medicine and medical-device risks; timetable subject T174 Medical Systems Engineering has the topic, no EMI module"
+J0419,E1,E053,E053,yes,no,no,no,"E053 Embedded Systems: microcontroller hardware/software, assembler/C, peripherals, interrupts, IDE"
+J0420,no,,none,yes,no,no,no,"Raytracing simulation of optical systems; E132 Optoelektronische Systeme covers optics basics, not optical simulation"
+J0421,no,,E061,no,no,yes,no,Spanish A1-A2; E061 Foreign Language 2 offers languages other than German/English only in exceptional cases
+J0422,no,,none,yes,no,no,yes,Planning and running robotics workshops for school pupils; no EMI module on workshop delivery
+J0423,E2,E158,E158,yes,no,no,no,"E158 Regelungstechnik: control loop analysis, stability, frequency-response controller design; empirical tuning rules and hardware lab partly missing"
+J0424,no,,E080,yes,no,no,no,Actuators: DC machines (E080 Grundlagen elektrischer Maschinen und Antriebe) plus pneumatics/valves not taught at EMI
+J0425,no,,E047,yes,no,no,yes,"Advanced electronics for microsystem drive/measurement circuits; E047 and E045 cover parts, description too thin for E2"
+J0426,no,,T223,yes,no,no,no,"Schematic-to-PCB development, SPICE, CE marking; timetable subject T223 Schaltplanerstellung und Platinenlayout, E046/E047 only SPICE"
+J0427,E2,E060,E060,no,no,yes,no,E060 Foreign Language 1: English B2/C1 with technical texts; mechatronics vocabulary and presentation practice partly missing
+J0428,no,,none,yes,no,no,yes,Changing special topic in microsystems (slot without content); EMI offers no microsystems electives
+J0429,E1,E053,E053,yes,no,no,no,"E053 Embedded Systems: microprocessor/microcontroller structure, C and assembler, interfaces"
+J0430,E2,E135,E135,yes,no,no,no,E135 Physik: mechanics statics and dynamics for engineers; waves and optics content not fully visible
+J0431,E2,E019,E019,no,no,no,no,"E019 Betriebswirtschaftliche Grundlagen: BWL overview, accounting, investment and finance; IRR/ADSCR project finance partly missing"

@@ -1,0 +1,218 @@
+\chapter{Methodology}
+\label{ch:method}
+
+\section{Analytical Framework}
+
+The analysis proceeds as a funnel (Figure~\ref{fig:framework}): inexpensive screening steps are applied to all
+programmes, while the costly module-level assessment is reserved for a short list. Every rule was written down before
+the step that applies it was run, and every later change is recorded with its date and reason in a decision log.
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[node distance=4mm and 4mm, font=\footnotesize,
+  box/.style={draw, rounded corners=2pt, fill=SteelBlue!8, align=center, minimum width=3.9cm, minimum height=9mm},
+  arr/.style={-{Stealth[length=2mm]}, thick}]
+\node[box] (a) {Programme universe\\(12{,}069 full-time offers)};
+\node[box, right=of a] (b) {Candidate generation\\(two routes, 21 candidates)};
+\node[box, right=of b] (c) {Curriculum-fit assessment\\(36 handbooks, 1{,}430 modules)};
+\node[box, below=of c] (d) {Feasibility constraints\\(G1--G5, L1)};
+\node[box, left=of d] (e) {Demand estimation\\(2032 projection)};
+\node[box, left=of e] (f) {Labour-market prospects\\(projection to 2035)};
+\node[box, below=of f, fill=DarkOrange!12] (g) {Multi-criteria ranking\\and uncertainty analysis};
+\draw[arr] (a)--(b); \draw[arr] (b)--(c); \draw[arr] (c)--(d); \draw[arr] (d)--(e); \draw[arr] (e)--(f); \draw[arr] (f)--(g);
+\end{tikzpicture}
+\caption{Analytical framework of the study.}\label{fig:framework}
+\end{figure}
+
+\section{Candidate Generation}
+\label{sec:candidates}
+
+Programmes must be grouped into kinds before they can be compared, because one subject appears under many names. The
+two earlier analyses grouped programmes differently, and both groupings are used as independent routes:
+
+\begin{itemize}
+  \item \textbf{Route A} groups programmes by the semantic similarity of their titles and focus areas (824 kinds),
+        screens them for EMI's subject area, absence at OTH and clearly declining enrolment, and orders the 175 resulting
+        candidates by a preliminary score. The first 20 positions were classified for subject area; ten belong to EMI's
+        area and expect at least 20 first-years.
+  \item \textbf{Route B} groups programmes by the official subject classification at bachelor and master level (663
+        kinds); 18 bachelor and 15 master kinds are eligible.
+\end{itemize}
+
+The routes contribute candidates in alternation until 20 candidates have a usable reference handbook; a candidate
+found by both routes is counted once. This yields 21 candidates with a complete assessment (the \emph{main set}).
+Artificial intelligence is excluded because OTH already offers it at both levels. Two independent routes reduce the
+risk that the result depends on a single grouping method.
+
+\section{Curriculum-Fit Assessment}
+\label{sec:fit}
+
+\paragraph{Reference handbooks.} For each candidate, the module handbook of an existing full-time programme of that kind
+at another German university serves as reference. The offer is selected by a fixed rule: its title names the subject,
+universities of applied sciences are preferred, and the offer closest to OTH is tried first, with up to five tries. A
+handbook is usable if it is current, publicly available and describes at least 80\,\% of the programme's credits.
+Candidates that satisfy the constraints on their first handbook receive a second one from another university where
+available and must satisfy them on both. The main set uses 36 handbooks (Appendix~\ref{app:references}); Systems
+Engineering and Business Analytics rest on one handbook each.
+
+\paragraph{Marking protocol.} Each module is compared with EMI's module catalogue. Readers record facts: whether one or
+two EMI modules teach essentially the same content (\emph{covered}), which EMI module or timetable subject holds the
+module's main topic, whether the module lies in a field EMI teaches, whether it requires a laboratory EMI lacks, and
+whether it is a general module (languages, soft skills). Two readings are derived: the \emph{lenient} reading treats a
+module in EMI's field as teachable by existing staff; the \emph{strict} reading requires that EMI already teaches its
+main topic.
+
+\paragraph{Reliability.} The main set comprises 1{,}430 module rows: 642 from the earlier funnel analysis (two readers,
+a third reader for disagreements and a consistency pass) and 788 new rows. For the new rows a first reader marks every
+row; a blind second reader marks all rows of handbooks close to a decision boundary, ten randomly drawn rows of all
+other handbooks and every row flagged as uncertain (659 rows); a third reader settles the 107 rows on which the two
+disagree. A calibration set of 40 previously marked rows reproduced the earlier result in 85\,\% of cases, meeting the
+pre-set target. The readers are AI models working under written rules; no person checked the marks.
+
+\paragraph{Offered courses.} A module counts as covered only if the covering EMI course appears in the timetables of
+summer 2026 or winter 2026/27. Of 478 entries in EMI's module catalogue, 349 were matched to the timetables
+automatically, 33 are structural modules (theses, projects, elective slots), and of the remaining 96 a reader found 31
+offered under another name and 65 not offered. The 64 module rows whose coverage rested on a course not offered were
+marked again with only offered courses available; 26 remained covered.
+
+\paragraph{Metrics.} Let $c_m$ be the credits of module $m$ among the counted modules of a reference programme, with required
+electives filled first from those EMI can teach. The overlap is
+\begin{equation}
+  O = \frac{\sum_m c_m\, \mathbb{1}[m \text{ covered}]}{\sum_m c_m},
+\end{equation}
+the new teaching that existing staff can provide is $N$, and the new teaching that requires new staff is $X$:
+\begin{equation}
+  N=\sum_m c_m\,\mathbb{1}[m \text{ not covered, in EMI's field}], \qquad
+  X=\sum_m c_m\,\mathbb{1}[m \text{ not covered, outside EMI's expertise}].
+\end{equation}
+One
+professorship provides about 45 credits of teaching per year (36 weekly teaching hours per year at 0.8 hours per
+credit).
+
+\section{Feasibility Constraints}
+\label{sec:gates}
+
+A candidate is feasible only if every reference handbook satisfies all constraints in Table~\ref{tab:gates}.
+
+\begin{table}[htbp]\centering\small
+\caption{Feasibility constraints and their rationale.}\label{tab:gates}
+\begin{tabularx}{\textwidth}{p{0.8cm}p{4.2cm}X}
+\toprule
+ & Constraint & Rationale\\
+\midrule
+G1 & $O \geq 40\,\%$ & below this, the programme requires too many new resources (supervisor)\\
+G2 & $O \leq 80\,\%$ & above this, the programme is an existing one under a new name (supervisor); the share from a single OTH programme is reported additionally\\
+G3 & subject area of EMI & ensured by candidate generation\\
+G4 & no laboratory EMI lacks & a laboratory is an investment and a capability, not a course; existing facilities only\\
+G5 & at least 20 first-years & minimum viable cohort (team assumption, tested at 15 and 25)\\
+L1 & $X \leq 45$ credits & new staff limited to about one professorship, the smallest step beyond existing staff\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Demand Estimation}
+\label{sec:demand}
+
+\paragraph{German first-years.} The anchor is the number of German first-years in the programme's statistical subjects
+in Bavaria per Bavarian programme of that kind. It is scaled by the ratio of the Huff demand at OTH to the mean Huff
+demand at the Bavarian competitor sites, with distance decay $\beta = 1.6$ (calibrated range 1.3--1.95) and school
+leavers by district as origins. The result, $G$, carries a model range of one third to three times the central value.
+
+\paragraph{International first-years.} With $f$ the foreign share of first-years in the same subjects in Bavaria,
+\begin{equation}
+  I = G \cdot \frac{f}{1-f} \cdot k ,
+\end{equation}
+where $k$ corrects for OTH's attractiveness to foreign students. EMI teaches at the Amberg campus, which has 0.25
+foreign students per German student, close to the average of 0.26 at the 30 Bavarian state universities of applied
+sciences; hence $k=0.98$.
+
+\paragraph{New to OTH and projection.} With $s$ the modelled share of students who would otherwise enrol at OTH, the
+demand in the year of the first graduates is
+\begin{equation}
+  D_{2032} = \left[ G (1+g_G)^{8} + I (1+g_I)^{8} \right] (1-s),
+\end{equation}
+where $g_G$ and $g_I$ are the yearly changes of German and international first-years in the subjects in Bavaria,
+2019--2024, capped at $\pm 10\,\%$. The reported range varies the trend only: from the lowest German trend without
+international growth to the highest trend. A backtest showed that the naive forecast (no change) was more accurate on
+average than the trend, so the trend is treated as weak evidence and tested in the sensitivity analysis.
+
+\section{Labour-Market Prospects}
+\label{sec:jobs}
+
+Each programme is mapped to one to three occupation groups in which its graduates typically work, with weights
+$w_o$ (1.0; 0.6/0.4; 0.5/0.3/0.2). The mapping follows the Federal Employment Agency's list of occupation titles and was
+fixed before any employment figure was examined. The labour indicator is
+\begin{equation}
+  L = \sum_o w_o \left( \frac{E_{o,2035}}{E_{o,2023}} - 1 \right),
+\end{equation}
+where $E_{o,t}$ is the projected labour demand of occupation group $o$ \cite{qube8}; $E_{o,2035}$ is the midpoint of the
+published values for 2030 and 2040.
+
+\section{Ranking and Uncertainty Analysis}
+\label{sec:ranking}
+
+\paragraph{Score.} Feasible candidates are scored as $S = \sum_c w_c v_c$, where each criterion value $v_c$ is scaled
+linearly to the interval $[1,5]$ across the feasible candidates. Table~\ref{tab:criteria} defines the criteria. Demand
+and labour together carry half of the weight because attracting students and placing graduates is the purpose of a
+new programme.
+
+\begin{table}[htbp]\centering\small
+\caption{Ranking criteria.}\label{tab:criteria}
+\begin{tabularx}{\textwidth}{p{3.0cm}p{1.1cm}X}
+\toprule
+Criterion & Weight & Measure\\
+\midrule
+Demand & 0.30 & first-years new to OTH in 2032, $D_{2032}$\\
+Labour & 0.20 & projected change of labour demand to 2035, $L$\\
+Fit & 0.20 & mean overlap $O$ over the reference handbooks\\
+Feasibility & 0.15 & $-(N + 2X)$: new teaching, with new expertise counted twice\\
+Differentiation & 0.10 & fewer full-time competitors within 150\,km\\
+Regional gap & 0.05 & fewer programmes per first-year in southern than in other federal states\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Weight uncertainty and decision rule.} 10{,}000 weight vectors are drawn from a Dirichlet distribution
+centred on the agreed weights (concentration 50); a concentration of 20 is reported as a check. The decision rule, fixed
+in advance, recommends the candidate that ranks first in at least 80\,\% of the draws and otherwise reports a short list.
+
+\paragraph{Rule sensitivity.} Eighteen alternative rules are applied one at a time (Table~\ref{tab:sensitivities}).
+In addition, 2{,}000 random rule sets vary all choices simultaneously: marking reading, credit reading, elective
+filling, offered or all courses, staff limit, overlap band, upper-bound definition, minimum cohort, demand trend,
+labour measure, students counted, the weight of new expertise and the criterion weights.
+
+\paragraph{Alternative ranking.} The supervisor characterised the method as identifying programmes that many
+universities offer but none near Amberg. In the agreed weights this logic is represented only by differentiation and
+regional gap (0.15 together). The agreed weights are retained, and a second ranking based solely on the number of
+full-time offers in Germany (more is better) and within 150\,km (fewer is better) is reported for comparison.
+
+\paragraph{Verification.} An independent reviewer recomputed all candidate figures, constraints, scores and weight
+draws from the result tables and found no discrepancy. One error (German-only demand grew by the international trend)
+was corrected, and two parameters that were implemented but not documented (the Dirichlet concentration and the trend
+cap) were recorded in the decision log and are reported with alternatives.
+
+\section{Summary of Design Decisions}
+
+Table~\ref{tab:decisions} summarises the principal design decisions, the reasons for them and the alternatives that
+were tested.
+
+\begin{table}[t]\centering\scriptsize\renewcommand{\arraystretch}{1.05}
+\caption{Principal design decisions, rationale and tested alternatives.}\label{tab:decisions}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{4.2cm}}
+\toprule
+Decision & Rationale & Alternative tested\\
+\midrule
+Start from all programmes in Germany & avoids confirming a preconceived idea & --\\
+Two independent candidate routes & no single grouping method decides the short list & emerging-technology side analysis\\
+Module-level comparison with real handbooks & names do not determine content & --\\
+Facts marked blind, verdicts by rules & reproducible; strict and lenient readings from one marking & strict reading\\
+Only offered courses count & a course that is not run cannot carry a programme & all handbook modules\\
+New staff up to 45 credits & smallest step beyond existing staff & none; up to 90 credits\\
+No new laboratory & use of existing facilities & --\\
+International students included & large and growing share of first-years & German students only\\
+Demand projected to 2032 & horizon of the first graduates & no trend; half trend; 5\,\% cap; no cap\\
+Projected labour demand & labour market at graduation & employment trend 2021--2025; job advertisements\\
+Fixed weights with random draws & weights are a judgement & concentration 20; rule sweep\\
+Minimum cohort 20 & viable class size & 15; 25\\
+\bottomrule
+\end{tabularx}
+\end{table}

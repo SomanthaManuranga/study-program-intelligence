@@ -1,0 +1,22 @@
+gate order,candidate,level,name,types,marks,EMI-field,mixed,below the minimum cohort,control,module check,reason
+1,256,bachelor,Stadtplanung; Stadtplanung und Städtebau; Stadt- und Regionalentwicklung; Architektur und Stadtplanung; Stadt- und Regionalplanung,256,256:no,False,False,False,False,False,outside EMI's field
+2,159,bachelor,Cyber Security; Internet-Sicherheit; IT-Sicherheit; Informatik; Cyber Security Management,223,223:yes,True,False,False,False,True,checked
+3,342,bachelor,Business Analytics & Data Science; Data Science: Business Analytics; Data Science und Business Analytics (berufsbegleitend); Management and Data Science; Data Science & Business,342,342:partly,True,False,False,False,True,checked
+4,193,bachelor,bauingenieurwesen,193; 300,193:no; 300:no,False,False,False,False,False,outside EMI's field
+5,160,bachelor,elektrotechnik,206; 237; 736,206:yes; 237:no; 736:yes,True,False,False,False,True,checked
+6,425,master,Business Analytics & AI; Analytics and Artificial Intelligence; Business Analytics & Econometrics; KI & Business Analytics; Analytics in Business and Financial Markets,425,425:partly,True,False,False,False,True,checked
+7,22,bachelor,architektur,22,22:no,False,False,False,False,False,outside EMI's field
+8,736,master,Elektrotechnik - Erneuerbare Energien und Systemtechnik (dt.-frz. Studiengang); Elektrotechnik (Dualer Studiengang); Elektrotechnik,736,736:yes,True,False,False,False,True,checked
+9,662,master,Design Management; Designmanagement,662,662:partly,True,False,False,False,True,checked
+10,279,bachelor,Systems Engineering; Systems Engineering und Management; Systems Engineering (praxis- und berufsintegrierend); Systems Engineering for Manufacturing,279,279:partly,True,False,False,False,True,checked
+11,211,bachelor,Umwelt- und Georessourcenmanagement; Georessourcenmanagement; Umweltmanagement; Umweltsysteme und Ressourcenmanagement; Climate Change Management and Engineering,634,634:no,False,False,False,False,False,outside EMI's field
+12,789,master,Projektmanagement Bau; Projektmanagement,789,789:no,False,False,False,False,False,outside EMI's field
+13,186,bachelor,Entrepreneurship; Business Innovation & Entrepreneurship; Innovation and Entrepreneurship; Entrepreneurship and Innovation Management; Entrepreneurship & Innovation,205,205:no,False,False,False,False,False,outside EMI's field
+14,308,master,Kommunikation und Soziale Medien; Medien und Kommunikation; Medienkommunikation; Kommunikationswissenschaft; Management und Medien,308; 410; 804,308:no; 410:no; 804:no,False,False,True,False,False,outside EMI's field; below the minimum cohort
+15,438,master,Mechatronische Systeme; Mechatronische Systementwicklung; Mechatronische und cyberphysische Systeme; Elektronische und Mechatronische Systeme; Mechatronische Systeme - Kooperatives Ingenieurstudium,438,438:partly,True,False,True,False,False,below the minimum cohort
+16,22,master,architektur,22,22:no,False,False,False,False,False,outside EMI's field
+17,64,bachelor,Luft- und Raumfahrttechnik; Aeronautical Engineering; Aerospace Technologies; Luftfahrttechnik; Aerospace,64,64:no,False,False,False,False,False,outside EMI's field
+18,283,bachelor,data science,283,283:yes,True,False,False,False,True,checked
+19,227,bachelor,Computational Engineering Science; Computational Engineering; Computational Methods in Engineering; Computational Science and Engineering (CSE); Computational Sciences in Engineering (CSE),227; 232,227:partly; 232:yes,True,False,False,False,True,checked
+20,308,bachelor,Kommunikation und Soziale Medien; Medien und Kommunikation; Medienkommunikation; Kommunikationswissenschaft; Management und Medien,308,308:partly,True,False,False,False,True,checked
+25,13,bachelor,informatik,13; 149; 203; 242; 268; 312; 421; 488,13:yes; 149:yes; 203:yes; 242:yes; 268:yes; 312:yes; 421:yes; 488:yes,True,False,False,True,True,control (version_4.deviations)

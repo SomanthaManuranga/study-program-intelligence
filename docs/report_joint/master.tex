@@ -1,0 +1,174 @@
+% LaTeX template for project reports at the Faculty of Electrical Engineering,
+% Media and Computer Science at OTH Amberg-Weiden
+% Adapted for: AI Project -- Study Program Intelligence (joint analysis)
+
+\documentclass[12pt,oneside]{report}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage[most]{tcolorbox}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage[style=numeric,sorting=none]{biblatex}
+\addbibresource{references.bib}
+
+\usepackage{parskip}
+
+\usepackage[a4paper,
+    left=2.5cm,
+    right=2.5cm,
+    top=1.5cm,
+    bottom=1.5cm,
+    marginparsep=5mm,
+    marginparwidth=10mm,
+    headheight=7mm,
+    headsep=1.2cm,
+    footskip=1.5cm,
+    includeheadfoot]{geometry}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\setlength{\headwidth}{\textwidth}
+\fancyfoot[R]{\thepage}
+\fancyfoot[L]{\leftmark}
+\fancyhead[R]{\IhreArbeit}
+\fancyhead[L]{\IhrVorname\ \IhrNachname}
+\renewcommand{\chaptermark}[1]{\markboth{Chapter \thechapter. #1}{}}
+
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyfoot[C]{\thepage}
+  \fancyhead[R]{\IhreArbeit}
+  \fancyhead[L]{\IhrVorname\ \IhrNachname}
+}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage[intlimits]{empheq}
+
+\usepackage[sc]{mathpazo}
+\usepackage{pifont}
+
+\usepackage[format=hang,
+            font={footnotesize},
+            labelfont={bf},
+            margin=1cm,
+            aboveskip=5pt,
+            position=bottom]{caption}
+
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+\usepackage[svgnames,cmyk,table,hyperref]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows,arrows.meta,shapes.geometric}
+
+\usepackage{booktabs}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=3pt}
+
+\usepackage{microtype,relsize}
+\newcommand*{\Sperren}[1]{\textls*[100]{#1}}
+
+% Boxes for the reasoning of each decision
+\newtcolorbox{decision}[1]{colback=SteelBlue!6,colframe=SteelBlue!70!black,fonttitle=\bfseries\small,
+  title={Decision: #1},boxrule=0.5pt,arc=1mm,left=2mm,right=2mm,top=1mm,bottom=1mm,fontupper=\small}
+\newtcolorbox{keyresult}{colback=DarkOrange!7,colframe=DarkOrange!80!black,boxrule=0.5pt,arc=1mm,
+  left=2mm,right=2mm,top=1mm,bottom=1mm,fontupper=\small}
+
+% ------------------------------------------------------------------
+% Project / personal data
+% ------------------------------------------------------------------
+\newcommand*{\IhrVorname}{Somantha}
+\newcommand*{\IhrNachname}{Manuranga}
+\newcommand*{\IhrStudiengang}{Artificial Intelligence for Industrial Applications}
+\newcommand*{\IhreArbeit}{AI Project Report}
+\newcommand*{\IhrTitel}{Which New Study Programme Should EMI Start? An Evidence-Based Selection Under Existing Resources}
+\newcommand*{\IhrSemester}{Winter Semester 2026/27}
+\newcommand*{\IhrErstpruefer}{Prof. Dr.-Ing. Thomas Nierhoff}
+\newcommand*{\IhreZusammenfassung}{The Faculty of Electrical Engineering, Media and Computer Science (EMI) at OTH Amberg-Weiden asked which new study programme would attract the most students who are new to OTH and suit the faculty. We combine two independent analyses of the same question into one transparent procedure. Starting from all bachelor and master programmes offered in Germany, two routes nominate 21 candidates. For each candidate we read the module handbooks of real programmes at other universities and compare every module with the courses EMI actually teaches (1{,}430 module rows, each marked by up to three readers under one written standard). A candidate must be at least 40\,\% and at most 80\,\% taught already, use only existing laboratories, need at most about one new professorship of new expertise, and expect at least 20 first-years. The passers are ranked on students expected in 2032, the projected labour demand of their occupations in 2035, fit, teaching effort, competition and regional gap.
+
+Eight bachelor programmes pass. Technische Informatik (computer engineering) is recommended: it is first in 94\,\% of 10{,}000 weight draws, about 76--80\,\% of it is already taught, its new teaching can be given by current lecturers under the lenient reading of the module marks, and the model expects about 57 first-years new to OTH in 2032 (23 counting German students only) in a field whose labour demand is projected to grow. IT-Sicherheit (cybersecurity) is a close alternative with more students but needs one new lecturer for IT law; it wins most often (27\,\% against 21\,\%) when all rules vary together. We state where the answer depends on our choices and what the evidence cannot show.}
+
+\newcommand*{\IhreSchluesselwoerter}{study programme planning, multi-criteria decision analysis, curriculum overlap, labour-market projection, higher education}
+\newcommand*{\IhrTitelDE}{\IhrTitel}
+\newcommand*{\IhrBearbeitungszeitraumBIS}{10 January 2027}
+
+\usepackage[bookmarks, raiselinks, pageanchor,
+            hyperindex, colorlinks,
+            citecolor=black, linkcolor=black,
+            urlcolor=black, filecolor=black,
+            menucolor=black]{hyperref}
+
+\hypersetup{
+    pdftitle={\IhrTitel},
+    pdfauthor={\IhrVorname\ \IhrNachname},
+    pdfsubject={\IhreArbeit},
+    pdfkeywords={\IhreSchluesselwoerter}
+}
+
+\begin{document}
+
+\pagenumbering{roman}
+
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{center}
+\Large
+Ostbayerische Technische Hochschule Amberg-Weiden\\
+Faculty of Electrical Engineering, Media and Computer Science\\[1.5cm]
+
+Study Program \IhrStudiengang\\[2.2cm]
+
+{\large \textbf{\IhreArbeit}}\\[1.2cm]
+
+{\LARGE \textbf{\IhrTitel}}\\[2.2cm]
+
+by\\[0.6cm]
+
+\IhrVorname\ \Sperren{\textbf{\IhrNachname}} and Poovallal\\[2.2cm]
+
+Supervisor: \IhrErstpruefer\\[0.6cm]
+\IhrSemester
+\end{center}
+\end{titlepage}
+
+\clearpage
+
+\include{formblatt_summary}
+
+\tableofcontents
+\newpage
+
+\pagenumbering{arabic}
+
+\include{ch1_introduction}
+\include{ch2_scope}
+\include{ch3_data}
+\include{ch4_method}
+\include{ch5_results}
+\include{ch6_discussion}
+\include{ch7_conclusion}
+
+\phantomsection
+\addcontentsline{toc}{chapter}{Bibliography}
+\printbibliography
+
+\appendix
+\include{appendix}
+
+\newpage
+\phantomsection
+\addcontentsline{toc}{chapter}{List of Figures}
+\listoffigures
+
+\newpage
+\phantomsection
+\addcontentsline{toc}{chapter}{List of Tables}
+\listoftables
+
+\end{document}

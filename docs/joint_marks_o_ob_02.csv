@@ -1,0 +1,16 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0230,no,,E169,yes,no,no,yes,"Content depends on the project (thin); E169 Software-Projekt is a team development project with PM but the R&D content is unspecified, so cautious no"
+J0296,E2,E169,E169,yes,no,no,no,E169 Software-Projekt: team SW development project with all roles incl. project management and documentation; hardware part not covered
+J0332,E2,E169,E169,yes,no,no,no,Same facts as Projektarbeit 1: E169 Software-Projekt covers the team project with PM; scientific documentation and hardware part extra
+J0343,no,,E169,no,no,no,yes,"Interdisciplinary team project with value analysis and economic value chain; E169 Software-Projekt is a software project and E153 only PM methods, so cautious no"
+J0403,no,,none,no,no,yes,no,International project week mainly on teamwork and presentation in heterogeneous groups (soft skills); no EMI module on product development weeks
+J0436,no,,none,no,no,no,yes,Statics plus materials science (2 of 3 SWS materials); no EMI module on Werkstoffe; T239 Technische Mechanik II only for the statics third
+J0446,no,,E132,yes,no,no,yes,"E132 Optoelektronische Systeme covers optical sensor elements but not chemical/hydraulic/flow sensors and the sensor-system project, so below two thirds"
+J0451,no,,none,yes,no,no,yes,"Sensor development team project with technical English reporting; no EMI sensor project module, E055 only for the English part; general is arguable"
+J0473,E2,E019+E153,E019,no,no,no,no,"E019 BWL basics (decision theory, production, marketing, finance, cooperation) plus E153 project management; micro-economics and business case missing"
+J0540,E2,E128+E164,E128,yes,no,no,no,"E128 MCI (norms, usability) plus E164 Screen-Design (user-centred design, usability testing); medical-technology style guides missing"
+J0587,E2,E124,E124,yes,no,no,no,"E124 Mediengestaltung: user research by interviews, ideation, rapid prototyping, user testing; stakeholder diagrams and summative evaluation extra"
+J0616,no,,T017,yes,no,no,no,No EMI module on VR; timetable subject T017 Augmented/Virtual Reality in der Weiterbildung has VR as main topic
+J0682,E2,E019+E153,E019,no,no,no,no,"E019 BWL basics (constitutive decisions, internal accounting, production) plus E153 project management; cost-centre and lot-size calculations deeper"
+J0744,no,,T022,yes,no,no,no,"Mobile robot stack, ROS, sensor fusion, motion planning; E058 Fahrzeugautomatisierung only architecture/safety, E162 industrial robots; T022 Autonomous robots is the topic"
+J0768,E2,E128+E164,E128,yes,no,no,no,"E128 MCI (ISO 9241 norms, usability) plus E164 Screen-Design (personas, wireframes, prototyping, user tests); specific prototyping tools extra"

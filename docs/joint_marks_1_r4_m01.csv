@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0490,no,,none,yes,no,no,no,No EMI module or timetable subject has social network analysis as main topic; E248 data analytics and graphs in E367 are only side aspects
+J0496,no,,none,yes,no,no,no,"FEM/finite-difference field simulation (electrostatic, magnetic) is not taught; E437 simulates dynamic systems in Matlab/Simulink, a different topic"
+J0498,E2,E256,E256,yes,no,no,no,"E256 Digitale Bildbearbeitung teaches professional editing, compositing, colour correction and digital photography; raw development, HDR, panoramas and focus stacking would need adding"
+J0502,no,,none,yes,no,no,yes,"Time-series/sequence models (DTW, Markov chains, HMM, RNN) are not a main topic of any EMI module; RNNs appear only in E360/E390 and HMM in E266"
+J0505,no,,E240,yes,no,no,no,"E240 Computernetzwerke teaches protocols of the network layers at introductory level; NGN/IMS, SIP signalling, NAT traversal and VoIP are advanced and missing"
+J0510,no,,E330,yes,no,no,no,"E330 Informationstheorie und Codierung covers basic channel coding and capacity; Reed-Solomon, LDPC, polar, turbo and space-time codes are missing (advanced level)"
+J0511,no,,E380,yes,no,no,no,"Research seminar on current HCI topics; E380 Mensch-Computer-Interaktion is the introductory module of the field, no EMI module covers the advanced seminar"
+J0513,no,,E425,yes,no,no,no,"E425 Quantum Computing teaches quantum circuits and algorithms with Qiskit; quantum programming languages, hybrid software and quantum circuit compilers are missing"
+J0514,no,,none,no,no,no,no,"IT sourcing, outsourcing contracts and vendor management are business/management content; no EMI module or timetable subject on it"
+J0515,no,,none,yes,no,no,no,No EMI module has parallel programming/GPU computing as main topic; concurrency in E411 and parallel processing in E233 are passing mentions
+J0520,no,,E240,yes,no,no,no,"E240 Computernetzwerke covers network protocols at introductory level; QoS, multimedia transport, traffic shaping, queueing and QoE are advanced and missing"
+J0524,no,,none,yes,no,no,no,"Combinatorial optimisation (MST, LP/simplex, matchings, flows, TSP) is not taught; E367 has graphs only as one part of discrete mathematics"
+J0527,E2,E222+E223,E222,yes,no,no,no,"E222 Autonome Mobile Systeme and E223 Autonomous Robots cover mobile robots, behaviour, mapping, SLAM and navigation; cognitive robotics and human-robot interaction would need adding"
+J0532,no,,none,no,no,no,yes,"Digital business management (IT-enabled business models, digital transformation) is management; E234 Business Model Innovation touches it but the thin text does not show the same main topic"
+J0535,no,,E316,yes,no,no,yes,"E316 Hochfrequenztechnik covers RF components, noise and SNR at bachelor level; nonlinear behaviour, mixing and RF system design at master level are not clearly the same"
+J0537,no,,E237,yes,no,no,no,"E237 Cloud-Computing Technologie and E453 cover cloud architectures and REST/gRPC; quality requirements, messaging (Kafka), sharding/consistency, caching and security protocols missing (about half)"
+J0538,no,,E387,yes,no,no,yes,E387 Moderne Anwendungen der Kryptographie teaches selected primitives and protocols in application; higher protocols and their theory at scientific level go beyond it
+J0539,no,,none,yes,no,no,no,"Automatic speech recognition is not a main topic of any EMI module; E325 lists ASR only in passing, E390 is text NLP"
+J0545,no,,none,yes,no,no,yes,"4G/5G mobile network architectures, RAN/core and network planning are not taught; E240 (wired protocols) and E383 (mobile data basics) do not have this main topic"
+J0546,no,,E266,yes,no,no,yes,"E266 Eingebettete Intelligenz covers context components and their capture, E380 context-awareness; context modelling, information services and interaction design for public spaces are not clearly covered"
+J0549,no,,none,no,no,no,yes,Modelling and steering complex socio-technical systems (business informatics/management); E437 simulates technical dynamic systems only
+J0550,no,,E438,yes,no,no,no,"E438 Software Engineering 1 covers modularisation and OO design at introductory level; reuse strategies, architecture/design/concurrency patterns and frameworks are advanced and missing"
+J0552,E2,E425,E425,yes,no,no,no,"E425 Quantum Computing covers qubits, quantum circuits, complexity, Deutsch-Jozsa, Grover and Qiskit; formal Hilbert-space treatment, QFT/Shor/HHL and error correction would need adding"
+J0554,no,,none,no,yes,no,no,Plant physiology and soil biology experiments on climate adaptation are biology; needs plant/soil laboratory not in EMI's lab list
+J0557,no,,E260,yes,no,no,no,"E260 Digitaler Systementwurf teaches FPGA design with VHDL and synthesis tools; FPGA internals, open toolchain, placement/routing algorithms and timing closure are advanced and missing"
+J0558,no,,E346,yes,no,no,yes,"E346 KI Projekt Gaming covers AI agents in games (deep learning focus), E452 knowledge representation; knowledge-based game development with FSM/behaviour trees and interactive fiction not clearly covered"
+J0563,no,,E390,yes,no,no,yes,"E390 Natural Language Processing covers transformers and LLMs; the seminar adds scientific working, visual LLMs and questions of understanding/consciousness (E282 only partly)"
+J0565,no,,none,yes,no,no,no,"Functional programming in Haskell (monads, GADTs, dependent and refinement types) is not taught in any EMI module"
+J0567,no,,E328,yes,no,no,no,"E328 Informationssicherheit covers protection goals, threat models and secure design; research seminar topics (TPM, TEE, attestation, Meltdown/Spectre) are advanced and missing"
+J0568,no,,none,yes,no,no,yes,"Broad overview of intelligent machines (architectures, algorithms, relation to human intelligence); E217 covers symbolic AI only and E282 cognition only, neither has this main topic"
+J0570,E2,E418,E418,no,no,no,no,"E418 Projektmanagement & Agile Entwicklungsmethoden covers V-model, Scrum, initiation, risks, planning, control and documentation; resource management, V&V and product release would need adding"
+J0572,no,,E442,yes,no,no,no,"E442 Software-Projekt covers team software projects; distributed international projects with partner universities, personas and intercultural collaboration are the core and missing"
+J0576,no,,E380,yes,no,no,no,"E380 Mensch-Computer-Interaktion covers principles, norms, cognition and I/O devices; game UX, experimental research, experiment design and statistical evaluation (about half) missing"
+J0580,no,,E390,yes,no,no,no,"E390 Natural Language Processing covers NLP basics and LLMs; dialogue systems, conversation theory and chatbot platforms are the main content and missing"
+J0583,E2,E331,E331,yes,no,no,no,"E331 Informationsvisualisierung covers perception, data types, visual mapping, visualisation techniques and interaction; current research topics would need adding"
+J0584,no,,none,yes,no,no,no,"Health care IT (hospital information systems, clinical standards, medical devices) is not taught; T174 Medical Systems Engineering by name covers medical technology, not this main topic"
+J0586,E1,E415,E415,yes,no,no,no,"E415 Projektarbeit 1 is an independent supervised project in the programme's field with planning and documentation, the same as this applied informatics project"
+J0591,no,,none,yes,no,no,yes,Description too thin; video signal processing algorithms are not a main topic of E238 Computer Vision or E259 DSP
+J0592,E2,E307+E387,E387,yes,no,no,no,"E307 (symmetric/public-key encryption, algebraic structures) and E387 (primitives, protocols) cover most; elliptic curves, formal security definitions and post-quantum outlook would need adding"
+J0593,E2,E259+E308,E259,yes,no,no,no,"E259 Digitale Signalverarbeitung and E308 cover sampling, Fourier/DFT, convolution, LTI systems and spectral analysis; random-signal PSD, advanced sampling and wireless DSP tools would need adding"

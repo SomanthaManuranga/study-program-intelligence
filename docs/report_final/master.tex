@@ -1,0 +1,129 @@
+% OTH Amberg-Weiden, Faculty EMI -- project report template
+% AI Project: selection of a new degree programme (final report)
+
+\documentclass[12pt,oneside]{report}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage[style=numeric,sorting=none]{biblatex}
+\addbibresource{references.bib}
+
+\usepackage{parskip}
+
+\usepackage[a4paper,
+    left=2.5cm,
+    right=2.5cm,
+    top=1.5cm,
+    bottom=1.5cm,
+    marginparsep=5mm,
+    marginparwidth=10mm,
+    headheight=7mm,
+    headsep=1.2cm,
+    footskip=1.5cm,
+    includeheadfoot]{geometry}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\setlength{\headwidth}{\textwidth}
+\fancyfoot[R]{\thepage}
+\fancyfoot[L]{\leftmark}
+\fancyhead[R]{\IhreArbeit}
+\fancyhead[L]{S. Manuranga, P. Jayepalan}
+\renewcommand{\chaptermark}[1]{\markboth{Chapter \thechapter. #1}{}}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyfoot[C]{\thepage}
+  \fancyhead[R]{\IhreArbeit}
+  \fancyhead[L]{S. Manuranga, P. Jayepalan}
+}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage[sc]{mathpazo}
+\usepackage[format=hang,font={footnotesize},labelfont={bf},margin=1cm,aboveskip=5pt,position=bottom]{caption}
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+\usepackage[svgnames,cmyk,table,hyperref]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=3pt}
+\usepackage{microtype,relsize}
+\newcommand*{\Sperren}[1]{\textls*[100]{#1}}
+
+% ------------------------------------------------------------------
+\newcommand*{\IhrVorname}{Somantha}
+\newcommand*{\IhrNachname}{Manuranga}
+\newcommand*{\IhrStudiengang}{Artificial Intelligence for Industrial Applications}
+\newcommand*{\IhreArbeit}{AI Project Report}
+\newcommand*{\IhrTitel}{Selecting a New Degree Programme for the Faculty of Electrical Engineering, Media and Computer Science: A Multi-Criteria Analysis of Curriculum Fit, Student Demand and Labour-Market Prospects}
+\newcommand*{\IhrSemester}{Winter Semester 2026/27}
+\newcommand*{\IhrErstpruefer}{Prof. Dr.-Ing. Thomas Nierhoff}
+\newcommand*{\IhreZusammenfassung}{This study identifies the degree programme that the Faculty of Electrical Engineering, Media and Computer Science (EMI) at OTH Amberg-Weiden could introduce to attract the most students new to OTH using largely existing resources. Twenty-one candidates drawn from all programmes offered in Germany were assessed module by module against the courses EMI currently teaches, constrained by curriculum overlap (40--80\,\%), existing laboratories and a limit on new teaching staff, and ranked on projected student demand for 2032, projected labour demand for 2035, fit, teaching effort and competition. Eight bachelor programmes satisfy all constraints. A bachelor in Technische Informatik (computer engineering) is recommended: 76--80\,\% of its content is already taught, no new staff or laboratory is required, and it ranks first in 94\,\% of weight simulations. IT security is a close alternative with higher demand but requires additional expertise in IT law.}
+\newcommand*{\IhreSchluesselwoerter}{study programme planning, multi-criteria decision analysis, curriculum overlap, demand estimation, labour-market projection}
+\newcommand*{\IhrTitelDE}{\IhrTitel}
+\newcommand*{\IhrBearbeitungszeitraumBIS}{10 January 2027}
+
+\usepackage[bookmarks,raiselinks,pageanchor,hyperindex,colorlinks,citecolor=black,linkcolor=black,urlcolor=black,filecolor=black,menucolor=black]{hyperref}
+\hypersetup{pdftitle={\IhrTitel},pdfauthor={Somantha Manuranga, Poovallal Jayepalan},pdfsubject={\IhreArbeit},pdfkeywords={\IhreSchluesselwoerter}}
+
+\begin{document}
+\pagenumbering{roman}
+
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{center}
+\Large
+Ostbayerische Technische Hochschule Amberg-Weiden\\
+Faculty of Electrical Engineering, Media and Computer Science\\[1.5cm]
+Study Program \IhrStudiengang\\[2.0cm]
+{\large \textbf{\IhreArbeit}}\\[1.0cm]
+{\LARGE \textbf{Selecting a New Degree Programme for the Faculty of Electrical Engineering, Media and Computer Science}}\\[0.5cm]
+{\large A Multi-Criteria Analysis of Curriculum Fit, Student Demand and Labour-Market Prospects}\\[2.0cm]
+by\\[0.6cm]
+\IhrVorname\ \Sperren{\textbf{\IhrNachname}} and Poovallal \Sperren{\textbf{Jayepalan}}\\[2.0cm]
+Supervisor: \IhrErstpruefer\\[0.6cm]
+\IhrSemester
+\end{center}
+\end{titlepage}
+\clearpage
+
+\include{formblatt_summary}
+
+\tableofcontents
+\newpage
+\pagenumbering{arabic}
+
+\include{ch1_introduction}
+\include{ch2_background}
+\include{ch3_data}
+\include{ch4_methodology}
+\include{ch5_results}
+\include{ch6_discussion}
+\include{ch7_conclusion}
+
+\phantomsection
+\addcontentsline{toc}{chapter}{Bibliography}
+\printbibliography
+
+\appendix
+\include{appendix}
+
+\newpage
+\phantomsection
+\addcontentsline{toc}{chapter}{List of Figures}
+\listoffigures
+\newpage
+\phantomsection
+\addcontentsline{toc}{chapter}{List of Tables}
+\listoftables
+\end{document}

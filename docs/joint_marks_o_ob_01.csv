@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+V0005,no,,E044,yes,no,no,no,Team project on energy/efficiency tasks; no EMI project module in energy; subject matter is E044 Elektrische Energietechnik
+V0069,E2,E132,E132,yes,no,no,no,"E132 Optoelektronische Systeme covers light physics, optoelectronic sources and detectors; semiconductor detail and gender/diversity part not covered"
+V0101,no,,E091,yes,no,no,yes,"Security development project with external customer; E091 Informationssicherheit gives the security content and E169 Software-Projekt the project format, but no EMI security project; cautious no"
+V0110,no,,T017,yes,no,no,no,"VR content (VR basics, Unity/Unreal, 360 content, photogrammetry/Gaussian splatting); E190 Visual Computing covers only the 3D modelling part; AR/VR is the main topic of T017"
+V0127,no,,E044,yes,no,no,yes,"E044 Elektrische Energietechnik (+E137) cover grid basics, equipment, short-circuit calculation; load flow, grid control/stability, smart grids missing - about half; cautious no"
+V0150,E2,E124+E134,E124,yes,no,no,no,"E124 Mediengestaltung gives design thinking, rapid prototyping, user testing; E134 Physical Computing gives digital fabrication (3D print, laser cutter)"
+V0162,no,,T248,yes,no,no,yes,"Generic EE team project, content depends on chosen topic; no EMI EE project module; T248 Vertiefungsprojekt is a project subject but its content is unknown"
+V0184,E2,E135,E135,yes,no,no,no,"E135 Physik (engineering physics with lab: mechanics etc.) covers most; solid-state, atom/molecular physics not visible in E135 text"
+V0187,no,,E014,yes,no,no,yes,"Small independent scientific task in Informatik with report and presentation; closest is E014 Bachelorarbeit (independent work), but not the same module type; cautious no"
+V0232,E1,E128,E128,yes,no,no,no,"E128 Mensch-Computer-Interaktion covers human factors, interaction forms, ergonomics, user-centred design; V0232 is a smaller subset"
+V0250,no,,T017,yes,no,no,no,VR prototype in Godot with theatre and game/interaction design; E102 KI Projekt Gaming only touches AR/VR games; AR/VR is the main topic of T017
+V0251,no,,E070,yes,no,no,yes,"E070 Geovisualisierung (+E101 Kartographie) cover geodata visualisation, GIS tools, cartographic rules; computational geometry (Douglas-Peucker, Voronoi, Delaunay) and VRML/X3D/AR missing; below two thirds"
+V0253,no,,E044,yes,no,no,no,"Decentral energy systems, sector coupling, grid connection, EV integration; E044 Elektrische Energietechnik covers only energy-supply basics"
+V0276,no,,T017,yes,no,no,no,"Augmented reality systems, AR SDK development, interaction, 3D capture; no EMI AR module; AR/VR is the main topic of T017"
+V0293,no,,T248,yes,no,no,yes,Generic EE engineering team project with project management; no EMI EE project module; T248 Vertiefungsprojekt is a project subject but its content is unknown
+V0299,no,,none,yes,no,no,yes,Materials of electrical engineering and passive components; E046 Bauelemente und Schaltungstechnik and E049 Elektrotechnik 1 touch components but materials are not their main topic
+V0320,no,,E080,yes,no,no,no,Mechatronic drive-technology team project; subject matter is E080 Grundlagen elektrischer Maschinen und Antriebe (lab Elektrische Maschinen und Antriebe exists); no EMI project module
+V0417,E2,E088,E088,yes,no,no,no,"E088 Informatik Grundlagen combines digital systems (number representation, circuits, computer architecture) and theoretical informatics (automata, languages, computability); logic proofs, complexity, graph theory missing"
+V0439,no,,none,yes,no,no,yes,Generative AI for text/image/video media content and marketing; E190 Visual Computing uses GenAI pipelines but its main topic is CGI
+V0443,E1,E164,E164,yes,no,no,no,"E164 Screen-Design covers personas, needs analysis, wireframes, grids, prototyping, usability/accessibility, usertesting, colour and typography"
+V0451,E1,E003+E004,E003,yes,no,no,no,"Elective slot (data science, informatics, mathematics topics); EMI offers elective modules of that kind (E003/E004 Allgemeine Wahlpflichtmodule)"
+V0459,E2,E019,E019,no,no,no,no,"E019 Betriebswirtschaftliche Grundlagen covers constitutive decisions/legal forms, management, controlling, organisation, personnel; leadership styles and planning detail partly extra"
+V0470,no,,E045,yes,no,no,no,Measurement-technology team project; subject matter is E045 Elektrische Messtechnik; no EMI project module
+V0489,E2,E134+E124,E134,yes,no,no,no,"E134 Physical Computing (Arduino, sensors, prototype projects) and E124 Mediengestaltung (user-centred design, research, user testing) together"
+V0493,no,,none,yes,no,no,yes,"Renewable energy systems incl. hydrogen, solar thermal, heat pumps, storage; E044 Elektrische Energietechnik covers only electrical supply basics"
+V0504,no,,none,no,no,no,no,"Building physics (heat and moisture protection), building energy codes, certification; no EMI module; T033 BIM is only a minor part"
+V0510,no,,E046,yes,no,no,yes,"Microelectronics team project (light modulation, display control); E046 Bauelemente und Schaltungstechnik 1 is the nearest subject; no EMI project module"
+V0532,no,,none,no,no,no,no,"Materials science (metals, ceramics, polymers, crystal structures); no EMI module has this content"
+V0555,no,,E165,yes,no,no,no,Modelling/simulation/optimisation team project; subject matter is E165 Simulation dynamischer Systeme; no EMI project module
+V0578,no,,E012,yes,no,no,no,Automation team project; subject matter is E012 Automatisierungstechnik Grundlagen; no EMI project module
+V0589,no,,T248,yes,no,no,yes,Scientific project on a problem of the faculty's field with mathematical methods; no fixed content; T248 Vertiefungsprojekt is a project subject but its content is unknown
+V0623,no,,none,no,no,no,yes,"Engineering team project on mobility (technical, economic, social); no EMI mobility module (E058 Fahrzeugautomatisierung, T111 Elektromobilitaet are narrower)"
+V0631,no,,none,yes,no,no,yes,"AI in media production (GenAI, deepfake detection, QA) plus ML basics in Python; E112 Machine Learning 1 covers only the ML part, no EMI module on AI in media"
+V0636,E2,E134+E124,E134,yes,no,no,no,"E134 Physical Computing (sensors, actuators, Arduino, 3D print/laser cutter) and E124 Mediengestaltung (design thinking, prototyping, evaluation)"
+J0010,E2,E113,E113,yes,no,no,no,"E113 Machine Learning 2 covers neural networks, backpropagation, training, CNN/RNN; generative AI and tool part (Matlab/TensorFlow) not explicit"
+J0015,no,,T017,yes,no,no,no,"VR/AR/MR content, 3D modelling, VR/AR programming, immersive audio/video; no EMI VR module; AR/VR is the main topic of T017"
+J0076,E2,E081+E124,E081,yes,no,no,no,"E081 Grundlagen Gestaltung and E124 Mediengestaltung cover perception/gestalt laws, colour, form, typography, UX/UI prototypes; Adobe/AI tool practice and design styles extra"
+J0102,no,,T017,yes,no,no,no,"Interactive immersive media, VR, game engines, interactive storytelling; E102 KI Projekt Gaming only partly; AR/VR is the main topic of T017"
+J0142,E1,E128+E164,E128,yes,no,no,no,"E128 Mensch-Computer-Interaktion and E164 Screen-Design cover HCI/UX basics, user research, wireframes, prototyping, evaluation"
+J0172,E2,E023+E124,E023,no,no,no,no,"E023 Business Model Innovation (needs analysis, value propositions, business models) and E124 Mediengestaltung (design thinking, creativity, prototyping) cover the founding simulation"

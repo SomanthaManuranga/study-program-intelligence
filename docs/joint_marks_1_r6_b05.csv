@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0995,no,,none,yes,yes,no,no,"E155 Quantum Computing is algorithmic without physics; NV-centre qubit control, lasers and microwave experiments not taught (E082 only the HF part); needs a quantum-optics lab not in the EMI list"
+J0996,no,,none,yes,no,no,no,"Cleanroom processes, lithography, etching and MEMS foundry design; E046/E047 mention manufacturing only in passing; no EMI module on microsystem technology"
+J0997,no,,E126,no,no,no,no,"E126 Medienmarketing has marketing basics and strategies for media communication but not customer behaviour or product, price and distribution policy"
+J0999,E2,E155,E155,yes,no,no,no,"E155 Quantum Computing covers quantum registers, circuits, Deutsch-Jozsa, Grover and Qiskit; error correction, QAOA and hardware noise would have to be added"
+J1002,no,,E193,yes,no,no,yes,"E193 Visuelle Konzeption und Skizze teaches sketching and spatial representation; figure drawing, storyboards and character sheets not shown; E2 also defensible so cautious no"
+J1003,E2,E061,E061,no,no,yes,no,"German B1 language course; E061 Foreign Language 2 assigns German courses by individual level (grammar, vocabulary, listening); no fixed B1 curriculum"
+J1004,no,,E009,yes,no,no,no,"E009 Audioproduktion and E170 Sounddesign cover DAW recording and mastering; composition, arrangement, orchestration for games and Wwise implementation not taught"
+J1005,E2,E079+E053,E079,yes,no,no,no,E079 Grundlagen digitaler Systeme covers digital circuits and computer structure; E053 Embedded Systems covers assembler and peripherals; microprogramming to add
+J1006,E2,E135,E135,yes,no,no,no,"E135 Physik covers mechanics (statics, dynamics of rigid bodies); introduction to thermodynamics not visible in E135"
+J1008,E1,E116,E116,yes,no,no,no,"E116 Mathematik 1 covers functions, sequences, differentiation and integration at the same level (plus linear algebra)"
+J1009,E2,E013,E013,yes,no,no,no,"E013 Autonome Mobile Systeme covers mobile robot kinematics, path planning and control, localisation; ROS 2 framework focus to add"
+J1010,E2,E102+E178,E102,yes,no,no,no,"E102 KI Projekt Gaming teaches AI theory for game agents; E178 symbolic AI covers rule-based reasoning, search and planning; fuzzy logic, genetic algorithms and swarm to add"
+J1011,no,,none,no,no,no,yes,"Biomechanics of the human locomotor system; E135 Physik has general mechanics only; parent field biomedical, physics share makes yes also defensible"
+J1013,no,,E047,yes,no,no,yes,"E046/E047 Bauelemente und Schaltungstechnik teach circuit design in general; OP application circuits, power supplies, references, PCB design and EMC not shown; E2 also defensible so cautious no"
+J1015,no,,E166,yes,no,no,yes,"E166/E167 Software Engineering cover process models, Scrum, UML, testing, CI; design of distributed systems (fault tolerance, replication) not in an EMI module; E2 also defensible so cautious no"
+J1016,no,,none,yes,no,no,no,"LED luminaire engineering (thermal management, drivers, DALI/DMX control, photometry); E132 Optoelektronische Systeme mentions light sources only in a list"
+J1018,E2,E049,E049,yes,no,no,no,"E049 Elektrotechnik 1 covers DC networks, Kirchhoff, network analysis and power matching; op-amp basics and the circuit build project to add"
+J1019,E1,E045,E045,yes,no,no,no,"E045 Elektrische Messtechnik covers measurement basics, error estimation, measuring circuits, digital measurement with ADC/DAC; same content"
+J1020,E2,E060,E060,no,no,yes,no,German B2 with technical texts; E060 Foreign Language 1 is a German/English B2-C1 course with technology texts; electromobility vocabulary instead of AI texts
+J1021,E2,E071,E071,no,no,yes,no,"Studium-generale slot (rhetoric, presentation, conflict management, intercultural); E071 Gesprächsführung und Vortragstechnik teaches communication, rhetoric and moderation"
+J1024,E2,E053+E040,E053,yes,no,no,no,"E053 Embedded Systems covers microcontroller architecture, C/assembler, peripherals; E040 Digitaltechnik covers VHDL and automata; Petri nets, HW/SW codesign and low power to add"
+J1026,E1,E050+E051,E050,yes,no,no,no,"E050 Elektrotechnik 2 covers AC laws, power, resonance, multiphase networks; E051 Elektrotechnik 3 covers transfer functions and frequency response; same content"
+J1027,no,,none,yes,no,no,no,"Programming of procedural 3D content tools and import/export; E190 Visual Computing teaches CGI production with tools, not building them; no EMI module on this"
+J1028,E2,E049+E050,E049,yes,no,no,no,"E049 Elektrotechnik 1 covers DC networks, magnetic fields, transients; E050 Elektrotechnik 2 covers AC and basic electronic components; digital systems and MOSFET detail to add"
+J1029,E2,E075,E075,yes,no,no,no,"E075 Grundlagen der digitalen Signalverarbeitung covers Fourier, DFT, convolution, sampling, z-transform and FIR filters; biosignal application in MATLAB to add"
+J1030,no,,T113,no,no,no,no,Orientation internship on the teaching profession at a vocational school; T113 Grundlagen der Berufspaedagogik und Didaktik has the topic; no EMI module
+J1032,no,,none,no,no,no,no,"Biomaterials, biocompatibility testing and implants; E198 Werkstofftechnik is general materials science only"
+J1034,no,,T209,no,no,no,no,"Game production management, project planning and media law; T209 Projektmanagement und Medienrecht has the topic; games market and labour/company law not in EMI modules"
+J1035,E2,E061,E061,no,no,yes,no,"General elective slot (languages, social, didactic courses); E061 Foreign Language 2 assigns language centre or VHB courses"
+J1036,no,,E110,yes,no,no,no,"Advanced power electronics for electric vehicles; E110 Leistungselektronik is the introductory module (components, basic topologies), so level differs"
+J1038,E1,E003,E003,yes,no,no,no,"Subject-specific elective slot without content; EMI offers subject electives at bachelor level (E003 Allgemeines Wahlpflichtmodul 1, E176)"
+J1039,E2,E050+E040,E050,yes,no,no,no,E050 Elektrotechnik 2 covers complex AC network analysis and multiphase systems; E040 Digitaltechnik covers sequential circuits and automata; DC basics of E049 not counted
+J1040,E1,E018,E018,yes,no,no,no,"E018 Betriebssysteme covers OS tasks and structure, processes, synchronisation, deadlocks, memory management and practical administration"
+J1042,E2,E077,E077,yes,no,no,no,"E077 Grundlagen der Robotik covers robot structure, kinematics, coordinate systems and programming; Taylor series and differential equations to add"
+J1043,no,,E129,yes,no,no,yes,E129 Mobile and Ubiquitous Computing covers IoT protocols and sensor hardware; distributed system architectures and communication models not taught; E2 also defensible so cautious no
+J1044,E2,E127+E102,E127,yes,no,no,no,E127 Medienprojekte is a team project module by assignment; E102 KI Projekt Gaming develops games in teams; game-system research focus to adapt
+J1045,no,,E081,yes,no,no,yes,Advanced design processes for games; E081 Grundlagen Gestaltung is introductory; description too thin to judge more
+J1046,no,,E077,yes,no,no,no,"Rigid-body motion and coordinate frames as in E077 Grundlagen der Robotik (kinematics, coordinate systems); regression and ODEs in E120/E063; no module covers two thirds"
+J1048,no,,T010,yes,no,no,yes,"Real-time character animation (kinematics, deformation); E190 Visual Computing and E073 have animation as one item; T010 3D-Modellierung und Animation; description thin"
+J1051,E2,E170+E009,E170,yes,no,no,no,"E170 Sounddesign covers game sound design, DAW post-production and mastering; E009 Audioproduktion covers recording; Wwise implementation to add"

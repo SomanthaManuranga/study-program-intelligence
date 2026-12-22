@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J0089,no,,none,no,no,yes,yes,"General-studies elective (languages, social sciences etc.); EMI's E003/E004 electives are technical, no Studium-generale elective of that kind"
+J0090,no,,none,yes,no,no,no,"Numerical mathematics (number representation, solvers, splines, nonlinear optimisation, numerical integration); only E063 touches LGS/interpolation, no EMI numerics module"
+J0091,no,,E135,yes,no,no,yes,"Physics (electricity, magnetism, mechanics, optics, acoustics) with AV examples; spread over E135 physics, E009 acoustics and ET modules, E135 text shows mechanics only"
+J0096,no,,none,no,no,yes,yes,Same as J0089: general-studies elective without content; no EMI Studium-generale elective of that kind
+J0097,E1,E019,E019,no,no,no,no,"E019 covers general BWL: constitutive decisions/location, production, materials, marketing, accounting, investment and finance"
+J0102,E2,E008,E008,yes,no,no,no,E008 AR/VR covers concept and production of immersive VR formats and narrative; game-engine programming / game design to add
+J0109,no,,E060,no,no,yes,yes,Visible content is technical English for engineers (E060 B2/C1 technical language course); title Wirtschaft suggests a business part not shown
+J0113,E1,E166,E166,yes,no,no,no,"E166 covers SE processes, phases, analysis and design, OO modelling and testing in teams"
+J0117,E2,E076+E131,E076,yes,no,no,no,"E076 covers camera, sound, light and production from idea to postproduction; E131 documentary AV project; film history/genres partly to add"
+J0119,E1,E119+E120,E119,yes,no,no,no,"E119 covers algebra, vectors, complex numbers, functions, differentiation; E120 integration techniques"
+J0120,E1,E176,E176,yes,no,no,no,Elective block of media practical workshops; E176 offers programme-specific media electives of that kind
+J0124,E2,E164+E154,E164,yes,no,no,no,"E164 covers user research, IA, wireframes, prototyping, style guides; E154 project management; design systems/presentation partly to add"
+J0127,no,,none,yes,no,no,no,"Professional AV system planning, network-based AV transmission, control and monitoring; E076/E026 only touch AV signals and networks"
+J0129,E2,E169,E169,yes,no,no,no,E169 software project applies programming in a project; J0129 is a smaller self-chosen programming/algorithmics project
+J0130,E2,E009+E010,E009,yes,no,no,no,"E009 recording, microphones, room acoustics, studio; E010 PA and loudspeakers; acoustic measurement and psychoacoustics to add"
+J0133,no,,none,yes,no,no,yes,"Sustainability of IT systems (energy, waste, assessment tools); no EMI module on it, E090 ethics does not name it"
+J0135,E2,E116+E118,E116,yes,no,no,no,"E116 analysis (sequences, differentiation, integration), E118 series, Taylor, multidim extrema; rigour of convergence criteria/Riemann integral only partly visible"
+J0136,E2,E129+E102,E129,yes,no,no,no,"E129 sensors, microcontrollers, IoT networking; E102 team game development; Unix intro to add"
+J0138,E1,E150+E148,E150,yes,no,no,no,"E150 OOP (classes, inheritance, polymorphism, generics, exceptions); E148 advanced Java and concurrency"
+J0142,E2,E128+E164,E128,yes,no,no,no,"E128 HCI basics, perception, usability; E164 user research, wireframes, prototyping, user testing; gamification/XR to add"
+J0146,no,,E155,yes,no,no,yes,Description has metadata only; title quantum informatics matches E155 Quantum Computing but content cannot be checked
+J0152,E1,E199,E199,no,no,yes,no,"E199 covers scientific writing, structure, citation, intellectual property and presenting results"
+J0153,E1,E166+E169,E166,yes,no,no,no,"E166 processes, RE, OOA/OOD, architecture and design patterns, testing; E169 team software project"
+J0155,no,,T240,yes,no,no,yes,"Distributed systems (sockets, RPC, messaging, microservices, containers); E148 concurrency/client-server and E022 cloud cover part; T240 names the topic"
+J0156,E1,E042,E042,yes,no,no,no,"E042 covers number systems, Boolean algebra, coding, OS, networks, data types, control structures and OOP basics"
+J0159,E1,E195+E194,E195,yes,no,no,no,"E195 HTML, CSS, JavaScript, responsive design; E194 node.js server side, frameworks, web apps"
+J0160,no,,none,yes,no,no,no,"Operations research (LP, simplex, integer and dynamic optimisation, graph problems, metaheuristics); no EMI module"
+J0162,E2,E135,E135,yes,no,no,no,E135 physics covers technical mechanics statics and dynamics; oscillations and media examples to add
+J0168,E2,E180+E001,E180,yes,no,no,no,"E180 computer architecture, number systems, formal languages, automata; E001 algorithms, data structures, complexity; Python/Petri nets to add"
+J0169,E1,E166+E167,E166,yes,no,no,no,"E166 process, RE, modelling, patterns, testing, version control; E167 agile/Scrum"
+J0170,no,,E104,yes,no,no,yes,"Generative AI models (diffusion, GAN, LLM, TTS) and frameworks; E104 covers generative AI in media design only"
+J0172,E2,E023+E083,E023,no,no,no,no,"E023 business model innovation/founding, E083 design thinking, ideation, prototyping, user testing"
+J0174,E1,E049+E050,E050,yes,no,no,no,"E049 electric and magnetic fields; E050 AC, power, resonance, transformers and measurement practicals"
+J0176,no,,E190,yes,no,no,no,"CG algorithms, OpenGL/shader programming, VR with tracking; E190 CGI rendering is tool-based, not graphics programming"
+J0180,E1,E086,E086,yes,no,no,no,"E086 teaches C programming: expressions, control structures, data structures, program design and testing"
+J0181,E2,E019,E019,no,no,no,no,"E019 BWL basics, legal forms, organisation, internal accounting, production, marketing, innovation; business plan and work planning to add"
+J0189,no,,E162,yes,no,no,yes,"E162 robot kinematics/programming, cooperating robots, E161 HRI cover part; HRC safety, compliant control, ROS, speech/gesture HRI missing"
+J0193,E2,E150+E148,E150,yes,no,no,no,"E150 OOP basics and E148 advanced Java/concurrency; GUI, i18n, patterns and team project partly to add"
+J0196,no,,E162,yes,no,no,yes,"E162 covers kinematics, coordinates, programming; inverse kinematics, path planning, force/impedance control not shown"
+J0205,no,,E022,yes,no,no,no,"E022 covers cloud concepts and services; containerisation, images and orchestration (about half) missing"

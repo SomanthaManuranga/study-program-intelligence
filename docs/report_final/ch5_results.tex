@@ -1,0 +1,134 @@
+\chapter{Results}
+\label{ch:results}
+
+\section{Feasibility Screening}
+
+Eight of the 21 candidates satisfy all constraints, all of them bachelor programmes (Table~\ref{tab:candidates}). No
+master programme is feasible: four have less than 40\,\% of their content taught by offered EMI courses, and the
+remaining three are expected to attract fewer than 20 first-years.
+
+\input{tables/candidates}
+
+The reasons for exclusion follow a clear pattern. Advanced master modules and the specialised content of automation and
+computational engineering are not taught at EMI (G1). Sensor technology, microsystems technology, automation and
+computational engineering contain modules that require laboratory equipment EMI does not have (G4). Business analytics
+and data science requires about 55 credits of business, economics and law teaching, more than one professorship (L1).
+Software engineering is 84\,\% taught on one of its reference handbooks and would therefore resemble an existing
+programme (G2).
+
+Two further checks concern novelty. By content, the largest share of any feasible programme taught by a single OTH
+programme lies below the 80\,\% limit in all cases (Elektrotechnik 63\,\%, measured on a part-time reference handbook;
+Informatik 57\,\%; Technische Informatik and Data Science 54\,\%; IT-Sicherheit 45\,\%; Kommunikation \& Soziale Medien
+41\,\%; Medientechnik and Systems Engineering 38\,\%). By name, Elektrotechnik and Medientechnik closely resemble existing
+OTH programmes (Elektro- und Informationstechnik; Medienproduktion und Medientechnik), and data science is a subject of
+OTH's artificial intelligence bachelor; these three would compete most directly with OTH's own offer. Medientechnik also
+meets the cohort constraint only today (24 first-years) and is expected to attract 12 new students in 2032.
+
+\section{Ranking and Recommendation}
+
+Table~\ref{tab:top3} compares the three highest-ranked programmes, and Figure~\ref{fig:scatter} relates expected
+demand to the teaching effort of all feasible programmes.
+
+\begin{table}[htbp]\centering\small
+\caption{Profile of the three highest-ranked feasible programmes (main rules).}\label{tab:top3}
+\begin{tabularx}{\textwidth}{Xccc}
+\toprule
+ & Technische Informatik & IT-Sicherheit & Informatik\\
+\midrule
+First in weight draws & 94\,\% & 5\,\% & 1\,\%\\
+Weighted score & 4.31 & 4.00 & 3.99\\
+Overlap with offered EMI courses & 76--80\,\% & 58--61\,\% & 66--77\,\%\\
+New teaching by existing staff, $N$ (credits) & 33--40 & up to 65 & up to 57\\
+New teaching requiring new staff, $X$ (credits) & 0 & 5 (IT law) & 0\\
+Largest share from one OTH programme & 54\,\% & 45\,\% & 57\,\%\\
+First-years today (model) & 44 & 56 & 42\\
+New to OTH in 2032 (trend range) & 57 (37--57) & 77 (50--77) & 59 (38--59)\\
+New to OTH in 2032, German students only & 23 & 32 & 25\\
+Projected labour demand 2023--2035 & +8.8\,\% & +9.7\,\% & +11.8\,\%\\
+Full-time competitors within 150\,km & 5 & 3 & 51\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.9\textwidth]{passers_scatter.png}
+\caption{Feasible programmes: first-years new to OTH in 2032 against the new teaching required.}\label{fig:scatter}
+\end{figure}
+
+\textbf{Technische Informatik (computer engineering), bachelor,} ranks first in 94\,\% of the weight draws and is
+therefore recommended under the decision rule; with the lower concentration of 20 it ranks first in 80.3\,\% of the
+draws. Its reference programmes (TH Augsburg, Hochschule Esslingen) are 76--80\,\% covered by offered EMI courses. The
+new teaching of 33--40 credits lies in fields that existing lecturers teach, corresponding to about 0.9 of a
+professorship of additional load under the lenient reading; under the strict reading 10 credits on one handbook would
+require new expertise, which remains within the staff limit. No new laboratory is needed. The programme expects about
+57 first-years new to OTH in 2032, of whom about 23 would be German. Its occupations (computer science, software
+development, electrical engineering) are projected to grow by 8.8\,\% to 2035, and only five full-time competitors lie
+within 150\,km.
+
+\textbf{IT-Sicherheit (IT security), bachelor,} is the strongest alternative. It promises the largest cohort and has
+only three competitors within 150\,km, but requires more new teaching by existing staff and one compulsory five-credit
+module on IT law that no EMI lecturer teaches. \textbf{Informatik, bachelor,} ranks third: it has the strongest
+projected job growth, but 51 full-time competitors within 150\,km.
+
+Ranked only by the supervisor's criterion (many offers in Germany, few near Amberg), Medientechnik comes first and
+Elektrotechnik second, while Technische Informatik, IT-Sicherheit and Kommunikation \& Soziale Medien tie for the last
+positions. This ranking disregards demand and labour prospects; Medientechnik, for instance, expects only 12 new
+students in 2032.
+
+\section{Robustness}
+
+Table~\ref{tab:sensitivities} reports the effect of changing one rule at a time, and Figure~\ref{fig:first} compares
+the weight draws with the simultaneous rule variation.
+
+\input{tables/sensitivities}
+
+\begin{itemize}
+  \item In 10 of 18 alternative rules Technische Informatik remains first in at least 80\,\% of the draws (among them
+        German students only, strict marking, minimum cohort of 15 or 25, and up to two new professorships).
+  \item In four rules it remains first but below 80\,\%: no new staff (62\,\%), the credit-size reading (59\,\%), no student
+        trend (78\,\%) and no trend cap (76\,\%).
+  \item In four rules another programme ranks first. If all handbook modules count instead of offered courses, Technische
+        Informatik exceeds the 80\,\% bound on one handbook (82.3\,\%) and IT-Sicherheit leads. With the historical
+        employment trend as labour measure, IT-Sicherheit leads. With job advertisements, Elektrotechnik leads; the
+        advertisement counts are based on two different keyword lists and missing for four candidates, so this case is
+        weak evidence. Under the earlier rules taken together, Informatik leads.
+\end{itemize}
+
+When all rules vary simultaneously, IT-Sicherheit ranks first most often (27\,\% of 2{,}000 rule sets), followed by
+Technische Informatik (21\,\%) and Elektrotechnik (12\,\%); in 25\,\% of the rule sets no candidate is feasible.
+IT-Sicherheit is feasible in 63\,\% of the rule sets, Technische Informatik in 55\,\%.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.9\textwidth]{first_shares.png}
+\caption{Share of draws in which each feasible programme ranks first: weight draws under the main rules and
+simultaneous variation of all rules.}\label{fig:first}
+\end{figure}
+
+\section{Supplementary Analyses}
+\label{sec:supplementary}
+
+\paragraph{Emerging technologies.} Programmes in fast-moving fields did not reach the main set; they ranked between
+positions 35 and 132 of route A because of lower preliminary scores on trend, competition or regional gap. Eleven such
+programmes were nominated by a written rule and assessed with the same constraints, with one reader per module and the
+cautious reading for courses that are not offered (Table~\ref{tab:emerging}). Five are feasible: Embedded Systems
+(bachelor and master), Visual Computing (master), Robotics (bachelor) and E-Mobility \& Autonomous Driving (bachelor).
+Added to the main ranking for information, they do not displace Technische Informatik, which remains first in 92\,\% of
+the draws.
+
+\input{tables/emerging}
+
+\paragraph{Regional comparison.} The supervisor observed that universities in northern Germany attract more students.
+For EMI's subjects this is not supported (Figure~\ref{fig:north}): per full-time bachelor programme, the north records
+49 first-years, the south 47, the west 52 and the east 57. German first-years declined in all regions from 2019 to 2024
+(north $-20$\,\%, south $-10$\,\%), while international first-years grew most in the east ($+62$\,\%) and south
+($+46$\,\%) and least in the north ($+10$\,\%). Of the state universities of applied sciences with at least 1{,}000
+students, 3 of 21 northern sites grew over this period, compared with 17 of 41 southern sites. Published evidence
+indicates that German students in computing study close to home (median distance about 35\,km \cite{che16}), whereas
+international students choose by programme content, English-language teaching, reputation and cost \cite{daadsurvey};
+international enrolment in Bavaria grew by 57\,\% between 2019/20 and 2024/25 \cite{daad2026}. The transferable lesson
+is therefore not regional but concerns the language and profile of the programme.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.95\textwidth]{north_south.png}
+\caption{First-years per programme and change of first-years by region, EMI subjects.}\label{fig:north}
+\end{figure}
