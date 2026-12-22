@@ -55,3 +55,31 @@ shortlist. A setting in which another programme is first is named in the text an
 
 **Done when:** the five tables and the 320 combinations are in `results/simple_v2/`, the main ranking repeats version 1
 apart from the timetable-only courses, and for every setting it is stated if an unchecked programme stands above the first.
+
+## Result (22 Dec 2026)
+
+66 kinds on the list, 22 compared course by course, 11 keep the fixed rules. No programme that was not compared scores
+above the fifth place (best: Wirtschaftsinformatik MA, 3.19).
+
+| Place | Programme | Taught today | New staff | Students new to OTH 2032 | Jobs to 2035 | Score |
+|---|---|---|---|---|---|---|
+| 1 | **IT-Sicherheit BA** | 58 to 61 % | 5 credits | 61 | +9.7 % | 3.89 |
+| 2 | Informatik BA | 66 to 77 % | 0 | 42 | +11.7 % | 3.59 |
+| 3 | Technische Informatik BA | 76 to 80 % | 0 | 46 | +8.8 % | 3.41 |
+| 4 | Embedded Systems BA | 62 % | 0 | 51 | +7.3 % | 3.40 |
+| 5 | Visual Computing MA | 57 % | 0 | 42 | +7.8 % | 3.20 |
+
+- **Single changes:** IT-Sicherheit BA is first in 15 of 18 settings, among them every weight and every overlap limit.
+  Another programme is first when no new staff is allowed (Informatik BA), with two professorships (Business Analytics &
+  Data Science BA, outside rule R3) and when a missing laboratory is allowed (Digital Engineering BA, outside rule R4).
+- **All combinations inside the fixed rules:** first in 309 of 320 (96.6 %); Informatik BA in 8, Game Design MA in 3.
+  **Clear** by the rule above.
+- **Unchecked programmes:** in 41 of the 320 combinations one stands above the first (Film BA in 37, Wirtschaftsinformatik
+  MA in 4), all with 80 % weight on students or German students only. If all of them kept the rules, IT-Sicherheit BA
+  would still be first in 268 of 320 (83.8 %).
+- **Timetable-only courses** change three programmes by a few points (Digital Engineering BA 62 instead of 56 % at the
+  lower end); none gains or loses a place.
+- Places 3 and 4 are a tie in practice (3.41 and 3.40), and Technische Informatik BA is at the upper limit (79.7 %).
+
+**Added after the first run, disclosed:** two master programmes (Quantum Engineering, Game Design) had been compared for
+the joint analysis but were not linked to this list; both fail (10 % and 24 % taught). Before that the share was 97.5 %.

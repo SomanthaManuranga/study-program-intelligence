@@ -1,0 +1,26 @@
+{
+ "kinds on the list": 66,
+ "compared course by course": 22,
+ "keep the fixed rules": 11,
+ "first in combinations": {
+  "IT-Sicherheit BA": 0.9656,
+  "Informatik BA": 0.025,
+  "Game Design MA": 0.0094
+ },
+ "clear": true,
+ "combinations with an unchecked programme above the first": 41,
+ "best unchecked": [
+  {
+   "programme": "wirtschaftsinformatik MA",
+   "score": 3.186
+  },
+  {
+   "programme": "Umweltinformatik BA",
+   "score": 3.183
+  },
+  {
+   "programme": "bioinformatik BA",
+   "score": 3.124
+  }
+ ]
+}

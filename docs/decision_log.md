@@ -810,3 +810,9 @@ Decision: after a check for loopholes (12 found, docs/criteria_simple.md) the an
 Result: IT-Sicherheit BA stays first (3.89), then Informatik BA (3.59) and Technische Informatik BA (3.41); first in 10 of 11 single changes. Above it stand Business Analytics & Data Science BA (10 credits over the limit for new staff) and Digital Engineering BA (fails on one of two handbooks because of a materials-testing laboratory).
 Limits: three new handbooks have one AI reader; Digital Engineering BA would be first if the laboratory of another faculty may be used.
 Decided by: Soma (fewer criteria, new run); Claude (which criteria, reported to Soma).
+
+## 2026-12-22: Simplified analysis, version 2: fixed rules before the ranking, robustness as several tables
+Decision: the 40-80 % rule, the limit of one professorship of new staff (45 credits), the timetables as the record of what EMI teaches and "no laboratory EMI lacks" are fixed rules; only programmes that keep them get a place. The ranking keeps two criteria (students 60 %, jobs 40 %). The robustness analysis is five tables with changed settings and all 320 combinations of our own choices. Rules in docs/criteria_simple_v2.md, committed before the run; code joint/simple_tables.py; outputs results/simple_v2/.
+Result: IT-Sicherheit BA first (3.89), Informatik BA 3.59, Technische Informatik BA 3.41, Embedded Systems BA 3.40; first in 15 of 18 single changes and in 96.6 % of the combinations (at least 83.8 % if every unchecked programme kept the rules).
+Limits: the supervisor's wish for several tables is Soma's reading of the meeting, to be confirmed; 44 of 66 kinds were not compared course by course; the marks are from AI readers.
+Decided by: Soma (fixed rules, timetables, several tables); Claude (settings of the tables, reported to Soma).

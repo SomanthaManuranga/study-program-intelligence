@@ -186,6 +186,9 @@ counts, electives chosen teachable-first; funnel_final.py, docs/criteria_funnel_
 data science bachelor (only passer of the first 20; 20.3 first-years, 17.4 new to OTH, 55-79 % overlap, 35-75 ECTS new
 teaching by existing lecturers, no lab), recommended by decision.rule.one but narrow (fails at cohort 25, with the
 size reading, strict marking or electives as listed). Reasoning for the supervisor: docs/funnel_reasoning.md.
+SIMPLIFIED ANALYSIS, VERSION 2 (docs/criteria_simple_v2.md, joint/simple_tables.py, results/simple_v2/; slides EMI_Presentation_Simplified): fixed rules
+(40-80 %, one professorship, timetables, no missing lab) before the ranking, robustness as five tables; IT-Sicherheit BA
+first, in 96.6 % of 320 combinations. Version 1 of it:
 SIMPLIFIED ANALYSIS (branch soma/simplified, docs/criteria_simple.md, joint/simple.py, results/simple/): three filters, two
 ranking criteria (students 60 %, jobs 40 %). IT-Sicherheit BA first (3.89), Informatik BA 3.59, Technische Informatik BA
 3.41. Not yet in slides, README or report. Open: may EMI use the materials laboratory of mechanical engineering? If yes,

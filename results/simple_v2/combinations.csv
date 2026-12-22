@@ -1,0 +1,321 @@
+weight of students,students,jobs,comparison,credits,electives,first,second,unchecked above the first
+0.4,no trend,forecast,lenient,content,teachable first,Informatik BA,IT-Sicherheit BA,False
+0.4,no trend,forecast,lenient,content,proportional,Informatik BA,IT-Sicherheit BA,False
+0.4,no trend,forecast,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,no trend,forecast,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,no trend,forecast,strict,content,teachable first,Informatik BA,IT-Sicherheit BA,False
+0.4,no trend,forecast,strict,content,proportional,Informatik BA,IT-Sicherheit BA,False
+0.4,no trend,forecast,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,no trend,forecast,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,no trend,past growth,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.4,no trend,past growth,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.4,no trend,past growth,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,no trend,past growth,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,no trend,past growth,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.4,no trend,past growth,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.4,no trend,past growth,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,no trend,past growth,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,half the trend,forecast,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.4,half the trend,forecast,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.4,half the trend,forecast,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,half the trend,forecast,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,half the trend,forecast,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.4,half the trend,forecast,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.4,half the trend,forecast,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,half the trend,forecast,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,half the trend,past growth,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.4,half the trend,past growth,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.4,half the trend,past growth,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,half the trend,past growth,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,half the trend,past growth,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.4,half the trend,past growth,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.4,half the trend,past growth,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,half the trend,past growth,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,full trend,forecast,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.4,full trend,forecast,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.4,full trend,forecast,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,full trend,forecast,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,full trend,forecast,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.4,full trend,forecast,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.4,full trend,forecast,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,full trend,forecast,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,full trend,past growth,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.4,full trend,past growth,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.4,full trend,past growth,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,full trend,past growth,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,full trend,past growth,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.4,full trend,past growth,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.4,full trend,past growth,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,full trend,past growth,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,German students only,forecast,lenient,content,teachable first,Informatik BA,IT-Sicherheit BA,False
+0.4,German students only,forecast,lenient,content,proportional,Informatik BA,IT-Sicherheit BA,False
+0.4,German students only,forecast,lenient,size,teachable first,IT-Sicherheit BA,Visual Computing MA,True
+0.4,German students only,forecast,lenient,size,proportional,IT-Sicherheit BA,Visual Computing MA,True
+0.4,German students only,forecast,strict,content,teachable first,Informatik BA,IT-Sicherheit BA,False
+0.4,German students only,forecast,strict,content,proportional,Informatik BA,IT-Sicherheit BA,False
+0.4,German students only,forecast,strict,size,teachable first,IT-Sicherheit BA,Visual Computing MA,True
+0.4,German students only,forecast,strict,size,proportional,IT-Sicherheit BA,Visual Computing MA,True
+0.4,German students only,past growth,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.4,German students only,past growth,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.4,German students only,past growth,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,German students only,past growth,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,German students only,past growth,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.4,German students only,past growth,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.4,German students only,past growth,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.4,German students only,past growth,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,no trend,forecast,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.5,no trend,forecast,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.5,no trend,forecast,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,no trend,forecast,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,no trend,forecast,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.5,no trend,forecast,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.5,no trend,forecast,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,no trend,forecast,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,no trend,past growth,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.5,no trend,past growth,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.5,no trend,past growth,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,no trend,past growth,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,no trend,past growth,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.5,no trend,past growth,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.5,no trend,past growth,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,no trend,past growth,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,half the trend,forecast,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.5,half the trend,forecast,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.5,half the trend,forecast,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,half the trend,forecast,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,half the trend,forecast,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.5,half the trend,forecast,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.5,half the trend,forecast,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,half the trend,forecast,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,half the trend,past growth,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.5,half the trend,past growth,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.5,half the trend,past growth,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,half the trend,past growth,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,half the trend,past growth,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.5,half the trend,past growth,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.5,half the trend,past growth,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,half the trend,past growth,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,full trend,forecast,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.5,full trend,forecast,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.5,full trend,forecast,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,full trend,forecast,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,full trend,forecast,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.5,full trend,forecast,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.5,full trend,forecast,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,full trend,forecast,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,full trend,past growth,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.5,full trend,past growth,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.5,full trend,past growth,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,full trend,past growth,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,full trend,past growth,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.5,full trend,past growth,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.5,full trend,past growth,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,full trend,past growth,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,German students only,forecast,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.5,German students only,forecast,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.5,German students only,forecast,lenient,size,teachable first,IT-Sicherheit BA,Visual Computing MA,False
+0.5,German students only,forecast,lenient,size,proportional,IT-Sicherheit BA,Visual Computing MA,False
+0.5,German students only,forecast,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.5,German students only,forecast,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.5,German students only,forecast,strict,size,teachable first,IT-Sicherheit BA,Visual Computing MA,False
+0.5,German students only,forecast,strict,size,proportional,IT-Sicherheit BA,Visual Computing MA,False
+0.5,German students only,past growth,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.5,German students only,past growth,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.5,German students only,past growth,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,German students only,past growth,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,German students only,past growth,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.5,German students only,past growth,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.5,German students only,past growth,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.5,German students only,past growth,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,no trend,forecast,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.6,no trend,forecast,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.6,no trend,forecast,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,no trend,forecast,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,no trend,forecast,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.6,no trend,forecast,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.6,no trend,forecast,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,no trend,forecast,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,no trend,past growth,lenient,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.6,no trend,past growth,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.6,no trend,past growth,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,no trend,past growth,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,no trend,past growth,strict,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.6,no trend,past growth,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.6,no trend,past growth,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,no trend,past growth,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,half the trend,forecast,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.6,half the trend,forecast,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.6,half the trend,forecast,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,half the trend,forecast,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,half the trend,forecast,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.6,half the trend,forecast,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.6,half the trend,forecast,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,half the trend,forecast,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,half the trend,past growth,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.6,half the trend,past growth,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.6,half the trend,past growth,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,half the trend,past growth,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,half the trend,past growth,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.6,half the trend,past growth,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.6,half the trend,past growth,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,half the trend,past growth,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,full trend,forecast,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.6,full trend,forecast,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.6,full trend,forecast,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,full trend,forecast,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,full trend,forecast,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.6,full trend,forecast,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.6,full trend,forecast,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,full trend,forecast,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,full trend,past growth,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.6,full trend,past growth,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.6,full trend,past growth,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,full trend,past growth,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,full trend,past growth,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.6,full trend,past growth,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.6,full trend,past growth,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,full trend,past growth,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.6,German students only,forecast,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.6,German students only,forecast,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.6,German students only,forecast,lenient,size,teachable first,IT-Sicherheit BA,Visual Computing MA,False
+0.6,German students only,forecast,lenient,size,proportional,IT-Sicherheit BA,Visual Computing MA,False
+0.6,German students only,forecast,strict,content,teachable first,IT-Sicherheit BA,Game Design MA,False
+0.6,German students only,forecast,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.6,German students only,forecast,strict,size,teachable first,IT-Sicherheit BA,Visual Computing MA,False
+0.6,German students only,forecast,strict,size,proportional,IT-Sicherheit BA,Visual Computing MA,False
+0.6,German students only,past growth,lenient,content,teachable first,IT-Sicherheit BA,Visual Computing MA,False
+0.6,German students only,past growth,lenient,content,proportional,IT-Sicherheit BA,Visual Computing MA,False
+0.6,German students only,past growth,lenient,size,teachable first,IT-Sicherheit BA,Visual Computing MA,False
+0.6,German students only,past growth,lenient,size,proportional,IT-Sicherheit BA,Visual Computing MA,False
+0.6,German students only,past growth,strict,content,teachable first,IT-Sicherheit BA,Game Design MA,False
+0.6,German students only,past growth,strict,content,proportional,IT-Sicherheit BA,Visual Computing MA,False
+0.6,German students only,past growth,strict,size,teachable first,IT-Sicherheit BA,Visual Computing MA,False
+0.6,German students only,past growth,strict,size,proportional,IT-Sicherheit BA,Visual Computing MA,False
+0.7,no trend,forecast,lenient,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.7,no trend,forecast,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.7,no trend,forecast,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,no trend,forecast,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,no trend,forecast,strict,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.7,no trend,forecast,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.7,no trend,forecast,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,no trend,forecast,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,no trend,past growth,lenient,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.7,no trend,past growth,lenient,content,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,no trend,past growth,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,no trend,past growth,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,no trend,past growth,strict,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.7,no trend,past growth,strict,content,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,no trend,past growth,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,no trend,past growth,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,half the trend,forecast,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.7,half the trend,forecast,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.7,half the trend,forecast,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,half the trend,forecast,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,half the trend,forecast,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.7,half the trend,forecast,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.7,half the trend,forecast,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,half the trend,forecast,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,half the trend,past growth,lenient,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.7,half the trend,past growth,lenient,content,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,half the trend,past growth,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,half the trend,past growth,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,half the trend,past growth,strict,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.7,half the trend,past growth,strict,content,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,half the trend,past growth,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,half the trend,past growth,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,full trend,forecast,lenient,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.7,full trend,forecast,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.7,full trend,forecast,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,full trend,forecast,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,full trend,forecast,strict,content,teachable first,IT-Sicherheit BA,Informatik BA,False
+0.7,full trend,forecast,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.7,full trend,forecast,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,full trend,forecast,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,full trend,past growth,lenient,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.7,full trend,past growth,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.7,full trend,past growth,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,full trend,past growth,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,full trend,past growth,strict,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.7,full trend,past growth,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.7,full trend,past growth,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,full trend,past growth,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.7,German students only,forecast,lenient,content,teachable first,IT-Sicherheit BA,Visual Computing MA,True
+0.7,German students only,forecast,lenient,content,proportional,IT-Sicherheit BA,Visual Computing MA,True
+0.7,German students only,forecast,lenient,size,teachable first,IT-Sicherheit BA,Visual Computing MA,True
+0.7,German students only,forecast,lenient,size,proportional,IT-Sicherheit BA,Visual Computing MA,True
+0.7,German students only,forecast,strict,content,teachable first,Game Design MA,IT-Sicherheit BA,False
+0.7,German students only,forecast,strict,content,proportional,IT-Sicherheit BA,Visual Computing MA,True
+0.7,German students only,forecast,strict,size,teachable first,IT-Sicherheit BA,Visual Computing MA,True
+0.7,German students only,forecast,strict,size,proportional,IT-Sicherheit BA,Visual Computing MA,True
+0.7,German students only,past growth,lenient,content,teachable first,IT-Sicherheit BA,Visual Computing MA,False
+0.7,German students only,past growth,lenient,content,proportional,IT-Sicherheit BA,Visual Computing MA,False
+0.7,German students only,past growth,lenient,size,teachable first,IT-Sicherheit BA,Visual Computing MA,False
+0.7,German students only,past growth,lenient,size,proportional,IT-Sicherheit BA,Visual Computing MA,False
+0.7,German students only,past growth,strict,content,teachable first,IT-Sicherheit BA,Game Design MA,False
+0.7,German students only,past growth,strict,content,proportional,IT-Sicherheit BA,Visual Computing MA,False
+0.7,German students only,past growth,strict,size,teachable first,IT-Sicherheit BA,Visual Computing MA,False
+0.7,German students only,past growth,strict,size,proportional,IT-Sicherheit BA,Visual Computing MA,False
+0.8,no trend,forecast,lenient,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,True
+0.8,no trend,forecast,lenient,content,proportional,IT-Sicherheit BA,Technische Informatik BA,True
+0.8,no trend,forecast,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,True
+0.8,no trend,forecast,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,True
+0.8,no trend,forecast,strict,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,True
+0.8,no trend,forecast,strict,content,proportional,IT-Sicherheit BA,Technische Informatik BA,True
+0.8,no trend,forecast,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,True
+0.8,no trend,forecast,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,True
+0.8,no trend,past growth,lenient,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,True
+0.8,no trend,past growth,lenient,content,proportional,IT-Sicherheit BA,Elektromobilität und autonomes Fahren BA,True
+0.8,no trend,past growth,lenient,size,teachable first,IT-Sicherheit BA,Elektromobilität und autonomes Fahren BA,True
+0.8,no trend,past growth,lenient,size,proportional,IT-Sicherheit BA,Elektromobilität und autonomes Fahren BA,True
+0.8,no trend,past growth,strict,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,True
+0.8,no trend,past growth,strict,content,proportional,IT-Sicherheit BA,Elektromobilität und autonomes Fahren BA,True
+0.8,no trend,past growth,strict,size,teachable first,IT-Sicherheit BA,Systems Engineering BA,True
+0.8,no trend,past growth,strict,size,proportional,IT-Sicherheit BA,Elektromobilität und autonomes Fahren BA,True
+0.8,half the trend,forecast,lenient,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.8,half the trend,forecast,lenient,content,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,half the trend,forecast,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,half the trend,forecast,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,half the trend,forecast,strict,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.8,half the trend,forecast,strict,content,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,half the trend,forecast,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,half the trend,forecast,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,half the trend,past growth,lenient,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.8,half the trend,past growth,lenient,content,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,half the trend,past growth,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,half the trend,past growth,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,half the trend,past growth,strict,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.8,half the trend,past growth,strict,content,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,half the trend,past growth,strict,size,teachable first,IT-Sicherheit BA,Systems Engineering BA,False
+0.8,half the trend,past growth,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,full trend,forecast,lenient,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.8,full trend,forecast,lenient,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.8,full trend,forecast,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,full trend,forecast,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,full trend,forecast,strict,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.8,full trend,forecast,strict,content,proportional,IT-Sicherheit BA,Informatik BA,False
+0.8,full trend,forecast,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,full trend,forecast,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,full trend,past growth,lenient,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.8,full trend,past growth,lenient,content,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,full trend,past growth,lenient,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,full trend,past growth,lenient,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,full trend,past growth,strict,content,teachable first,IT-Sicherheit BA,Embedded Systems BA,False
+0.8,full trend,past growth,strict,content,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,full trend,past growth,strict,size,teachable first,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,full trend,past growth,strict,size,proportional,IT-Sicherheit BA,Technische Informatik BA,False
+0.8,German students only,forecast,lenient,content,teachable first,IT-Sicherheit BA,Visual Computing MA,True
+0.8,German students only,forecast,lenient,content,proportional,IT-Sicherheit BA,Visual Computing MA,True
+0.8,German students only,forecast,lenient,size,teachable first,IT-Sicherheit BA,Visual Computing MA,True
+0.8,German students only,forecast,lenient,size,proportional,IT-Sicherheit BA,Visual Computing MA,True
+0.8,German students only,forecast,strict,content,teachable first,Game Design MA,IT-Sicherheit BA,False
+0.8,German students only,forecast,strict,content,proportional,IT-Sicherheit BA,Visual Computing MA,True
+0.8,German students only,forecast,strict,size,teachable first,IT-Sicherheit BA,Visual Computing MA,True
+0.8,German students only,forecast,strict,size,proportional,IT-Sicherheit BA,Visual Computing MA,True
+0.8,German students only,past growth,lenient,content,teachable first,IT-Sicherheit BA,Visual Computing MA,True
+0.8,German students only,past growth,lenient,content,proportional,IT-Sicherheit BA,Visual Computing MA,True
+0.8,German students only,past growth,lenient,size,teachable first,IT-Sicherheit BA,Visual Computing MA,True
+0.8,German students only,past growth,lenient,size,proportional,IT-Sicherheit BA,Visual Computing MA,True
+0.8,German students only,past growth,strict,content,teachable first,Game Design MA,IT-Sicherheit BA,False
+0.8,German students only,past growth,strict,content,proportional,IT-Sicherheit BA,Visual Computing MA,True
+0.8,German students only,past growth,strict,size,teachable first,IT-Sicherheit BA,Visual Computing MA,True
+0.8,German students only,past growth,strict,size,proportional,IT-Sicherheit BA,Visual Computing MA,True
