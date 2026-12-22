@@ -35,4 +35,6 @@ def test_dropping_relabel_risk_removes_flagged_kinds(prep):
     rules["step2_relabel"]["relabel_risk_action"] = "drop"
     r = E.run(prep, rules)
     assert not (r["ranking"].relabel_risk).any()
-    assert r["changed"] == ["step2_relabel.relabel_risk_action: flag -> drop"]
+    assert r["changed"] == []    # drop is the agreed rule since 29 Nov 2026
+    rules["step2_relabel"]["relabel_risk_action"] = "flag"
+    assert E.run(prep, rules)["changed"] == ["step2_relabel.relabel_risk_action: drop -> flag"]

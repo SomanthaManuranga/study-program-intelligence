@@ -182,10 +182,18 @@ explainer part 7, notebook, results/v4_rerun). Open: the supervisor's written an
 new modules by current lecturers and two EMI modules covering one; report, dashboard and summary rewrite before the
 freeze.
 Final frame (Soma, 28 Nov: no new or hired lecturers, suitable = same field, 40-80 % against all EMI modules, content
-counts, electives chosen teachable-first; funnel_final.py, docs/criteria_funnel_final.md): the CURRENT RESULT is the
+counts, electives chosen teachable-first; funnel_final.py, docs/criteria_funnel_final.md): the funnel's result is the
 data science bachelor (only passer of the first 20; 20.3 first-years, 17.4 new to OTH, 55-79 % overlap, 35-75 ECTS new
 teaching by existing lecturers, no lab), recommended by decision.rule.one but narrow (fails at cohort 25, with the
 size reading, strict marking or electives as listed). Reasoning for the supervisor: docs/funnel_reasoning.md.
+CURRENT RESULT (branch soma/joint, package joint/, used in the presentation to the supervisor): route A only (grouping by
+meaning) with German and international students from Step 1. IT-Sicherheit BA 4.02, Embedded Systems BA 3.84 (first if
+no new staff is allowed), Elektrotechnik BA 2.92, Systems Engineering BA 2.40, Robotik BA 2.23. Rules
+docs/criteria_joint_v2.md and docs/criteria_route_a_total.md; code joint/route_a_total.py and route_a_total_rank.py;
+outputs results/joint_v2_route_a_total/. The written report (docs/report_final) uses routes A and B and still recommends
+Technische Informatik BA (4.31 against 4.00). Open: the supervisor's answers on new staff, national or regional jobs, and
+one or two groupings; then align the report. Weakest points: Embedded Systems rests on one handbook and one AI reader;
+Informations- und Elektrotechnik BA got only a best-case test and misses first place by 0.001.
 Read data/interim/funnel2_screen.csv with float_precision="round_trip". The label CSVs in docs/ are tracked
 (exceptions in .gitignore).
 

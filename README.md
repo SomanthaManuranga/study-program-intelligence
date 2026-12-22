@@ -9,44 +9,53 @@ the shortlisted options with a multi-criteria decision analysis under uncertaint
 
 ---
 
-## Result (data-driven funnel under the supervisor's conditions; analysis freeze 4 Dec 2026)
+## Result
 
-**Recommendation: a data science bachelor at the EMI faculty.** Among the 20 best-ranked candidates it is the only
-one that meets every condition: it attracts new students, every module can be taught by a suitable existing EMI
-lecturer (no new and no hired lecturers, no new lab), EMI already teaches 55-79 % of it, and about 20 first-years are
-expected. It passes narrowly: it is the smallest of the checked candidates, and it passes only under rule choices
-made after earlier results were seen (electives counted as a new programme would choose them; see
-`docs/funnel_reasoning.md`). The exact readings of the conditions are the team's and not yet confirmed by the supervisor.
+**Recommendation: a bachelor in IT-Sicherheit (IT security) at the EMI faculty. Close alternative: a bachelor in
+Embedded Systems, which ranks first if no new staff is allowed.** German and international students are counted from
+the first step on. Rules: `docs/criteria_joint_v2.md` and `docs/criteria_route_a_total.md` (written before the
+run; the best-case test was added when the list of candidates was known, before its result).
 
-| | Data science bachelor (modelled on Hochschule Karlsruhe and Hochschule Darmstadt) |
-|---|---|
-| First-years | about 20 a year (20.3, just above the minimum of 20); about 17 new to OTH (rough range 5-55) |
-| Already taught at EMI | 55-79 % (by content; two 5-ECTS EMI modules may cover one module) |
-| New teaching | 35-75 ECTS by existing EMI lecturers in their own field (up to 21 of them on topics EMI does not teach today); about 0.8-1.7 professors' teaching a year |
-| New lab | none |
-| Weak points | high competition (11 similar programmes within 150 km); fails with a minimum cohort of 25; 79 % overlap on one handbook, close to the 80 % limit (depends on which electives are offered); up to 54 % of it is taught in OTH's AI programmes today, and below 15 new students if more than 26 % would otherwise choose an OTH programme |
+| | IT-Sicherheit | Embedded Systems |
+|---|---|---|
+| Score (1 to 5) | **4.02** | 3.84 |
+| Already taught at EMI | 58-61 % (TH Deggendorf, TH Mannheim) | 62 % (one handbook, Universität Freiburg) |
+| New teaching by existing lecturers | 59-65 ECTS | 62 ECTS |
+| New staff | 5 ECTS of IT law | none |
+| New lab | none | none |
+| Students new to OTH in 2032 | 77 (range 50-77) | 62 (range 38-63) |
+| Job growth 2023-2035, Germany | +9.7 % | +7.3 % |
+| Full-time competitors within 150 km | 3 | 0 |
 
-**The other candidates of the first 20** fail because at least one module has no suitable EMI lecturer:
-cybersecurity and Elektrotechnik on a single compulsory law module (5 ECTS), systems engineering on one compulsory
-module (5 ECTS), communication, business analytics and computational engineering on 15-55 ECTS (the last also needs
-labs EMI lacks). Three masters could not be checked (no complete public handbook). A plain Informatik bachelor passes
-as well but ranks 25th, outside the first 20.
+**How it was found.** 12,069 full-time programmes in Germany were grouped by meaning into 824 kinds. 175 are related to
+EMI, not offered at OTH and not clearly shrinking. Of the 20 with the best first score, 13 are in EMI's field, and 7
+were compared with EMI's courses module by module (10 handbooks, 528 modules). Five meet all conditions: 40-80 % taught
+by courses EMI offers today, at most 45 ECTS (one professorship) of new staff, no new lab, at least 20 first-years.
+They are ranked on students, future jobs, overlap, new teaching, competition and the regional gap: IT-Sicherheit 4.02,
+Embedded Systems 3.84, Elektrotechnik 2.92, Systems Engineering 2.40, Robotik und Automatisierung 2.23.
 
-**If hired lecturers were allowed for up to 10 ECTS**, cybersecurity (about 31 first-years) and systems engineering
-would pass too. Under the stricter readings (credits must match, or only exact topics count) no programme passes.
+**How sure.** IT-Sicherheit is first in 86.5 % of 10,000 random weight sets (76 % with a wider variation, below the
+project's 80 % bar), clearly first in 13 of 18 single-rule changes, and first in 40 % of 2,000 random rule sets (in
+25 % no programme passes). Embedded Systems leads with no new staff, under strict marking and, narrowly, without the
+student trend.
 
-**How it was found.** All 19,872 German offers were grouped into 824 kinds of programme; candidates were screened
-(not at OTH, in EMI's field, not shrinking) and ranked on student trend, first-years new to OTH, job ads, competition
-and region; the 20 best were checked module by module against real module handbooks (14 handbooks, 642 modules, two
-blind AI readers per module, a third on every difference). The step-by-step reasoning for the supervisor is in
-`docs/funnel_reasoning.md`; every number is in `docs/funnel_run2_notes.md` and `results/`.
+**Limits.**
+- First-years are model sizes from subject statistics. The 77 assumes that the growth of international students
+  continues; without any trend it is 47, with German students only 32.
+- Module judgements come from AI readers following written rules; no person checked them. Embedded Systems and Robotik
+  rest on one handbook and one reader each.
+- Six of the 13 were not checked by module: two have no public handbook, four do not reach first place in a best-case
+  test. The closest of these, Informations- und Elektrotechnik, misses it by only 0.001 points in the most extreme case.
+- The job forecast covers all workers in Germany, not graduates or the region.
+- This run was made after the analysis freeze of 4 December 2026.
 
-**Limits.** Module judgements come from AI readers following written rules (no person checked them); first-years are
-rough model sizes and "new to OTH" is modelled; the job measure counts words in ads; competition counts are not
-validated; whether lecturers have the hours is not tested. Every rule changed after a result is a logged deviation
-(`configs/funnel.yaml`, `version_4.deviations`; `docs/decision_log.md`). An earlier run named a general computer
-science bachelor; an independent re-check (`docs/funnel_recheck.md`) found it was not established, and the steps were
-redone.
+**The written report gives a different answer.** `docs/report_final/` also uses a second way of grouping, the official
+subject classification. With both groupings, Technische Informatik is first (4.31) and IT-Sicherheit second (4.00).
+Whether to use one grouping or both is an open question for the supervisor.
+
+**Earlier result (data-driven funnel):** a data science bachelor, under stricter rules (no new and no hired lecturers,
+German students only in the first step). See `docs/funnel_reasoning.md`, `docs/funnel_run2_notes.md` and
+`results/final_frame/`.
 
 **Earlier baseline (with new resources):** before the existing-resources condition, the analysis recommended a
 Cyber Security B.Sc. with about 2 new professorships and a lab (tag `baseline-new-resources`). The report and
@@ -67,7 +76,7 @@ All options then go through the kill rules (`docs/kill_rules.md`) and a ranking 
 (Dirichlet-sampled weights, sampled score ranges, leave-one-criterion-out). Rules, weights and scoring scales
 were fixed before any ranking was run; every method decision is in `docs/decision_log.md`.
 
-**The data-driven funnel** (the current working answer; rules written before each step in `configs/funnel.yaml`,
+**The data-driven funnel** (steps 1 to 6 feed the current result; rules written before each step in `configs/funnel.yaml`,
 `docs/funnel_preregistration.md`, later changes recorded in `docs/decision_log.md`; one step at a time, each
 reviewed):
 
@@ -81,8 +90,18 @@ reviewed):
 | 6 | How many first-years, how many new to OTH? (Huff model) | `funnel_capture.py` |
 | 7 | Can EMI teach it? (real handbooks, module by module, AI readers) | `funnel_shortlist.py`, `funnel_refs.py`, `funnel_feasibility.py` |
 | 8 | Which one, and how sure? (MCDA, Monte Carlo, PROMETHEE, stress grid) | `funnel_rank.py`, `funnel_listspecs.py` |
-| rerun | Rules version 4 after the re-check: one candidate per title, every EMI-field candidate of the first 20 with a complete public handbook, one marking standard, decision |
-| final | The supervisor's conditions: suitable existing lecturers only, 40-80 % overlap, 20 first-years | `funnel_final.py` | `funnel_merge.py`, `funnel_gate4.py`, `funnel_mark4.py`, `funnel_rank4.py` |
+| rerun | Rules version 4 after the re-check: one candidate per title, every EMI-field candidate of the first 20 with a complete public handbook, one marking standard, decision | `funnel_merge.py`, `funnel_gate4.py`, `funnel_mark4.py`, `funnel_rank4.py` |
+| final | The supervisor's conditions: suitable existing lecturers only, 40-80 % overlap, 20 first-years | `funnel_final.py` |
+
+**The current result** builds on the funnel (code in `joint/`):
+
+| Step | Question | Code (`joint/`) |
+|---|---|---|
+| 1 | Which kinds lead when German and international students count? | `route_a_total.py` |
+| 2 | How much does EMI teach today? (real handbooks, courses in the current timetables only) | `mark.py`, `offered.py` |
+| 3 | How many students in 2032? | `demand.py` |
+| 4 | How do the jobs develop to 2035? (BIBB-IAB projection) | `jobs_build.py` |
+| 5 | Which one, and how sure? | `frame2.py`, `route_a_total_rank.py` |
 
 ---
 
@@ -96,16 +115,20 @@ src/study_program_intelligence/
   ingest/           data collection (Destatis GENESIS, BA Studiensuche, BA Jobsuche, documents)
   transform/        parsing and cleaning (programmes, module handbooks, school-leaver tables)
   analysis/         themes, trends, module gaps, catchment, labour, forecast, capture,
-                    cannibalisation, options, ranking
+                    cannibalisation, options, ranking, funnel
+  joint/            joint analysis of both team members' approaches and the current result
+  crosscheck/       independent cross-check with a second grouping (local app: app_crosscheck/)
   report/           key numbers, figures, outline, report builder, spot checks
 app/                Streamlit dashboard
 data/               raw / interim / processed data (git-ignored, regenerated by the code)
-results/            final tables of the funnel, one folder per step (committed; MANIFEST.csv lists every file)
+results/            final tables (committed): joint_v2_route_a_total/ is the current result, joint_v2/ the report's,
+                    the other folders are the funnel's steps
 reports/            generated tables, figures and the final report (git-ignored)
 tests/              tests
 ```
 
 Key documents to start with:
+- `docs/criteria_route_a_total.md` and `docs/criteria_joint_v2.md`: the rules of the current result
 - `docs/funnel_run2_notes.md`: the data-driven funnel, step by step, with every number
 - `notebooks/funnel_progress.ipynb`: the same in plain language, for the progress meetings
 - `docs/evidence_funnel.md`: how the baseline shortlist was narrowed down
@@ -193,7 +216,7 @@ python -m study_program_intelligence.analysis.funnel_shortlist
 python -m study_program_intelligence.analysis.funnel_feasibility verdict
 python -m study_program_intelligence.analysis.funnel_rank
 python -m study_program_intelligence.analysis.funnel_listspecs
-# rerun under rules version 4 (the current result)
+# rerun under rules version 4
 python -m study_program_intelligence.analysis.funnel_merge keywords; python -m study_program_intelligence.analysis.funnel_merge run
 python -m study_program_intelligence.analysis.funnel_gate4 list
 python -m study_program_intelligence.analysis.funnel_mark4 verdict
@@ -201,7 +224,16 @@ python -m study_program_intelligence.analysis.funnel_rank4
 python -m study_program_intelligence.analysis.funnel_final      # the decision under the supervisor's conditions
 python -m study_program_intelligence.analysis.funnel_results      # copies the final tables into results/
 ```
-Steps 5 and 7 and the rerun also collect data (job-ad counts, reference handbooks, AI marks); how is described in
+
+**The current result** (after the funnel):
+```powershell
+python -m study_program_intelligence.joint.route_a_total          # Step 1 with German and international students
+python -m study_program_intelligence.joint.route_a_total_rank     # decision and robustness -> results/joint_v2_route_a_total/
+```
+It uses the committed marks (`docs/funnel4_marks_*.csv`, `docs/joint_marks_*.csv`) and the outputs of the other `joint`
+modules; their order is in the docstring of `joint/frame2.py`.
+
+Funnel steps 5 and 7 and the rerun also collect data (job-ad counts, reference handbooks, AI marks); how is described in
 `docs/funnel_run2_notes.md`. The marks of the AI readers are committed in `docs/funnel_module_marks_*.csv` and
 `docs/funnel4_marks_*.csv`.
 
