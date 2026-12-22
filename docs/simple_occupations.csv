@@ -1,0 +1,114 @@
+candidate,kldb3,weight,reason
+332,263,0.6,"new kind, rule of docs/joint_occupations_rule.md; own graduate title in 263; vehicle engineering jobs in 252"
+332,252,0.4,"new kind, rule of docs/joint_occupations_rule.md; own graduate title in 263; vehicle engineering jobs in 252"
+736,262,0.6,"new kind, rule of docs/joint_occupations_rule.md; renewable energy systems in 262; electrical engineering in 263"
+736,263,0.4,"new kind, rule of docs/joint_occupations_rule.md; renewable energy systems in 262; electrical engineering in 263"
+438,261,1.0,"new kind, rule of docs/joint_occupations_rule.md; mechatronics titles in 261"
+55,261,1.0,"new kind, rule of docs/joint_occupations_rule.md; mechatronics titles in 261"
+425,431,0.5,"new kind, rule of docs/joint_occupations_rule.md; as Business Analytics & Data Science"
+425,433,0.3,"new kind, rule of docs/joint_occupations_rule.md; as Business Analytics & Data Science"
+425,411,0.2,"new kind, rule of docs/joint_occupations_rule.md; as Business Analytics & Data Science"
+230,262,0.6,"new kind, rule of docs/joint_occupations_rule.md; electrical energy systems in 262; electrical engineering in 263"
+230,263,0.4,"new kind, rule of docs/joint_occupations_rule.md; electrical energy systems in 262; electrical engineering in 263"
+369,262,0.6,"new kind, rule of docs/joint_occupations_rule.md; as the bachelor kind"
+369,263,0.4,"new kind, rule of docs/joint_occupations_rule.md; as the bachelor kind"
+662,232,1.0,"new kind, rule of docs/joint_occupations_rule.md; design titles in 232"
+226,263,0.5,"new kind, rule of docs/joint_occupations_rule.md; as Elektrotechnik"
+226,262,0.3,"new kind, rule of docs/joint_occupations_rule.md; as Elektrotechnik"
+226,261,0.2,"new kind, rule of docs/joint_occupations_rule.md; as Elektrotechnik"
+586,263,0.5,"new kind, rule of docs/joint_occupations_rule.md; as Elektrotechnik"
+586,262,0.3,"new kind, rule of docs/joint_occupations_rule.md; as Elektrotechnik"
+586,261,0.2,"new kind, rule of docs/joint_occupations_rule.md; as Elektrotechnik"
+402,263,0.6,"new kind, rule of docs/joint_occupations_rule.md; communications engineering in 263; networks in 433"
+402,433,0.4,"new kind, rule of docs/joint_occupations_rule.md; communications engineering in 263; networks in 433"
+189,261,0.5,"new kind, rule of docs/joint_occupations_rule.md; no own title; engineering with software, as Robotik und Automatisierung"
+189,431,0.3,"new kind, rule of docs/joint_occupations_rule.md; no own title; engineering with software, as Robotik und Automatisierung"
+189,263,0.2,"new kind, rule of docs/joint_occupations_rule.md; no own title; engineering with software, as Robotik und Automatisierung"
+616,431,0.6,"new kind, rule of docs/joint_occupations_rule.md; AI in 431; autonomous systems in 261"
+616,261,0.4,"new kind, rule of docs/joint_occupations_rule.md; AI in 431; autonomous systems in 261"
+290,431,1.0,"new kind, rule of docs/joint_occupations_rule.md; Medizininformatiker/in is in 431"
+715,263,0.5,"new kind, rule of docs/joint_occupations_rule.md; no own title; electronics, automation, software"
+715,261,0.3,"new kind, rule of docs/joint_occupations_rule.md; no own title; electronics, automation, software"
+715,431,0.2,"new kind, rule of docs/joint_occupations_rule.md; no own title; electronics, automation, software"
+666,431,0.5,"new kind, rule of docs/joint_occupations_rule.md; as Informatik"
+666,434,0.3,"new kind, rule of docs/joint_occupations_rule.md; as Informatik"
+666,432,0.2,"new kind, rule of docs/joint_occupations_rule.md; as Informatik"
+738,271,0.5,"new kind, rule of docs/joint_occupations_rule.md; as Computational Engineering"
+738,431,0.3,"new kind, rule of docs/joint_occupations_rule.md; as Computational Engineering"
+738,411,0.2,"new kind, rule of docs/joint_occupations_rule.md; as Computational Engineering"
+474,271,0.5,"new kind, rule of docs/joint_occupations_rule.md; as Computational Engineering"
+474,431,0.3,"new kind, rule of docs/joint_occupations_rule.md; as Computational Engineering"
+474,411,0.2,"new kind, rule of docs/joint_occupations_rule.md; as Computational Engineering"
+653,923,0.6,"new kind, rule of docs/joint_occupations_rule.md; media management in 923; online marketing in 921"
+653,921,0.4,"new kind, rule of docs/joint_occupations_rule.md; media management in 923; online marketing in 921"
+251,923,0.6,"new kind, rule of docs/joint_occupations_rule.md; Medienmanager/in is in 923; marketing in 921"
+251,921,0.4,"new kind, rule of docs/joint_occupations_rule.md; Medienmanager/in is in 923; marketing in 921"
+434,431,1.0,"new kind, rule of docs/joint_occupations_rule.md; Umweltinformatiker/in is in 431"
+170,945,0.6,"new kind, rule of docs/joint_occupations_rule.md; film and television in 945; computer animation in 232"
+170,232,0.4,"new kind, rule of docs/joint_occupations_rule.md; film and television in 945; computer animation in 232"
+158,945,0.6,"new kind, rule of docs/joint_occupations_rule.md; as the bachelor kind"
+158,232,0.4,"new kind, rule of docs/joint_occupations_rule.md; as the bachelor kind"
+561,411,0.6,"new kind, rule of docs/joint_occupations_rule.md; statistics in 411; data science in 431"
+561,431,0.4,"new kind, rule of docs/joint_occupations_rule.md; statistics in 411; data science in 431"
+469,411,0.6,"new kind, rule of docs/joint_occupations_rule.md; mathematics in 411; data science in 431"
+469,431,0.4,"new kind, rule of docs/joint_occupations_rule.md; mathematics in 411; data science in 431"
+329,431,1.0,"new kind, rule of docs/joint_occupations_rule.md; Geoinformatiker/in is in 431"
+150,431,1.0,"new kind, rule of docs/joint_occupations_rule.md; Bioinformatiker/in is in 431"
+84,431,0.6,"new kind, rule of docs/joint_occupations_rule.md; Wirtschaftsinformatiker/in is in 431; IT consulting in 432"
+84,432,0.4,"new kind, rule of docs/joint_occupations_rule.md; Wirtschaftsinformatiker/in is in 431; IT consulting in 432"
+781,263,1.0,"new kind, rule of docs/joint_occupations_rule.md; microelectronics titles in 263"
+730,262,0.6,"new kind, rule of docs/joint_occupations_rule.md; energy systems in 262; electrical engineering in 263"
+730,263,0.4,"new kind, rule of docs/joint_occupations_rule.md; energy systems in 262; electrical engineering in 263"
+7,431,0.6,"new kind, rule of docs/joint_occupations_rule.md; media informatics in 431; interface design in 232"
+7,232,0.4,"new kind, rule of docs/joint_occupations_rule.md; media informatics in 431; interface design in 232"
+514,232,0.6,"new kind, rule of docs/joint_occupations_rule.md; game and animation design in 232; film in 945"
+514,945,0.4,"new kind, rule of docs/joint_occupations_rule.md; game and animation design in 232; film in 945"
+512,232,1.0,"new kind, rule of docs/joint_occupations_rule.md; UX-Designer/in is in 232"
+279,273,0.5,docs/joint_occupations.csv: Systems Engineering | BA
+279,261,0.3,docs/joint_occupations.csv: Systems Engineering | BA
+279,263,0.2,docs/joint_occupations.csv: Systems Engineering | BA
+159,433,0.6,docs/joint_occupations.csv: IT-Sicherheit | BA
+159,434,0.4,docs/joint_occupations.csv: IT-Sicherheit | BA
+342,431,0.5,docs/joint_occupations.csv: Business Analytics & Data Science | BA
+342,433,0.3,docs/joint_occupations.csv: Business Analytics & Data Science | BA
+342,411,0.2,docs/joint_occupations.csv: Business Analytics & Data Science | BA
+235,431,0.5,docs/joint_occupations.csv: E235 Embedded Systems | BA
+235,263,0.3,docs/joint_occupations.csv: E235 Embedded Systems | BA
+235,434,0.2,docs/joint_occupations.csv: E235 Embedded Systems | BA
+227,271,0.5,docs/joint_occupations.csv: Computational Engineering Science | BA
+227,431,0.3,docs/joint_occupations.csv: Computational Engineering Science | BA
+227,411,0.2,docs/joint_occupations.csv: Computational Engineering Science | BA
+221,261,0.5,docs/joint_occupations.csv: E221 Robotik und Automatisierung | BA
+221,431,0.3,docs/joint_occupations.csv: E221 Robotik und Automatisierung | BA
+221,263,0.2,docs/joint_occupations.csv: E221 Robotik und Automatisierung | BA
+308,921,0.5,docs/joint_occupations.csv: Kommunikation und Soziale Medien | BA
+308,922,0.3,docs/joint_occupations.csv: Kommunikation und Soziale Medien | BA
+308,924,0.2,docs/joint_occupations.csv: Kommunikation und Soziale Medien | BA
+294,431,0.5,docs/joint_occupations.csv: Technische Informatik | BA
+294,434,0.3,docs/joint_occupations.csv: Technische Informatik | BA
+294,263,0.2,docs/joint_occupations.csv: Technische Informatik | BA
+283,431,0.5,"docs/joint_occupations.csv: Datenwissenschaft, Data Science | BA"
+283,433,0.3,"docs/joint_occupations.csv: Datenwissenschaft, Data Science | BA"
+283,411,0.2,"docs/joint_occupations.csv: Datenwissenschaft, Data Science | BA"
+13,431,0.5,docs/joint_occupations.csv: Informatik | BA
+13,434,0.3,docs/joint_occupations.csv: Informatik | BA
+13,432,0.2,docs/joint_occupations.csv: Informatik | BA
+160,263,0.5,docs/joint_occupations.csv: Elektrotechnik | BA
+160,262,0.3,docs/joint_occupations.csv: Elektrotechnik | BA
+160,261,0.2,docs/joint_occupations.csv: Elektrotechnik | BA
+507,431,0.5,docs/joint_occupations.csv: E507 Visual Computing | MA
+507,232,0.3,docs/joint_occupations.csv: E507 Visual Computing | MA
+507,434,0.2,docs/joint_occupations.csv: E507 Visual Computing | MA
+527,414,0.5,docs/joint_occupations.csv: E527 Quantum Engineering | BA
+527,263,0.3,docs/joint_occupations.csv: E527 Quantum Engineering | BA
+527,431,0.2,docs/joint_occupations.csv: E527 Quantum Engineering | BA
+513,263,0.5,docs/joint_occupations.csv: E513 Elektromobilität und autonomes Fahren | BA
+513,252,0.3,docs/joint_occupations.csv: E513 Elektromobilität und autonomes Fahren | BA
+513,261,0.2,docs/joint_occupations.csv: E513 Elektromobilität und autonomes Fahren | BA
+757,434,0.5,docs/joint_occupations.csv: E757 Games Engineering | BA
+757,232,0.3,docs/joint_occupations.csv: E757 Games Engineering | BA
+757,431,0.2,docs/joint_occupations.csv: E757 Games Engineering | BA
+199,232,0.6,docs/joint_occupations.csv: E199 Game Design | BA
+199,923,0.4,docs/joint_occupations.csv: E199 Game Design | BA
+195,232,0.6,docs/joint_occupations.csv: E195 Game Design | MA
+195,923,0.4,docs/joint_occupations.csv: E195 Game Design | MA
