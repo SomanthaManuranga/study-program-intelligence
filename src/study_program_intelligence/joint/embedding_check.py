@@ -142,8 +142,10 @@ def compare() -> None:
         mine = np.isin(a1, types) & at
         counts = pd.Series(a2[mine & (a2 >= 0)]).value_counts()
         jac = {int(k): v / (mine.sum() + ((a2 == k) & at).sum() - v) for k, v in counts.items()}
-        best = max(jac, key=jac.get)
-        again, new = first.of(types, lv), second.of([best], lv)
+        again = first.of(types, lv)
+        best = max(jac, key=jac.get) if jac else -1
+        new = second.of([best], lv) if jac else {"offers": 0, "new students 2032": np.nan}                     # no offer in any new group: not found again
+        jac.setdefault(-1, 0.0)
         assert np.isclose(again["new students today"], r["new students today"], rtol=1e-6) and np.isclose(again["new students 2032"], r["new students 2032"], rtol=1e-6), r["programme"]
         titles = d.loc[(a2 == best) & at, "clean_title"].value_counts().index[:4]
         rows.append({"programme": r["programme"], "candidate": r["candidate"], "level": lv, "place": r["place"], "jaccard": jac[best], "found again": jac[best] >= FOUND, "offers": int(mine.sum()),
@@ -153,7 +155,7 @@ def compare() -> None:
     lo, hi = R["students 2032"].min(), R["students 2032"].max()
     jl, jh = R["jobs to 2035 %"].min(), R["jobs to 2035 %"].max()
     R["score, second model"] = 0.6 * (1 + 4 * (R["students 2032, second model"] - lo) / (hi - lo)) + 0.4 * (1 + 4 * (R["jobs to 2035 %"] - jl) / (jh - jl))
-    R["place, second model"] = R["score, second model"].where(R["keeps the rules"]).rank(ascending=False)
+    R["place, second model"] = R["score, second model"].where(R["keeps the rules"]).rank(ascending=False, na_option="bottom")
     R.sort_values("place").to_csv(RES / "embedding_kinds.csv", index=False)
 
     smap = pd.read_csv(SUBJECT_MAP).set_index("label")["code"].to_dict()
@@ -166,13 +168,18 @@ def compare() -> None:
         if x["institution"].nunique() >= 2 and x["word"].mean() > 0.5 and x["listed"].mean() < 0.5 and not x["is_oth"].any():
             old = pd.Series(x["assigned_type"]).value_counts()
             miss.append({"new group": k, "level": lv, "offers": len(x), "titles": "; ".join(x["clean_title"].value_counts().index[:5]), "share in the 175 kinds": x["listed"].mean(),
-                         "largest old kind": int(old.index[0]), "its share": old.iloc[0] / len(x)})
-    M = pd.DataFrame(miss)
+                         "largest old kind": int(old.index[0]), "its share": old.iloc[0] / len(x),
+                         "share in no old kind": float((x["assigned_type"] < 0).mean()), "students 2032": second.of([k], lv)["new students 2032"]})
+    M = pd.DataFrame(miss).sort_values("offers", ascending=False)
     M.to_csv(RES / "embedding_missed.csv", index=False)
     info = json.loads((OUT / "group2.json").read_text(encoding="utf-8"))
     ok = R[R["keeps the rules"]].sort_values("place, second model")
     info |= {"kinds compared": len(R), "found again": int(R["found again"].sum()), "keep the rules": len(ok), "keep the rules and found again": int(ok["found again"].sum()),
-             "order with the second model": ok["programme"].tolist(), "first is unchanged": bool(ok["programme"].iloc[0] == "IT-Sicherheit BA"), "groups to read": len(M)}
+             "order with the second model": ok["programme"].tolist(), "passed (IT-Sicherheit BA still first)": bool(ok["programme"].iloc[0] == "IT-Sicherheit BA"), "groups to read": len(M),
+             "groups whose offers were mostly in no kind before": int((M["share in no old kind"] >= .5).sum()),
+             "rank correlation of the student numbers": round(float(R[["students 2032", "students 2032, second model"]].corr("spearman").iloc[0, 1]), 3),
+             "median ratio of the student numbers": round(float((R["students 2032, second model"] / R["students 2032"]).median()), 3),
+             "programmes that keep the rules": ok[["programme", "jaccard", "students 2032", "students 2032, second model", "score", "score, second model"]].round(3).to_dict("records")}
     (RES / "embedding.json").write_text(json.dumps(info, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(info, indent=1, ensure_ascii=False))
     print(R.sort_values("place")[["place", "programme", "jaccard", "offers", "offers in the new group", "students 2032", "students 2032, second model", "score", "score, second model", "place, second model", "titles in the new group"]].head(14).round(2).to_string(max_colwidth=70))

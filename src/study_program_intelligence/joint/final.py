@@ -9,6 +9,7 @@ every number for the report (F5). Outputs: results/final/.
 
 from __future__ import annotations
 
+import functools
 import json
 import warnings
 
@@ -16,13 +17,16 @@ import numpy as np
 import pandas as pd
 
 from ..analysis import funnel_mark4 as M
+from ..analysis.funnel_demand import tables as demand_tables
 from ..analysis.funnel_final import reference_figures
+from ..analysis.funnel_units import SERIES, SUBJECT_MAP, OFFER_TYPES, pool_series, pool_weights, slope_pct
 from . import embedding_check
 from . import frame2 as F
 from . import simple_tables as T
 from .common import REPO
 from .demand import CAP, HORIZON, LAST_STATS
-from .simple import order, points
+from .route_a_total import OUT_T
+from .simple import order as simple_order, points
 
 RES = REPO / "results" / "final"
 CHECK = REPO / "docs" / "final_person_check.csv"                 # F4, for the two team members
@@ -32,7 +36,32 @@ LEADER = "IT-Sicherheit BA"
 DRAWS, SEED, FACTORS, JOB_ERROR, Z90 = 10_000, 42, (1.25, 1.5, 2.0, 3.0), 3.0, 1.6449
 
 
+@functools.lru_cache(1)
+def _order() -> pd.DataFrame:
+    d = simple_order().reset_index(drop=True)
+    offers = pd.read_csv(OFFER_TYPES, usecols=["level", "assigned_type", "subjects"], low_memory=False)
+    types = pd.read_csv(OUT_T / "order.csv").set_index(["candidate", "level"])["types"]
+    smap, foreign, n = pd.read_csv(SUBJECT_MAP).set_index("label")["code"].to_dict(), demand_tables()[("BY", "foreign")], HORIZON - LAST_STATS
+    for i, r in d.iterrows():
+        kinds, (kind, y0, y1, _) = [int(x) for x in str(types[(r["candidate"], r["level"])]).split("; ")], SERIES[r["level"]]
+        x = slope_pct(pool_series(foreign.loc[kind], pool_weights(offers[offers["assigned_type"].isin(kinds) & offers["level"].eq(r["level"])], smap)), y0, y1)
+        t = float(np.clip(x, -CAP, CAP)) if np.isfinite(x) else 0.0
+        assert len(kinds) > 1 or np.isclose(t, r["international trend %/yr"], atol=1e-6), r["name"]
+        if len(kinds) > 1:
+            german = r["new students 2032, German only"] / (1 + r["German trend %/yr"] / 200) ** n
+            at = lambda k: german * (1 + k * r["German trend %/yr"] / 100) ** n + (r["new students today"] - german) * (1 + k * t / 100) ** n
+            d.loc[i, ["international trend %/yr", "new students 2032", "new students 2032, full trend"]] = [t, at(.5), at(1.)]
+    return d
+
+
+def order() -> pd.DataFrame:
+    """joint.simple.order with one error corrected: the international trend of a kind merged from several groups comes from
+    all of them, not from the first group only (7 of 66 kinds, at most 2 % of the student number; decision log)."""
+    return _order().copy()
+
+
 def link() -> None:
+    T.order = order
     T.CHECKED2.update(LINKS)
     T.NAMES.update({(84, "master"): "Wirtschaftsinformatik MA", (150, "bachelor"): "Bioinformatik BA"})
     T.RES = RES
