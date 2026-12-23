@@ -286,3 +286,4 @@ reports/final/*
 !docs/joint_references.csv
 !docs/joint_offered_marks.csv
 !docs/joint_occupations.csv
+!docs/final_person_check.csv

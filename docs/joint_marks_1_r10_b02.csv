@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J1259,E2,E127,E127,yes,no,no,yes,Own case study on effects or animation as a project
+J1260,no,,none,no,yes,no,no,Molecular biology 2 with laboratory methods
+J1261,E1,E032+E112,E032,yes,no,no,no,"Data exploration, regression, first machine learning methods"
+J1263,E2,E034+E022,E034,yes,no,no,no,SQL in depth; mixed data sources and other database types in E022
+J1264,no,,none,no,no,no,no,Biochemistry; no EMI course
+J1265,no,,E012,yes,no,no,yes,"Mixed course: automation is in E012 and E171, quantum technology is in no EMI course"
+J1266,no,,none,yes,no,no,no,Numerical algorithms; in no EMI course as main topic
+J1267,no,,none,no,yes,no,no,Biology with a practical part at the microscope and photometer; no EMI course and no such laboratory
+J1268,E2,E053+E041,E053,yes,no,no,no,Programming close to the hardware (E053) under real-time conditions (E041)
+J1269,no,,none,no,yes,no,no,"Chemistry with a practical part (titration, chromatography, synthesis); no EMI course and no wet laboratory"
+J1270,no,,T009,yes,no,no,no,Post-production of the graduation film; timetable subject T009 has the topic
+J1272,no,,none,no,no,no,no,Digital tools for the humanities
+J1273,no,,T058,yes,no,no,no,"Digital, state-space and adaptive control; timetable subject T058 has the topic"
+J1274,no,,E079,yes,no,no,yes,"Computer architecture (ALU, control unit, pipelining, memory); E079 only introduces computer structure"
+J1275,no,,E125,yes,no,no,yes,Film analysis; E011 has only short theory of film
+J1276,no,,none,no,no,no,no,Environmental policy
+J1277,E1,E006+E075,E006,yes,no,no,no,"Signals and systems with Fourier, Laplace and z-transform"
+J1278,E1,E050,E050,yes,no,no,no,"Alternating current, capacitor and coil, complex calculation"
+J1279,E1,E173,E173,yes,no,no,no,"Descriptive statistics, probability, tests, regression"
+J1280,E2,E195+E194,E195,yes,no,no,no,"Static and dynamic web sites, web standards; network part only partly"
+J1281,no,,E019,no,no,no,yes,Business functions in E019; structure of the environmental administration in no EMI course
+J1282,E1,E131,E131,yes,no,no,no,Documentary film from the idea to the finished film
+J1284,E2,E150+E148,E150,yes,no,no,no,"Generics, libraries and exceptions; functional concepts only partly"
+J1285,E1,E088,E088,yes,no,no,no,Introduction to computer science
+J1286,E2,E069+E067,E069,yes,no,no,no,Further use of geographic information systems and web services
+J1287,no,,E019,no,no,no,yes,"Half economics (micro and macro), half business; E019 has only the business half"
+J1288,E1,E158,E158,yes,no,no,no,"Control loop, transfer elements, controller design"
+J1289,no,,none,yes,no,no,no,Simulation of environmental and social systems; E165 simulates control systems
+J1290,E1,E150+E001,E150,yes,no,no,no,"Object-oriented programming, searching, sorting, complexity"
+J1292,E2,E173+E112,E173,yes,no,no,no,"Probability, tests and statistical models; Bayes statistics only partly"
+J1293,E1,E152+E169,E169,yes,no,no,no,"Project management in E152, software project in E169"
+J1294,E1,E199,E199,yes,no,yes,no,Scientific working and scientific integrity
+J1295,no,,E127,yes,no,no,yes,"Production of a graduation film of up to 45 minutes, clearly larger than an EMI media project"
+J1296,E2,E019,E019,no,no,no,no,"Business basics with accounting, finance and investment; the soft-skills half is not in it"
+J1297,no,,none,no,yes,no,no,"Analysis of air, water and soil for pollutants; no EMI course and no such laboratory"
+J1298,E2,E166+E034,E166,yes,no,no,no,"Models of structure and behaviour in E166, data models in E034"
+J1299,no,,none,yes,no,no,no,History and theory of the arts
+J1300,E1,E041,E041,yes,no,no,no,"Real-time systems, scheduling, synchronisation, real-time operating systems"
+J1302,E1,E149+E150,E149,yes,no,no,no,"First programming course, data types, functions, classes"
+J1303,E1,E166+E167,E166,yes,no,no,no,"Process models, requirements, UML design, testing"

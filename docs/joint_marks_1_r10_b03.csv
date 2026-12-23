@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J1304,no,,none,no,no,no,no,Computer-aided drug design
+J1305,no,,none,no,no,no,no,Analysis of biological data with questions from biology
+J1306,E1,E116,E116,yes,no,no,no,"Vectors, matrices, linear systems, differentiation of one variable"
+J1307,no,,none,no,no,no,no,Bioinformatics in drug research
+J1308,no,,none,no,no,no,no,Environmental law
+J1309,no,,none,no,no,no,no,Sequence algorithms and alignment of bioinformatics
+J1310,E2,E147,E147,yes,no,no,no,Programming in C with memory and pointers; linker and virtual machine only partly
+J1311,E1,E166+E167,E166,yes,no,no,no,"Software engineering methods, process models, tools"
+J1312,E2,E121+E173,E121,yes,no,no,no,"Functions of several variables in E121, probability and statistics in E173"
+J1313,no,,none,no,yes,no,no,"Molecular biology with cloning, electrophoresis and PCR in the laboratory"
+J1315,E1,E146,E146,yes,no,no,no,Programming for data science with control structures and libraries
+J1316,E2,E113,E113,yes,no,no,yes,Neural networks and deep learning in E113; the biological sequences are only the application
+J1317,no,,none,no,no,no,no,Molecular modelling of drugs
+J1320,E2,E177+E178,E177,yes,no,no,no,Knowledge representation and rule-based methods; knowledge management not covered
+J1321,E2,E053+E018,E053,yes,no,no,no,"Assembler, microcontroller, interrupts and interfaces in E053, operating-system level in E018"
+J1322,E2,E060,E060,no,no,yes,no,Technical English
+J1323,E1,E001,E001,yes,no,no,no,Algorithms and data structures with running time
+J1324,E2,E199,E199,yes,no,yes,no,"Seminar on a technical topic with own research, writing and presentation"
+J1325,E1,E112+E113,E113,yes,no,no,no,Machine learning basics and neural networks including convolutional networks
+J1326,E1,E128,E128,yes,no,no,no,"Usability, norms and user-centred design"
+J1327,E1,E166+E152,E166,yes,no,no,no,"Process models, requirements, design, testing, agile methods"
+J1329,no,,T006,yes,no,no,no,Transformers and generative models; timetable subject T006 Advanced Deep Learning has the topic
+J1330,E1,E150,E150,yes,no,no,no,"Object-oriented programming with classes, inheritance and polymorphism"
+J1331,no,,T061,yes,no,no,no,Joint design of hardware and software with FPGA; timetable subject T061 is nearest
+J1332,no,,none,yes,no,no,no,Film and media theory
+J1333,E1,E169,E169,yes,no,no,no,Software project in a team with software engineering methods
+J1334,no,,E113,yes,no,no,no,"Dimension reduction and clustering; E112 and E113 have regression, classification and neural networks"
+J1335,E2,E099,E099,no,no,yes,no,"Preparation and report of a stay abroad, intercultural content"
+J1337,E1,E120+E121,E120,yes,no,no,no,"Series, differentiation, integration and ordinary differential equations"
+J1338,E2,E127,E127,yes,no,no,yes,Completion of earlier film projects as project work
+J1339,E2,E192+E073,E192,yes,no,no,no,Visual effects for a film project; animation basics
+J1340,E2,E150+E001,E150,yes,no,no,no,Further programming with complex data structures
+J1341,no,,none,yes,no,no,no,History of film; in no EMI course as main topic
+J1343,no,,T116,yes,no,no,no,Functional safety and security standards; only timetable subject T116 has the topic
+J1344,E2,E060,E060,no,no,yes,no,Foreign language or general studies
+J1345,E2,E167+E166,E167,yes,no,no,no,"Agile and further process models, testing and requirements; design patterns only partly visible"
+J1346,E2,E011+E072,E011,yes,no,no,no,"Basics of film production, camera and editing; staging and dramaturgy only partly"
+J1348,E1,E116+E117,E117,yes,no,no,no,"Linear algebra in E116, discrete structures in E117"
+J1349,E2,E025+E190,E025,yes,no,no,no,"Image processing in E025, computer graphics with tools in E190"
+J1350,E2,E169+E068,E068,yes,no,no,no,Project in a team on an environmental or geodata task

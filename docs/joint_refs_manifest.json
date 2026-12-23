@@ -3638,5 +3638,222 @@
   "bytes": 4400738,
   "sha256": "657646dfa5466c86dc2f2af98db976a83275fdce0e657d6d7fc9cf373ea526ea",
   "content_type": "application/pdf"
+ },
+ {
+  "id": "s84_wi_ma_try1_plan",
+  "url": "https://www.th-nuernberg.de/fileadmin/global/Public_Docs/IN/IN_1656_VO_Studienplan_WIN_Master_public.pdf",
+  "asked_utc": "2026-12-23T22:20:52+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/s84_wi_ma_try1_plan.pdf",
+  "bytes": 152650,
+  "sha256": "aeba612212ebec1980b3b89523deff72b8e8221a7d997d4c5e9cec97b266231e",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "s84_wi_ma_try1_page",
+  "url": "https://www.th-nuernberg.de/studiengang/wirtschaftsinformatik-msc/",
+  "asked_utc": "2026-12-23T22:21:01+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/s84_wi_ma_try1_page.html",
+  "bytes": 285178,
+  "sha256": "f0a80d3575cc2ccca2b02981d67cc649280a32ffbf338289f72f591e1526f4a5",
+  "content_type": "text/html; charset=utf-8"
+ },
+ {
+  "id": "s84_wi_ma_try3_page",
+  "url": "https://www.haw-landshut.de/studium/master/wirtschaftsinformatik",
+  "asked_utc": "2026-12-23T22:21:11+00:00",
+  "status": "error",
+  "error": "HTTP 404"
+ },
+ {
+  "id": "s84_wi_ma_try4_handbook",
+  "url": "https://www.hs-aalen.de/fileadmin/content/redakteure/fakultaeten/wirtschaft_gesundheit/wirtschaftsinformatik_MSC/Dokumente/260416_WIC_Modulhandbuch.pdf",
+  "asked_utc": "2026-12-23T22:21:21+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/s84_wi_ma_try4_handbook.pdf",
+  "bytes": 734419,
+  "sha256": "42aa50d45039904e97995fa1af8ddeadf921c618ac021e0a613a9d758c832fef",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "e235_es_ba_try1_handbook",
+  "url": "https://www.dhbw.de/fileadmin/user/public/SP/STG/Embedded_Systems/General_Engineering.pdf",
+  "asked_utc": "2026-12-23T22:21:48+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/e235_es_ba_try1_handbook.pdf",
+  "bytes": 268494,
+  "sha256": "4b1351d269ae52210155482431d7f54a400c346b4297ae8ebe4e6d47eb26cb1a",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "e507_vc_ma_try2_page",
+  "url": "https://www.uni-koblenz.de/de/studium/studienangebot/computervisualistik-master",
+  "asked_utc": "2026-12-23T22:21:57+00:00",
+  "status": "error",
+  "error": "HTTP 404"
+ },
+ {
+  "id": "s434_ui_ba_try1_page",
+  "url": "https://ui-b.htw-berlin.de/",
+  "asked_utc": "2026-12-23T22:22:05+00:00",
+  "status": "skipped_robots"
+ },
+ {
+  "id": "s434_ui_ba_try1_plan",
+  "url": "https://ui.htw-berlin.de/fileadmin/HTW/Zentral/Rechtsstelle/Amtliche_Mitteilungsblaetter/2014/31_14.pdf",
+  "asked_utc": "2026-12-23T22:22:09+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/s434_ui_ba_try1_plan.pdf",
+  "bytes": 166796,
+  "sha256": "5dc94a928da3013aaeae7f51b3e09f57ff16a276428384ffc12112b337a4bc09",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "s434_ui_ba_try2_svp",
+  "url": "https://www.hochschule-bochum.de/fileadmin/public/Studium/Bildungsangebot/ordnungen/bachelor/CCC/FBG/SVP_Umweltinformatik.pdf",
+  "asked_utc": "2026-12-23T22:22:18+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/s434_ui_ba_try2_svp.pdf",
+  "bytes": 65729,
+  "sha256": "80c6a213d368b1885d93b3fee408ced712a6d5ca5371089550b545bcaacf0976",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "s150_bi_ba_try2_page",
+  "url": "https://www.thm.de/site/studium/unsere-studienangebote/bioinformatik-bsc.html",
+  "asked_utc": "2026-12-23T22:22:26+00:00",
+  "status": "error",
+  "error": "HTTP 404"
+ },
+ {
+  "id": "s170_film_ba_try1_spo",
+  "url": "https://www.htwk-leipzig.de/fileadmin/portal/htwk/studieren/1_unsere_studiengaenge/3_studien_pruefungsordnungen/FIM_2024/2024-02-27_MPB_SPO_RK_Onlinefassung-red.ber.pdf",
+  "asked_utc": "2026-12-23T22:22:34+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/s170_film_ba_try1_spo.pdf",
+  "bytes": 1672927,
+  "sha256": "03fb8841d687323cb7d3610f410210d630caf854e1e715459805eacc422dfd3d",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "s84_wi_ma_try3_handbook",
+  "url": "https://www.haw-landshut.de/static/Fakultaet_IF/Dateien/studiengaenge/master/mhb/MHB_Ma_WIFneu.pdf",
+  "asked_utc": "2026-12-23T22:23:15+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/s84_wi_ma_try3_handbook.pdf",
+  "bytes": 454099,
+  "sha256": "e72f99bc9e0ffd7c54d23ce73891f8cb4ff6c5c2aadb2e84375788c33e60a69f",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "s434_ui_ba_try2_po",
+  "url": "https://www.hochschule-bochum.de/fileadmin/public/Studium/Bildungsangebot/ordnungen/bachelor/CCC/FBG/FBG_BA_UI_UIausb._2026_PO_finale_Fassung_mit_Anlagen_20260217.pdf",
+  "asked_utc": "2026-12-23T22:23:24+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/s434_ui_ba_try2_po.pdf",
+  "bytes": 976743,
+  "sha256": "973bda3b3be55d1eaca1dcab445dc2f69f4df867327b320232aaca1c6caf624b",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "s434_ui_ba_try2_page",
+  "url": "https://www.hochschule-bochum.de/umweltinformatik/",
+  "asked_utc": "2026-12-23T22:23:32+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/s434_ui_ba_try2_page.html",
+  "bytes": 261581,
+  "sha256": "9463f0cd6b4222d0ee97fc802ed12d3826687590b16353f2c7520ec8212957ac",
+  "content_type": "text/html; charset=utf-8"
+ },
+ {
+  "id": "s150_bi_ba_try2_page2",
+  "url": "https://www.thm.de/mni/studium/studiengaenge/bioinformatik-bsc",
+  "asked_utc": "2026-12-23T22:23:43+00:00",
+  "status": "error",
+  "error": "HTTP 404"
+ },
+ {
+  "id": "e507_vc_ma_try2_page2",
+  "url": "https://www.uni-koblenz.de/de/informatik/studierende/modulhandbuecher",
+  "asked_utc": "2026-12-23T22:23:53+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/e507_vc_ma_try2_page2.html",
+  "bytes": 558860,
+  "sha256": "1381e12daecc02a1ddf4c230d6804f13dc78a69318c41ad5e7641eeb6287dfd4",
+  "content_type": "text/html; charset=utf-8"
+ },
+ {
+  "id": "e507_vc_ma_try2_mhb",
+  "url": "https://www.uni-koblenz.de/de/informatik/studierende/modulhandbuecher/computervisualistik-m-sc",
+  "asked_utc": "2026-12-23T22:25:02+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/e507_vc_ma_try2_mhb.html",
+  "bytes": 462355,
+  "sha256": "fc4004d0268aec54bba8e2c238b4b123ac2b30977d770d7add0d06a061e77268",
+  "content_type": "text/html; charset=utf-8"
+ },
+ {
+  "id": "s150_bi_ba_try2_docs",
+  "url": "https://www.thm.de/site/thm-dokumente/studium/modulhandbuecher-studien-und-pruefungsordnungen-studienganginfos/fb-06-mni-mathematik-naturwissenschaften-und-informatik/modulhandbuecher/bioinformatik-bachelor.html",
+  "asked_utc": "2026-12-23T22:25:02+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/s150_bi_ba_try2_docs.html",
+  "bytes": 173127,
+  "sha256": "588625a48af4f9490a6dba1110bedd17a871dc6f4b81e721a54e360ad364f04d",
+  "content_type": "text/html; charset=utf-8"
+ },
+ {
+  "id": "s84_wi_ma_try1_handbook",
+  "url": "https://www.th-nuernberg.de/fileadmin/global/Public_Docs/IN/IN_1753_VO_Modulhandbuch_WIN_Master_public.pdf",
+  "asked_utc": "2026-12-23T22:25:02+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/s84_wi_ma_try1_handbook.pdf",
+  "bytes": 547641,
+  "sha256": "fb607507eea8ea38ad8738c015e04cba7487395577d506fd6a902679b4f69500",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "e507_vc_ma_try2_moma",
+  "url": "https://cs.uni-koblenz.de/MoMa/de/entrydetails/0b784abf-0e82-4603-b7e7-151ea6da1b60",
+  "asked_utc": "2026-12-23T22:25:26+00:00",
+  "status": "skipped_robots"
+ },
+ {
+  "id": "s150_bi_ba_try2_handbook",
+  "url": "https://www.thm.de/site/thm-dokumente/2776-mdulhandbuch-bioinformatik-bachelor-2023-version-6/download.html",
+  "asked_utc": "2026-12-23T22:25:26+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/s150_bi_ba_try2_handbook.pdf",
+  "bytes": 1469916,
+  "sha256": "254ef6e4651e4f46e3379d01aff8ef70084c885ef9ef82e514c7d9fa3332f060",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "s434_ui_ba_try1_page2",
+  "url": "https://www.htw-berlin.de/studium/studiengaenge/detail/s/umweltinformatik-ba/",
+  "asked_utc": "2026-12-23T22:25:26+00:00",
+  "status": "error",
+  "error": "HTTP 404"
+ },
+ {
+  "id": "s434_ui_ba_try1_info",
+  "url": "https://ui.htw-berlin.de/fileadmin/HTW/Zentral/ZHV_IIIA_-_Studienberatung/Studieninfos/Umweltinformatik_BA.pdf",
+  "asked_utc": "2026-12-23T22:26:06+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/s434_ui_ba_try1_info.pdf",
+  "bytes": 135216,
+  "sha256": "7bbd82988979f8dd6e52ac2f780e30e9941bf25290964f595d01b7f41d3b5d98",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "s170_film_ba_try3_handbook",
+  "url": "https://www.filmschule.de/sites/default/files/media/files/2026-05/Modulhandbuch-BA-Film-L_0.pdf",
+  "asked_utc": "2026-12-23T22:26:35+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/s170_film_ba_try3_handbook.pdf",
+  "bytes": 708751,
+  "sha256": "85ab65a8e139bd6c158dc7d6815de57c2ab8fc845dbb1f8ae8fb6e1a82db9014",
+  "content_type": "application/pdf"
  }
 ]

@@ -1,0 +1,13 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J1351,no,,none,yes,no,no,no,Theory of documentary and fictional storytelling
+J1352,no,,T233,yes,no,no,no,Story and project development; timetable subject T233 has the topic
+J1353,no,,E090,no,no,no,no,"Environment, computing and society; sustainability is in no EMI course as main topic"
+J1354,no,,none,no,no,no,no,Simulation of biological systems; E165 simulates technical systems only
+J1355,no,,E090,no,no,no,no,Ethics of molecular biology; E090 has the ethics of information technology
+J1356,E1,E116,E116,yes,no,no,no,"Functions, limits, differentiation and integration"
+J1357,E2,E026+E085,E026,yes,no,no,no,"Networks and TCP/IP in E026, industrial bus systems in E085"
+J1358,no,,E030,yes,no,no,yes,Sensor and actuator principles; E030 and E134 use sensors but do not have them as main topic
+J1361,E2,E183,E183,yes,no,no,yes,"Ecosystems, cycles of matter and human influence in E183; biology of species only partly"
+J1362,E1,E091+E074,E091,yes,no,no,no,"Protection goals in E091, encryption, hash functions and signatures in E074"
+J1363,no,,T240,yes,no,no,no,Distributed systems; only timetable subject T240 has the topic
+J1364,E2,E169,E169,yes,no,no,yes,"Generic project with a written report, content depends on the project; E169 is a project course of the field"

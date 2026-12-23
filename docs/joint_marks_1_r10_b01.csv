@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J1212,E2,E135+E049,E135,yes,no,no,no,"Mechanics, oscillations and basics of physics in E135; heat and optics only partly visible"
+J1213,no,,E167,yes,no,no,yes,Code quality and reviews; E167 has quality only as one part
+J1214,no,,none,no,no,no,no,Environmental chemistry; no EMI course
+J1216,no,,none,yes,no,no,no,Functional programming; in no EMI course as main topic
+J1217,E2,E061,E061,no,no,yes,no,Foreign language
+J1218,E2,E152+E169,E152,yes,no,no,no,"Project management and agile methods in E152, project work in E169"
+J1219,E1,E173,E173,yes,no,no,no,"Descriptive statistics, probability, distributions"
+J1220,E1,E119,E119,yes,no,no,no,"Same content: vectors, matrices, complex numbers, functions of one variable"
+J1221,E2,E060,E060,no,no,yes,no,Foreign language
+J1222,no,,none,no,no,yes,no,"Contracts, insurance, self-marketing for the film business"
+J1223,E2,E040+E039,E040,yes,no,no,no,"Hardware description and FPGA design in E040, digital signal processing in E039"
+J1224,E1,E016,E016,yes,no,yes,no,Scientific working in the bachelor seminar
+J1225,E1,E199,E199,yes,no,yes,no,Scientific working with a short paper
+J1226,E2,E127+E192,E127,yes,no,no,no,Film or animation project continued as project work
+J1228,no,,E192,yes,no,no,no,Advanced effects with simulation software for a demanding short film
+J1230,no,,T009,yes,no,no,no,Complete 3D animation film; timetable subjects T009 and T010 have the topic
+J1231,no,,E173,yes,no,no,yes,"Multivariate statistics (factor, cluster, principal components); E173 only has the basics"
+J1232,E1,E034,E034,yes,no,no,no,"Relational model, database design, SQL"
+J1233,E1,E149,E149,yes,no,no,no,First object-oriented programming course
+J1234,E1,E117,E117,yes,no,no,no,"Logic, sets, relations, algebraic structures, graphs, modular arithmetic"
+J1235,E1,E034,E034,yes,no,no,no,"Data modelling, normal forms, SQL, transactions"
+J1236,no,,E192,yes,no,no,no,Effects team with its own production pipeline
+J1238,no,,none,no,no,no,no,Law for computer scientists
+J1240,E2,E019,E019,no,no,no,yes,External and internal accounting are part of E019; cost accounting in less depth
+J1241,E1,E149,E149,yes,no,no,no,"First programming course with data types, control structures and functions"
+J1242,E2,E199+E016,E199,yes,no,yes,no,Colloquium for the topic and research of the thesis
+J1243,E1,E179,E179,yes,no,no,no,"Automata, regular expressions, Turing machines"
+J1244,E2,E073+E190,E073,yes,no,no,no,"Compositing in E073, 3D modelling in E190"
+J1245,no,,none,yes,no,no,no,Theory of digital art and communication
+J1247,E2,E127+E011,E127,yes,no,no,no,Short film project in a team
+J1248,E2,E107,E107,no,no,no,no,Technical drawing and design basics; the 2D CAD tool only partly
+J1249,no,,none,no,no,no,no,Introduction to bioinformatics; biological data and models are in no EMI course
+J1250,E2,E199,E199,no,no,yes,no,"Seminar: read scientific papers, write and present"
+J1251,E2,E061,E061,no,no,yes,no,"Technical English, level C1"
+J1252,E1,E101+E069,E069,yes,no,no,no,Cartography and geodata; introduction to geographic information systems
+J1253,E1,E049,E049,yes,no,no,no,"Direct-current networks, Ohm and Kirchhoff, same first course in electrical engineering"
+J1254,E1,E046+E047,E046,yes,no,no,no,"Diodes, transistors, amplifiers and their circuits"
+J1256,no,,T184,yes,no,no,no,Model-based system design (SysML); only timetable subject T184 has the topic
+J1257,E1,E040,E040,yes,no,no,no,"Logic functions, combinational and sequential circuits, same digital-technology course"
+J1258,E2,E071+E153,E071,no,no,yes,no,"Free choice of soft skills, team work and presentation"
