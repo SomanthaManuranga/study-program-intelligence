@@ -1,0 +1,97 @@
+new group,level,offers,titles,share in the 175 kinds,largest old kind,its share,share in no old kind,students 2032
+281,bachelor,80,Wirtschaftsinformatik; Angewandte Informatik; Duales Studium Wirtschaftsinformatik; Wirtschaftsinformatik mit Praxis- oder Auslandssemester; Wirtschaftsinformatik (Verbundstudiengang),0.025,272,0.7625,0.0125,32.9386936556516
+218,master,41,Artificial Intelligence; Artificial Intelligence and Data Science; Künstliche Intelligenz; Angewandte Künstliche Intelligenz; Machine Learning and Data Analytics,0.36585365853658536,-1,0.4146341463414634,0.4146341463414634,19.63099407274652
+334,master,31,Medienwissenschaft; Medienwissenschaften; Medienwissenschaft (Ein-Fach); Kunst- und Medienwissenschaft; Medienkultur und Medienwirtschaft,0.03225806451612903,180,0.5806451612903226,0.12903225806451613,19.45092816889499
+168,bachelor,30,Technische Informatik; Informatik; Angewandte Informatik; Informationstechnologie - Informationstechnik; Informationstechnik/Technische Informatik,0.4666666666666667,220,0.3,0.1,40.38973846911644
+334,bachelor,30,Medienwissenschaft; Medienwissenschaften; Medientechnik; Medienkultur; Digital Media,0.1,180,0.4,0.16666666666666666,27.813591326141612
+213,master,28,Data Science; Data Science (Ein-Fach); Angewandte Data Science; Mannheim Data Science (MMDS); Mannheim Social Data Science (MMSDS),0.0,283,0.8214285714285714,0.14285714285714285,18.109208120267528
+165,bachelor,27,Medientechnik; Medienproduktion; Medieninformatik; Media: Conception & Production; Kooperatives Ingenieurstudium Medientechnik,0.2222222222222222,199,0.4074074074074074,0.1111111111111111,25.863323308546953
+168,master,24,Informatik; Information and Communication Systems; Technische Informatik; Informationstechnologie; Informationstechnik/Technische Informatik,0.375,220,0.5,0.041666666666666664,12.474023126540187
+73,bachelor,23,Medieninformatik; Informationstechnologie - Medieninformatik; Informatik - Digitale Medien und Spiele; Internationaler Studiengang Medieninformatik; Digital Media Systems,0.0,7,1.0,0.0,9.92589926856953
+294,bachelor,21,"Wirtschaftsinformatik; Business Administration with Informatics; Wirtschaftsinformatik (Information Systems); Wirtschaftsinformatik (Business Information Systems) , 180 LP; Wirtschaftsinformatik - Business IT",0.0,84,0.7142857142857143,0.047619047619047616,46.18337684822089
+0,bachelor,20,Mechatronik; Mechatronik dual,0.0,55,1.0,0.0,17.62319986982321
+223,bachelor,16,Elektrotechnik; Elektrotechnik und Informationstechnik; Kooperatives Ingenieurstudium Elektrotechnik; Elektrotechnik (berufsbegleitend); Elektrotechnik mit Praxissemester,0.125,226,0.5,0.125,58.37536790976479
+114,master,15,"Bioinformatik; Life Science Informatics; Bioinformatics; Angewandte Bioinformatik; Bioinformatik , 120 LP",0.13333333333333333,150,0.7333333333333333,0.0,29.956582259202182
+233,bachelor,15,"Elektrotechnik und Informationstechnik; Elektro- und Informationstechnik; Elektrotechnik; Elektrotechnik, Elektronik und Informationstechnik; Vernetzte Elektromobilität",0.06666666666666667,226,0.7333333333333333,0.06666666666666667,28.08295023165439
+246,bachelor,15,Computational Engineering; Ingenieurinformatik; Computer Engineering; Ingenieurinformatik Maschinenbau; Ingenieur-Informatik,0.2,231,0.6,0.0,34.42568941202553
+165,master,13,"Advanced Media Technology; Medienkunst/Mediengestaltung; Integrated Media - Audiovisuelle Medien in Praxis, Theorie und Vermittlung; Medieningenieurwissenschaften; Technische Redaktion und multimediale Dokumentation",0.07692307692307693,180,0.38461538461538464,0.23076923076923078,16.338416436664524
+208,master,12,Data Science; Data Engineering,0.0,283,0.8333333333333334,0.0,32.257463947307755
+312,bachelor,12,Kooperatives Ingenieurstudium Mechatronik; Mechatronik/Feinwerktechnik; Maschinenbau (Dualer Studiengang); Mechatronik- Kooperative Ingenieurausbildung; Ingenieurwesen Mechatronik DUAL,0.16666666666666666,224,0.5,0.0,33.59146076402603
+246,master,12,Computational Engineering; Computer Engineering; Ingenieurinformatik; Industrial Informatics; Ingenieur-Informatik,0.3333333333333333,231,0.5833333333333334,0.0,31.339027871170337
+263,bachelor,11,Computerlinguistik; Sprachverarbeitung: Computerlinguistik und Psycholinguistik; Computerlinguistik / Computational Linguistics; Language Science,0.0,175,0.9090909090909091,0.0,16.1749248199488
+554,bachelor,11,Elektrotechnik; Elektrotechnik (berufsbegleitendes Verbundstudium); Elektrotechnik kompakt durch Anrechnung (EkA); Elektrotechnik - Energietechnik mit Mobilitätssemester; Elektrotechnik - Bahnstromversorgung und Fahrleitungen,0.0,-1,0.5454545454545454,0.5454545454545454,39.18286510843694
+224,master,10,Energiewirtschaft & Informatik (3-semestrig); Energiewirtschaft & Informatik (4-semestrig); Wirtschaftsingenieurwesen / Elektrische Energietechnik; Wirtschaftsingenieurwesen/Elektrotechnik; Wirtschaftsingenieurwesen,0.4,187,0.4,0.3,19.28820108181657
+186,bachelor,10,Informatik; Informatik (2-Fächer); Informatik mit Nebenfach 30 ECTS; Informatik mit Nebenfach 60 ECTS; Informatik Polyvalenter,0.2,102,0.7,0.0,18.167770423390245
+230,bachelor,9,Mechatronik; Mechatronics; Mechatronik/Sensortechnik; Mechatronik kompakt durch Anrechnung (MekA); Mechatronische Systeme - praxisintegriert,0.1111111111111111,224,0.4444444444444444,0.0,30.40888497143057
+415,master,9,IT-Management; IT Management; Informatik und IT-Management; IT Management berufsintegrierend; IT-Management und -Consulting,0.3333333333333333,-1,0.4444444444444444,0.4444444444444444,17.29985379950153
+565,bachelor,9,Medieninformatik; Technisches Informationsdesign; Medieninformatik und Interaktives Entertainment; Informatik und Kommunikationswissenschaften; Mediendesigninformatik,0.0,210,0.6666666666666666,0.1111111111111111,22.554469400161437
+263,master,8,"Computational Linguistics; Computational Humanities; Computerlinguistik (mit Profilbereich); Computerlinguistik (mit Nebenfach); Computerlinguistik und Texttechnologie/Fach im Studiengang Sprache, Literatur und Kultur (SLK)",0.0,175,0.75,0.125,7.197019021548013
+513,bachelor,8,"Mathematik in Wirtschaft, Engineering und Informatik; Mathematik und Informatik; Angewandte Informatik; Informatik; Mathematik-Informatik",0.25,318,0.625,0.0,31.965406370104063
+486,bachelor,8,Mediendesign; Mediendesign und Designtechnik 2 Hauptfächer; Design Interaktiver Medien 2 Hauptfächer; Design Audiovisueller Medien 2 Hauptfächer; Digitale Medienkultur,0.0,-1,0.5,0.5,15.007112155905807
+353,bachelor,8,Mechatronik; Engineering Science,0.0,224,0.875,0.0,71.9518628000016
+368,master,8,Software Engineering; Software Engineering und Informationstechnik; Software Engineering for Industrial Applications; Software Systems Engineering; Computer Science and Software Engineering,0.375,317,0.25,0.125,26.790831104565356
+489,master,7,Digitale Methodik in den Geistes- und Kulturwissenschaften; Digital Humanities; Digital Humanities (Ein-Fach); Kulturwissenschaften; Kulturwissenschaften: Medien und Digitale Kulturen,0.0,601,0.5714285714285714,0.0,12.186615092334613
+423,master,7,"Multimedia und Autorschaft , 120 LP; Fernsehjournalismus und Dokumentarfilm; Film und Audiovisuelle Medien; Kulturjournalismus; Visuelle Ästhetik/Visuelle Medien",0.0,180,0.42857142857142855,0.14285714285714285,14.801743913460637
+732,bachelor,7,Wirtschaftsinformatik; Informatik,0.14285714285714285,84,0.8571428571428571,0.0,53.427210057558185
+667,master,6,Digital Humanities; Computing in the Humanities,0.16666666666666666,175,0.5,0.3333333333333333,43.40789708529106
+513,master,5,"Naturwissenschaftliche Informatik; Informatik; Mathematik-Informatik; Mathematik in Wirtschaft, Engineering und Informatik; Mathematik und Informatik",0.0,318,0.8,0.0,24.24157293958103
+307,master,5,"Medienmanagement; Digital Media Manager; Digital Business - Medienwirtschaft und digitale Märkte; Kommunikations-, Multimedia- u. Marktmanagement",0.4,251,0.4,0.4,25.71363211892981
+201,bachelor,5,Computer Science; Informatik - IT Automotive; International Computer Science; Informatik/Computational Science,0.4,312,0.4,0.4,40.039947349055964
+539,master,5,Management Information Systems; Management and Information Technology; Wirtschaftsingenieurwesen: Information Technology and Management; Verwaltungsinformatik,0.4,84,0.4,0.0,21.448376045260655
+807,bachelor,5,Montage; Mediendesign; Medien - Mediendesign; Kunst; Bildende Kunst,0.2,245,0.4,0.2,24.367689877518195
+634,bachelor,5,Elektrotechnik; Ingenieurwissenschaften; Feinwerktechnik/Precision Engineering; plusMINT - Orientierungsstudium; Engineering Science,0.2,331,0.2,0.2,59.67658217230798
+662,master,5,Applied Research in Engineering Sciences,0.0,790,1.0,0.0,15.532653427084764
+479,bachelor,5,"Bioinformatik; Biologie; Bioinformatik , 180 LP",0.0,229,0.4,0.2,56.17353682444698
+245,bachelor,4,Wirtschaftsinformatik; Business Analytics; Wirtschaftsinformatik - Business Data Science; Wirtschaftsinformatik/Data Science,0.25,84,0.75,0.0,70.09188551814259
+619,bachelor,4,Digitale Medien; Digitale Gesellschaft; Digital Media,0.0,-1,0.5,0.5,25.209444349548416
+635,bachelor,4,Mechatronik und Autonome Systeme; Mechatronics and Robotics (international profile); Mechatronics and Robotics; Mechatronik,0.0,224,0.5,0.0,45.746899656171074
+254,bachelor,4,Medieninformatik; Internationaler Studiengang Medieninformatik; Digitale Medien,0.0,210,1.0,0.0,29.44984115619218
+554,master,4,Elektrotechnik (berufsbegleitendes Verbundstudium); Elektromobilität; Elektrotechnik (Teilzeit); Elektrotechnik - Höheres Technisches Anlagenmanagement,0.25,-1,0.75,0.75,20.18515683290458
+406,bachelor,4,Interdisziplinäre Ingenieurwissenschaften; Mechatronik und Informationstechnik; Mechatronik Trinational; International,0.0,224,0.75,0.25,17.54977061227451
+655,bachelor,4,Medien - Onlinemedien; Konservierung und Restaurierung Neuer Medien und Digitaler Information; Digital Media and Technologies (Ergänzungsfach); Digitale Medien,0.0,180,0.5,0.0,11.97365904434126
+743,master,4,Communications and Electronics Engineering; Information and Communications Engineering; Information and Communication Engineering; Information Technology,0.0,317,0.75,0.25,11.951441824556758
+698,bachelor,4,Wirtschaftsinformatik; Informatik und Wirtschaft (Frauenstudiengang),0.0,84,1.0,0.0,49.40030686518067
+762,master,4,Informatik und Systems-Engineering; Technische Informatik-Embedded Systems; IT-Systems Engineering; Informations-Systemtechnik,0.25,231,0.5,0.0,19.82256599481966
+787,bachelor,4,Künstliche Intelligenz und industrielle Digitalisierung; Künstliche Intelligenz in den Ingenieurwissenschaften; Electronics Engineering for Artificial Intelligence - International; Elektronik für künstliche Intelligenz,0.0,407,0.5,0.0,61.10983047597176
+758,bachelor,4,Verwaltungsinformatik - E-Government; Verwaltungsinformatik (dual); Verwaltungsdigitalisierung und -informatik; Verwaltungsinformatik,0.0,84,1.0,0.0,35.72586103926564
+737,master,4,Design and Future Making; Digital Design; Design For Digital Futures; Design & Computation,0.0,-1,0.5,0.5,19.20252684407317
+479,master,4,Genomische Biotechnologie; Biosystemtechnik/Bioinformatik; Biologie - Genome Based Systems Biology; Bioinformatik,0.0,228,0.5,0.0,23.001294413148685
+539,bachelor,4,Verwaltungsinformatik Brandenburg; Digitalisierung und Informationsmanagement; IT-Management - Verwaltungsinformatik; Information Technologies & Management,0.0,84,1.0,0.0,47.64636267100609
+667,bachelor,4,Digital Humanities; Digital Humanities (2-Fächer),0.0,175,0.75,0.25,69.74884008227929
+371,bachelor,3,"Gestaltung, Kunst und Medien; Creative Media; Kommunikation und Content Creation",0.0,195,0.6666666666666666,0.3333333333333333,48.03873672837811
+773,bachelor,3,Engineering Science; Mechatronics Engineering; Mechanical Engineering,0.3333333333333333,224,0.6666666666666666,0.0,52.86788878015168
+503,master,3,Computer Science; Computer Science - Big Data and Artificial Intelligence,0.0,283,1.0,0.0,25.268569675003807
+415,bachelor,3,IT Management; IT-Management; IT-Management (Online-Abendstudium),0.0,84,0.3333333333333333,0.3333333333333333,26.702300503504237
+380,master,3,Intelligent Systems; Informatik; Computer Science (Informatik),0.3333333333333333,648,0.3333333333333333,0.3333333333333333,25.9189114782894
+460,bachelor,3,User Experience; Human-Computer-Interaction; Mensch-Computer-Interaktion,0.0,-1,1.0,1.0,58.01353640076164
+787,master,3,"Robotics, Cognition, Intelligence; Künstliche Intelligenz Technologie; Künstliche Intelligenz und industrielle Digitalisierung",0.3333333333333333,407,0.6666666666666666,0.0,16.74224110274289
+687,master,3,Biomedical Engineering; Künstliche Intelligenz in der Medizin; AI in Biomedicine,0.0,648,0.6666666666666666,0.0,15.730256927816145
+711,bachelor,3,Verwaltungsinformatik/E-Government; Wirtschaftsinformatik - e-Government; E-Government,0.0,84,1.0,0.0,44.71757310315295
+805,bachelor,3,Wirtschaftsingenieurwesen online; Wirtschaftsinformatik Online; Wirtschaftsinformatik online,0.0,174,0.3333333333333333,0.0,23.431774427831012
+647,bachelor,3,Ton und Bild; Musikproduktion; Music Production,0.0,199,1.0,0.0,9.730250391305484
+619,master,3,"Digital Media (Media Informatic/Media Design); Digitale Kommunikation und Medientechnologien; Digital Studies: Technology, Media, Society",0.0,-1,0.6666666666666666,0.6666666666666666,13.837160063853936
+603,bachelor,3,Flug- und Fahrzeuginformatik; Fahrzeuginformatik; Fahrzeuginformatik im Praxisverbund,0.0,207,0.6666666666666666,0.3333333333333333,26.62408242668804
+398,bachelor,3,"Journalistik und Strategische Kommunikation; Sprache, Technologie, Medien (Ein-Fach); Medientechnik (Lehramt an Beruflichen Schulen)",0.0,535,0.3333333333333333,0.3333333333333333,15.117066556503032
+434,bachelor,3,Wirtschaftsinformatik; Wirtschaftsinformatik - Application Management,0.0,84,0.6666666666666666,0.0,41.63568935673584
+371,master,2,Professional Media Creation; Creative Technologies,0.0,-1,0.5,0.5,21.97411516429323
+417,master,2,Information Engineering and Computer Science; Information Systems Engineering and Management,0.0,-1,0.5,0.5,26.386947354191232
+423,bachelor,2,Medienwissenschaft Nebenfach; Medienbildung: Audiovisuelle Kultur und Kommunikation,0.0,-1,1.0,1.0,29.066593065003477
+441,master,2,Simulation Sciences; Simulation und Test,0.0,-1,0.5,0.5,38.23128801891398
+452,master,2,Language and Communication Technologies; Sprachtechnologie und Fremdsprachendidaktik/Language Technology and Foreign Language Learning and Teaching,0.0,175,1.0,0.0,8.97818651135516
+486,master,2,Zeitbasierte Medien; Medienwissenschaft,0.0,245,1.0,0.0,113.01687354247906
+576,bachelor,2,Animation and Game; Animation Design,0.0,514,0.5,0.0,21.380741611514416
+540,master,2,Informatik; Technische Informatik - Security und Industrial Internet of Things,0.0,-1,0.5,0.5,16.705647332692276
+529,bachelor,2,Creative Industries Management; Creativity and Management,0.0,777,1.0,0.0,36.471262140541576
+526,bachelor,2,Produktions- und Automatisierungstechnik; Automatisierungstechnik,0.0,216,0.5,0.0,49.16585957901526
+500,master,2,Datenmanagement in Produktentwicklung und Produktion; Industrial Engineering and Management,0.0,186,0.5,0.0,28.010957616619677
+522,bachelor,2,Wirtschaftsinformatik,0.0,84,1.0,0.0,34.693161558125745
+525,bachelor,2,Augmented and Virtual Reality Design; Augmented Reality / Virtual Reality-Engineering,0.0,727,0.5,0.0,38.79457455410675
+593,bachelor,2,"Physik und digitale Technologien , 180 LP; Angewandte Physik (mit Schwerpunkt Informatik)",0.0,-1,0.5,0.5,63.80311956527183
+686,bachelor,2,Orientierungssemester für Frauen; Technik +O; Orientierungsstudium Zertifikat,0.0,444,0.5,0.5,34.37149417635933
+672,master,2,Digital Sciences; Data Engineering and Consulting,0.0,283,0.5,0.0,25.91215433624238
+641,bachelor,2,Informationstechnologie und Design; Informatik und Design,0.0,381,1.0,0.0,36.42267082025289
+592,bachelor,2,"International Business Information Systems (Internationale Wirtschaftsinformatik, Doppelabschluss / Double Degree); International Informations Systems Management",0.0,212,1.0,0.0,59.224902371694185
+579,bachelor,2,Integrated Media & Communication; Mediendesign,0.0,-1,0.5,0.5,32.16794472425742
+743,bachelor,2,Information Engineering; Ingenieurinformatik,0.0,317,0.5,0.0,35.870746818668636
+753,bachelor,2,BWL/Wirtschaftsinformatik; Wirtschaftsinformatik,0.0,84,1.0,0.0,44.827325672138954
+801,bachelor,2,Wirtschaftsinformatik; Wirtschaftsinformatik - Sales & Consulting,0.0,84,0.5,0.0,32.16389797760143

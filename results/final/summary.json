@@ -1,0 +1,27 @@
+{
+ "kinds on the list": 66,
+ "compared course by course": 26,
+ "keep the fixed rules": 12,
+ "first in combinations": {
+  "IT-Sicherheit BA": 0.85,
+  "Film BA": 0.1156,
+  "Informatik BA": 0.025,
+  "Game Design MA": 0.0094
+ },
+ "clear": true,
+ "combinations with an unchecked programme above the first": 0,
+ "best unchecked": [
+  {
+   "programme": "Business Analytics & AI MA",
+   "score": 3.102
+  },
+  {
+   "programme": "Advanced Information Technology MA",
+   "score": 3.088
+  },
+  {
+   "programme": "Games Engineering MA",
+   "score": 3.083
+  }
+ ]
+}

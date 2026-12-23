@@ -1,0 +1,136 @@
+{
+ "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+ "texts": 17154,
+ "texts longer than the model reads": 16,
+ "offers grouped (full-time)": 14902,
+ "offers in all": 19872,
+ "setting": [
+  10,
+  "eom"
+ ],
+ "types": 818,
+ "stable": 241,
+ "mid-sized": 128,
+ "rare": 449,
+ "kinds compared": 66,
+ "found again": 22,
+ "keep the rules": 12,
+ "keep the rules and found again": 2,
+ "order with the second model": [
+  "Systems Engineering BA",
+  "IT-Sicherheit BA",
+  "Informatik BA",
+  "Technische Informatik BA",
+  "Visual Computing MA",
+  "Data Science BA",
+  "Embedded Systems BA",
+  "Robotik und Automatisierung BA",
+  "Embedded Systems MA",
+  "Elektromobilität und autonomes Fahren BA",
+  "Film BA",
+  "Kommunikation und Soziale Medien BA"
+ ],
+ "passed (IT-Sicherheit BA still first)": false,
+ "groups to read": 96,
+ "groups whose offers were mostly in no kind before": 15,
+ "rank correlation of the student numbers": 0.895,
+ "median ratio of the student numbers": 0.92,
+ "programmes that keep the rules": [
+  {
+   "programme": "Systems Engineering BA",
+   "jaccard": 0.222,
+   "students 2032": 53.508,
+   "students 2032, second model": 140.249,
+   "score": 2.621,
+   "score, second model": 5.0
+  },
+  {
+   "programme": "IT-Sicherheit BA",
+   "jaccard": 0.742,
+   "students 2032": 60.504,
+   "students 2032, second model": 59.746,
+   "score": 3.893,
+   "score, second model": 3.872
+  },
+  {
+   "programme": "Informatik BA",
+   "jaccard": 0.276,
+   "students 2032": 41.848,
+   "students 2032, second model": 42.557,
+   "score": 3.593,
+   "score, second model": 3.612
+  },
+  {
+   "programme": "Technische Informatik BA",
+   "jaccard": 0.125,
+   "students 2032": 46.052,
+   "students 2032, second model": 40.39,
+   "score": 3.406,
+   "score, second model": 3.251
+  },
+  {
+   "programme": "Visual Computing MA",
+   "jaccard": 0.4,
+   "students 2032": 42.138,
+   "students 2032, second model": 43.643,
+   "score": 3.201,
+   "score, second model": 3.242
+  },
+  {
+   "programme": "Data Science BA",
+   "jaccard": 0.413,
+   "students 2032": 39.703,
+   "students 2032, second model": 41.471,
+   "score": 3.11,
+   "score, second model": 3.158
+  },
+  {
+   "programme": "Embedded Systems BA",
+   "jaccard": 0.2,
+   "students 2032": 51.244,
+   "students 2032, second model": 39.098,
+   "score": 3.398,
+   "score, second model": 3.065
+  },
+  {
+   "programme": "Robotik und Automatisierung BA",
+   "jaccard": 0.688,
+   "students 2032": 33.818,
+   "students 2032, second model": 34.956,
+   "score": 2.359,
+   "score, second model": 2.39
+  },
+  {
+   "programme": "Embedded Systems MA",
+   "jaccard": 0.091,
+   "students 2032": 27.452,
+   "students 2032, second model": 14.12,
+   "score": 2.746,
+   "score, second model": 2.38
+  },
+  {
+   "programme": "Elektromobilität und autonomes Fahren BA",
+   "jaccard": 0.4,
+   "students 2032": 49.338,
+   "students 2032, second model": 44.231,
+   "score": 2.427,
+   "score, second model": 2.287
+  },
+  {
+   "programme": "Film BA",
+   "jaccard": 0.333,
+   "students 2032": 46.627,
+   "students 2032, second model": 22.211,
+   "score": 2.88,
+   "score, second model": 2.21
+  },
+  {
+   "programme": "Kommunikation und Soziale Medien BA",
+   "jaccard": 0.167,
+   "students 2032": 26.541,
+   "students 2032, second model": 20.694,
+   "score": 2.155,
+   "score, second model": 1.995
+  }
+ ]
+}

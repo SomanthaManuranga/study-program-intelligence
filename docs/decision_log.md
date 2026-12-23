@@ -816,3 +816,12 @@ Decision: the 40-80 % rule, the limit of one professorship of new staff (45 cred
 Result: IT-Sicherheit BA first (3.89), Informatik BA 3.59, Technische Informatik BA 3.41, Embedded Systems BA 3.40; first in 15 of 18 single changes and in 96.6 % of the combinations (at least 83.8 % if every unchecked programme kept the rules).
 Limits: the supervisor's wish for several tables is Soma's reading of the meeting, to be confirmed; 44 of 66 kinds were not compared course by course; the marks are from AI readers.
 Decided by: Soma (fixed rules, timetables, several tables); Claude (settings of the tables, reported to Soma).
+
+## 2026-12-23: Final analysis, then closed
+Decision: the method of version 2 stays; the open gaps are closed, everything is run once and the rules are then fixed. Rules in `docs/criteria_final_analysis.md` (committed before the run), code `joint.final` and `joint.embedding_check`, outputs `results/final/`, all numbers for the report in `results/final/numbers.json`, summary in `docs/final_analysis_result.md`.
+Result: IT-Sicherheit BA first (3.89), Informatik BA 3.59, Technische Informatik BA 3.41, Embedded Systems BA 3.40; first in 15 of 18 single changes and in 85.0 % of the 320 combinations (bar 80 %), so it is recommended by the rule. No programme that was not compared stands above the first in any combination.
+Not passed: test F1 (second language model). IT-Sicherheit BA is found again (74 % overlap, 60 students in both), but Systems Engineering BA comes first because its best matching new group (22 % overlap) mixes it with mechanical engineering and teacher training. Only 22 of 66 kinds are found again.
+Weak points: with independent errors of the student numbers of 25 / 50 / 100 % IT-Sicherheit BA is first in 65 / 48 / 33 % of the draws. Two changed marks would let Business Analytics & Data Science BA keep the staff rule and come first.
+Error corrected: for the 7 kinds merged from several groups the international trend came from the first group only; now from all (at most 2 % of the student number; no place and no share changed). Versions 1 and 2 keep their published numbers.
+Not done as planned: Visual Computing MA has no usable second public handbook (Koblenz blocked by robots.txt, Saarland not full-time in the catalogue) and stays at one.
+Decided by: Soma (go-ahead for the plan); Claude (settings of the tests, reported to Soma).

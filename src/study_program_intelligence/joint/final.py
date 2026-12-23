@@ -152,6 +152,7 @@ def main() -> None:
         embedding_check.compare()
     E = json.loads((RES / "embedding.json").read_text(encoding="utf-8")) if (RES / "embedding.json").exists() else {}
     C, L = pd.read_csv(RES / "combinations.csv"), pd.read_csv(RES / "robustness_long.csv")
+    L = L[~L["setting"].str.contains("main")]                               # the main setting is a column of every table, not a change
     top = R[R["place"].notna()].sort_values("place")
     lead = top.iloc[0]
     cols = ["place", "programme", "score", "points students", "points jobs", "new students today", "new students 2032", "jobs to 2035 %", "taught min %", "taught max %", "new staff credits",

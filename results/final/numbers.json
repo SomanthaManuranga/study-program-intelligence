@@ -1,0 +1,598 @@
+{
+ "first": "IT-Sicherheit BA",
+ "recommended by the rule (first in at least 80 % of the combinations)": true,
+ "funnel": {
+  "offers in all study forms": 19872,
+  "full-time offers": 14902,
+  "kinds of programmes": 824,
+  "units": 1285,
+  "primary list": 365,
+  "candidates": 175,
+  "in EMI's field": 74,
+  "new to OTH": 66,
+  "compared course by course": 26,
+  "keep the fixed rules": 12
+ },
+ "ranking": [
+  {
+   "place": 1.0,
+   "programme": "IT-Sicherheit BA",
+   "score": 3.893,
+   "points students": 3.507,
+   "points jobs": 4.471,
+   "new students today": 47.54,
+   "new students 2032": 60.504,
+   "jobs to 2035 %": 9.664,
+   "taught min %": 57.576,
+   "taught max %": 61.146,
+   "new staff credits": 5.0,
+   "new teaching by existing staff min": 59.11,
+   "new teaching by existing staff max": 65.0,
+   "handbooks": 2.0
+  },
+  {
+   "place": 2.0,
+   "programme": "Informatik BA",
+   "score": 3.593,
+   "points students": 2.655,
+   "points jobs": 5.0,
+   "new students today": 32.898,
+   "new students 2032": 41.848,
+   "jobs to 2035 %": 11.745,
+   "taught min %": 65.592,
+   "taught max %": 77.47,
+   "new staff credits": 0.0,
+   "new teaching by existing staff min": 37.174,
+   "new teaching by existing staff max": 56.773,
+   "handbooks": 4.0
+  },
+  {
+   "place": 3.0,
+   "programme": "Technische Informatik BA",
+   "score": 3.406,
+   "points students": 2.847,
+   "points jobs": 4.244,
+   "new students today": 36.92,
+   "new students 2032": 46.052,
+   "jobs to 2035 %": 8.771,
+   "taught min %": 75.758,
+   "taught max %": 79.72,
+   "new staff credits": 0.0,
+   "new teaching by existing staff min": 33.462,
+   "new teaching by existing staff max": 40.0,
+   "handbooks": 2.0
+  },
+  {
+   "place": 4.0,
+   "programme": "Embedded Systems BA",
+   "score": 3.398,
+   "points students": 3.084,
+   "points jobs": 3.869,
+   "new students today": 44.282,
+   "new students 2032": 51.244,
+   "jobs to 2035 %": 7.293,
+   "taught min %": 62.424,
+   "taught max %": 78.125,
+   "new staff credits": 0.0,
+   "new teaching by existing staff min": 36.094,
+   "new teaching by existing staff max": 62.0,
+   "handbooks": 2.0
+  },
+  {
+   "place": 5.0,
+   "programme": "Visual Computing MA",
+   "score": 3.201,
+   "points students": 2.668,
+   "points jobs": 4.001,
+   "new students today": 31.116,
+   "new students 2032": 42.138,
+   "jobs to 2035 %": 7.811,
+   "taught min %": 56.667,
+   "taught max %": 56.667,
+   "new staff credits": 0.0,
+   "new teaching by existing staff min": 26.0,
+   "new teaching by existing staff max": 26.0,
+   "handbooks": 1.0
+  },
+  {
+   "place": 6.0,
+   "programme": "Data Science BA",
+   "score": 3.11,
+   "points students": 2.557,
+   "points jobs": 3.939,
+   "new students today": 31.37,
+   "new students 2032": 39.703,
+   "jobs to 2035 %": 7.569,
+   "taught min %": 54.839,
+   "taught max %": 78.674,
+   "new staff credits": 0.0,
+   "new teaching by existing staff min": 35.188,
+   "new teaching by existing staff max": 74.516,
+   "handbooks": 2.0
+  },
+  {
+   "place": 7.0,
+   "programme": "Film BA",
+   "score": 2.88,
+   "points students": 2.873,
+   "points jobs": 2.889,
+   "new students today": 59.277,
+   "new students 2032": 46.627,
+   "jobs to 2035 %": 3.436,
+   "taught min %": 55.155,
+   "taught max %": 55.155,
+   "new staff credits": 0.0,
+   "new teaching by existing staff min": 73.995,
+   "new teaching by existing staff max": 73.995,
+   "handbooks": 1.0
+  },
+  {
+   "place": 8.0,
+   "programme": "Embedded Systems MA",
+   "score": 2.746,
+   "points students": 1.997,
+   "points jobs": 3.869,
+   "new students today": 23.295,
+   "new students 2032": 27.452,
+   "jobs to 2035 %": 7.293,
+   "taught min %": 41.667,
+   "taught max %": 41.667,
+   "new staff credits": 0.0,
+   "new teaching by existing staff min": 35.0,
+   "new teaching by existing staff max": 35.0,
+   "handbooks": 1.0
+  },
+  {
+   "place": 9.0,
+   "programme": "Systems Engineering BA",
+   "score": 2.621,
+   "points students": 3.188,
+   "points jobs": 1.771,
+   "new students today": 46.308,
+   "new students 2032": 53.508,
+   "jobs to 2035 %": -0.966,
+   "taught min %": 42.189,
+   "taught max %": 42.189,
+   "new staff credits": 5.0,
+   "new teaching by existing staff min": 90.389,
+   "new teaching by existing staff max": 90.389,
+   "handbooks": 1.0
+  },
+  {
+   "place": 10.0,
+   "programme": "Elektromobilität und autonomes Fahren BA",
+   "score": 2.427,
+   "points students": 2.997,
+   "points jobs": 1.572,
+   "new students today": 43.64,
+   "new students 2032": 49.338,
+   "jobs to 2035 %": -1.752,
+   "taught min %": 69.091,
+   "taught max %": 69.091,
+   "new staff credits": 5.0,
+   "new teaching by existing staff min": 46.0,
+   "new teaching by existing staff max": 46.0,
+   "handbooks": 1.0
+  },
+  {
+   "place": 11.0,
+   "programme": "Robotik und Automatisierung BA",
+   "score": 2.359,
+   "points students": 2.288,
+   "points jobs": 2.465,
+   "new students today": 31.946,
+   "new students 2032": 33.818,
+   "jobs to 2035 %": 1.764,
+   "taught min %": 60.071,
+   "taught max %": 60.071,
+   "new staff credits": 0.0,
+   "new teaching by existing staff min": 65.882,
+   "new teaching by existing staff max": 65.882,
+   "handbooks": 1.0
+  },
+  {
+   "place": 12.0,
+   "programme": "Kommunikation und Soziale Medien BA",
+   "score": 2.155,
+   "points students": 1.955,
+   "points jobs": 2.455,
+   "new students today": 28.235,
+   "new students 2032": 26.541,
+   "jobs to 2035 %": 1.727,
+   "taught min %": 42.424,
+   "taught max %": 46.667,
+   "new staff credits": 36.3,
+   "new teaching by existing staff min": 51.7,
+   "new teaching by existing staff max": 90.0,
+   "handbooks": 2.0
+  }
+ ],
+ "break a fixed rule": [
+  {
+   "programme": "Business Analytics & Data Science BA",
+   "score": 4.022,
+   "taught min %": 42.424,
+   "taught max %": 42.424,
+   "new staff credits": 55.0,
+   "lab credits": 0.0,
+   "broken rule": "more than one professorship of new staff"
+  },
+  {
+   "programme": "Digital Engineering BA",
+   "score": 3.986,
+   "taught min %": 61.616,
+   "taught max %": 75.758,
+   "new staff credits": 20.0,
+   "lab credits": 5.0,
+   "broken rule": "laboratory EMI lacks"
+  },
+  {
+   "programme": "Games Engineering BA",
+   "score": 3.81,
+   "taught min %": 58.586,
+   "taught max %": 58.586,
+   "new staff credits": 0.0,
+   "lab credits": 5.0,
+   "broken rule": "laboratory EMI lacks"
+  },
+  {
+   "programme": "Medizinische Informatik BA",
+   "score": 3.537,
+   "taught min %": 67.273,
+   "taught max %": 67.273,
+   "new staff credits": 29.0,
+   "lab credits": 5.0,
+   "broken rule": "laboratory EMI lacks"
+  },
+  {
+   "programme": "Quantum Engineering MA",
+   "score": 3.261,
+   "taught min %": 10.185,
+   "taught max %": 10.185,
+   "new staff credits": 0.0,
+   "lab credits": 0.0,
+   "broken rule": "below 40 % taught"
+  },
+  {
+   "programme": "Wirtschaftsinformatik MA",
+   "score": 3.186,
+   "taught min %": 21.569,
+   "taught max %": 21.569,
+   "new staff credits": 0.0,
+   "lab credits": 0.0,
+   "broken rule": "below 40 % taught"
+  },
+  {
+   "programme": "Umweltinformatik BA",
+   "score": 3.183,
+   "taught min %": 72.727,
+   "taught max %": 72.727,
+   "new staff credits": 10.0,
+   "lab credits": 5.0,
+   "broken rule": "laboratory EMI lacks"
+  },
+  {
+   "programme": "Computational Engineering BA",
+   "score": 3.136,
+   "taught min %": 30.685,
+   "taught max %": 46.012,
+   "new staff credits": 10.123,
+   "lab credits": 10.123,
+   "broken rule": "below 40 % taught; laboratory EMI lacks"
+  },
+  {
+   "programme": "Bioinformatik BA",
+   "score": 3.124,
+   "taught min %": 62.182,
+   "taught max %": 62.182,
+   "new staff credits": 30.0,
+   "lab credits": 18.0,
+   "broken rule": "laboratory EMI lacks"
+  },
+  {
+   "programme": "IT-Sicherheit MA",
+   "score": 2.962,
+   "taught min %": 28.968,
+   "taught max %": 63.333,
+   "new staff credits": 0.0,
+   "lab credits": 0.0,
+   "broken rule": "below 40 % taught"
+  },
+  {
+   "programme": "Informatik MA",
+   "score": 2.937,
+   "taught min %": 26.829,
+   "taught max %": 58.586,
+   "new staff credits": 0.0,
+   "lab credits": 0.0,
+   "broken rule": "below 40 % taught"
+  },
+  {
+   "programme": "Game Design MA",
+   "score": 2.559,
+   "taught min %": 23.529,
+   "taught max %": 23.529,
+   "new staff credits": 0.0,
+   "lab credits": 0.0,
+   "broken rule": "below 40 % taught"
+  },
+  {
+   "programme": "Quantum Engineering BA",
+   "score": 2.503,
+   "taught min %": 52.727,
+   "taught max %": 52.727,
+   "new staff credits": 0.0,
+   "lab credits": 6.0,
+   "broken rule": "laboratory EMI lacks"
+  },
+  {
+   "programme": "Game Design BA",
+   "score": 2.363,
+   "taught min %": 25.25,
+   "taught max %": 25.25,
+   "new staff credits": 0.0,
+   "lab credits": 0.0,
+   "broken rule": "below 40 % taught"
+  }
+ ],
+ "not compared, best scores": [
+  {
+   "programme": "Business Analytics & AI MA",
+   "score": 3.102
+  },
+  {
+   "programme": "Advanced Information Technology MA",
+   "score": 3.088
+  },
+  {
+   "programme": "Games Engineering MA",
+   "score": 3.083
+  },
+  {
+   "programme": "Computational Science BA",
+   "score": 2.984
+  },
+  {
+   "programme": "Umweltinformatik MA",
+   "score": 2.923
+  },
+  {
+   "programme": "Medizinische Informatik MA",
+   "score": 2.861
+  },
+  {
+   "programme": "Computational Science MA",
+   "score": 2.826
+  },
+  {
+   "programme": "Mathematics in Data Science MA",
+   "score": 2.657
+  }
+ ],
+ "single changes": {
+  "settings": 18,
+  "first in": {
+   "IT-Sicherheit BA": 15,
+   "Informatik BA": 1,
+   "Business Analytics & Data Science BA": 1,
+   "Digital Engineering BA": 1
+  }
+ },
+ "combinations": {
+  "number": 320,
+  "first in": {
+   "IT-Sicherheit BA": 272,
+   "Film BA": 37,
+   "Informatik BA": 8,
+   "Game Design MA": 3
+  },
+  "share": {
+   "IT-Sicherheit BA": 0.85,
+   "Film BA": 0.1156,
+   "Informatik BA": 0.025,
+   "Game Design MA": 0.0094
+  },
+  "with an unchecked programme above the first": 0
+ },
+ "simulation": {
+  "draws": 10000,
+  "first": {
+   "1.25": {
+    "IT-Sicherheit BA": 0.649,
+    "Informatik BA": 0.1854,
+    "Embedded Systems BA": 0.0679,
+    "Technische Informatik BA": 0.0546,
+    "Film BA": 0.0269,
+    "Visual Computing MA": 0.0095,
+    "Data Science BA": 0.0038,
+    "Systems Engineering BA": 0.0023,
+    "Elektromobilität und autonomes Fahren BA": 0.0005,
+    "Embedded Systems MA": 0.0001
+   },
+   "1.5": {
+    "IT-Sicherheit BA": 0.4792,
+    "Informatik BA": 0.2018,
+    "Embedded Systems BA": 0.1116,
+    "Technische Informatik BA": 0.0909,
+    "Film BA": 0.0405,
+    "Visual Computing MA": 0.0341,
+    "Data Science BA": 0.0193,
+    "Systems Engineering BA": 0.014,
+    "Elektromobilität und autonomes Fahren BA": 0.0061,
+    "Embedded Systems MA": 0.0016,
+    "Robotik und Automatisierung BA": 0.0009
+   },
+   "2.0": {
+    "IT-Sicherheit BA": 0.3327,
+    "Informatik BA": 0.1755,
+    "Embedded Systems BA": 0.1309,
+    "Technische Informatik BA": 0.1123,
+    "Visual Computing MA": 0.0636,
+    "Film BA": 0.0561,
+    "Data Science BA": 0.0483,
+    "Systems Engineering BA": 0.0412,
+    "Elektromobilität und autonomes Fahren BA": 0.0233,
+    "Embedded Systems MA": 0.0085,
+    "Robotik und Automatisierung BA": 0.0061,
+    "Kommunikation und Soziale Medien BA": 0.0015
+   },
+   "3.0": {
+    "IT-Sicherheit BA": 0.2284,
+    "Informatik BA": 0.1374,
+    "Embedded Systems BA": 0.1321,
+    "Technische Informatik BA": 0.1104,
+    "Visual Computing MA": 0.0791,
+    "Film BA": 0.073,
+    "Data Science BA": 0.0694,
+    "Systems Engineering BA": 0.068,
+    "Elektromobilität und autonomes Fahren BA": 0.0474,
+    "Embedded Systems MA": 0.0227,
+    "Robotik und Automatisierung BA": 0.0218,
+    "Kommunikation und Soziale Medien BA": 0.0103
+   }
+  },
+  "error factor where IT-Sicherheit BA falls below 80 %": "below 1.25",
+  "error factor where IT-Sicherheit BA falls below 50 %": 1.47
+ },
+ "margins": {
+  "IT-Sicherheit BA, handbook A: taught courses to lose before it falls below 40 %": 5,
+  "IT-Sicherheit BA, handbook B: taught courses to lose before it falls below 40 %": 8,
+  "Business Analytics & Data Science BA: business courses EMI would have to teach before it keeps the staff rule and comes first": 2
+ },
+ "language model": {
+  "model": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "texts": 17154,
+  "texts longer than the model reads": 16,
+  "offers grouped (full-time)": 14902,
+  "offers in all": 19872,
+  "setting": [
+   10,
+   "eom"
+  ],
+  "types": 818,
+  "stable": 241,
+  "mid-sized": 128,
+  "rare": 449,
+  "kinds compared": 66,
+  "found again": 22,
+  "keep the rules": 12,
+  "keep the rules and found again": 2,
+  "order with the second model": [
+   "Systems Engineering BA",
+   "IT-Sicherheit BA",
+   "Informatik BA",
+   "Technische Informatik BA",
+   "Visual Computing MA",
+   "Data Science BA",
+   "Embedded Systems BA",
+   "Robotik und Automatisierung BA",
+   "Embedded Systems MA",
+   "Elektromobilität und autonomes Fahren BA",
+   "Film BA",
+   "Kommunikation und Soziale Medien BA"
+  ],
+  "passed (IT-Sicherheit BA still first)": false,
+  "groups to read": 96,
+  "groups whose offers were mostly in no kind before": 15,
+  "rank correlation of the student numbers": 0.895,
+  "median ratio of the student numbers": 0.92,
+  "programmes that keep the rules": [
+   {
+    "programme": "Systems Engineering BA",
+    "jaccard": 0.222,
+    "students 2032": 53.508,
+    "students 2032, second model": 140.249,
+    "score": 2.621,
+    "score, second model": 5.0
+   },
+   {
+    "programme": "IT-Sicherheit BA",
+    "jaccard": 0.742,
+    "students 2032": 60.504,
+    "students 2032, second model": 59.746,
+    "score": 3.893,
+    "score, second model": 3.872
+   },
+   {
+    "programme": "Informatik BA",
+    "jaccard": 0.276,
+    "students 2032": 41.848,
+    "students 2032, second model": 42.557,
+    "score": 3.593,
+    "score, second model": 3.612
+   },
+   {
+    "programme": "Technische Informatik BA",
+    "jaccard": 0.125,
+    "students 2032": 46.052,
+    "students 2032, second model": 40.39,
+    "score": 3.406,
+    "score, second model": 3.251
+   },
+   {
+    "programme": "Visual Computing MA",
+    "jaccard": 0.4,
+    "students 2032": 42.138,
+    "students 2032, second model": 43.643,
+    "score": 3.201,
+    "score, second model": 3.242
+   },
+   {
+    "programme": "Data Science BA",
+    "jaccard": 0.413,
+    "students 2032": 39.703,
+    "students 2032, second model": 41.471,
+    "score": 3.11,
+    "score, second model": 3.158
+   },
+   {
+    "programme": "Embedded Systems BA",
+    "jaccard": 0.2,
+    "students 2032": 51.244,
+    "students 2032, second model": 39.098,
+    "score": 3.398,
+    "score, second model": 3.065
+   },
+   {
+    "programme": "Robotik und Automatisierung BA",
+    "jaccard": 0.688,
+    "students 2032": 33.818,
+    "students 2032, second model": 34.956,
+    "score": 2.359,
+    "score, second model": 2.39
+   },
+   {
+    "programme": "Embedded Systems MA",
+    "jaccard": 0.091,
+    "students 2032": 27.452,
+    "students 2032, second model": 14.12,
+    "score": 2.746,
+    "score, second model": 2.38
+   },
+   {
+    "programme": "Elektromobilität und autonomes Fahren BA",
+    "jaccard": 0.4,
+    "students 2032": 49.338,
+    "students 2032, second model": 44.231,
+    "score": 2.427,
+    "score, second model": 2.287
+   },
+   {
+    "programme": "Film BA",
+    "jaccard": 0.333,
+    "students 2032": 46.627,
+    "students 2032, second model": 22.211,
+    "score": 2.88,
+    "score, second model": 2.21
+   },
+   {
+    "programme": "Kommunikation und Soziale Medien BA",
+    "jaccard": 0.167,
+    "students 2032": 26.541,
+    "students 2032, second model": 20.694,
+    "score": 2.155,
+    "score, second model": 1.995
+   }
+  ]
+ }
+}

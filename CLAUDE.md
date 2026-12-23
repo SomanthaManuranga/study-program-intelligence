@@ -186,6 +186,11 @@ counts, electives chosen teachable-first; funnel_final.py, docs/criteria_funnel_
 data science bachelor (only passer of the first 20; 20.3 first-years, 17.4 new to OTH, 55-79 % overlap, 35-75 ECTS new
 teaching by existing lecturers, no lab), recommended by decision.rule.one but narrow (fails at cohort 25, with the
 size reading, strict marking or electives as listed). Reasoning for the supervisor: docs/funnel_reasoning.md.
+FINAL ANALYSIS (branch soma/simplified; docs/criteria_final_analysis.md, docs/final_analysis_result.md, joint/final.py, joint/embedding_check.py,
+results/final/): CLOSED, the report is written from results/final/numbers.json only. IT-Sicherheit BA first (3.89), in 15 of 18 single changes and
+85.0 % of 320 combinations: recommended by the 80 % rule. To be stated in the report: the test with a second language model is not passed, the first
+place falls to 65 % with student errors of 25 %, and two changed marks would put Business Analytics & Data Science BA first. Open: Soma and the second
+team member tick docs/final_person_check.csv; a changed mark leads to one rerun of joint.final.
 SIMPLIFIED ANALYSIS, VERSION 2 (docs/criteria_simple_v2.md, joint/simple_tables.py, results/simple_v2/; slides EMI_Presentation_Simplified): fixed rules
 (40-80 %, one professorship, timetables, no missing lab) before the ranking, robustness as five tables; IT-Sicherheit BA
 first, in 96.6 % of 320 combinations. Version 1 of it:
