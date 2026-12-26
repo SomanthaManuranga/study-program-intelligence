@@ -59,11 +59,14 @@ Only some programmes keep the 40-80 % rule in all of them (counted after the run
 
 ## Why IT-Sicherheit BA is no longer first
 
-It is still second on new students among the programmes that keep the rules. It loses on jobs, for two reasons:
+It is still second on new students among the programmes that keep the rules. It loses on jobs, for two reasons of about
+the same size:
 
-1. The 2026 forecast expects less growth than the 2024 forecast for its occupations: +4.2 % instead of +9.7 %. With
-   the new student numbers and the old forecast it would still be first (4.12).
-2. Its occupations have the shortest search time of all 66 kinds (64 days).
+1. The 2026 forecast expects less growth than the 2024 forecast for its occupations: +4.2 % instead of +9.7 %.
+2. The search time is a new criterion, and its occupations have the shortest one of all 66 kinds (64 days).
+
+Without both changes it would be first (4.12); with only one of them it is on place 6. The weights matter less: with 60 %
+for students, as in the last analysis, it is on place 8, with 70 % on place 5 (calculated after the run).
 
 The official statistics have no group for IT security. They count it with IT networks and administration (60 %) and
 software development (40 %). So the numbers may be too low for IT security itself. This cannot be shown with this source.

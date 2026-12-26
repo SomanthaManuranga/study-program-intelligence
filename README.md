@@ -14,7 +14,7 @@ the shortlisted options with a multi-criteria decision analysis under uncertaint
 > **Newest analysis: [programme_decision/RESULT.md](programme_decision/RESULT.md).** It uses fewer criteria (students new to OTH and future
 > jobs, after four yes/no rules), the 2026 job forecast, and counts German and international students separately from
 > the start. It finds **no clear winner** but a shortlist of seven programmes. IT-Sicherheit is on place 11 there, mainly
-> because the new forecast expects less growth in its occupations. The result below is the earlier analysis.
+> because the new forecast expects less growth in its occupations and because the time to fill a job now counts. The result below is the earlier analysis.
 
 **Recommendation: a bachelor in IT-Sicherheit (IT security) at the EMI faculty. Close alternative: a bachelor in
 Embedded Systems, which ranks first if no new staff is allowed.** German and international students are counted from
