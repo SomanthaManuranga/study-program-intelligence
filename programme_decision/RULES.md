@@ -93,3 +93,35 @@ first are counted and reported.
 
 The run is done once. After it no rule, weight or limit changes. Only an error may be corrected, with an entry in
 `docs/decision_log.md`. Changed marks in `docs/final_person_check.csv` lead to one rerun of the same code.
+
+## 7. Change after the first version, and the last run
+
+Written and committed on 26 December 2026, after the result of the first version was known and before the last run.
+
+**Change (Soma):** "hard to hire" (days to fill a job) is removed. The job score is the job growth from 2025 to 2035 only.
+Reason: the analysis should stay simple, and the number describes a whole occupation group, not the graduates of a programme.
+This breaks section 6 ("no rule changes after the run"), so both results are reported. The first version stays in
+`results/first_version/`.
+
+**Known before this run:** with job growth only and 50/50, Informatik BA is first (3.72), Business Analytics & AI MA second
+(3.56), IT-Sicherheit BA on place 6 (3.24). Not known: the combinations, the random errors and the decision word.
+
+**What follows from the change:** the tests "growth only" and "hard to hire only" disappear. Combinations: 5 weights x 7 student
+settings x 3 job settings (main, AI case B, AI case C) x 2 comparisons x 2 x 2 = **840**. Random errors have no error on the search time.
+Everything else stays, also the decision rule in section 5.
+
+**Health check of the whole analysis** (code `health.py`). It reports; it does not change the ranking. An error that it finds is
+corrected and logged.
+
+| No. | Question | Good if |
+|---|---|---|
+| H1 | Are the search data sound? | no double offers; none of the programmes that keep the rules is in OTH's own list |
+| H2 | Are the student numbers of a realistic size? | the same estimate for programmes OTH already has, or OTH's official average per programme, is within a factor of 2 |
+| H3 | Are the course comparisons sound? | every EMI course that is cited is in a timetable; shares calculated a second way agree within 1 point |
+| H4 | Are the job numbers right? | growth calculated again from the forecast tables agrees within 0.1 points |
+| H5 | Does the way of giving points decide the winner? | the first stays first with points over the kept programmes only, with ranks and with standard scores |
+| H6 | Does one handbook decide the winner? | the first keeps all rules when any one of its handbooks is left out |
+| H7 | Can the result be repeated? | a second run gives the same files |
+| H8 | Does the version of the forecast decide the winner? | the first stays first with the forecast of 2024 |
+
+After this run the analysis is closed. Only an error or changed marks of the person check lead to another run.
