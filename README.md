@@ -11,6 +11,11 @@ the shortlisted options with a multi-criteria decision analysis under uncertaint
 
 ## Result
 
+> **Newest analysis: [programme_decision/RESULT.md](programme_decision/RESULT.md).** It uses fewer criteria (students new to OTH and future
+> jobs, after four yes/no rules), the 2026 job forecast, and counts German and international students separately from
+> the start. It finds **no clear winner** but a shortlist of seven programmes. IT-Sicherheit is on place 11 there, mainly
+> because the new forecast expects less growth in its occupations. The result below is the earlier analysis.
+
 **Recommendation: a bachelor in IT-Sicherheit (IT security) at the EMI faculty. Close alternative: a bachelor in
 Embedded Systems, which ranks first if no new staff is allowed.** German and international students are counted from
 the first step on. Rules: `docs/criteria_joint_v2.md` and `docs/criteria_route_a_total.md` (written before the
@@ -27,7 +32,7 @@ run; the best-case test was added when the list of candidates was known, before 
 | Job growth 2023-2035, Germany | +9.7 % | +7.3 % |
 | Full-time competitors within 150 km | 3 | 0 |
 
-**How it was found.** 12,069 full-time programmes in Germany were grouped by meaning into 824 kinds. 175 are related to
+**How it was found.** 14,902 full-time programmes in Germany were grouped by meaning into 824 kinds. 175 are related to
 EMI, not offered at OTH and not clearly shrinking. Of the 20 with the best first score, 13 are in EMI's field, and 7
 were compared with EMI's courses module by module (10 handbooks, 528 modules). Five meet all conditions: 40-80 % taught
 by courses EMI offers today, at most 45 ECTS (one professorship) of new staff, no new lab, at least 20 first-years.

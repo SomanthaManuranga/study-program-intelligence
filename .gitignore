@@ -287,3 +287,5 @@ reports/final/*
 !docs/joint_offered_marks.csv
 !docs/joint_occupations.csv
 !docs/final_person_check.csv
+# programme decision: inputs and results
+!programme_decision/**/*.csv

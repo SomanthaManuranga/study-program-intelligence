@@ -3855,5 +3855,262 @@
   "bytes": 708751,
   "sha256": "85ab65a8e139bd6c158dc7d6815de57c2ab8fc845dbb1f8ae8fb6e1a82db9014",
   "content_type": "application/pdf"
+ },
+ {
+  "id": "plan_ba_akad_inf",
+  "url": "https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Berufe/AkademikerInnen/Berufsgruppen/Generische-Publikationen/2-2-Informatik.pdf?__blob=publicationFile",
+  "asked_utc": "2026-12-26T12:40:48+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/plan_ba_akad_inf.pdf",
+  "bytes": 481938,
+  "sha256": "efdf8e5aceedb1ec33f11389e0e8a476e5112b048947b885550cd9234f056f4e",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "plan_ba_ikt",
+  "url": "https://www.arbeitsagentur.de/datei/der-arbeitsmarkt-fuer-ikt-berufe-im-kontext-der-transformation_ba053543.pdf",
+  "asked_utc": "2026-12-26T12:40:48+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/plan_ba_ikt.pdf",
+  "bytes": 593597,
+  "sha256": "530196d4de9c91e7862ea75ad8c125c001a94c6baa21de6ca5926f3f73f40885",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "plan_iab_fb2325",
+  "url": "https://doku.iab.de/forschungsbericht/2025/fb2325.pdf",
+  "asked_utc": "2026-12-26T12:40:48+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/plan_iab_fb2325.pdf",
+  "bytes": 1930890,
+  "sha256": "7e3883da5e2f1718fed630aff6c3b9b6474636b99f9db2dc433fd99f57376866",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "plan_iab_forum",
+  "url": "https://iab-forum.de/ki-als-jobkiller-fuer-berufseinsteiger-entwarnung-mit-vorbehalt/",
+  "asked_utc": "2026-12-26T12:40:48+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/plan_iab_forum.html",
+  "bytes": 262282,
+  "sha256": "395abfe347e4727d3c6873dc9c0552d8e45d577e0316fafabf8c10aefd1a630d",
+  "content_type": "text/html; charset=UTF-8"
+ },
+ {
+  "id": "plan_iab_kb0524",
+  "url": "https://doku.iab.de/kurzber/2024/kb2024-05.pdf",
+  "asked_utc": "2026-12-26T12:40:58+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/plan_iab_kb0524.pdf",
+  "bytes": 448747,
+  "sha256": "9ed19e374be648c31d435b88fdad30e7ebdd393f7eac2e537029354989f916e4",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "plan_ba_subpot",
+  "url": "https://statistik.arbeitsagentur.de/DE/Statischer-Content/Grundlagen/Methodik-Qualitaet/Methodische-Hinweise/uebergreifend-MethHinweise/IAB-Substituierbarkeitspotenzial-meth-Hinweise.html",
+  "asked_utc": "2026-12-26T12:43:36+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/plan_ba_subpot.html",
+  "bytes": 445345,
+  "sha256": "aa202872e762166483fa958f3f49efc1747243e31b85c1983447228a9ca90e2a",
+  "content_type": "text/html;charset=utf-8"
+ },
+ {
+  "id": "jobs_qube_bhg19_w9",
+  "url": "https://www.bibb.de/dokumente/pdf/BHG-Dossier_W9_19_Informatik-,%20Informations-%20und%20Kommunikationstechnologieberufe.pdf",
+  "asked_utc": "2026-12-26T13:14:18+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/jobs_qube_bhg19_w9.pdf",
+  "bytes": 419871,
+  "sha256": "901b95fa041872a65825baae46c0666ab6a218dda55fb213a5d1613cebb18c6e",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "jobs_qube_bhg09_w9",
+  "url": "https://www.bibb.de/dokumente/pdf/BHG-Dossier_W9_9_Mechatronik-,%20Energie-%20und%20Elektroberufe.pdf",
+  "asked_utc": "2026-12-26T13:14:30+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/jobs_qube_bhg09_w9.pdf",
+  "bytes": 428009,
+  "sha256": "923fd515c968892cad10157d78a63bc5dabfb4f65f8bf6b127288c0b0e981cde",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "jobs_qube_w9_page",
+  "url": "https://www.bibb.de/de/230504.php",
+  "asked_utc": "2026-12-26T13:14:42+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/jobs_qube_w9_page.html",
+  "bytes": 50100,
+  "sha256": "3a5f3f20ba97422d7b9c836891d0f95738fa1356e557d7776f710514d87e10ca",
+  "content_type": "text/html; charset=UTF-8"
+ },
+ {
+  "id": "jobs_ba_ikt_2026",
+  "url": "https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Berufe/Generische-Publikationen/AM-kompakt-IKT.pdf?__blob=publicationFile",
+  "asked_utc": "2026-12-26T13:14:55+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/jobs_ba_ikt_2026.pdf",
+  "bytes": 697840,
+  "sha256": "130c5845a18a911caaa109bc09a6da77f3e72343303b6cc164da93b94bd19ece",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "jobs_iab_ai_scenario",
+  "url": "https://doku.iab.de/forschungsbericht/2025/fb2325.pdf",
+  "asked_utc": "2026-12-26T13:16:48+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/jobs_iab_ai_scenario.pdf",
+  "bytes": 1930890,
+  "sha256": "7e3883da5e2f1718fed630aff6c3b9b6474636b99f9db2dc433fd99f57376866",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "mobility_kmk_page",
+  "url": "https://www.kmk.org/downloads-dokumente/statistik/hochschulstatistik/die-mobilitaet-der-studienanfaenger-und-studierenden.html",
+  "asked_utc": "2026-12-26T13:32:43+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/mobility_kmk_page.html",
+  "bytes": 54708,
+  "sha256": "26d7d90cda59f387c5e3df47378217ebf9aa2a88110b7cdf87c26077e29fb55c",
+  "content_type": "text/html; charset=utf-8"
+ },
+ {
+  "id": "mobility_survey_1",
+  "url": "https://www.forschung-und-lehre.de/lehre/haelfte-der-internationalen-studierenden-will-karriere-in-deutschland-7268",
+  "asked_utc": "2026-12-26T13:33:48+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/mobility_survey_1.html",
+  "bytes": 37588,
+  "sha256": "7ee1f4f827acc7c1f20520760d26a3463d6d89e3c85f91b229ed12c0c0189a41",
+  "content_type": "text/html; charset=utf-8"
+ },
+ {
+  "id": "mobility_survey_2",
+  "url": "https://www.daad.de/de/pressemitteilungen/2025/deutschland-bevorzugtes-ziel-fuer-internationale-studierende-starkes-interesse-deutscher-studierender-am-auslandsstudium/",
+  "asked_utc": "2026-12-26T13:34:01+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/mobility_survey_2.html",
+  "bytes": 28820,
+  "sha256": "5943f8ba17f5cabebc1390cb96c1cc6f5b9cf14c24c7cb7c0931426172c42ebb",
+  "content_type": "text/html; charset=UTF-8"
+ },
+ {
+  "id": "jobs_qube_bhg17_w9",
+  "url": "https://www.bibb.de/dokumente/pdf/BHG-Dossier_W9_17_Mathematik-,%20Biologie-,%20Chemie-%20und%20Physikberufe.pdf",
+  "asked_utc": "2026-12-26T13:40:43+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/jobs_qube_bhg17_w9.pdf",
+  "bytes": 430679,
+  "sha256": "e0933284f8d13da4ab9b0d8a395db42f954faaf84c6184b08919031e618d3d42",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "jobs_qube_bhg08_w9",
+  "url": "https://www.bibb.de/dokumente/pdf/BHG-Dossier_W9_8_Maschinen-%20und%20Fahrzeugtechnikberufe.pdf",
+  "asked_utc": "2026-12-26T13:40:55+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/jobs_qube_bhg08_w9.pdf",
+  "bytes": 426405,
+  "sha256": "83e1d5e1f296dd45ce0d20814afd99def824079f711bfb11434f5ebc94f5e392",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "jobs_qube_bhg37_w9",
+  "url": "https://www.bibb.de/dokumente/pdf/BHG-Dossier_W9_37_Darstellende%20und%20unterhaltende%20Berufe.pdf",
+  "asked_utc": "2026-12-26T13:41:07+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/jobs_qube_bhg37_w9.pdf",
+  "bytes": 437368,
+  "sha256": "d9ff61f3254666927ece3ca087ca8f0336c9130e9f7843e9a7dc946dd64c4e94",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "jobs_qube_bhg10_w9",
+  "url": "https://www.bibb.de/dokumente/pdf/BHG-Dossier_W9_10_Technische%20Forschungs-,%20Entwicklungs-,%20Konstruktions-%20und%20Produktionssteuerungsberufe.pdf",
+  "asked_utc": "2026-12-26T13:41:18+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/jobs_qube_bhg10_w9.pdf",
+  "bytes": 429080,
+  "sha256": "8d527dd745964f13270730977f5ba09877135e2c6bc3a69f6bd578c35732ced6",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "jobs_qube_bhg06_w9",
+  "url": "https://www.bibb.de/dokumente/pdf/BHG-Dossier_W9_6_Papier-%20und%20Druckberufe,%20technische%20Mediengestaltung.pdf",
+  "asked_utc": "2026-12-26T13:41:30+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/jobs_qube_bhg06_w9.pdf",
+  "bytes": 431364,
+  "sha256": "14da8516ac2ddaeaa6e2cc24838827bcd054842930591aacc8123b721fe731a3",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "jobs_qube_bhg35_w9",
+  "url": "https://www.bibb.de/dokumente/pdf/BHG-Dossier_W9_35_Werbung,%20Marketing,%20kaufm%c3%a4nnische%20und%20redaktionelle%20Medienberufe.pdf",
+  "asked_utc": "2026-12-26T13:41:42+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/jobs_qube_bhg35_w9.pdf",
+  "bytes": 416951,
+  "sha256": "7cdcc6ac9bdf457e6601a0bf1fbc688d181f828735be56a625b062b6456d211b",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "hb_albsig_inf_ma",
+  "url": "https://www.hs-albsig.de/fileadmin/user_upload/hsas/02_organisationseinheiten/fakultaet-inf/downloads/dokumente/2026-03-24-Modulhandbuch_INF_Master_SS2026.pdf",
+  "asked_utc": "2026-12-26T13:45:32+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/hb_albsig_inf_ma.pdf",
+  "bytes": 3212875,
+  "sha256": "a50d5a85b7265e65bd0c5f409addcd2b13307afb0ce56dc13c06bf493821b724",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "hb_htw_bui_ma",
+  "url": "https://www.htw-berlin.de/fileadmin/HTW/Zentral/Rechtsstelle/Amtliche_Mitteilungsblaetter/2024/07_24.pdf",
+  "asked_utc": "2026-12-26T13:45:44+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/hb_htw_bui_ma.pdf",
+  "bytes": 386715,
+  "sha256": "e78faa42a648fb2933f667c411af2f4f53c19fd9e27fe501031f70fe7549a0c4",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "hb_weimar_de_page",
+  "url": "https://www.uni-weimar.de/en/civil-engineering/studies/master-degree-programmes/digital-engineering/course-of-study",
+  "asked_utc": "2026-12-26T13:45:56+00:00",
+  "status": "error",
+  "error": "HTTP 404"
+ },
+ {
+  "id": "hb_ham_de_page",
+  "url": "https://www.fham.de/studiengaenge/master/digital-engineering/",
+  "asked_utc": "2026-12-26T13:46:08+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/hb_ham_de_page.html",
+  "bytes": 2040613,
+  "sha256": "81ea2392faf47b23d041d443f13ac73beef8954ec3fb7a6c9aa65b857cc38d60",
+  "content_type": "text/html; charset=UTF-8"
+ },
+ {
+  "id": "hb_weimar_de_page",
+  "url": "https://www.uni-weimar.de/en/civil-and-environmental-engineering/studies/master-degree-programmes/digital-engineering/course-of-study/",
+  "asked_utc": "2026-12-26T13:46:32+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/hb_weimar_de_page.html",
+  "bytes": 54649,
+  "sha256": "6ae53a80b8933e4d71649d62921c72fdc933cd1891c861821bcd7aa2c52a5578",
+  "content_type": "text/html; charset=utf-8"
+ },
+ {
+  "id": "hb_weimar_de_ma",
+  "url": "https://www.uni-weimar.de/fileadmin/user/fak/bauing/hauptseiten/bauing/studium/Masterstudiengaenge/Digital_Engineering/2026-10-06_ModulkatalogDigitalEngineering.pdf",
+  "asked_utc": "2026-12-26T13:46:56+00:00",
+  "status": "downloaded",
+  "file": "data/raw/joint_refs/hb_weimar_de_ma.pdf",
+  "bytes": 370863,
+  "sha256": "a666da3b67ce62679df08ed326f4bde881d2c056a292081f4159fc6d7352c2a0",
+  "content_type": "application/pdf"
  }
 ]

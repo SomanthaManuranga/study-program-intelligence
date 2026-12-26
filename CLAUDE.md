@@ -186,7 +186,12 @@ counts, electives chosen teachable-first; funnel_final.py, docs/criteria_funnel_
 data science bachelor (only passer of the first 20; 20.3 first-years, 17.4 new to OTH, 55-79 % overlap, 35-75 ECTS new
 teaching by existing lecturers, no lab), recommended by decision.rule.one but narrow (fails at cohort 25, with the
 size reading, strict marking or electives as listed). Reasoning for the supervisor: docs/funnel_reasoning.md.
-FINAL ANALYSIS (branch soma/simplified; docs/criteria_final_analysis.md, docs/final_analysis_result.md, joint/final.py, joint/embedding_check.py,
+PROGRAMME DECISION (branch soma/simplified, folder programme_decision/: RULES.md, run.py, students.py, RESULT.md, results/): the NEWEST analysis;
+four yes/no rules, then students new to OTH (50 %) and future jobs (50 %, forecast of 2026). No clear winner: Business Analytics & AI MA 3.36, Digital
+Engineering MA 3.30, Informatik BA 3.25, Technische Informatik BA 3.19, Visual Computing MA 3.17; IT-Sicherheit BA 2.81 (place 11). Technische
+Informatik BA, Visual Computing MA and Elektromobilität und autonomes Fahren BA keep the rules in every combination, the first three do not. Open: Soma
+chooses from the shortlist, or asks the supervisor; then the report. Not in the report, slides or dashboard yet.
+Earlier: FINAL ANALYSIS (branch soma/simplified; docs/criteria_final_analysis.md, docs/final_analysis_result.md, joint/final.py, joint/embedding_check.py,
 results/final/): CLOSED, the report is written from results/final/numbers.json only. IT-Sicherheit BA first (3.89), in 15 of 18 single changes and
 85.0 % of 320 combinations: recommended by the 80 % rule. To be stated in the report: the test with a second language model is not passed, the first
 place falls to 65 % with student errors of 25 %, and two changed marks would put Business Analytics & Data Science BA first. Open: Soma and the second

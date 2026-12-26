@@ -1,0 +1,1401 @@
+weight of students,students,jobs,comparison,credits,electives,first,not compared and above the first
+0.3,main,main,lenient,content,teachable first,Informatik BA,
+0.3,main,main,lenient,content,proportional,Informatik BA,
+0.3,main,main,lenient,size,teachable first,Technische Informatik BA,Computational Science BA; Computational Science MA
+0.3,main,main,lenient,size,proportional,Technische Informatik BA,Computational Science BA; Computational Science MA
+0.3,main,main,strict,content,teachable first,Informatik BA,
+0.3,main,main,strict,content,proportional,Informatik BA,
+0.3,main,main,strict,size,teachable first,Technische Informatik BA,Computational Science BA; Computational Science MA
+0.3,main,main,strict,size,proportional,Technische Informatik BA,Computational Science BA; Computational Science MA
+0.3,main,growth only,lenient,content,teachable first,Informatik BA,
+0.3,main,growth only,lenient,content,proportional,Informatik BA,
+0.3,main,growth only,lenient,size,teachable first,Technische Informatik BA,
+0.3,main,growth only,lenient,size,proportional,Technische Informatik BA,
+0.3,main,growth only,strict,content,teachable first,Informatik BA,
+0.3,main,growth only,strict,content,proportional,Informatik BA,
+0.3,main,growth only,strict,size,teachable first,Technische Informatik BA,
+0.3,main,growth only,strict,size,proportional,Technische Informatik BA,
+0.3,main,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,main,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,main,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,main,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,main,hard to hire only,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,main,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,main,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,main,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,main,AI case B: software falls by 20 %,lenient,content,teachable first,Digital Engineering MA,
+0.3,main,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.3,main,AI case B: software falls by 20 %,lenient,size,teachable first,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,main,AI case B: software falls by 20 %,lenient,size,proportional,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,main,AI case B: software falls by 20 %,strict,content,teachable first,Digital Engineering MA,
+0.3,main,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.3,main,AI case B: software falls by 20 %,strict,size,teachable first,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,main,AI case B: software falls by 20 %,strict,size,proportional,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,main,AI case C: no IT occupation grows,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,main,AI case C: no IT occupation grows,lenient,content,proportional,Business Analytics & AI MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,main,AI case C: no IT occupation grows,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,main,AI case C: no IT occupation grows,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,main,AI case C: no IT occupation grows,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,main,AI case C: no IT occupation grows,strict,content,proportional,Business Analytics & AI MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,main,AI case C: no IT occupation grows,strict,size,teachable first,Systems Engineering BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,main,AI case C: no IT occupation grows,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,no trend,main,lenient,content,teachable first,Digital Engineering MA,
+0.3,no trend,main,lenient,content,proportional,Informatik BA,
+0.3,no trend,main,lenient,size,teachable first,Technische Informatik BA,Computational Science BA; Computational Science MA
+0.3,no trend,main,lenient,size,proportional,Technische Informatik BA,Computational Science BA; Computational Science MA
+0.3,no trend,main,strict,content,teachable first,Digital Engineering MA,
+0.3,no trend,main,strict,content,proportional,Informatik BA,
+0.3,no trend,main,strict,size,teachable first,Technische Informatik BA,Computational Science BA; Computational Science MA
+0.3,no trend,main,strict,size,proportional,Technische Informatik BA,Computational Science BA; Computational Science MA
+0.3,no trend,growth only,lenient,content,teachable first,Informatik BA,
+0.3,no trend,growth only,lenient,content,proportional,Informatik BA,
+0.3,no trend,growth only,lenient,size,teachable first,Technische Informatik BA,
+0.3,no trend,growth only,lenient,size,proportional,Technische Informatik BA,
+0.3,no trend,growth only,strict,content,teachable first,Informatik BA,
+0.3,no trend,growth only,strict,content,proportional,Informatik BA,
+0.3,no trend,growth only,strict,size,teachable first,Technische Informatik BA,
+0.3,no trend,growth only,strict,size,proportional,Technische Informatik BA,
+0.3,no trend,hard to hire only,lenient,content,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,no trend,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,no trend,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,no trend,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,no trend,hard to hire only,strict,content,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,no trend,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,no trend,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,no trend,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,no trend,AI case B: software falls by 20 %,lenient,content,teachable first,Digital Engineering MA,
+0.3,no trend,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.3,no trend,AI case B: software falls by 20 %,lenient,size,teachable first,Robotik und Automatisierung BA,Computational Science BA; Computational Science MA
+0.3,no trend,AI case B: software falls by 20 %,lenient,size,proportional,Robotik und Automatisierung BA,Computational Science BA; Computational Science MA
+0.3,no trend,AI case B: software falls by 20 %,strict,content,teachable first,Digital Engineering MA,
+0.3,no trend,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.3,no trend,AI case B: software falls by 20 %,strict,size,teachable first,Robotik und Automatisierung BA,Computational Science BA; Computational Science MA
+0.3,no trend,AI case B: software falls by 20 %,strict,size,proportional,Robotik und Automatisierung BA,Computational Science BA; Computational Science MA
+0.3,no trend,AI case C: no IT occupation grows,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.3,no trend,AI case C: no IT occupation grows,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,no trend,AI case C: no IT occupation grows,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,no trend,AI case C: no IT occupation grows,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,no trend,AI case C: no IT occupation grows,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.3,no trend,AI case C: no IT occupation grows,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,no trend,AI case C: no IT occupation grows,strict,size,teachable first,Systems Engineering BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.3,no trend,AI case C: no IT occupation grows,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,full trend,main,lenient,content,teachable first,Informatik BA,Computational Science MA
+0.3,full trend,main,lenient,content,proportional,Informatik BA,Computational Science MA
+0.3,full trend,main,lenient,size,teachable first,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,full trend,main,lenient,size,proportional,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,full trend,main,strict,content,teachable first,Informatik BA,Computational Science MA
+0.3,full trend,main,strict,content,proportional,Informatik BA,Computational Science MA
+0.3,full trend,main,strict,size,teachable first,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,full trend,main,strict,size,proportional,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,full trend,growth only,lenient,content,teachable first,Informatik BA,
+0.3,full trend,growth only,lenient,content,proportional,Informatik BA,
+0.3,full trend,growth only,lenient,size,teachable first,Visual Computing MA,
+0.3,full trend,growth only,lenient,size,proportional,Visual Computing MA,
+0.3,full trend,growth only,strict,content,teachable first,Informatik BA,
+0.3,full trend,growth only,strict,content,proportional,Informatik BA,
+0.3,full trend,growth only,strict,size,teachable first,Visual Computing MA,
+0.3,full trend,growth only,strict,size,proportional,Visual Computing MA,
+0.3,full trend,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,full trend,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,full trend,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,full trend,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,full trend,hard to hire only,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,full trend,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,full trend,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,full trend,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,full trend,AI case B: software falls by 20 %,lenient,content,teachable first,Business Analytics & AI MA,Computational Science MA
+0.3,full trend,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.3,full trend,AI case B: software falls by 20 %,lenient,size,teachable first,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,full trend,AI case B: software falls by 20 %,lenient,size,proportional,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,full trend,AI case B: software falls by 20 %,strict,content,teachable first,Business Analytics & AI MA,Computational Science MA
+0.3,full trend,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.3,full trend,AI case B: software falls by 20 %,strict,size,teachable first,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,full trend,AI case B: software falls by 20 %,strict,size,proportional,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,full trend,AI case C: no IT occupation grows,lenient,content,teachable first,Business Analytics & AI MA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,full trend,AI case C: no IT occupation grows,lenient,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,full trend,AI case C: no IT occupation grows,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,full trend,AI case C: no IT occupation grows,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,full trend,AI case C: no IT occupation grows,strict,content,teachable first,Business Analytics & AI MA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,full trend,AI case C: no IT occupation grows,strict,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,full trend,AI case C: no IT occupation grows,strict,size,teachable first,Systems Engineering BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,full trend,AI case C: no IT occupation grows,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,German students only,main,lenient,content,teachable first,Digital Engineering MA,
+0.3,German students only,main,lenient,content,proportional,Informatik BA,
+0.3,German students only,main,lenient,size,teachable first,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,German students only,main,lenient,size,proportional,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,German students only,main,strict,content,teachable first,Digital Engineering MA,
+0.3,German students only,main,strict,content,proportional,Informatik BA,
+0.3,German students only,main,strict,size,teachable first,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,German students only,main,strict,size,proportional,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,German students only,growth only,lenient,content,teachable first,Informatik BA,
+0.3,German students only,growth only,lenient,content,proportional,Informatik BA,
+0.3,German students only,growth only,lenient,size,teachable first,Visual Computing MA,
+0.3,German students only,growth only,lenient,size,proportional,Visual Computing MA,
+0.3,German students only,growth only,strict,content,teachable first,Informatik BA,
+0.3,German students only,growth only,strict,content,proportional,Informatik BA,
+0.3,German students only,growth only,strict,size,teachable first,Visual Computing MA,
+0.3,German students only,growth only,strict,size,proportional,Visual Computing MA,
+0.3,German students only,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,German students only,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,German students only,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,German students only,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,German students only,hard to hire only,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,German students only,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,German students only,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,German students only,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,German students only,AI case B: software falls by 20 %,lenient,content,teachable first,Digital Engineering MA,
+0.3,German students only,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.3,German students only,AI case B: software falls by 20 %,lenient,size,teachable first,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,German students only,AI case B: software falls by 20 %,lenient,size,proportional,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,German students only,AI case B: software falls by 20 %,strict,content,teachable first,Digital Engineering MA,
+0.3,German students only,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.3,German students only,AI case B: software falls by 20 %,strict,size,teachable first,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,German students only,AI case B: software falls by 20 %,strict,size,proportional,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,German students only,AI case C: no IT occupation grows,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,German students only,AI case C: no IT occupation grows,lenient,content,proportional,Business Analytics & AI MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,German students only,AI case C: no IT occupation grows,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,German students only,AI case C: no IT occupation grows,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,German students only,AI case C: no IT occupation grows,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,German students only,AI case C: no IT occupation grows,strict,content,proportional,Business Analytics & AI MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,German students only,AI case C: no IT occupation grows,strict,size,teachable first,Systems Engineering BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,German students only,AI case C: no IT occupation grows,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,half of the internationals,main,lenient,content,teachable first,Informatik BA,
+0.3,half of the internationals,main,lenient,content,proportional,Informatik BA,
+0.3,half of the internationals,main,lenient,size,teachable first,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,half of the internationals,main,lenient,size,proportional,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,half of the internationals,main,strict,content,teachable first,Informatik BA,
+0.3,half of the internationals,main,strict,content,proportional,Informatik BA,
+0.3,half of the internationals,main,strict,size,teachable first,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,half of the internationals,main,strict,size,proportional,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,half of the internationals,growth only,lenient,content,teachable first,Informatik BA,
+0.3,half of the internationals,growth only,lenient,content,proportional,Informatik BA,
+0.3,half of the internationals,growth only,lenient,size,teachable first,Technische Informatik BA,
+0.3,half of the internationals,growth only,lenient,size,proportional,Technische Informatik BA,
+0.3,half of the internationals,growth only,strict,content,teachable first,Informatik BA,
+0.3,half of the internationals,growth only,strict,content,proportional,Informatik BA,
+0.3,half of the internationals,growth only,strict,size,teachable first,Technische Informatik BA,
+0.3,half of the internationals,growth only,strict,size,proportional,Technische Informatik BA,
+0.3,half of the internationals,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,half of the internationals,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,half of the internationals,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,half of the internationals,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,half of the internationals,hard to hire only,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,half of the internationals,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,half of the internationals,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,half of the internationals,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,half of the internationals,AI case B: software falls by 20 %,lenient,content,teachable first,Digital Engineering MA,
+0.3,half of the internationals,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.3,half of the internationals,AI case B: software falls by 20 %,lenient,size,teachable first,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,half of the internationals,AI case B: software falls by 20 %,lenient,size,proportional,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,half of the internationals,AI case B: software falls by 20 %,strict,content,teachable first,Digital Engineering MA,
+0.3,half of the internationals,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.3,half of the internationals,AI case B: software falls by 20 %,strict,size,teachable first,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,half of the internationals,AI case B: software falls by 20 %,strict,size,proportional,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,half of the internationals,AI case C: no IT occupation grows,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,half of the internationals,AI case C: no IT occupation grows,lenient,content,proportional,Business Analytics & AI MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,half of the internationals,AI case C: no IT occupation grows,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,half of the internationals,AI case C: no IT occupation grows,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,half of the internationals,AI case C: no IT occupation grows,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,half of the internationals,AI case C: no IT occupation grows,strict,content,proportional,Business Analytics & AI MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,half of the internationals,AI case C: no IT occupation grows,strict,size,teachable first,Systems Engineering BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,half of the internationals,AI case C: no IT occupation grows,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,internationals as in Weiden,main,lenient,content,teachable first,Informatik BA,
+0.3,internationals as in Weiden,main,lenient,content,proportional,Informatik BA,
+0.3,internationals as in Weiden,main,lenient,size,teachable first,Technische Informatik BA,Computational Science MA
+0.3,internationals as in Weiden,main,lenient,size,proportional,Technische Informatik BA,Computational Science MA
+0.3,internationals as in Weiden,main,strict,content,teachable first,Informatik BA,
+0.3,internationals as in Weiden,main,strict,content,proportional,Informatik BA,
+0.3,internationals as in Weiden,main,strict,size,teachable first,Technische Informatik BA,Computational Science MA
+0.3,internationals as in Weiden,main,strict,size,proportional,Technische Informatik BA,Computational Science MA
+0.3,internationals as in Weiden,growth only,lenient,content,teachable first,Informatik BA,
+0.3,internationals as in Weiden,growth only,lenient,content,proportional,Informatik BA,
+0.3,internationals as in Weiden,growth only,lenient,size,teachable first,Technische Informatik BA,
+0.3,internationals as in Weiden,growth only,lenient,size,proportional,Technische Informatik BA,
+0.3,internationals as in Weiden,growth only,strict,content,teachable first,Informatik BA,
+0.3,internationals as in Weiden,growth only,strict,content,proportional,Informatik BA,
+0.3,internationals as in Weiden,growth only,strict,size,teachable first,Technische Informatik BA,
+0.3,internationals as in Weiden,growth only,strict,size,proportional,Technische Informatik BA,
+0.3,internationals as in Weiden,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,internationals as in Weiden,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,internationals as in Weiden,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,internationals as in Weiden,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,internationals as in Weiden,hard to hire only,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,internationals as in Weiden,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,internationals as in Weiden,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,internationals as in Weiden,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,internationals as in Weiden,AI case B: software falls by 20 %,lenient,content,teachable first,Digital Engineering MA,Computational Science MA
+0.3,internationals as in Weiden,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.3,internationals as in Weiden,AI case B: software falls by 20 %,lenient,size,teachable first,Robotik und Automatisierung BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,internationals as in Weiden,AI case B: software falls by 20 %,lenient,size,proportional,Robotik und Automatisierung BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,internationals as in Weiden,AI case B: software falls by 20 %,strict,content,teachable first,Digital Engineering MA,Computational Science MA
+0.3,internationals as in Weiden,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.3,internationals as in Weiden,AI case B: software falls by 20 %,strict,size,teachable first,Robotik und Automatisierung BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,internationals as in Weiden,AI case B: software falls by 20 %,strict,size,proportional,Robotik und Automatisierung BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,internationals as in Weiden,AI case C: no IT occupation grows,lenient,content,teachable first,Business Analytics & AI MA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,internationals as in Weiden,AI case C: no IT occupation grows,lenient,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,internationals as in Weiden,AI case C: no IT occupation grows,lenient,size,teachable first,Technische Informatik BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,internationals as in Weiden,AI case C: no IT occupation grows,lenient,size,proportional,Technische Informatik BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,internationals as in Weiden,AI case C: no IT occupation grows,strict,content,teachable first,Business Analytics & AI MA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,internationals as in Weiden,AI case C: no IT occupation grows,strict,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,internationals as in Weiden,AI case C: no IT occupation grows,strict,size,teachable first,Systems Engineering BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,internationals as in Weiden,AI case C: no IT occupation grows,strict,size,proportional,Technische Informatik BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.3,internationals as in the last analysis,main,lenient,content,teachable first,Informatik BA,
+0.3,internationals as in the last analysis,main,lenient,content,proportional,Informatik BA,
+0.3,internationals as in the last analysis,main,lenient,size,teachable first,Technische Informatik BA,Computational Science BA
+0.3,internationals as in the last analysis,main,lenient,size,proportional,Technische Informatik BA,Computational Science BA
+0.3,internationals as in the last analysis,main,strict,content,teachable first,Informatik BA,
+0.3,internationals as in the last analysis,main,strict,content,proportional,Informatik BA,
+0.3,internationals as in the last analysis,main,strict,size,teachable first,Technische Informatik BA,Computational Science BA
+0.3,internationals as in the last analysis,main,strict,size,proportional,Technische Informatik BA,Computational Science BA
+0.3,internationals as in the last analysis,growth only,lenient,content,teachable first,Informatik BA,
+0.3,internationals as in the last analysis,growth only,lenient,content,proportional,Informatik BA,
+0.3,internationals as in the last analysis,growth only,lenient,size,teachable first,Technische Informatik BA,
+0.3,internationals as in the last analysis,growth only,lenient,size,proportional,Technische Informatik BA,
+0.3,internationals as in the last analysis,growth only,strict,content,teachable first,Informatik BA,
+0.3,internationals as in the last analysis,growth only,strict,content,proportional,Informatik BA,
+0.3,internationals as in the last analysis,growth only,strict,size,teachable first,Technische Informatik BA,
+0.3,internationals as in the last analysis,growth only,strict,size,proportional,Technische Informatik BA,
+0.3,internationals as in the last analysis,hard to hire only,lenient,content,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,internationals as in the last analysis,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,internationals as in the last analysis,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,internationals as in the last analysis,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,internationals as in the last analysis,hard to hire only,strict,content,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,internationals as in the last analysis,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,internationals as in the last analysis,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,internationals as in the last analysis,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.3,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,content,teachable first,Digital Engineering MA,
+0.3,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,content,proportional,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.3,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,size,teachable first,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.3,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,size,proportional,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.3,internationals as in the last analysis,AI case B: software falls by 20 %,strict,content,teachable first,Digital Engineering MA,
+0.3,internationals as in the last analysis,AI case B: software falls by 20 %,strict,content,proportional,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.3,internationals as in the last analysis,AI case B: software falls by 20 %,strict,size,teachable first,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.3,internationals as in the last analysis,AI case B: software falls by 20 %,strict,size,proportional,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.3,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,content,teachable first,Systems Engineering BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.3,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.3,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.3,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.3,internationals as in the last analysis,AI case C: no IT occupation grows,strict,content,teachable first,Systems Engineering BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.3,internationals as in the last analysis,AI case C: no IT occupation grows,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.3,internationals as in the last analysis,AI case C: no IT occupation grows,strict,size,teachable first,Systems Engineering BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.3,internationals as in the last analysis,AI case C: no IT occupation grows,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.4,main,main,lenient,content,teachable first,Business Analytics & AI MA,
+0.4,main,main,lenient,content,proportional,Business Analytics & AI MA,
+0.4,main,main,lenient,size,teachable first,Technische Informatik BA,Computational Science MA
+0.4,main,main,lenient,size,proportional,Technische Informatik BA,Computational Science MA
+0.4,main,main,strict,content,teachable first,Business Analytics & AI MA,
+0.4,main,main,strict,content,proportional,Business Analytics & AI MA,
+0.4,main,main,strict,size,teachable first,Technische Informatik BA,Computational Science MA
+0.4,main,main,strict,size,proportional,Technische Informatik BA,Computational Science MA
+0.4,main,growth only,lenient,content,teachable first,Informatik BA,
+0.4,main,growth only,lenient,content,proportional,Informatik BA,
+0.4,main,growth only,lenient,size,teachable first,Technische Informatik BA,
+0.4,main,growth only,lenient,size,proportional,Technische Informatik BA,
+0.4,main,growth only,strict,content,teachable first,Informatik BA,
+0.4,main,growth only,strict,content,proportional,Informatik BA,
+0.4,main,growth only,strict,size,teachable first,Technische Informatik BA,
+0.4,main,growth only,strict,size,proportional,Technische Informatik BA,
+0.4,main,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,main,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,main,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,main,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,main,hard to hire only,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,main,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,main,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,main,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,main,AI case B: software falls by 20 %,lenient,content,teachable first,Digital Engineering MA,
+0.4,main,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.4,main,AI case B: software falls by 20 %,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,main,AI case B: software falls by 20 %,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,main,AI case B: software falls by 20 %,strict,content,teachable first,Digital Engineering MA,
+0.4,main,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.4,main,AI case B: software falls by 20 %,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,main,AI case B: software falls by 20 %,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,main,AI case C: no IT occupation grows,lenient,content,teachable first,Digital Engineering MA,Computational Science BA; Computational Science MA
+0.4,main,AI case C: no IT occupation grows,lenient,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.4,main,AI case C: no IT occupation grows,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,main,AI case C: no IT occupation grows,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,main,AI case C: no IT occupation grows,strict,content,teachable first,Digital Engineering MA,Computational Science BA; Computational Science MA
+0.4,main,AI case C: no IT occupation grows,strict,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.4,main,AI case C: no IT occupation grows,strict,size,teachable first,Systems Engineering BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.4,main,AI case C: no IT occupation grows,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,no trend,main,lenient,content,teachable first,Digital Engineering MA,
+0.4,no trend,main,lenient,content,proportional,Informatik BA,
+0.4,no trend,main,lenient,size,teachable first,Technische Informatik BA,Computational Science MA
+0.4,no trend,main,lenient,size,proportional,Technische Informatik BA,Computational Science MA
+0.4,no trend,main,strict,content,teachable first,Digital Engineering MA,
+0.4,no trend,main,strict,content,proportional,Informatik BA,
+0.4,no trend,main,strict,size,teachable first,Technische Informatik BA,Computational Science MA
+0.4,no trend,main,strict,size,proportional,Technische Informatik BA,Computational Science MA
+0.4,no trend,growth only,lenient,content,teachable first,Informatik BA,
+0.4,no trend,growth only,lenient,content,proportional,Informatik BA,
+0.4,no trend,growth only,lenient,size,teachable first,Technische Informatik BA,
+0.4,no trend,growth only,lenient,size,proportional,Technische Informatik BA,
+0.4,no trend,growth only,strict,content,teachable first,Informatik BA,
+0.4,no trend,growth only,strict,content,proportional,Informatik BA,
+0.4,no trend,growth only,strict,size,teachable first,Technische Informatik BA,
+0.4,no trend,growth only,strict,size,proportional,Technische Informatik BA,
+0.4,no trend,hard to hire only,lenient,content,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,no trend,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,no trend,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,no trend,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,no trend,hard to hire only,strict,content,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,no trend,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,no trend,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,no trend,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,no trend,AI case B: software falls by 20 %,lenient,content,teachable first,Digital Engineering MA,
+0.4,no trend,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.4,no trend,AI case B: software falls by 20 %,lenient,size,teachable first,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science MA
+0.4,no trend,AI case B: software falls by 20 %,lenient,size,proportional,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science MA
+0.4,no trend,AI case B: software falls by 20 %,strict,content,teachable first,Digital Engineering MA,
+0.4,no trend,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.4,no trend,AI case B: software falls by 20 %,strict,size,teachable first,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science MA
+0.4,no trend,AI case B: software falls by 20 %,strict,size,proportional,Robotik und Automatisierung BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science MA
+0.4,no trend,AI case C: no IT occupation grows,lenient,content,teachable first,Film BA,Computational Science BA; Computational Science MA
+0.4,no trend,AI case C: no IT occupation grows,lenient,content,proportional,Film BA,Computational Science BA; Computational Science MA
+0.4,no trend,AI case C: no IT occupation grows,lenient,size,teachable first,Film BA,Computational Science BA; Computational Science MA
+0.4,no trend,AI case C: no IT occupation grows,lenient,size,proportional,Film BA,Computational Science BA; Computational Science MA
+0.4,no trend,AI case C: no IT occupation grows,strict,content,teachable first,Film BA,Computational Science BA; Computational Science MA
+0.4,no trend,AI case C: no IT occupation grows,strict,content,proportional,Film BA,Computational Science BA; Computational Science MA
+0.4,no trend,AI case C: no IT occupation grows,strict,size,teachable first,Film BA,Computational Science BA; Computational Science MA
+0.4,no trend,AI case C: no IT occupation grows,strict,size,proportional,Film BA,Computational Science BA; Computational Science MA
+0.4,full trend,main,lenient,content,teachable first,Business Analytics & AI MA,Computational Science MA
+0.4,full trend,main,lenient,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.4,full trend,main,lenient,size,teachable first,Visual Computing MA,Computational Science MA
+0.4,full trend,main,lenient,size,proportional,Visual Computing MA,Computational Science MA
+0.4,full trend,main,strict,content,teachable first,Business Analytics & AI MA,Computational Science MA
+0.4,full trend,main,strict,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.4,full trend,main,strict,size,teachable first,Visual Computing MA,Computational Science MA
+0.4,full trend,main,strict,size,proportional,Visual Computing MA,Computational Science MA
+0.4,full trend,growth only,lenient,content,teachable first,Informatik BA,
+0.4,full trend,growth only,lenient,content,proportional,Informatik BA,
+0.4,full trend,growth only,lenient,size,teachable first,Visual Computing MA,
+0.4,full trend,growth only,lenient,size,proportional,Visual Computing MA,
+0.4,full trend,growth only,strict,content,teachable first,Informatik BA,
+0.4,full trend,growth only,strict,content,proportional,Informatik BA,
+0.4,full trend,growth only,strict,size,teachable first,Visual Computing MA,
+0.4,full trend,growth only,strict,size,proportional,Visual Computing MA,
+0.4,full trend,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,full trend,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,full trend,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,full trend,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,full trend,hard to hire only,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,full trend,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,full trend,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,full trend,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,full trend,AI case B: software falls by 20 %,lenient,content,teachable first,Business Analytics & AI MA,Computational Science MA
+0.4,full trend,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.4,full trend,AI case B: software falls by 20 %,lenient,size,teachable first,Visual Computing MA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,full trend,AI case B: software falls by 20 %,lenient,size,proportional,Visual Computing MA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,full trend,AI case B: software falls by 20 %,strict,content,teachable first,Business Analytics & AI MA,Computational Science MA
+0.4,full trend,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.4,full trend,AI case B: software falls by 20 %,strict,size,teachable first,Visual Computing MA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,full trend,AI case B: software falls by 20 %,strict,size,proportional,Visual Computing MA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,full trend,AI case C: no IT occupation grows,lenient,content,teachable first,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.4,full trend,AI case C: no IT occupation grows,lenient,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.4,full trend,AI case C: no IT occupation grows,lenient,size,teachable first,Visual Computing MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,full trend,AI case C: no IT occupation grows,lenient,size,proportional,Visual Computing MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,full trend,AI case C: no IT occupation grows,strict,content,teachable first,Game Design MA,Computational Science BA; Computational Science MA
+0.4,full trend,AI case C: no IT occupation grows,strict,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.4,full trend,AI case C: no IT occupation grows,strict,size,teachable first,Visual Computing MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,full trend,AI case C: no IT occupation grows,strict,size,proportional,Visual Computing MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,German students only,main,lenient,content,teachable first,Digital Engineering MA,
+0.4,German students only,main,lenient,content,proportional,Business Analytics & AI MA,
+0.4,German students only,main,lenient,size,teachable first,Visual Computing MA,Computational Science MA
+0.4,German students only,main,lenient,size,proportional,Visual Computing MA,Computational Science MA
+0.4,German students only,main,strict,content,teachable first,Digital Engineering MA,
+0.4,German students only,main,strict,content,proportional,Business Analytics & AI MA,
+0.4,German students only,main,strict,size,teachable first,Visual Computing MA,Computational Science MA
+0.4,German students only,main,strict,size,proportional,Visual Computing MA,Computational Science MA
+0.4,German students only,growth only,lenient,content,teachable first,Informatik BA,
+0.4,German students only,growth only,lenient,content,proportional,Informatik BA,
+0.4,German students only,growth only,lenient,size,teachable first,Visual Computing MA,
+0.4,German students only,growth only,lenient,size,proportional,Visual Computing MA,
+0.4,German students only,growth only,strict,content,teachable first,Informatik BA,
+0.4,German students only,growth only,strict,content,proportional,Informatik BA,
+0.4,German students only,growth only,strict,size,teachable first,Visual Computing MA,
+0.4,German students only,growth only,strict,size,proportional,Visual Computing MA,
+0.4,German students only,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,German students only,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,German students only,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,German students only,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,German students only,hard to hire only,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,German students only,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,German students only,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,German students only,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,German students only,AI case B: software falls by 20 %,lenient,content,teachable first,Digital Engineering MA,
+0.4,German students only,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.4,German students only,AI case B: software falls by 20 %,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,German students only,AI case B: software falls by 20 %,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,German students only,AI case B: software falls by 20 %,strict,content,teachable first,Digital Engineering MA,
+0.4,German students only,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.4,German students only,AI case B: software falls by 20 %,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,German students only,AI case B: software falls by 20 %,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,German students only,AI case C: no IT occupation grows,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.4,German students only,AI case C: no IT occupation grows,lenient,content,proportional,Business Analytics & AI MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.4,German students only,AI case C: no IT occupation grows,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA; Mathematics in Data Science MA
+0.4,German students only,AI case C: no IT occupation grows,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA; Mathematics in Data Science MA
+0.4,German students only,AI case C: no IT occupation grows,strict,content,teachable first,Game Design MA,Computational Science BA; Computational Science MA
+0.4,German students only,AI case C: no IT occupation grows,strict,content,proportional,Business Analytics & AI MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.4,German students only,AI case C: no IT occupation grows,strict,size,teachable first,Systems Engineering BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.4,German students only,AI case C: no IT occupation grows,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA; Mathematics in Data Science MA
+0.4,half of the internationals,main,lenient,content,teachable first,Business Analytics & AI MA,
+0.4,half of the internationals,main,lenient,content,proportional,Business Analytics & AI MA,
+0.4,half of the internationals,main,lenient,size,teachable first,Technische Informatik BA,Computational Science MA
+0.4,half of the internationals,main,lenient,size,proportional,Technische Informatik BA,Computational Science MA
+0.4,half of the internationals,main,strict,content,teachable first,Business Analytics & AI MA,
+0.4,half of the internationals,main,strict,content,proportional,Business Analytics & AI MA,
+0.4,half of the internationals,main,strict,size,teachable first,Technische Informatik BA,Computational Science MA
+0.4,half of the internationals,main,strict,size,proportional,Technische Informatik BA,Computational Science MA
+0.4,half of the internationals,growth only,lenient,content,teachable first,Informatik BA,
+0.4,half of the internationals,growth only,lenient,content,proportional,Informatik BA,
+0.4,half of the internationals,growth only,lenient,size,teachable first,Visual Computing MA,
+0.4,half of the internationals,growth only,lenient,size,proportional,Visual Computing MA,
+0.4,half of the internationals,growth only,strict,content,teachable first,Informatik BA,
+0.4,half of the internationals,growth only,strict,content,proportional,Informatik BA,
+0.4,half of the internationals,growth only,strict,size,teachable first,Visual Computing MA,
+0.4,half of the internationals,growth only,strict,size,proportional,Visual Computing MA,
+0.4,half of the internationals,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,half of the internationals,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,half of the internationals,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,half of the internationals,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,half of the internationals,hard to hire only,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,half of the internationals,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,half of the internationals,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,half of the internationals,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,half of the internationals,AI case B: software falls by 20 %,lenient,content,teachable first,Digital Engineering MA,
+0.4,half of the internationals,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.4,half of the internationals,AI case B: software falls by 20 %,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,half of the internationals,AI case B: software falls by 20 %,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,half of the internationals,AI case B: software falls by 20 %,strict,content,teachable first,Digital Engineering MA,
+0.4,half of the internationals,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.4,half of the internationals,AI case B: software falls by 20 %,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,half of the internationals,AI case B: software falls by 20 %,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,half of the internationals,AI case C: no IT occupation grows,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.4,half of the internationals,AI case C: no IT occupation grows,lenient,content,proportional,Business Analytics & AI MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.4,half of the internationals,AI case C: no IT occupation grows,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA; Mathematics in Data Science MA
+0.4,half of the internationals,AI case C: no IT occupation grows,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA; Mathematics in Data Science MA
+0.4,half of the internationals,AI case C: no IT occupation grows,strict,content,teachable first,Game Design MA,Computational Science BA; Computational Science MA
+0.4,half of the internationals,AI case C: no IT occupation grows,strict,content,proportional,Business Analytics & AI MA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.4,half of the internationals,AI case C: no IT occupation grows,strict,size,teachable first,Systems Engineering BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.4,half of the internationals,AI case C: no IT occupation grows,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA; Mathematics in Data Science MA
+0.4,internationals as in Weiden,main,lenient,content,teachable first,Informatik BA,
+0.4,internationals as in Weiden,main,lenient,content,proportional,Informatik BA,
+0.4,internationals as in Weiden,main,lenient,size,teachable first,Technische Informatik BA,
+0.4,internationals as in Weiden,main,lenient,size,proportional,Technische Informatik BA,
+0.4,internationals as in Weiden,main,strict,content,teachable first,Informatik BA,
+0.4,internationals as in Weiden,main,strict,content,proportional,Informatik BA,
+0.4,internationals as in Weiden,main,strict,size,teachable first,Technische Informatik BA,
+0.4,internationals as in Weiden,main,strict,size,proportional,Technische Informatik BA,
+0.4,internationals as in Weiden,growth only,lenient,content,teachable first,Informatik BA,
+0.4,internationals as in Weiden,growth only,lenient,content,proportional,Informatik BA,
+0.4,internationals as in Weiden,growth only,lenient,size,teachable first,Technische Informatik BA,
+0.4,internationals as in Weiden,growth only,lenient,size,proportional,Technische Informatik BA,
+0.4,internationals as in Weiden,growth only,strict,content,teachable first,Informatik BA,
+0.4,internationals as in Weiden,growth only,strict,content,proportional,Informatik BA,
+0.4,internationals as in Weiden,growth only,strict,size,teachable first,Technische Informatik BA,
+0.4,internationals as in Weiden,growth only,strict,size,proportional,Technische Informatik BA,
+0.4,internationals as in Weiden,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,internationals as in Weiden,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,internationals as in Weiden,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,internationals as in Weiden,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,internationals as in Weiden,hard to hire only,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,internationals as in Weiden,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,internationals as in Weiden,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,internationals as in Weiden,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,internationals as in Weiden,AI case B: software falls by 20 %,lenient,content,teachable first,Business Analytics & AI MA,
+0.4,internationals as in Weiden,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.4,internationals as in Weiden,AI case B: software falls by 20 %,lenient,size,teachable first,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,internationals as in Weiden,AI case B: software falls by 20 %,lenient,size,proportional,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,internationals as in Weiden,AI case B: software falls by 20 %,strict,content,teachable first,Business Analytics & AI MA,
+0.4,internationals as in Weiden,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.4,internationals as in Weiden,AI case B: software falls by 20 %,strict,size,teachable first,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,internationals as in Weiden,AI case B: software falls by 20 %,strict,size,proportional,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,internationals as in Weiden,AI case C: no IT occupation grows,lenient,content,teachable first,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.4,internationals as in Weiden,AI case C: no IT occupation grows,lenient,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.4,internationals as in Weiden,AI case C: no IT occupation grows,lenient,size,teachable first,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,internationals as in Weiden,AI case C: no IT occupation grows,lenient,size,proportional,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,internationals as in Weiden,AI case C: no IT occupation grows,strict,content,teachable first,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.4,internationals as in Weiden,AI case C: no IT occupation grows,strict,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.4,internationals as in Weiden,AI case C: no IT occupation grows,strict,size,teachable first,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,internationals as in Weiden,AI case C: no IT occupation grows,strict,size,proportional,Technische Informatik BA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.4,internationals as in the last analysis,main,lenient,content,teachable first,Embedded Systems BA,
+0.4,internationals as in the last analysis,main,lenient,content,proportional,Informatik BA,
+0.4,internationals as in the last analysis,main,lenient,size,teachable first,Technische Informatik BA,
+0.4,internationals as in the last analysis,main,lenient,size,proportional,Technische Informatik BA,
+0.4,internationals as in the last analysis,main,strict,content,teachable first,Embedded Systems BA,
+0.4,internationals as in the last analysis,main,strict,content,proportional,Informatik BA,
+0.4,internationals as in the last analysis,main,strict,size,teachable first,Technische Informatik BA,
+0.4,internationals as in the last analysis,main,strict,size,proportional,Technische Informatik BA,
+0.4,internationals as in the last analysis,growth only,lenient,content,teachable first,Informatik BA,
+0.4,internationals as in the last analysis,growth only,lenient,content,proportional,Informatik BA,
+0.4,internationals as in the last analysis,growth only,lenient,size,teachable first,Technische Informatik BA,
+0.4,internationals as in the last analysis,growth only,lenient,size,proportional,Technische Informatik BA,
+0.4,internationals as in the last analysis,growth only,strict,content,teachable first,Informatik BA,
+0.4,internationals as in the last analysis,growth only,strict,content,proportional,Informatik BA,
+0.4,internationals as in the last analysis,growth only,strict,size,teachable first,Technische Informatik BA,
+0.4,internationals as in the last analysis,growth only,strict,size,proportional,Technische Informatik BA,
+0.4,internationals as in the last analysis,hard to hire only,lenient,content,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,internationals as in the last analysis,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,internationals as in the last analysis,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,internationals as in the last analysis,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,internationals as in the last analysis,hard to hire only,strict,content,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,internationals as in the last analysis,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,internationals as in the last analysis,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,internationals as in the last analysis,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.4,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,content,teachable first,Digital Engineering MA,
+0.4,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Smart Systems Engineering BA; Computational Science BA
+0.4,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Smart Systems Engineering BA; Computational Science BA
+0.4,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Smart Systems Engineering BA; Computational Science BA
+0.4,internationals as in the last analysis,AI case B: software falls by 20 %,strict,content,teachable first,Digital Engineering MA,
+0.4,internationals as in the last analysis,AI case B: software falls by 20 %,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Smart Systems Engineering BA; Computational Science BA
+0.4,internationals as in the last analysis,AI case B: software falls by 20 %,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Smart Systems Engineering BA; Computational Science BA
+0.4,internationals as in the last analysis,AI case B: software falls by 20 %,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Smart Systems Engineering BA; Computational Science BA
+0.4,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,content,teachable first,Systems Engineering BA,Computational Science BA; Computational Science MA
+0.4,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.4,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.4,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.4,internationals as in the last analysis,AI case C: no IT occupation grows,strict,content,teachable first,Systems Engineering BA,Computational Science BA; Computational Science MA
+0.4,internationals as in the last analysis,AI case C: no IT occupation grows,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.4,internationals as in the last analysis,AI case C: no IT occupation grows,strict,size,teachable first,Systems Engineering BA,Computational Science BA; Computational Science MA
+0.4,internationals as in the last analysis,AI case C: no IT occupation grows,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.5,main,main,lenient,content,teachable first,Business Analytics & AI MA,
+0.5,main,main,lenient,content,proportional,Business Analytics & AI MA,
+0.5,main,main,lenient,size,teachable first,Technische Informatik BA,
+0.5,main,main,lenient,size,proportional,Technische Informatik BA,
+0.5,main,main,strict,content,teachable first,Business Analytics & AI MA,
+0.5,main,main,strict,content,proportional,Business Analytics & AI MA,
+0.5,main,main,strict,size,teachable first,Technische Informatik BA,
+0.5,main,main,strict,size,proportional,Technische Informatik BA,
+0.5,main,growth only,lenient,content,teachable first,Informatik BA,
+0.5,main,growth only,lenient,content,proportional,Informatik BA,
+0.5,main,growth only,lenient,size,teachable first,Technische Informatik BA,
+0.5,main,growth only,lenient,size,proportional,Technische Informatik BA,
+0.5,main,growth only,strict,content,teachable first,Informatik BA,
+0.5,main,growth only,strict,content,proportional,Informatik BA,
+0.5,main,growth only,strict,size,teachable first,Technische Informatik BA,
+0.5,main,growth only,strict,size,proportional,Technische Informatik BA,
+0.5,main,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,main,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,main,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,main,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,main,hard to hire only,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,main,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,main,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,main,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,main,AI case B: software falls by 20 %,lenient,content,teachable first,Business Analytics & AI MA,
+0.5,main,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.5,main,AI case B: software falls by 20 %,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science MA; Mathematics in Data Science MA
+0.5,main,AI case B: software falls by 20 %,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science MA; Mathematics in Data Science MA
+0.5,main,AI case B: software falls by 20 %,strict,content,teachable first,Business Analytics & AI MA,
+0.5,main,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.5,main,AI case B: software falls by 20 %,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science MA; Mathematics in Data Science MA
+0.5,main,AI case B: software falls by 20 %,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science MA; Mathematics in Data Science MA
+0.5,main,AI case C: no IT occupation grows,lenient,content,teachable first,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.5,main,AI case C: no IT occupation grows,lenient,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.5,main,AI case C: no IT occupation grows,lenient,size,teachable first,Film BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA; Mathematics in Data Science MA
+0.5,main,AI case C: no IT occupation grows,lenient,size,proportional,Film BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA; Mathematics in Data Science MA
+0.5,main,AI case C: no IT occupation grows,strict,content,teachable first,Game Design MA,Computational Science MA
+0.5,main,AI case C: no IT occupation grows,strict,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.5,main,AI case C: no IT occupation grows,strict,size,teachable first,Systems Engineering BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.5,main,AI case C: no IT occupation grows,strict,size,proportional,Film BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA; Mathematics in Data Science MA
+0.5,no trend,main,lenient,content,teachable first,Digital Engineering MA,
+0.5,no trend,main,lenient,content,proportional,Film BA,
+0.5,no trend,main,lenient,size,teachable first,Film BA,
+0.5,no trend,main,lenient,size,proportional,Film BA,
+0.5,no trend,main,strict,content,teachable first,Digital Engineering MA,
+0.5,no trend,main,strict,content,proportional,Film BA,
+0.5,no trend,main,strict,size,teachable first,Film BA,
+0.5,no trend,main,strict,size,proportional,Film BA,
+0.5,no trend,growth only,lenient,content,teachable first,Informatik BA,
+0.5,no trend,growth only,lenient,content,proportional,Informatik BA,
+0.5,no trend,growth only,lenient,size,teachable first,Technische Informatik BA,
+0.5,no trend,growth only,lenient,size,proportional,Technische Informatik BA,
+0.5,no trend,growth only,strict,content,teachable first,Informatik BA,
+0.5,no trend,growth only,strict,content,proportional,Informatik BA,
+0.5,no trend,growth only,strict,size,teachable first,Technische Informatik BA,
+0.5,no trend,growth only,strict,size,proportional,Technische Informatik BA,
+0.5,no trend,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,no trend,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,no trend,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,no trend,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,no trend,hard to hire only,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,no trend,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,no trend,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,no trend,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,no trend,AI case B: software falls by 20 %,lenient,content,teachable first,Digital Engineering MA,
+0.5,no trend,AI case B: software falls by 20 %,lenient,content,proportional,Film BA,
+0.5,no trend,AI case B: software falls by 20 %,lenient,size,teachable first,Film BA,
+0.5,no trend,AI case B: software falls by 20 %,lenient,size,proportional,Film BA,
+0.5,no trend,AI case B: software falls by 20 %,strict,content,teachable first,Digital Engineering MA,
+0.5,no trend,AI case B: software falls by 20 %,strict,content,proportional,Film BA,
+0.5,no trend,AI case B: software falls by 20 %,strict,size,teachable first,Film BA,
+0.5,no trend,AI case B: software falls by 20 %,strict,size,proportional,Film BA,
+0.5,no trend,AI case C: no IT occupation grows,lenient,content,teachable first,Film BA,
+0.5,no trend,AI case C: no IT occupation grows,lenient,content,proportional,Film BA,
+0.5,no trend,AI case C: no IT occupation grows,lenient,size,teachable first,Film BA,
+0.5,no trend,AI case C: no IT occupation grows,lenient,size,proportional,Film BA,
+0.5,no trend,AI case C: no IT occupation grows,strict,content,teachable first,Film BA,
+0.5,no trend,AI case C: no IT occupation grows,strict,content,proportional,Film BA,
+0.5,no trend,AI case C: no IT occupation grows,strict,size,teachable first,Film BA,
+0.5,no trend,AI case C: no IT occupation grows,strict,size,proportional,Film BA,
+0.5,full trend,main,lenient,content,teachable first,Business Analytics & AI MA,
+0.5,full trend,main,lenient,content,proportional,Business Analytics & AI MA,
+0.5,full trend,main,lenient,size,teachable first,Visual Computing MA,
+0.5,full trend,main,lenient,size,proportional,Visual Computing MA,
+0.5,full trend,main,strict,content,teachable first,Game Design MA,
+0.5,full trend,main,strict,content,proportional,Business Analytics & AI MA,
+0.5,full trend,main,strict,size,teachable first,Visual Computing MA,
+0.5,full trend,main,strict,size,proportional,Visual Computing MA,
+0.5,full trend,growth only,lenient,content,teachable first,Informatik BA,
+0.5,full trend,growth only,lenient,content,proportional,Informatik BA,
+0.5,full trend,growth only,lenient,size,teachable first,Visual Computing MA,
+0.5,full trend,growth only,lenient,size,proportional,Visual Computing MA,
+0.5,full trend,growth only,strict,content,teachable first,Informatik BA,
+0.5,full trend,growth only,strict,content,proportional,Informatik BA,
+0.5,full trend,growth only,strict,size,teachable first,Visual Computing MA,
+0.5,full trend,growth only,strict,size,proportional,Visual Computing MA,
+0.5,full trend,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,full trend,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,full trend,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,full trend,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,full trend,hard to hire only,strict,content,teachable first,Game Design MA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,full trend,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,full trend,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,full trend,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,full trend,AI case B: software falls by 20 %,lenient,content,teachable first,Business Analytics & AI MA,
+0.5,full trend,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.5,full trend,AI case B: software falls by 20 %,lenient,size,teachable first,Visual Computing MA,Computational Science MA; Mathematics in Data Science MA
+0.5,full trend,AI case B: software falls by 20 %,lenient,size,proportional,Visual Computing MA,Computational Science MA; Mathematics in Data Science MA
+0.5,full trend,AI case B: software falls by 20 %,strict,content,teachable first,Game Design MA,
+0.5,full trend,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.5,full trend,AI case B: software falls by 20 %,strict,size,teachable first,Visual Computing MA,Computational Science MA; Mathematics in Data Science MA
+0.5,full trend,AI case B: software falls by 20 %,strict,size,proportional,Visual Computing MA,Computational Science MA; Mathematics in Data Science MA
+0.5,full trend,AI case C: no IT occupation grows,lenient,content,teachable first,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.5,full trend,AI case C: no IT occupation grows,lenient,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.5,full trend,AI case C: no IT occupation grows,lenient,size,teachable first,Visual Computing MA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.5,full trend,AI case C: no IT occupation grows,lenient,size,proportional,Visual Computing MA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.5,full trend,AI case C: no IT occupation grows,strict,content,teachable first,Game Design MA,Computational Science MA
+0.5,full trend,AI case C: no IT occupation grows,strict,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.5,full trend,AI case C: no IT occupation grows,strict,size,teachable first,Visual Computing MA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.5,full trend,AI case C: no IT occupation grows,strict,size,proportional,Visual Computing MA,Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.5,German students only,main,lenient,content,teachable first,Business Analytics & AI MA,
+0.5,German students only,main,lenient,content,proportional,Business Analytics & AI MA,
+0.5,German students only,main,lenient,size,teachable first,Visual Computing MA,
+0.5,German students only,main,lenient,size,proportional,Visual Computing MA,
+0.5,German students only,main,strict,content,teachable first,Game Design MA,
+0.5,German students only,main,strict,content,proportional,Business Analytics & AI MA,
+0.5,German students only,main,strict,size,teachable first,Visual Computing MA,
+0.5,German students only,main,strict,size,proportional,Visual Computing MA,
+0.5,German students only,growth only,lenient,content,teachable first,Informatik BA,
+0.5,German students only,growth only,lenient,content,proportional,Informatik BA,
+0.5,German students only,growth only,lenient,size,teachable first,Visual Computing MA,
+0.5,German students only,growth only,lenient,size,proportional,Visual Computing MA,
+0.5,German students only,growth only,strict,content,teachable first,Informatik BA,
+0.5,German students only,growth only,strict,content,proportional,Informatik BA,
+0.5,German students only,growth only,strict,size,teachable first,Visual Computing MA,
+0.5,German students only,growth only,strict,size,proportional,Visual Computing MA,
+0.5,German students only,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,German students only,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,German students only,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,German students only,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,German students only,hard to hire only,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,German students only,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,German students only,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,German students only,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,German students only,AI case B: software falls by 20 %,lenient,content,teachable first,Digital Engineering MA,
+0.5,German students only,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.5,German students only,AI case B: software falls by 20 %,lenient,size,teachable first,Film BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science MA; Mathematics in Data Science MA
+0.5,German students only,AI case B: software falls by 20 %,lenient,size,proportional,Film BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science MA; Mathematics in Data Science MA
+0.5,German students only,AI case B: software falls by 20 %,strict,content,teachable first,Game Design MA,
+0.5,German students only,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.5,German students only,AI case B: software falls by 20 %,strict,size,teachable first,Film BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science MA; Mathematics in Data Science MA
+0.5,German students only,AI case B: software falls by 20 %,strict,size,proportional,Film BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science MA; Mathematics in Data Science MA
+0.5,German students only,AI case C: no IT occupation grows,lenient,content,teachable first,Film BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA
+0.5,German students only,AI case C: no IT occupation grows,lenient,content,proportional,Film BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA
+0.5,German students only,AI case C: no IT occupation grows,lenient,size,teachable first,Film BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA
+0.5,German students only,AI case C: no IT occupation grows,lenient,size,proportional,Film BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA
+0.5,German students only,AI case C: no IT occupation grows,strict,content,teachable first,Game Design MA,
+0.5,German students only,AI case C: no IT occupation grows,strict,content,proportional,Film BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA
+0.5,German students only,AI case C: no IT occupation grows,strict,size,teachable first,Film BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA
+0.5,German students only,AI case C: no IT occupation grows,strict,size,proportional,Film BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA
+0.5,half of the internationals,main,lenient,content,teachable first,Business Analytics & AI MA,
+0.5,half of the internationals,main,lenient,content,proportional,Business Analytics & AI MA,
+0.5,half of the internationals,main,lenient,size,teachable first,Visual Computing MA,
+0.5,half of the internationals,main,lenient,size,proportional,Visual Computing MA,
+0.5,half of the internationals,main,strict,content,teachable first,Business Analytics & AI MA,
+0.5,half of the internationals,main,strict,content,proportional,Business Analytics & AI MA,
+0.5,half of the internationals,main,strict,size,teachable first,Visual Computing MA,
+0.5,half of the internationals,main,strict,size,proportional,Visual Computing MA,
+0.5,half of the internationals,growth only,lenient,content,teachable first,Informatik BA,
+0.5,half of the internationals,growth only,lenient,content,proportional,Informatik BA,
+0.5,half of the internationals,growth only,lenient,size,teachable first,Visual Computing MA,
+0.5,half of the internationals,growth only,lenient,size,proportional,Visual Computing MA,
+0.5,half of the internationals,growth only,strict,content,teachable first,Informatik BA,
+0.5,half of the internationals,growth only,strict,content,proportional,Informatik BA,
+0.5,half of the internationals,growth only,strict,size,teachable first,Visual Computing MA,
+0.5,half of the internationals,growth only,strict,size,proportional,Visual Computing MA,
+0.5,half of the internationals,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,half of the internationals,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,half of the internationals,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,half of the internationals,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,half of the internationals,hard to hire only,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,half of the internationals,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,half of the internationals,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,half of the internationals,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,half of the internationals,AI case B: software falls by 20 %,lenient,content,teachable first,Digital Engineering MA,
+0.5,half of the internationals,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.5,half of the internationals,AI case B: software falls by 20 %,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.5,half of the internationals,AI case B: software falls by 20 %,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.5,half of the internationals,AI case B: software falls by 20 %,strict,content,teachable first,Game Design MA,
+0.5,half of the internationals,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.5,half of the internationals,AI case B: software falls by 20 %,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.5,half of the internationals,AI case B: software falls by 20 %,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA; Mathematics in Data Science MA
+0.5,half of the internationals,AI case C: no IT occupation grows,lenient,content,teachable first,Digital Engineering MA,Computational Science BA; Computational Science MA
+0.5,half of the internationals,AI case C: no IT occupation grows,lenient,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.5,half of the internationals,AI case C: no IT occupation grows,lenient,size,teachable first,Film BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA
+0.5,half of the internationals,AI case C: no IT occupation grows,lenient,size,proportional,Film BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA
+0.5,half of the internationals,AI case C: no IT occupation grows,strict,content,teachable first,Game Design MA,Computational Science MA
+0.5,half of the internationals,AI case C: no IT occupation grows,strict,content,proportional,Business Analytics & AI MA,Computational Science BA; Computational Science MA
+0.5,half of the internationals,AI case C: no IT occupation grows,strict,size,teachable first,Systems Engineering BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA
+0.5,half of the internationals,AI case C: no IT occupation grows,strict,size,proportional,Film BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; OnlineMedien BA; Computational Science MA
+0.5,internationals as in Weiden,main,lenient,content,teachable first,Informatik BA,
+0.5,internationals as in Weiden,main,lenient,content,proportional,Informatik BA,
+0.5,internationals as in Weiden,main,lenient,size,teachable first,Technische Informatik BA,
+0.5,internationals as in Weiden,main,lenient,size,proportional,Technische Informatik BA,
+0.5,internationals as in Weiden,main,strict,content,teachable first,Informatik BA,
+0.5,internationals as in Weiden,main,strict,content,proportional,Informatik BA,
+0.5,internationals as in Weiden,main,strict,size,teachable first,Technische Informatik BA,
+0.5,internationals as in Weiden,main,strict,size,proportional,Technische Informatik BA,
+0.5,internationals as in Weiden,growth only,lenient,content,teachable first,Informatik BA,
+0.5,internationals as in Weiden,growth only,lenient,content,proportional,Informatik BA,
+0.5,internationals as in Weiden,growth only,lenient,size,teachable first,Technische Informatik BA,
+0.5,internationals as in Weiden,growth only,lenient,size,proportional,Technische Informatik BA,
+0.5,internationals as in Weiden,growth only,strict,content,teachable first,Informatik BA,
+0.5,internationals as in Weiden,growth only,strict,content,proportional,Informatik BA,
+0.5,internationals as in Weiden,growth only,strict,size,teachable first,Technische Informatik BA,
+0.5,internationals as in Weiden,growth only,strict,size,proportional,Technische Informatik BA,
+0.5,internationals as in Weiden,hard to hire only,lenient,content,teachable first,Digital Engineering MA,
+0.5,internationals as in Weiden,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,
+0.5,internationals as in Weiden,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,
+0.5,internationals as in Weiden,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,
+0.5,internationals as in Weiden,hard to hire only,strict,content,teachable first,Digital Engineering MA,
+0.5,internationals as in Weiden,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,
+0.5,internationals as in Weiden,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,
+0.5,internationals as in Weiden,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,
+0.5,internationals as in Weiden,AI case B: software falls by 20 %,lenient,content,teachable first,Business Analytics & AI MA,
+0.5,internationals as in Weiden,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.5,internationals as in Weiden,AI case B: software falls by 20 %,lenient,size,teachable first,Technische Informatik BA,Computational Science MA; Mathematics in Data Science MA
+0.5,internationals as in Weiden,AI case B: software falls by 20 %,lenient,size,proportional,Technische Informatik BA,Computational Science MA; Mathematics in Data Science MA
+0.5,internationals as in Weiden,AI case B: software falls by 20 %,strict,content,teachable first,Business Analytics & AI MA,
+0.5,internationals as in Weiden,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.5,internationals as in Weiden,AI case B: software falls by 20 %,strict,size,teachable first,Technische Informatik BA,Computational Science MA; Mathematics in Data Science MA
+0.5,internationals as in Weiden,AI case B: software falls by 20 %,strict,size,proportional,Technische Informatik BA,Computational Science MA; Mathematics in Data Science MA
+0.5,internationals as in Weiden,AI case C: no IT occupation grows,lenient,content,teachable first,Business Analytics & AI MA,Computational Science MA
+0.5,internationals as in Weiden,AI case C: no IT occupation grows,lenient,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.5,internationals as in Weiden,AI case C: no IT occupation grows,lenient,size,teachable first,Technische Informatik BA,Computational Science BA; Computational Science MA
+0.5,internationals as in Weiden,AI case C: no IT occupation grows,lenient,size,proportional,Technische Informatik BA,Computational Science BA; Computational Science MA
+0.5,internationals as in Weiden,AI case C: no IT occupation grows,strict,content,teachable first,Business Analytics & AI MA,Computational Science MA
+0.5,internationals as in Weiden,AI case C: no IT occupation grows,strict,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.5,internationals as in Weiden,AI case C: no IT occupation grows,strict,size,teachable first,Technische Informatik BA,Computational Science BA; Computational Science MA
+0.5,internationals as in Weiden,AI case C: no IT occupation grows,strict,size,proportional,Technische Informatik BA,Computational Science BA; Computational Science MA
+0.5,internationals as in the last analysis,main,lenient,content,teachable first,Embedded Systems BA,
+0.5,internationals as in the last analysis,main,lenient,content,proportional,Informatik BA,
+0.5,internationals as in the last analysis,main,lenient,size,teachable first,Technische Informatik BA,
+0.5,internationals as in the last analysis,main,lenient,size,proportional,Technische Informatik BA,
+0.5,internationals as in the last analysis,main,strict,content,teachable first,Embedded Systems BA,
+0.5,internationals as in the last analysis,main,strict,content,proportional,Informatik BA,
+0.5,internationals as in the last analysis,main,strict,size,teachable first,Technische Informatik BA,
+0.5,internationals as in the last analysis,main,strict,size,proportional,Technische Informatik BA,
+0.5,internationals as in the last analysis,growth only,lenient,content,teachable first,Informatik BA,
+0.5,internationals as in the last analysis,growth only,lenient,content,proportional,Informatik BA,
+0.5,internationals as in the last analysis,growth only,lenient,size,teachable first,Technische Informatik BA,
+0.5,internationals as in the last analysis,growth only,lenient,size,proportional,Technische Informatik BA,
+0.5,internationals as in the last analysis,growth only,strict,content,teachable first,Informatik BA,
+0.5,internationals as in the last analysis,growth only,strict,content,proportional,Informatik BA,
+0.5,internationals as in the last analysis,growth only,strict,size,teachable first,Technische Informatik BA,
+0.5,internationals as in the last analysis,growth only,strict,size,proportional,Technische Informatik BA,
+0.5,internationals as in the last analysis,hard to hire only,lenient,content,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,internationals as in the last analysis,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,internationals as in the last analysis,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,internationals as in the last analysis,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,internationals as in the last analysis,hard to hire only,strict,content,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,internationals as in the last analysis,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,internationals as in the last analysis,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,internationals as in the last analysis,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,internationals as in the last analysis,AI case B: software falls by 20 %,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,internationals as in the last analysis,AI case B: software falls by 20 %,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,internationals as in the last analysis,AI case B: software falls by 20 %,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,internationals as in the last analysis,AI case B: software falls by 20 %,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.5,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,content,teachable first,Systems Engineering BA,Computational Science BA
+0.5,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.5,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.5,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.5,internationals as in the last analysis,AI case C: no IT occupation grows,strict,content,teachable first,Systems Engineering BA,Computational Science BA
+0.5,internationals as in the last analysis,AI case C: no IT occupation grows,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.5,internationals as in the last analysis,AI case C: no IT occupation grows,strict,size,teachable first,Systems Engineering BA,Computational Science BA
+0.5,internationals as in the last analysis,AI case C: no IT occupation grows,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA; Computational Science MA
+0.6,main,main,lenient,content,teachable first,Business Analytics & AI MA,
+0.6,main,main,lenient,content,proportional,Business Analytics & AI MA,
+0.6,main,main,lenient,size,teachable first,Visual Computing MA,
+0.6,main,main,lenient,size,proportional,Visual Computing MA,
+0.6,main,main,strict,content,teachable first,Game Design MA,
+0.6,main,main,strict,content,proportional,Business Analytics & AI MA,
+0.6,main,main,strict,size,teachable first,Visual Computing MA,
+0.6,main,main,strict,size,proportional,Visual Computing MA,
+0.6,main,growth only,lenient,content,teachable first,Informatik BA,
+0.6,main,growth only,lenient,content,proportional,Informatik BA,
+0.6,main,growth only,lenient,size,teachable first,Visual Computing MA,
+0.6,main,growth only,lenient,size,proportional,Visual Computing MA,
+0.6,main,growth only,strict,content,teachable first,Informatik BA,
+0.6,main,growth only,strict,content,proportional,Informatik BA,
+0.6,main,growth only,strict,size,teachable first,Visual Computing MA,
+0.6,main,growth only,strict,size,proportional,Visual Computing MA,
+0.6,main,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,main,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,main,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,main,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,main,hard to hire only,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,main,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,main,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,main,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,main,AI case B: software falls by 20 %,lenient,content,teachable first,Business Analytics & AI MA,
+0.6,main,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.6,main,AI case B: software falls by 20 %,lenient,size,teachable first,Film BA,Computational Science MA
+0.6,main,AI case B: software falls by 20 %,lenient,size,proportional,Film BA,Computational Science MA
+0.6,main,AI case B: software falls by 20 %,strict,content,teachable first,Game Design MA,
+0.6,main,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.6,main,AI case B: software falls by 20 %,strict,size,teachable first,Film BA,Computational Science MA
+0.6,main,AI case B: software falls by 20 %,strict,size,proportional,Film BA,Computational Science MA
+0.6,main,AI case C: no IT occupation grows,lenient,content,teachable first,Business Analytics & AI MA,Computational Science MA
+0.6,main,AI case C: no IT occupation grows,lenient,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.6,main,AI case C: no IT occupation grows,lenient,size,teachable first,Film BA,Computational Science MA
+0.6,main,AI case C: no IT occupation grows,lenient,size,proportional,Film BA,Computational Science MA
+0.6,main,AI case C: no IT occupation grows,strict,content,teachable first,Game Design MA,
+0.6,main,AI case C: no IT occupation grows,strict,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.6,main,AI case C: no IT occupation grows,strict,size,teachable first,Film BA,Computational Science MA
+0.6,main,AI case C: no IT occupation grows,strict,size,proportional,Film BA,Computational Science MA
+0.6,no trend,main,lenient,content,teachable first,Film BA,
+0.6,no trend,main,lenient,content,proportional,Film BA,
+0.6,no trend,main,lenient,size,teachable first,Film BA,
+0.6,no trend,main,lenient,size,proportional,Film BA,
+0.6,no trend,main,strict,content,teachable first,Film BA,
+0.6,no trend,main,strict,content,proportional,Film BA,
+0.6,no trend,main,strict,size,teachable first,Film BA,
+0.6,no trend,main,strict,size,proportional,Film BA,
+0.6,no trend,growth only,lenient,content,teachable first,Film BA,
+0.6,no trend,growth only,lenient,content,proportional,Film BA,
+0.6,no trend,growth only,lenient,size,teachable first,Film BA,
+0.6,no trend,growth only,lenient,size,proportional,Film BA,
+0.6,no trend,growth only,strict,content,teachable first,Film BA,
+0.6,no trend,growth only,strict,content,proportional,Film BA,
+0.6,no trend,growth only,strict,size,teachable first,Film BA,
+0.6,no trend,growth only,strict,size,proportional,Film BA,
+0.6,no trend,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,no trend,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,no trend,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,no trend,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,no trend,hard to hire only,strict,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,no trend,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,no trend,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,no trend,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,no trend,AI case B: software falls by 20 %,lenient,content,teachable first,Film BA,
+0.6,no trend,AI case B: software falls by 20 %,lenient,content,proportional,Film BA,
+0.6,no trend,AI case B: software falls by 20 %,lenient,size,teachable first,Film BA,
+0.6,no trend,AI case B: software falls by 20 %,lenient,size,proportional,Film BA,
+0.6,no trend,AI case B: software falls by 20 %,strict,content,teachable first,Film BA,
+0.6,no trend,AI case B: software falls by 20 %,strict,content,proportional,Film BA,
+0.6,no trend,AI case B: software falls by 20 %,strict,size,teachable first,Film BA,
+0.6,no trend,AI case B: software falls by 20 %,strict,size,proportional,Film BA,
+0.6,no trend,AI case C: no IT occupation grows,lenient,content,teachable first,Film BA,
+0.6,no trend,AI case C: no IT occupation grows,lenient,content,proportional,Film BA,
+0.6,no trend,AI case C: no IT occupation grows,lenient,size,teachable first,Film BA,
+0.6,no trend,AI case C: no IT occupation grows,lenient,size,proportional,Film BA,
+0.6,no trend,AI case C: no IT occupation grows,strict,content,teachable first,Film BA,
+0.6,no trend,AI case C: no IT occupation grows,strict,content,proportional,Film BA,
+0.6,no trend,AI case C: no IT occupation grows,strict,size,teachable first,Film BA,
+0.6,no trend,AI case C: no IT occupation grows,strict,size,proportional,Film BA,
+0.6,full trend,main,lenient,content,teachable first,Business Analytics & AI MA,
+0.6,full trend,main,lenient,content,proportional,Business Analytics & AI MA,
+0.6,full trend,main,lenient,size,teachable first,Visual Computing MA,
+0.6,full trend,main,lenient,size,proportional,Visual Computing MA,
+0.6,full trend,main,strict,content,teachable first,Game Design MA,
+0.6,full trend,main,strict,content,proportional,Business Analytics & AI MA,
+0.6,full trend,main,strict,size,teachable first,Visual Computing MA,
+0.6,full trend,main,strict,size,proportional,Visual Computing MA,
+0.6,full trend,growth only,lenient,content,teachable first,Visual Computing MA,
+0.6,full trend,growth only,lenient,content,proportional,Visual Computing MA,
+0.6,full trend,growth only,lenient,size,teachable first,Visual Computing MA,
+0.6,full trend,growth only,lenient,size,proportional,Visual Computing MA,
+0.6,full trend,growth only,strict,content,teachable first,Game Design MA,
+0.6,full trend,growth only,strict,content,proportional,Visual Computing MA,
+0.6,full trend,growth only,strict,size,teachable first,Visual Computing MA,
+0.6,full trend,growth only,strict,size,proportional,Visual Computing MA,
+0.6,full trend,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,full trend,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,full trend,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,full trend,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,full trend,hard to hire only,strict,content,teachable first,Game Design MA,
+0.6,full trend,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,full trend,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,full trend,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,full trend,AI case B: software falls by 20 %,lenient,content,teachable first,Business Analytics & AI MA,
+0.6,full trend,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.6,full trend,AI case B: software falls by 20 %,lenient,size,teachable first,Visual Computing MA,Computational Science MA
+0.6,full trend,AI case B: software falls by 20 %,lenient,size,proportional,Visual Computing MA,Computational Science MA
+0.6,full trend,AI case B: software falls by 20 %,strict,content,teachable first,Game Design MA,
+0.6,full trend,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.6,full trend,AI case B: software falls by 20 %,strict,size,teachable first,Visual Computing MA,Computational Science MA
+0.6,full trend,AI case B: software falls by 20 %,strict,size,proportional,Visual Computing MA,Computational Science MA
+0.6,full trend,AI case C: no IT occupation grows,lenient,content,teachable first,Business Analytics & AI MA,Computational Science MA
+0.6,full trend,AI case C: no IT occupation grows,lenient,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.6,full trend,AI case C: no IT occupation grows,lenient,size,teachable first,Visual Computing MA,Computational Science MA
+0.6,full trend,AI case C: no IT occupation grows,lenient,size,proportional,Visual Computing MA,Computational Science MA
+0.6,full trend,AI case C: no IT occupation grows,strict,content,teachable first,Game Design MA,
+0.6,full trend,AI case C: no IT occupation grows,strict,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.6,full trend,AI case C: no IT occupation grows,strict,size,teachable first,Visual Computing MA,Computational Science MA
+0.6,full trend,AI case C: no IT occupation grows,strict,size,proportional,Visual Computing MA,Computational Science MA
+0.6,German students only,main,lenient,content,teachable first,Business Analytics & AI MA,
+0.6,German students only,main,lenient,content,proportional,Business Analytics & AI MA,
+0.6,German students only,main,lenient,size,teachable first,Visual Computing MA,
+0.6,German students only,main,lenient,size,proportional,Visual Computing MA,
+0.6,German students only,main,strict,content,teachable first,Game Design MA,
+0.6,German students only,main,strict,content,proportional,Business Analytics & AI MA,
+0.6,German students only,main,strict,size,teachable first,Visual Computing MA,
+0.6,German students only,main,strict,size,proportional,Visual Computing MA,
+0.6,German students only,growth only,lenient,content,teachable first,Business Analytics & AI MA,
+0.6,German students only,growth only,lenient,content,proportional,Business Analytics & AI MA,
+0.6,German students only,growth only,lenient,size,teachable first,Visual Computing MA,
+0.6,German students only,growth only,lenient,size,proportional,Visual Computing MA,
+0.6,German students only,growth only,strict,content,teachable first,Game Design MA,
+0.6,German students only,growth only,strict,content,proportional,Business Analytics & AI MA,
+0.6,German students only,growth only,strict,size,teachable first,Visual Computing MA,
+0.6,German students only,growth only,strict,size,proportional,Visual Computing MA,
+0.6,German students only,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,German students only,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,German students only,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,German students only,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,German students only,hard to hire only,strict,content,teachable first,Game Design MA,
+0.6,German students only,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,German students only,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,German students only,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,German students only,AI case B: software falls by 20 %,lenient,content,teachable first,Business Analytics & AI MA,
+0.6,German students only,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.6,German students only,AI case B: software falls by 20 %,lenient,size,teachable first,Film BA,
+0.6,German students only,AI case B: software falls by 20 %,lenient,size,proportional,Film BA,
+0.6,German students only,AI case B: software falls by 20 %,strict,content,teachable first,Game Design MA,
+0.6,German students only,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.6,German students only,AI case B: software falls by 20 %,strict,size,teachable first,Film BA,
+0.6,German students only,AI case B: software falls by 20 %,strict,size,proportional,Film BA,
+0.6,German students only,AI case C: no IT occupation grows,lenient,content,teachable first,Film BA,
+0.6,German students only,AI case C: no IT occupation grows,lenient,content,proportional,Film BA,
+0.6,German students only,AI case C: no IT occupation grows,lenient,size,teachable first,Film BA,
+0.6,German students only,AI case C: no IT occupation grows,lenient,size,proportional,Film BA,
+0.6,German students only,AI case C: no IT occupation grows,strict,content,teachable first,Game Design MA,
+0.6,German students only,AI case C: no IT occupation grows,strict,content,proportional,Film BA,
+0.6,German students only,AI case C: no IT occupation grows,strict,size,teachable first,Film BA,
+0.6,German students only,AI case C: no IT occupation grows,strict,size,proportional,Film BA,
+0.6,half of the internationals,main,lenient,content,teachable first,Business Analytics & AI MA,
+0.6,half of the internationals,main,lenient,content,proportional,Business Analytics & AI MA,
+0.6,half of the internationals,main,lenient,size,teachable first,Visual Computing MA,
+0.6,half of the internationals,main,lenient,size,proportional,Visual Computing MA,
+0.6,half of the internationals,main,strict,content,teachable first,Game Design MA,
+0.6,half of the internationals,main,strict,content,proportional,Business Analytics & AI MA,
+0.6,half of the internationals,main,strict,size,teachable first,Visual Computing MA,
+0.6,half of the internationals,main,strict,size,proportional,Visual Computing MA,
+0.6,half of the internationals,growth only,lenient,content,teachable first,Business Analytics & AI MA,
+0.6,half of the internationals,growth only,lenient,content,proportional,Business Analytics & AI MA,
+0.6,half of the internationals,growth only,lenient,size,teachable first,Visual Computing MA,
+0.6,half of the internationals,growth only,lenient,size,proportional,Visual Computing MA,
+0.6,half of the internationals,growth only,strict,content,teachable first,Business Analytics & AI MA,
+0.6,half of the internationals,growth only,strict,content,proportional,Business Analytics & AI MA,
+0.6,half of the internationals,growth only,strict,size,teachable first,Visual Computing MA,
+0.6,half of the internationals,growth only,strict,size,proportional,Visual Computing MA,
+0.6,half of the internationals,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,half of the internationals,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,half of the internationals,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,half of the internationals,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,half of the internationals,hard to hire only,strict,content,teachable first,Game Design MA,
+0.6,half of the internationals,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,half of the internationals,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,half of the internationals,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,half of the internationals,AI case B: software falls by 20 %,lenient,content,teachable first,Business Analytics & AI MA,
+0.6,half of the internationals,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.6,half of the internationals,AI case B: software falls by 20 %,lenient,size,teachable first,Film BA,
+0.6,half of the internationals,AI case B: software falls by 20 %,lenient,size,proportional,Film BA,
+0.6,half of the internationals,AI case B: software falls by 20 %,strict,content,teachable first,Game Design MA,
+0.6,half of the internationals,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.6,half of the internationals,AI case B: software falls by 20 %,strict,size,teachable first,Film BA,
+0.6,half of the internationals,AI case B: software falls by 20 %,strict,size,proportional,Film BA,
+0.6,half of the internationals,AI case C: no IT occupation grows,lenient,content,teachable first,Film BA,Computational Science MA
+0.6,half of the internationals,AI case C: no IT occupation grows,lenient,content,proportional,Film BA,Computational Science MA
+0.6,half of the internationals,AI case C: no IT occupation grows,lenient,size,teachable first,Film BA,Computational Science MA
+0.6,half of the internationals,AI case C: no IT occupation grows,lenient,size,proportional,Film BA,Computational Science MA
+0.6,half of the internationals,AI case C: no IT occupation grows,strict,content,teachable first,Game Design MA,
+0.6,half of the internationals,AI case C: no IT occupation grows,strict,content,proportional,Film BA,Computational Science MA
+0.6,half of the internationals,AI case C: no IT occupation grows,strict,size,teachable first,Film BA,Computational Science MA
+0.6,half of the internationals,AI case C: no IT occupation grows,strict,size,proportional,Film BA,Computational Science MA
+0.6,internationals as in Weiden,main,lenient,content,teachable first,Technische Informatik BA,
+0.6,internationals as in Weiden,main,lenient,content,proportional,Technische Informatik BA,
+0.6,internationals as in Weiden,main,lenient,size,teachable first,Technische Informatik BA,
+0.6,internationals as in Weiden,main,lenient,size,proportional,Technische Informatik BA,
+0.6,internationals as in Weiden,main,strict,content,teachable first,Technische Informatik BA,
+0.6,internationals as in Weiden,main,strict,content,proportional,Technische Informatik BA,
+0.6,internationals as in Weiden,main,strict,size,teachable first,Technische Informatik BA,
+0.6,internationals as in Weiden,main,strict,size,proportional,Technische Informatik BA,
+0.6,internationals as in Weiden,growth only,lenient,content,teachable first,Informatik BA,
+0.6,internationals as in Weiden,growth only,lenient,content,proportional,Informatik BA,
+0.6,internationals as in Weiden,growth only,lenient,size,teachable first,Technische Informatik BA,
+0.6,internationals as in Weiden,growth only,lenient,size,proportional,Technische Informatik BA,
+0.6,internationals as in Weiden,growth only,strict,content,teachable first,Informatik BA,
+0.6,internationals as in Weiden,growth only,strict,content,proportional,Informatik BA,
+0.6,internationals as in Weiden,growth only,strict,size,teachable first,Technische Informatik BA,
+0.6,internationals as in Weiden,growth only,strict,size,proportional,Technische Informatik BA,
+0.6,internationals as in Weiden,hard to hire only,lenient,content,teachable first,Digital Engineering MA,
+0.6,internationals as in Weiden,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,
+0.6,internationals as in Weiden,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,
+0.6,internationals as in Weiden,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,
+0.6,internationals as in Weiden,hard to hire only,strict,content,teachable first,Digital Engineering MA,
+0.6,internationals as in Weiden,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,
+0.6,internationals as in Weiden,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,
+0.6,internationals as in Weiden,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,
+0.6,internationals as in Weiden,AI case B: software falls by 20 %,lenient,content,teachable first,Business Analytics & AI MA,
+0.6,internationals as in Weiden,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.6,internationals as in Weiden,AI case B: software falls by 20 %,lenient,size,teachable first,Technische Informatik BA,Computational Science MA
+0.6,internationals as in Weiden,AI case B: software falls by 20 %,lenient,size,proportional,Technische Informatik BA,Computational Science MA
+0.6,internationals as in Weiden,AI case B: software falls by 20 %,strict,content,teachable first,Business Analytics & AI MA,
+0.6,internationals as in Weiden,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.6,internationals as in Weiden,AI case B: software falls by 20 %,strict,size,teachable first,Technische Informatik BA,Computational Science MA
+0.6,internationals as in Weiden,AI case B: software falls by 20 %,strict,size,proportional,Technische Informatik BA,Computational Science MA
+0.6,internationals as in Weiden,AI case C: no IT occupation grows,lenient,content,teachable first,IT-Sicherheit BA,Computational Science MA
+0.6,internationals as in Weiden,AI case C: no IT occupation grows,lenient,content,proportional,IT-Sicherheit BA,Computational Science MA
+0.6,internationals as in Weiden,AI case C: no IT occupation grows,lenient,size,teachable first,IT-Sicherheit BA,Computational Science MA
+0.6,internationals as in Weiden,AI case C: no IT occupation grows,lenient,size,proportional,IT-Sicherheit BA,Computational Science MA
+0.6,internationals as in Weiden,AI case C: no IT occupation grows,strict,content,teachable first,IT-Sicherheit BA,Computational Science MA
+0.6,internationals as in Weiden,AI case C: no IT occupation grows,strict,content,proportional,IT-Sicherheit BA,Computational Science MA
+0.6,internationals as in Weiden,AI case C: no IT occupation grows,strict,size,teachable first,IT-Sicherheit BA,Computational Science MA
+0.6,internationals as in Weiden,AI case C: no IT occupation grows,strict,size,proportional,IT-Sicherheit BA,Computational Science MA
+0.6,internationals as in the last analysis,main,lenient,content,teachable first,Embedded Systems BA,
+0.6,internationals as in the last analysis,main,lenient,content,proportional,Informatik BA,
+0.6,internationals as in the last analysis,main,lenient,size,teachable first,Technische Informatik BA,
+0.6,internationals as in the last analysis,main,lenient,size,proportional,Technische Informatik BA,
+0.6,internationals as in the last analysis,main,strict,content,teachable first,Embedded Systems BA,
+0.6,internationals as in the last analysis,main,strict,content,proportional,Informatik BA,
+0.6,internationals as in the last analysis,main,strict,size,teachable first,Technische Informatik BA,
+0.6,internationals as in the last analysis,main,strict,size,proportional,Technische Informatik BA,
+0.6,internationals as in the last analysis,growth only,lenient,content,teachable first,Informatik BA,
+0.6,internationals as in the last analysis,growth only,lenient,content,proportional,Informatik BA,
+0.6,internationals as in the last analysis,growth only,lenient,size,teachable first,Technische Informatik BA,
+0.6,internationals as in the last analysis,growth only,lenient,size,proportional,Technische Informatik BA,
+0.6,internationals as in the last analysis,growth only,strict,content,teachable first,Informatik BA,
+0.6,internationals as in the last analysis,growth only,strict,content,proportional,Informatik BA,
+0.6,internationals as in the last analysis,growth only,strict,size,teachable first,Technische Informatik BA,
+0.6,internationals as in the last analysis,growth only,strict,size,proportional,Technische Informatik BA,
+0.6,internationals as in the last analysis,hard to hire only,lenient,content,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,internationals as in the last analysis,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,internationals as in the last analysis,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,internationals as in the last analysis,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,internationals as in the last analysis,hard to hire only,strict,content,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,internationals as in the last analysis,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,internationals as in the last analysis,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,internationals as in the last analysis,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,content,teachable first,Systems Engineering BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,internationals as in the last analysis,AI case B: software falls by 20 %,strict,content,teachable first,Systems Engineering BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,internationals as in the last analysis,AI case B: software falls by 20 %,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,internationals as in the last analysis,AI case B: software falls by 20 %,strict,size,teachable first,Systems Engineering BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,internationals as in the last analysis,AI case B: software falls by 20 %,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.6,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,content,teachable first,Systems Engineering BA,
+0.6,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA
+0.6,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA
+0.6,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA
+0.6,internationals as in the last analysis,AI case C: no IT occupation grows,strict,content,teachable first,Systems Engineering BA,
+0.6,internationals as in the last analysis,AI case C: no IT occupation grows,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA
+0.6,internationals as in the last analysis,AI case C: no IT occupation grows,strict,size,teachable first,Systems Engineering BA,
+0.6,internationals as in the last analysis,AI case C: no IT occupation grows,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA; Computational Science BA
+0.7,main,main,lenient,content,teachable first,Business Analytics & AI MA,
+0.7,main,main,lenient,content,proportional,Business Analytics & AI MA,
+0.7,main,main,lenient,size,teachable first,Visual Computing MA,
+0.7,main,main,lenient,size,proportional,Visual Computing MA,
+0.7,main,main,strict,content,teachable first,Game Design MA,
+0.7,main,main,strict,content,proportional,Business Analytics & AI MA,
+0.7,main,main,strict,size,teachable first,Visual Computing MA,
+0.7,main,main,strict,size,proportional,Visual Computing MA,
+0.7,main,growth only,lenient,content,teachable first,Business Analytics & AI MA,
+0.7,main,growth only,lenient,content,proportional,Business Analytics & AI MA,
+0.7,main,growth only,lenient,size,teachable first,IT-Sicherheit BA,
+0.7,main,growth only,lenient,size,proportional,IT-Sicherheit BA,
+0.7,main,growth only,strict,content,teachable first,Game Design MA,
+0.7,main,growth only,strict,content,proportional,Business Analytics & AI MA,
+0.7,main,growth only,strict,size,teachable first,IT-Sicherheit BA,
+0.7,main,growth only,strict,size,proportional,IT-Sicherheit BA,
+0.7,main,hard to hire only,lenient,content,teachable first,Digital Engineering MA,
+0.7,main,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,main,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,main,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,main,hard to hire only,strict,content,teachable first,Game Design MA,
+0.7,main,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,main,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,main,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,main,AI case B: software falls by 20 %,lenient,content,teachable first,Business Analytics & AI MA,
+0.7,main,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.7,main,AI case B: software falls by 20 %,lenient,size,teachable first,Film BA,
+0.7,main,AI case B: software falls by 20 %,lenient,size,proportional,Film BA,
+0.7,main,AI case B: software falls by 20 %,strict,content,teachable first,Game Design MA,
+0.7,main,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.7,main,AI case B: software falls by 20 %,strict,size,teachable first,Film BA,
+0.7,main,AI case B: software falls by 20 %,strict,size,proportional,Film BA,
+0.7,main,AI case C: no IT occupation grows,lenient,content,teachable first,Film BA,
+0.7,main,AI case C: no IT occupation grows,lenient,content,proportional,Film BA,
+0.7,main,AI case C: no IT occupation grows,lenient,size,teachable first,Film BA,
+0.7,main,AI case C: no IT occupation grows,lenient,size,proportional,Film BA,
+0.7,main,AI case C: no IT occupation grows,strict,content,teachable first,Game Design MA,
+0.7,main,AI case C: no IT occupation grows,strict,content,proportional,Film BA,
+0.7,main,AI case C: no IT occupation grows,strict,size,teachable first,Film BA,
+0.7,main,AI case C: no IT occupation grows,strict,size,proportional,Film BA,
+0.7,no trend,main,lenient,content,teachable first,Film BA,
+0.7,no trend,main,lenient,content,proportional,Film BA,
+0.7,no trend,main,lenient,size,teachable first,Film BA,
+0.7,no trend,main,lenient,size,proportional,Film BA,
+0.7,no trend,main,strict,content,teachable first,Film BA,
+0.7,no trend,main,strict,content,proportional,Film BA,
+0.7,no trend,main,strict,size,teachable first,Film BA,
+0.7,no trend,main,strict,size,proportional,Film BA,
+0.7,no trend,growth only,lenient,content,teachable first,Film BA,
+0.7,no trend,growth only,lenient,content,proportional,Film BA,
+0.7,no trend,growth only,lenient,size,teachable first,Film BA,
+0.7,no trend,growth only,lenient,size,proportional,Film BA,
+0.7,no trend,growth only,strict,content,teachable first,Film BA,
+0.7,no trend,growth only,strict,content,proportional,Film BA,
+0.7,no trend,growth only,strict,size,teachable first,Film BA,
+0.7,no trend,growth only,strict,size,proportional,Film BA,
+0.7,no trend,hard to hire only,lenient,content,teachable first,Film BA,
+0.7,no trend,hard to hire only,lenient,content,proportional,Film BA,
+0.7,no trend,hard to hire only,lenient,size,teachable first,Film BA,
+0.7,no trend,hard to hire only,lenient,size,proportional,Film BA,
+0.7,no trend,hard to hire only,strict,content,teachable first,Film BA,
+0.7,no trend,hard to hire only,strict,content,proportional,Film BA,
+0.7,no trend,hard to hire only,strict,size,teachable first,Film BA,
+0.7,no trend,hard to hire only,strict,size,proportional,Film BA,
+0.7,no trend,AI case B: software falls by 20 %,lenient,content,teachable first,Film BA,
+0.7,no trend,AI case B: software falls by 20 %,lenient,content,proportional,Film BA,
+0.7,no trend,AI case B: software falls by 20 %,lenient,size,teachable first,Film BA,
+0.7,no trend,AI case B: software falls by 20 %,lenient,size,proportional,Film BA,
+0.7,no trend,AI case B: software falls by 20 %,strict,content,teachable first,Film BA,
+0.7,no trend,AI case B: software falls by 20 %,strict,content,proportional,Film BA,
+0.7,no trend,AI case B: software falls by 20 %,strict,size,teachable first,Film BA,
+0.7,no trend,AI case B: software falls by 20 %,strict,size,proportional,Film BA,
+0.7,no trend,AI case C: no IT occupation grows,lenient,content,teachable first,Film BA,
+0.7,no trend,AI case C: no IT occupation grows,lenient,content,proportional,Film BA,
+0.7,no trend,AI case C: no IT occupation grows,lenient,size,teachable first,Film BA,
+0.7,no trend,AI case C: no IT occupation grows,lenient,size,proportional,Film BA,
+0.7,no trend,AI case C: no IT occupation grows,strict,content,teachable first,Film BA,
+0.7,no trend,AI case C: no IT occupation grows,strict,content,proportional,Film BA,
+0.7,no trend,AI case C: no IT occupation grows,strict,size,teachable first,Film BA,
+0.7,no trend,AI case C: no IT occupation grows,strict,size,proportional,Film BA,
+0.7,full trend,main,lenient,content,teachable first,Visual Computing MA,
+0.7,full trend,main,lenient,content,proportional,Visual Computing MA,
+0.7,full trend,main,lenient,size,teachable first,Visual Computing MA,
+0.7,full trend,main,lenient,size,proportional,Visual Computing MA,
+0.7,full trend,main,strict,content,teachable first,Game Design MA,
+0.7,full trend,main,strict,content,proportional,Visual Computing MA,
+0.7,full trend,main,strict,size,teachable first,Visual Computing MA,
+0.7,full trend,main,strict,size,proportional,Visual Computing MA,
+0.7,full trend,growth only,lenient,content,teachable first,Visual Computing MA,
+0.7,full trend,growth only,lenient,content,proportional,Visual Computing MA,
+0.7,full trend,growth only,lenient,size,teachable first,Visual Computing MA,
+0.7,full trend,growth only,lenient,size,proportional,Visual Computing MA,
+0.7,full trend,growth only,strict,content,teachable first,Game Design MA,
+0.7,full trend,growth only,strict,content,proportional,Visual Computing MA,
+0.7,full trend,growth only,strict,size,teachable first,Visual Computing MA,
+0.7,full trend,growth only,strict,size,proportional,Visual Computing MA,
+0.7,full trend,hard to hire only,lenient,content,teachable first,Business Analytics & AI MA,
+0.7,full trend,hard to hire only,lenient,content,proportional,Business Analytics & AI MA,
+0.7,full trend,hard to hire only,lenient,size,teachable first,Visual Computing MA,
+0.7,full trend,hard to hire only,lenient,size,proportional,Visual Computing MA,
+0.7,full trend,hard to hire only,strict,content,teachable first,Game Design MA,
+0.7,full trend,hard to hire only,strict,content,proportional,Business Analytics & AI MA,
+0.7,full trend,hard to hire only,strict,size,teachable first,Visual Computing MA,
+0.7,full trend,hard to hire only,strict,size,proportional,Visual Computing MA,
+0.7,full trend,AI case B: software falls by 20 %,lenient,content,teachable first,Business Analytics & AI MA,
+0.7,full trend,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.7,full trend,AI case B: software falls by 20 %,lenient,size,teachable first,Visual Computing MA,
+0.7,full trend,AI case B: software falls by 20 %,lenient,size,proportional,Visual Computing MA,
+0.7,full trend,AI case B: software falls by 20 %,strict,content,teachable first,Game Design MA,
+0.7,full trend,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.7,full trend,AI case B: software falls by 20 %,strict,size,teachable first,Visual Computing MA,
+0.7,full trend,AI case B: software falls by 20 %,strict,size,proportional,Visual Computing MA,
+0.7,full trend,AI case C: no IT occupation grows,lenient,content,teachable first,Business Analytics & AI MA,Computational Science MA
+0.7,full trend,AI case C: no IT occupation grows,lenient,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.7,full trend,AI case C: no IT occupation grows,lenient,size,teachable first,Visual Computing MA,Computational Science MA
+0.7,full trend,AI case C: no IT occupation grows,lenient,size,proportional,Visual Computing MA,Computational Science MA
+0.7,full trend,AI case C: no IT occupation grows,strict,content,teachable first,Game Design MA,
+0.7,full trend,AI case C: no IT occupation grows,strict,content,proportional,Business Analytics & AI MA,Computational Science MA
+0.7,full trend,AI case C: no IT occupation grows,strict,size,teachable first,Visual Computing MA,Computational Science MA
+0.7,full trend,AI case C: no IT occupation grows,strict,size,proportional,Visual Computing MA,Computational Science MA
+0.7,German students only,main,lenient,content,teachable first,Film BA,
+0.7,German students only,main,lenient,content,proportional,Film BA,
+0.7,German students only,main,lenient,size,teachable first,Film BA,
+0.7,German students only,main,lenient,size,proportional,Film BA,
+0.7,German students only,main,strict,content,teachable first,Game Design MA,
+0.7,German students only,main,strict,content,proportional,Film BA,
+0.7,German students only,main,strict,size,teachable first,Film BA,
+0.7,German students only,main,strict,size,proportional,Film BA,
+0.7,German students only,growth only,lenient,content,teachable first,Business Analytics & AI MA,
+0.7,German students only,growth only,lenient,content,proportional,Business Analytics & AI MA,
+0.7,German students only,growth only,lenient,size,teachable first,Visual Computing MA,
+0.7,German students only,growth only,lenient,size,proportional,Visual Computing MA,
+0.7,German students only,growth only,strict,content,teachable first,Game Design MA,
+0.7,German students only,growth only,strict,content,proportional,Business Analytics & AI MA,
+0.7,German students only,growth only,strict,size,teachable first,Visual Computing MA,
+0.7,German students only,growth only,strict,size,proportional,Visual Computing MA,
+0.7,German students only,hard to hire only,lenient,content,teachable first,Digital Engineering MA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,German students only,hard to hire only,lenient,content,proportional,Film BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,German students only,hard to hire only,lenient,size,teachable first,Film BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,German students only,hard to hire only,lenient,size,proportional,Film BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,German students only,hard to hire only,strict,content,teachable first,Game Design MA,
+0.7,German students only,hard to hire only,strict,content,proportional,Film BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,German students only,hard to hire only,strict,size,teachable first,Film BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,German students only,hard to hire only,strict,size,proportional,Film BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,German students only,AI case B: software falls by 20 %,lenient,content,teachable first,Film BA,
+0.7,German students only,AI case B: software falls by 20 %,lenient,content,proportional,Film BA,
+0.7,German students only,AI case B: software falls by 20 %,lenient,size,teachable first,Film BA,
+0.7,German students only,AI case B: software falls by 20 %,lenient,size,proportional,Film BA,
+0.7,German students only,AI case B: software falls by 20 %,strict,content,teachable first,Game Design MA,
+0.7,German students only,AI case B: software falls by 20 %,strict,content,proportional,Film BA,
+0.7,German students only,AI case B: software falls by 20 %,strict,size,teachable first,Film BA,
+0.7,German students only,AI case B: software falls by 20 %,strict,size,proportional,Film BA,
+0.7,German students only,AI case C: no IT occupation grows,lenient,content,teachable first,Film BA,
+0.7,German students only,AI case C: no IT occupation grows,lenient,content,proportional,Film BA,
+0.7,German students only,AI case C: no IT occupation grows,lenient,size,teachable first,Film BA,
+0.7,German students only,AI case C: no IT occupation grows,lenient,size,proportional,Film BA,
+0.7,German students only,AI case C: no IT occupation grows,strict,content,teachable first,Game Design MA,
+0.7,German students only,AI case C: no IT occupation grows,strict,content,proportional,Film BA,
+0.7,German students only,AI case C: no IT occupation grows,strict,size,teachable first,Film BA,
+0.7,German students only,AI case C: no IT occupation grows,strict,size,proportional,Film BA,
+0.7,half of the internationals,main,lenient,content,teachable first,Business Analytics & AI MA,
+0.7,half of the internationals,main,lenient,content,proportional,Business Analytics & AI MA,
+0.7,half of the internationals,main,lenient,size,teachable first,Film BA,
+0.7,half of the internationals,main,lenient,size,proportional,Film BA,
+0.7,half of the internationals,main,strict,content,teachable first,Game Design MA,
+0.7,half of the internationals,main,strict,content,proportional,Business Analytics & AI MA,
+0.7,half of the internationals,main,strict,size,teachable first,Film BA,
+0.7,half of the internationals,main,strict,size,proportional,Film BA,
+0.7,half of the internationals,growth only,lenient,content,teachable first,Business Analytics & AI MA,
+0.7,half of the internationals,growth only,lenient,content,proportional,Business Analytics & AI MA,
+0.7,half of the internationals,growth only,lenient,size,teachable first,Visual Computing MA,
+0.7,half of the internationals,growth only,lenient,size,proportional,Visual Computing MA,
+0.7,half of the internationals,growth only,strict,content,teachable first,Game Design MA,
+0.7,half of the internationals,growth only,strict,content,proportional,Business Analytics & AI MA,
+0.7,half of the internationals,growth only,strict,size,teachable first,Visual Computing MA,
+0.7,half of the internationals,growth only,strict,size,proportional,Visual Computing MA,
+0.7,half of the internationals,hard to hire only,lenient,content,teachable first,Digital Engineering MA,
+0.7,half of the internationals,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,half of the internationals,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,half of the internationals,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,half of the internationals,hard to hire only,strict,content,teachable first,Game Design MA,
+0.7,half of the internationals,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,half of the internationals,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,half of the internationals,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,half of the internationals,AI case B: software falls by 20 %,lenient,content,teachable first,Film BA,
+0.7,half of the internationals,AI case B: software falls by 20 %,lenient,content,proportional,Film BA,
+0.7,half of the internationals,AI case B: software falls by 20 %,lenient,size,teachable first,Film BA,
+0.7,half of the internationals,AI case B: software falls by 20 %,lenient,size,proportional,Film BA,
+0.7,half of the internationals,AI case B: software falls by 20 %,strict,content,teachable first,Game Design MA,
+0.7,half of the internationals,AI case B: software falls by 20 %,strict,content,proportional,Film BA,
+0.7,half of the internationals,AI case B: software falls by 20 %,strict,size,teachable first,Film BA,
+0.7,half of the internationals,AI case B: software falls by 20 %,strict,size,proportional,Film BA,
+0.7,half of the internationals,AI case C: no IT occupation grows,lenient,content,teachable first,Film BA,
+0.7,half of the internationals,AI case C: no IT occupation grows,lenient,content,proportional,Film BA,
+0.7,half of the internationals,AI case C: no IT occupation grows,lenient,size,teachable first,Film BA,
+0.7,half of the internationals,AI case C: no IT occupation grows,lenient,size,proportional,Film BA,
+0.7,half of the internationals,AI case C: no IT occupation grows,strict,content,teachable first,Game Design MA,
+0.7,half of the internationals,AI case C: no IT occupation grows,strict,content,proportional,Film BA,
+0.7,half of the internationals,AI case C: no IT occupation grows,strict,size,teachable first,Film BA,
+0.7,half of the internationals,AI case C: no IT occupation grows,strict,size,proportional,Film BA,
+0.7,internationals as in Weiden,main,lenient,content,teachable first,Business Analytics & AI MA,
+0.7,internationals as in Weiden,main,lenient,content,proportional,Business Analytics & AI MA,
+0.7,internationals as in Weiden,main,lenient,size,teachable first,Technische Informatik BA,
+0.7,internationals as in Weiden,main,lenient,size,proportional,Technische Informatik BA,
+0.7,internationals as in Weiden,main,strict,content,teachable first,Business Analytics & AI MA,
+0.7,internationals as in Weiden,main,strict,content,proportional,Business Analytics & AI MA,
+0.7,internationals as in Weiden,main,strict,size,teachable first,Technische Informatik BA,
+0.7,internationals as in Weiden,main,strict,size,proportional,Technische Informatik BA,
+0.7,internationals as in Weiden,growth only,lenient,content,teachable first,IT-Sicherheit BA,
+0.7,internationals as in Weiden,growth only,lenient,content,proportional,IT-Sicherheit BA,
+0.7,internationals as in Weiden,growth only,lenient,size,teachable first,IT-Sicherheit BA,
+0.7,internationals as in Weiden,growth only,lenient,size,proportional,IT-Sicherheit BA,
+0.7,internationals as in Weiden,growth only,strict,content,teachable first,IT-Sicherheit BA,
+0.7,internationals as in Weiden,growth only,strict,content,proportional,IT-Sicherheit BA,
+0.7,internationals as in Weiden,growth only,strict,size,teachable first,IT-Sicherheit BA,
+0.7,internationals as in Weiden,growth only,strict,size,proportional,IT-Sicherheit BA,
+0.7,internationals as in Weiden,hard to hire only,lenient,content,teachable first,Digital Engineering MA,
+0.7,internationals as in Weiden,hard to hire only,lenient,content,proportional,Business Analytics & AI MA,
+0.7,internationals as in Weiden,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,
+0.7,internationals as in Weiden,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,
+0.7,internationals as in Weiden,hard to hire only,strict,content,teachable first,Digital Engineering MA,
+0.7,internationals as in Weiden,hard to hire only,strict,content,proportional,Business Analytics & AI MA,
+0.7,internationals as in Weiden,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,
+0.7,internationals as in Weiden,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,
+0.7,internationals as in Weiden,AI case B: software falls by 20 %,lenient,content,teachable first,Business Analytics & AI MA,
+0.7,internationals as in Weiden,AI case B: software falls by 20 %,lenient,content,proportional,Business Analytics & AI MA,
+0.7,internationals as in Weiden,AI case B: software falls by 20 %,lenient,size,teachable first,Technische Informatik BA,
+0.7,internationals as in Weiden,AI case B: software falls by 20 %,lenient,size,proportional,Technische Informatik BA,
+0.7,internationals as in Weiden,AI case B: software falls by 20 %,strict,content,teachable first,Business Analytics & AI MA,
+0.7,internationals as in Weiden,AI case B: software falls by 20 %,strict,content,proportional,Business Analytics & AI MA,
+0.7,internationals as in Weiden,AI case B: software falls by 20 %,strict,size,teachable first,Technische Informatik BA,
+0.7,internationals as in Weiden,AI case B: software falls by 20 %,strict,size,proportional,Technische Informatik BA,
+0.7,internationals as in Weiden,AI case C: no IT occupation grows,lenient,content,teachable first,IT-Sicherheit BA,
+0.7,internationals as in Weiden,AI case C: no IT occupation grows,lenient,content,proportional,IT-Sicherheit BA,
+0.7,internationals as in Weiden,AI case C: no IT occupation grows,lenient,size,teachable first,IT-Sicherheit BA,
+0.7,internationals as in Weiden,AI case C: no IT occupation grows,lenient,size,proportional,IT-Sicherheit BA,
+0.7,internationals as in Weiden,AI case C: no IT occupation grows,strict,content,teachable first,IT-Sicherheit BA,
+0.7,internationals as in Weiden,AI case C: no IT occupation grows,strict,content,proportional,IT-Sicherheit BA,
+0.7,internationals as in Weiden,AI case C: no IT occupation grows,strict,size,teachable first,IT-Sicherheit BA,
+0.7,internationals as in Weiden,AI case C: no IT occupation grows,strict,size,proportional,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,main,lenient,content,teachable first,Embedded Systems BA,
+0.7,internationals as in the last analysis,main,lenient,content,proportional,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,main,lenient,size,teachable first,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,main,lenient,size,proportional,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,main,strict,content,teachable first,Embedded Systems BA,
+0.7,internationals as in the last analysis,main,strict,content,proportional,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,main,strict,size,teachable first,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,main,strict,size,proportional,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,growth only,lenient,content,teachable first,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,growth only,lenient,content,proportional,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,growth only,lenient,size,teachable first,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,growth only,lenient,size,proportional,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,growth only,strict,content,teachable first,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,growth only,strict,content,proportional,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,growth only,strict,size,teachable first,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,growth only,strict,size,proportional,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,hard to hire only,lenient,content,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,internationals as in the last analysis,hard to hire only,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,internationals as in the last analysis,hard to hire only,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,internationals as in the last analysis,hard to hire only,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,internationals as in the last analysis,hard to hire only,strict,content,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,internationals as in the last analysis,hard to hire only,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,internationals as in the last analysis,hard to hire only,strict,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,internationals as in the last analysis,hard to hire only,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,content,teachable first,Systems Engineering BA,
+0.7,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,size,teachable first,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,internationals as in the last analysis,AI case B: software falls by 20 %,lenient,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,internationals as in the last analysis,AI case B: software falls by 20 %,strict,content,teachable first,Systems Engineering BA,
+0.7,internationals as in the last analysis,AI case B: software falls by 20 %,strict,content,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,internationals as in the last analysis,AI case B: software falls by 20 %,strict,size,teachable first,Systems Engineering BA,
+0.7,internationals as in the last analysis,AI case B: software falls by 20 %,strict,size,proportional,Elektromobilität und autonomes Fahren BA,Elektrische Energiesysteme und Elektromobilität BA
+0.7,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,content,teachable first,Systems Engineering BA,
+0.7,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,content,proportional,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,size,teachable first,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,AI case C: no IT occupation grows,lenient,size,proportional,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,AI case C: no IT occupation grows,strict,content,teachable first,Systems Engineering BA,
+0.7,internationals as in the last analysis,AI case C: no IT occupation grows,strict,content,proportional,IT-Sicherheit BA,
+0.7,internationals as in the last analysis,AI case C: no IT occupation grows,strict,size,teachable first,Systems Engineering BA,
+0.7,internationals as in the last analysis,AI case C: no IT occupation grows,strict,size,proportional,IT-Sicherheit BA,

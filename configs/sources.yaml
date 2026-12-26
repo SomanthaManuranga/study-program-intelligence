@@ -299,3 +299,20 @@ sources:
     use: funnel rule feasibility_gate.hand_check.N (which topics current lecturers teach); never for student numbers
     access: files kept in data/raw/oth_internal/ (git-ignored); parsed by transform/timetables.py; lecturers only as neutral labels
     status: downloaded
+
+  # Added for the programme decision (programme_decision/).
+  - id: bibb_iab_qube_wave9
+    owner: BIBB and IAB (QuBe project, qualification and occupation projections)
+    url: https://www.bibb.de/de/qube_datenportal.php
+    table: dossiers of the occupation main groups, ninth wave (2026); jobs and search time by occupation group (KldB 2010, 3 digits) for 2025, 2035 and 2045
+    use: future-jobs score of the programme decision; 18 occupation groups in programme_decision/inputs/jobs_2026.csv (column source = id in the manifest)
+    access: public PDFs via joint/fetch.py; manifest docs/joint_refs_manifest.json (ids jobs_qube_*_w9)
+    status: downloaded
+
+  - id: programme_decision_handbooks
+    owner: Hochschule Albstadt-Sigmaringen, Bauhaus-Universitaet Weimar, HTW Berlin
+    url: see docs/joint_references.csv (S425, S189, S434)
+    table: module handbooks or study regulations of three master programmes
+    use: course-by-course comparison with EMI; only the marks are committed, no module text
+    access: public PDFs via joint/fetch.py; manifest docs/joint_refs_manifest.json
+    status: downloaded
