@@ -186,7 +186,7 @@ counts, electives chosen teachable-first; funnel_final.py, docs/criteria_funnel_
 data science bachelor (only passer of the first 20; 20.3 first-years, 17.4 new to OTH, 55-79 % overlap, 35-75 ECTS new
 teaching by existing lecturers, no lab), recommended by decision.rule.one but narrow (fails at cohort 25, with the
 size reading, strict marking or electives as listed). Reasoning for the supervisor: docs/funnel_reasoning.md.
-PROGRAMME DECISION (branch soma/simplified, folder programme_decision/: RULES.md, run.py, health.py, students.py, RESULT.md, results/): the NEWEST
+PROGRAMME DECISION (branch soma/programme-decision, folder programme_decision/: RULES.md, run.py, health.py, students.py, RESULT.md, results/): the NEWEST
 analysis, CLOSED; four yes/no rules, then students new to OTH (50 %) and job growth to 2035 (50 %, forecast of 2026). Informatik BA first (3.72), not a
 clear winner; then Business Analytics & AI MA 3.56, Technische Informatik BA 3.48, Visual Computing MA 3.48, Data Science BA 3.27, IT-Sicherheit BA 3.24.
 The first version (results/first_version/) also used the days to fill a job; Soma removed it after the result. Health check: 6 of 8 passed; the way of
