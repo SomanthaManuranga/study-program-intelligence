@@ -1,0 +1,20 @@
+kldb3,occupation_group,jobs_2025,jobs_2035,jobs_2045,days_2025,days_2035,days_2045,source
+411,Mathematik und Statistik,12,12,11,98,98,98,jobs_qube_bhg17_w9
+414,Physik,49,49,49,82,82,81,jobs_qube_bhg17_w9
+431,Informatik,346,399,435,90,92,93,jobs_qube_bhg19_w9
+432,"IT-Systemanalyse, IT-Anwendungsberatung und IT-Vertrieb",273,314,355,90,91,92,jobs_qube_bhg19_w9
+433,"IT-Netzwerktechnik, IT-Koordination, IT-Administration und IT-Organisation",267,274,289,64,66,65,jobs_qube_bhg19_w9
+434,Softwareentwicklung und Programmierung,388,413,461,58,61,61,jobs_qube_bhg19_w9
+252,"Fahrzeug-, Luft-, Raumfahrt- und Schiffbautechnik",664,625,600,113,112,114,jobs_qube_bhg08_w9
+261,Mechatronik und Automatisierungstechnik,140,134,129,113,112,114,jobs_qube_bhg09_w9
+262,Energietechnik,489,468,447,114,117,117,jobs_qube_bhg09_w9
+263,Elektrotechnik,581,574,561,94,96,96,jobs_qube_bhg09_w9
+271,Technische Forschung und Entwicklung,342,365,376,93,95,95,jobs_qube_bhg10_w9
+273,Technische Produktionsplanung und -steuerung,639,641,641,86,85,84,jobs_qube_bhg10_w9
+232,Technische Mediengestaltung,188,184,182,74,73,74,jobs_qube_bhg06_w9
+921,Werbung und Marketing,547,554,566,78,77,78,jobs_qube_bhg35_w9
+922,Öffentlichkeitsarbeit,49,50,51,75,72,70,jobs_qube_bhg35_w9
+923,Verlags- und Medienwirtschaft,37,36,35,85,84,83,jobs_qube_bhg35_w9
+924,Redaktion und Journalismus,157,156,157,86,85,85,jobs_qube_bhg35_w9
+945,"Veranstaltungs-, Kamera- und Tontechnik",72,71,71,74,73,73,jobs_qube_bhg37_w9 (days: value of the main group 94; the table prints 0 = no value)
+0,All occupations,45982,44676,43817,84,84,84,jobs_qube_bhg19_w9
