@@ -1,0 +1,6 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J1405,E2,E438+E439,E438,yes,no,no,False,"Processes, requirements, UML, patterns, testing: E438 and E439 Software Engineering 1 and 2"
+J1406,E2,E446,E446,yes,no,no,True,"Despite the title an introduction: probability, distributions, estimation, tests are in E446 Stochastik; R, bootstrapping, ANOVA and regression to be added; decides whether this programme reaches 40 %"
+J1407,no,,E446,yes,no,no,True,"Linear algebra, Fourier, differential equations, stochastics and reliability; E370 with E446 have a good half, reliability and boundary value problems are missing"
+J1408,no,,E438,yes,no,no,False,"Software and web architectures; E438 has design basics only, as for an earlier Softwarearchitektur module"
+J1409,no,,none,yes,no,no,False,"Monte Carlo simulation, random fields, structural reliability; no EMI module, E446 is an introduction"

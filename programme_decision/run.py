@@ -18,6 +18,7 @@ import pandas as pd
 from study_program_intelligence.joint import final
 from study_program_intelligence.joint import simple_tables as T
 
+from .missed import best_case
 from .students import grow, settings, students
 
 HERE = Path(__file__).resolve().parent
@@ -38,6 +39,8 @@ TESTS = {
 }
 DRAWS, SEED, FACTORS, GROWTH_ERROR, DAYS_ERROR, Z90 = 10_000, 42, (1.25, 1.5, 2.0), 3.0, 5.0, 1.6449
 IT, SOFTWARE = (431, 432, 433, 434), (434,)
+# Compared for this analysis: the three kinds that scored above the first place in the first run (RULES.md, section 5)
+LINKS = {(425, "master"): "S425 Business Analytics & AI | MA", (189, "master"): "S189 Digital Engineering | MA", (434, "master"): "S434 Umweltinformatik | MA"}
 
 
 def points(x: np.ndarray) -> np.ndarray:
@@ -64,6 +67,7 @@ def job_values(d: pd.DataFrame) -> dict[str, tuple[np.ndarray, np.ndarray]]:
 class Decision:
     def __init__(self) -> None:
         final.link()                                                          # the 26 comparisons and the corrected student table of the last analysis
+        T.CHECKED2.update(LINKS)
         self.d, self.attraction = students()
         self.d["programme"] = [T.NAMES.get((c, lv), f"{n.split(';')[0]} {lv[0].upper()}A") for c, lv, n in zip(self.d["candidate"], self.d["level"], self.d["name"])]
         self.students = settings(self.d, self.attraction)
@@ -105,6 +109,20 @@ class Decision:
             share = pd.Series(score.argmax(axis=1)).value_counts(normalize=True)
             rows += [{"error of the student number": f"{round(100 * f - 100)} %", "programme": d["programme"].iloc[i], "first": float(share.get(i, 0.))} for i in np.where(keep)[0]]
         return pd.DataFrame(rows)
+
+
+def missed_kind(x: Decision) -> dict:
+    """The kind the first grouping missed, scored as a best case on the scale of the 66 kinds."""
+    m, j = best_case(), pd.read_csv(JOBS).set_index("kldb3")
+    g, days = x.jobs["main"]
+    p = lambda v, ref: 1 + 4 * (v - ref.min()) / (ref.max() - ref.min())
+    growth, search = 100 * (j["jobs_2035"] / j["jobs_2025"] - 1), j["days_2035"]
+    s = p(m["students 2032"], x.students["main"])
+    out = {"title": m["programme"], "offers in Germany": m["offers in Germany"], "students 2032 (best case)": round(float(m["students 2032"]), 1)}
+    for name, w in (("score by the occupation rule (232 only)", 1.0), ("score, best case of the occupation rule (232 and 431)", .6), ("score if every graduate counted as computer scientist (431), against the rule", 0.)):
+        job = (p(w * growth[232] + (1 - w) * growth[431], g) + p(w * search[232] + (1 - w) * search[431], days)) / 2
+        out[name] = round(float((s + job) / 2), 2)
+    return out
 
 
 def verdict(main: str, combos: pd.Series, draws: pd.Series) -> dict:
@@ -162,6 +180,7 @@ def main() -> None:
     cols = ["place", "programme", "score", "points students", "points jobs", "points growth", "points hard to hire", "students 2032", "German students 2032", "international students 2032", "job growth to 2035 %",
             "days to fill a job 2035", "taught min %", "taught max %", "new staff credits", "new teaching by existing staff min", "new teaching by existing staff max", "handbooks"]
     out = {"first": top, "decision": verdict(top, share, draws["25 %"]), "not compared and above the first (main)": above,
+           "missed by the first grouping": missed_kind(x),
            "funnel": {"study offers in Germany": 19872, "full-time": 14902, "kinds": 824, "new to OTH and in EMI's field": len(d), "at least 20 students": int(m["enough students"].sum()),
                       "compared course by course": int(m["compared"].sum()), "keep all four rules": int(m["keeps the rules"].sum())},
            "attraction of OTH for international students": {k: round(float(v), 3) for k, v in x.attraction.items()},
@@ -175,7 +194,7 @@ def main() -> None:
     print(show(R[["place", "programme", "score", "points students", "points growth", "points hard to hire", "students 2032", "German students 2032", "job growth to 2035 %", "days to fill a job 2035", "taught min %", "taught max %", "new staff credits", "why not"]].head(12)))
     print(show(R[R["place"].isna()].sort_values("score", ascending=False)[["programme", "score", "students 2032", "job growth to 2035 %", "days to fill a job 2035", "why not"]].head(22)))
     print(show(S))
-    print(json.dumps({k: out[k] for k in ("first", "decision", "not compared and above the first (main)", "funnel", "single changes", "combinations", "random errors")}, indent=1, ensure_ascii=False))
+    print(json.dumps({k: out[k] for k in ("first", "decision", "not compared and above the first (main)", "missed by the first grouping", "funnel", "single changes", "combinations", "random errors")}, indent=1, ensure_ascii=False))
     for c in ("weight of students", "students", "jobs", "comparison"):
         print(pd.crosstab(C[c], C["first"], normalize="index").round(2).to_string())
     print(C["not compared and above the first"].str.split("; ").explode().value_counts().to_string())

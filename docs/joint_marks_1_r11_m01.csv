@@ -1,0 +1,41 @@
+row,covered,covering,topic,parent_field,lab,general,unsure,reason
+J1365,no,,none,no,no,no,False,Steel structures with finite elements: civil engineering; no EMI module or timetable subject has it as main topic
+J1366,no,,none,no,no,no,False,"Material flow management and life cycle assessment: environmental management; no EMI module, T243 Umwelt und Natur is general"
+J1367,no,,none,no,no,no,False,Microscopic traffic simulation: traffic engineering; no EMI module
+J1368,E1,E415,E415,yes,no,no,False,"Free project in groups with a report; E415 Projektarbeit 1 (12 credits) is the same kind of module, as for earlier master projects"
+J1369,no,,E437,yes,no,no,False,"System dynamics, discrete-event and agent simulation with AnyLogic; E437 simulates dynamic systems with Simulink: same topic, less than two thirds of the content"
+J1370,no,,E437,yes,no,no,False,"System theory and simulation of production systems; E437 and E265 treat technical control systems: topic exists, content differs"
+J1371,no,,none,no,no,yes,False,General-studies or language slot
+J1372,E2,E204,E204,yes,no,no,False,"Data structures, sorting, hashing, graphs, complexity: E204 Algorithmen und Datenstrukturen; geometric algorithms and polynomials to be added"
+J1373,no,,none,no,no,no,False,"Finite element methods for structural engineering; no EMI module, as for earlier FEM modules"
+J1374,no,,none,no,no,no,True,"Reinforced concrete and steel design; E332 Ingenieurbau is an overview for surveyors, the description does not show structural design as its main topic"
+J1375,no,,T033,yes,no,no,False,Advanced BIM with programming; T033 Building Information Modeling is taught at EMI but has no module description
+J1376,no,,none,no,no,no,False,Environmental cost accounting: business; no EMI module
+J1377,no,,none,yes,no,no,False,"Mathematical optimisation for operational problems; no EMI module, as for earlier optimisation modules"
+J1378,no,,none,no,no,no,False,"Environmental management basics (ISO, stakeholder analysis): management; no EMI module"
+J1379,no,,E246,yes,no,no,False,"SIEM and network security analytics tools; E246 Cybersicherheit has the field, not two thirds of the content"
+J1380,E2,E470+E471,E470,yes,no,no,False,"Complex web applications, front-end and back-end frameworks: E470 Web-Anwendungsentwicklung with E471 Web-Client-Technologien"
+J1381,no,,none,no,no,no,False,Structural dynamics of buildings and bridges; T157 Maschinendynamik is about machines; no EMI module
+J1382,no,,none,yes,no,no,False,"Changing topics of sustainable IT (green IT, cloud, AI); no EMI module has it as main topic, as for an earlier module on digitalisation and sustainability"
+J1383,no,,none,yes,no,no,False,"Numerical solution of partial differential equations, finite differences and elements; no EMI module, as for earlier computational-methods modules"
+J1384,E2,E233+E386,E233,yes,no,no,False,"NoSQL, Hadoop, Spark, MapReduce, distributed databases: E233 Big Data Technologie with E386 Modern Databases and NoSQL"
+J1385,no,,E358,yes,no,no,False,"Half of it is machine learning (PCA, regression, k-means, neural networks: E358), half is convex optimisation and kernel theory no EMI module has"
+J1386,E2,E247+E358,E247,yes,no,no,False,"Data preparation, clustering, decision trees, SVM: E247 Data Analytics with E358 Machine Learning; association rules and web content to be added, as for an earlier Data Mining module"
+J1387,E1,E415,E415,yes,no,no,False,"Software project for a company: E415 Projektarbeit 1, as for earlier master projects"
+J1388,no,,E396,yes,no,no,True,"3D reconstruction, orientation, bundle adjustment; E396 Photogrammetrie has the basics at bachelor level, multi-view geometry is missing"
+J1389,no,,none,no,no,yes,False,General-studies slot
+J1390,E2,E420,E420,no,no,no,False,Methods and tools of IT project management: E420 Projektmanagement und agile Entwicklungsmethoden; the sustainability view to be added
+J1391,E2,E446,E446,yes,no,no,False,"Probability, random variables, estimation, tests: E446 Stochastik; regression and non-parametric tests to be added, as for earlier Statistik modules"
+J1392,E1,E416,E416,yes,no,no,False,"Research project: E416 Projektarbeit 2, as for earlier master projects"
+J1393,no,,none,no,no,no,False,"Environmental standards (EMAS, ISO 14001): management; no EMI module"
+J1394,no,,E251,yes,no,no,False,"Neural networks for mechanics (PINNs, reduced models); E251 Deep Learning covers the basics only"
+J1395,no,,none,no,no,no,True,"ERP systems in companies; no EMI module; T221 SAP-Anwendungsentwicklung is about programming, as for an earlier ERP module"
+J1396,no,,none,no,no,no,False,Continuum mechanics of engineering materials; E476 Werkstofftechnik is an introduction to materials for electrical engineers
+J1397,no,,none,yes,no,no,False,"Open source intelligence and de-anonymisation; no EMI module, as for earlier IT forensics modules"
+J1398,no,,none,no,no,no,False,"Business process management and data compliance: management and law, as for earlier process-management modules"
+J1399,no,,none,yes,no,no,False,Environmental information systems in companies: business information systems; no EMI module has them as main topic
+J1400,no,,none,no,no,no,True,"Simulation of production systems; E437 simulates control systems, as for earlier production-simulation modules"
+J1401,no,,none,no,no,no,False,"IT strategy, governance, sourcing: management, as for two earlier Strategisches IT-Management modules"
+J1402,no,,none,yes,no,no,False,"SMT solvers, model checking, Alloy; no EMI module, as for an earlier Formal Methods module"
+J1403,E2,E429+E258,E429,yes,no,no,False,"Feedback loop, stability, frequency tools: E429; state-space controllers and observers: E258; LQR and Kalman filter to be added"
+J1404,no,,none,no,no,no,False,Nonlinear continuum mechanics: mechanical and civil engineering; physics at EMI is introductory
