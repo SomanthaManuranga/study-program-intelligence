@@ -289,3 +289,5 @@ reports/final/*
 !docs/final_person_check.csv
 # programme decision: inputs and results
 !programme_decision/**/*.csv
+# programme steps: result tables
+!programme_steps/**/*.csv

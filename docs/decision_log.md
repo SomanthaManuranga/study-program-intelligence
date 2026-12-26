@@ -841,3 +841,8 @@ Result: Informatik BA 3.72, Business Analytics & AI MA 3.56, Technische Informat
 Health check: 6 of 8 passed. Not passed: H5 (other ways of giving points give another first place) and H8 (with the forecast of 2024 IT-Sicherheit BA is first). H2 passed with a factor of 1.6: our German student numbers are higher than OTH's official average.
 Correction during the check: the second calculation in H3 first left out general modules; the written rule counts them as taught. The checker was corrected, the ranking was not touched, and both calculations agree.
 Decided by: Soma (removal, last run, health check); Claude (the eight checks, written before the run).
+
+## 2026-12-26: Programme steps, a simpler version built step by step
+Decision: a new analysis in `programme_steps/`; `programme_decision/` stays closed and unchanged. Four yes/no rules and two scores of 50 % each: students new to OTH today (2024, German and international together) and job growth from 2025 to 2035. Six steps; after each step Soma sees the result and decides whether to go on. The ranking is shown as five tables with different weights. Left out: student numbers for 2032 and trends, jobs in 2045, days to fill a job, a top-20 cut, a rule that jobs must not decline. Rules in `programme_steps/RULES.md`, committed before step 1 was run.
+Reason: Soma wants a version that is simple and can be checked step by step. It is not a blind test; what was known before is listed in the rules.
+Decided by: Soma (question, rules, scores, steps); Claude (the exact checks and examples of step 1).
