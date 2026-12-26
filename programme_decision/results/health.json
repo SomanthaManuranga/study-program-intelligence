@@ -1,0 +1,149 @@
+{
+ "H1 search data": {
+  "double offers": 0,
+  "offers": 19872,
+  "full-time": 14902,
+  "kept programmes with the title of an OTH programme": [],
+  "OTH titles that contain one of the kept titles": [
+   "angewandte wirtschaftsinformatik",
+   "geoinformatik und landmanagement",
+   "industrie-4.0-informatik",
+   "medieninformatik",
+   "wirtschaftsingenieurwesen - digital engineering & management"
+  ],
+  "good": true
+ },
+ "H2 size of the student numbers": {
+  "2024": {
+   "German per bachelor programme, official": 17.8,
+   "German, our median estimate": 28.2,
+   "German, factor": 1.58,
+   "foreign per programme, official": 6.2,
+   "foreign, our median estimate": 6.4,
+   "foreign, factor": 1.03
+  },
+  "2025": {
+   "German per bachelor programme, official": 13.4,
+   "German, our median estimate": 28.2,
+   "German, factor": 2.1,
+   "foreign per programme, official": 3.4,
+   "foreign, our median estimate": 6.4,
+   "foreign, factor": 1.86
+  },
+  "students 2032 if the German numbers are as high as OTH's official average": {
+   "IT-Sicherheit BA": 26.6,
+   "Film BA": 25.6,
+   "Business Analytics & AI MA": 24.3,
+   "Visual Computing MA": 22.6,
+   "Digital Engineering MA": 22.3,
+   "Technische Informatik BA": 22.3,
+   "Informatik BA": 20.7,
+   "Data Science BA": 20.4,
+   "Systems Engineering BA": 20.4,
+   "Elektromobilität und autonomes Fahren BA": 20.2,
+   "Embedded Systems BA": 17.7,
+   "Embedded Systems MA": 15.5,
+   "Robotik und Automatisierung BA": 14.8,
+   "Kommunikation und Soziale Medien BA": 13.9
+  },
+  "good": true
+ },
+ "H3 course comparisons": {
+  "handbooks": 22,
+  "courses compared": 839,
+  "counted as taught, but not in a timetable": [],
+  "largest gap between the two calculations (points)": 0.0,
+  "gaps above 1 point": {},
+  "good": true
+ },
+ "H4 job numbers": {
+  "rows": 19,
+  "rows whose three job numbers are not found in the PDF text": [
+   923
+  ],
+  "largest gap in growth (points)": 0.0,
+  "good": true
+ },
+ "H5 way of giving points": {
+  "first three": {
+   "1 to 5 over the 66 kinds (used)": [
+    "Informatik BA",
+    "Business Analytics & AI MA",
+    "Technische Informatik BA"
+   ],
+   "1 to 5 over the kept programmes": [
+    "Business Analytics & AI MA",
+    "Informatik BA",
+    "Visual Computing MA"
+   ],
+   "ranks": [
+    "Technische Informatik BA",
+    "Business Analytics & AI MA",
+    "IT-Sicherheit BA"
+   ],
+   "standard scores": [
+    "Informatik BA",
+    "Business Analytics & AI MA",
+    "Visual Computing MA"
+   ]
+  },
+  "good": false
+ },
+ "H6 one handbook": {
+  "programme": "Informatik BA",
+  "taught % by handbook": {
+   "13_bachelor_a": 77.0,
+   "13_bachelor_b": 77.5,
+   "inf_ba_othr": 74.2,
+   "inf_ba_thn": 65.6
+  },
+  "taught % by handbook, credits compared by size": {
+   "13_bachelor_a": 67.9,
+   "13_bachelor_b": 67.5,
+   "inf_ba_othr": 48.7,
+   "inf_ba_thn": 23.0
+  },
+  "keeps the rule without": {
+   "13_bachelor_a": true,
+   "13_bachelor_b": true,
+   "inf_ba_othr": true,
+   "inf_ba_thn": true
+  },
+  "good": true
+ },
+ "H7 repeated run": {
+  "files that differ": [],
+  "good": true
+ },
+ "H8 version of the forecast": {
+  "first three with the forecast of 2024": {
+   "IT-Sicherheit BA": 4.12,
+   "Informatik BA": 4.0,
+   "Business Analytics & AI MA": 3.73
+  },
+  "place of the first": 2,
+  "good": false
+ },
+ "extra: students taken from other OTH programmes": {
+  "programme": "Informatik BA",
+  "share from other OTH programmes, used": 0.172,
+  "loses the first place above": 0.283,
+  "fewer than 20 new students above": 0.41,
+  "all shares used": {
+   "Informatik BA": 0.17,
+   "Business Analytics & AI MA": 0.3,
+   "Technische Informatik BA": 0.13,
+   "Visual Computing MA": 0.45,
+   "Data Science BA": 0.14,
+   "IT-Sicherheit BA": 0.15,
+   "Embedded Systems BA": 0.41,
+   "Embedded Systems MA": 0.37,
+   "Digital Engineering MA": 0.23,
+   "Film BA": 0.21,
+   "Systems Engineering BA": 0.35,
+   "Robotik und Automatisierung BA": 0.14,
+   "Kommunikation und Soziale Medien BA": 0.17,
+   "Elektromobilität und autonomes Fahren BA": 0.21
+  }
+ }
+}

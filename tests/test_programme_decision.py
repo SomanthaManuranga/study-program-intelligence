@@ -29,11 +29,11 @@ def test_four_rules():
 def test_score_from_students_and_jobs():
     w = OCC.merge(J, left_on="kldb3", right_index=True)
     w["growth"] = 100 * (w["jobs_2035"] / w["jobs_2025"] - 1)
-    v = w.groupby("candidate").apply(lambda g: pd.Series({"growth": (g["weight"] * g["growth"]).sum(), "days": (g["weight"] * g["days_2035"]).sum()}), include_groups=False)
-    growth, days = R["candidate"].map(v["growth"]), R["candidate"].map(v["days"])
-    assert np.allclose(R["job growth to 2035 %"], growth, atol=.01) and np.allclose(R["days to fill a job 2035"], days, atol=.01)
+    v = w.groupby("candidate").apply(lambda g: pd.Series({"growth": (g["weight"] * g["growth"]).sum()}), include_groups=False)
+    growth = R["candidate"].map(v["growth"])
+    assert np.allclose(R["job growth to 2035 %"], growth, atol=.01)
     assert np.allclose(R["students 2032"], R["German students 2032"] + R["international students 2032"], atol=.01)
-    assert np.allclose(R["score"], .5 * points(R["students 2032"]) + .25 * points(growth) + .25 * points(days), atol=.01)
+    assert np.allclose(R["score"], .5 * points(R["students 2032"]) + .5 * points(growth), atol=.01)
 
 
 def test_no_uncompared_kind_above_the_first():
@@ -43,7 +43,7 @@ def test_no_uncompared_kind_above_the_first():
 
 
 def test_tests_and_combinations_are_complete():
-    assert len(C) == 1400 and len(S) == 28 and not C.drop(columns=["first", "not compared and above the first"]).duplicated().any()
+    assert len(C) == 840 and len(S) == 26 and not C.drop(columns=["first", "not compared and above the first"]).duplicated().any()
     assert np.allclose(E.groupby("error of the student number")["first"].sum(), 1, atol=.001)
 
 
@@ -58,15 +58,27 @@ def test_decision_follows_the_rule():
 
 def test_result_page_shows_the_numbers():
     text = (HERE / "RESULT.md").read_text(encoding="utf-8")
-    assert "no clear winner" in text
+    assert "not a clear winner" in text
     for r in [r for r in N["ranking"] if r["place"] <= 8 or r["programme"] in ("IT-Sicherheit BA", "Film BA")]:
         line = next(x for x in text.splitlines() if x.startswith(f"| {int(r['place'])} | {r['programme']} |"))
         assert f"| {r['score']:.2f} |" in line and f"| {r['students 2032']:.0f} ({r['German students 2032']:.0f} + {r['international students 2032']:.0f}) |" in line
-        assert abs(float(line.split("|")[5].replace("%", "")) - r["job growth to 2035 %"]) <= .0551 and f"| {r['days to fill a job 2035'] + 1e-9:.0f} |" in line
+        assert abs(float(line.split("|")[5].replace("%", "")) - r["job growth to 2035 %"]) <= .0551
 
 
 def test_result_page_shows_the_combinations():
     text = " ".join((HERE / "RESULT.md").read_text(encoding="utf-8").split())
     for p, share in C["first"].value_counts(normalize=True).head(6).items():
-        shown = re.search(r"[|,] " + re.escape(p) + r"\s(\d+) %", text.split("| All 1,400 combinations ")[1])
+        shown = re.search(r"[|,] " + re.escape(p) + r"\s(\d+) %", text.split("| All 840 combinations ")[1])
         assert shown and abs(int(shown.group(1)) - 100 * share) <= .51, p
+
+
+def test_health_check():
+    h = json.loads((HERE / "results" / "health.json").read_text(encoding="utf-8"))
+    assert [k[:2] for k, v in h.items() if "good" in v and not v["good"]] == ["H5", "H8"]       # reported in RESULT.md
+    text = (HERE / "RESULT.md").read_text(encoding="utf-8")
+    assert sum(line.startswith("| H") and "**no**" in line for line in text.splitlines()) == 2
+    old = {r["programme"]: int(r["place"]) for r in json.loads((HERE / "results" / "first_version" / "numbers.json").read_text(encoding="utf-8"))["ranking"]}
+    for line in text.splitlines():
+        cells = [c.strip() for c in line.split("|")]
+        if len(cells) == 10 and cells[1].isdigit():
+            assert int(cells[8]) == old[cells[2]], cells[2]

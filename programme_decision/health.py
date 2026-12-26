@@ -56,15 +56,17 @@ def h2(x: R.Decision, kept: pd.DataFrame) -> dict:
         out[t[:4]] = {"German per bachelor programme, official": round(g, 1), "German, our median estimate": round(eg, 1), "German, factor": round(eg / g, 2),
                       "foreign per programme, official": round(i, 1), "foreign, our median estimate": round(ei, 1), "foreign, factor": round(ei / i, 2)}
     y = out["2024"]
+    low = kept.assign(n=(x.students["German students only"] / y["German, factor"] + x.students["main"] - x.students["German students only"])[kept.index])
+    out["students 2032 if the German numbers are as high as OTH's official average"] = low.set_index("programme")["n"].round(1).sort_values(ascending=False).to_dict()
     return {**out, "good": max(y["German, factor"], 1 / y["German, factor"], y["foreign, factor"], 1 / y["foreign, factor"]) <= 2}
 
 
 def second_way(g: pd.DataFrame) -> float:
-    """Share taught, written again from the rule: general modules out, compulsory rows in full, electives up to 60 or 165 credits,
-    first the ones EMI can teach."""
-    g = g[g["general"].ne("yes")]
-    known = g["covered"].isin(["E1", "E2"])
-    can = known | g["topic"].fillna("none").ne("none") | g["parent_field"].eq("yes")
+    """Share taught, written again from the rule: compulsory rows in full, electives up to 60 or 165 credits, first the ones EMI
+    can teach. General modules (languages, soft skills) count as taught (docs/criteria_funnel_final.md, G4); a row that needs a
+    laboratory EMI lacks does not."""
+    known = (g["covered"].isin(["E1", "E2"]) & g["lab"].ne("yes")) | g["general"].eq("yes")
+    can = (known | g["topic"].fillna("none").ne("none") | g["parent_field"].eq("yes") | g["covered"].isin(["E1", "E2"])) & (g["lab"].ne("yes") | g["general"].eq("yes"))
     e, comp = g["ects"].astype(float), g["kind"].eq("compulsory")
     free = min(max({"bachelor": 165, "master": 60}[g["level"].iloc[0]] - e[comp].sum(), 0), e[~comp].sum())
     first = min(free, e[~comp & can].sum())
