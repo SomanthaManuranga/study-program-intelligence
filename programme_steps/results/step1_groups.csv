@@ -1,0 +1,825 @@
+type,how found,full-time offers,universities,"bachelor, all study forms","master, all study forms",central titles,AI reader
+0,stable,23,20,23,2,Hebammenwissenschaft und Frauengesundheit; Hebammenwissenschaft; Angewandte Hebammenwissenschaft; Hebammenkunde; Hebammenkunde (Midwifery),not read
+1,stable,21,20,20,2,Hebammenwissenschaft; Hebammenwissenschaften; Angewandte Hebammenwissenschaft; Hebammenwissenschaft (dual); Angewandte Hebammenwissenschaft (praxisintegriert),not read
+2,stable,29,18,13,18,"Kirchenmusik; Kirchenmusik Musik; Kirchenmusik, Katholische; Kirchenmusik, katholische; Katholische Kirchenmusik",not read
+3,stable,41,12,23,22,"Religionslehre, evangelische Lehramt für sonderpädagogische Förderung; Religionslehre, evangelische Lehramt für Sonderpädagogische Förderung; Religionslehre, katholische Lehramt für sonderpädagogische Förderung; Religionslehre, katholische Lehramt für Sonderpädagogische Förderung; Katholische Religionslehre für das Lehramt für sonderpädagogische Förderung",not read
+4,stable,33,21,24,28,"Philosophie; Philosophie, Theoretische; Praktische Philosophie; Philosophie - Nachhaltigkeit - Kritik; Philosophie (Teilstudiengang, 90 LP)",not read
+5,stable,40,22,31,41,"Philosophie; Philosophie, Antike; Philosophy & Economics; Wissenschaftsphilosophie; Philosophie (dt.-frz. Studiengang)",good
+6,stable,40,25,35,23,Mathematik; Mathematik (2-Fächer); Mathematik in Medizin und Lebenswissenschaften; Mathematik (Ein-Fach); Mathematik (Zwei-Fach / Nebenfach),good
+7,stable,29,18,24,15,Medieninformatik; Medieninformatik / Media Informatics; Informationstechnologie - Medieninformatik; Digitale Medienkommunikation; Digital Media,good
+8,stable,37,24,29,27,Chemie; Chemistry; Chemie - dual; Business Chemistry; Chemistry of Functional Molecules and Materials,good
+9,stable,40,23,25,34,Religionswissenschaft; Theologie; Interreligiöse Studien; Vergleichende Religionswissenschaft; Religionswissenschaft (2-Fächer),not read
+10,stable,28,11,18,15,Judaistik; Jüdische Studien; Jüdische Studien (Hauptfach); Jüdische Studien - Geschichte jüdischer Kulturen; Jüdische Geschichte und Kultur (Nebenfach),not read
+11,stable,26,18,11,18,Musik Lehramt an Grundschulen; Musik Lehramt Grundschule; Musik Grundschule; Musik - Lehramt Grundschule; Musik - Grundschule,not read
+12,stable,67,37,37,42,"Physik; Physics; Physik / Physics; Mathematische Physik; Physik, Theoretische",good
+13,stable,63,44,58,38,Informatik; Allgemeine Informatik; Informatik (berufliche Bildung); Informatik Dual; Informatik dual,good
+14,stable,33,11,14,22,Evangelische Religionslehre; Katholische Religionslehre; Evangelische Religionslehre (Gymnasium); Katholische Religionslehre (Gymnasien und Gesamtschulen); Katholische Religionslehre (Lehramt Gymnasium),not read
+15,stable,23,12,14,14,Japanologie; Japanologie/Japanese Studies; Japanisch; Modernes Japan; Japanstudien/ Ostasienwissenschaften,not read
+16,stable,37,13,22,21,Sinologie/Chinesisch; Sinologie / Chinese Studies; Chinastudien; Chinastudien (2 Fächer); Chinastudien/Ostasienwissenschaften,not read
+17,stable,14,5,5,9,"Textilgestaltung Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen; Textiles Gestalten (Lehramt an Haupt- und Realschulen) (Lehramt an Haupt- und Realschulen); Textiles Gestalten Bildung, Erziehung und Unterricht; Textil und Mode Bildungswissenschaften; Textilgestaltung - Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen (HRSGe)",not read
+18,stable,29,16,16,13,"Musik; Lehramt am Gymnasium, Doppelfach-Studium Musik; Gymnasiales Lehramt mit Musik; Musik - Gymnasien und Gesamtschulen; Lehramt Musik an Gymnasien",not read
+19,stable,27,3,14,13,Kulturwirt/Kulturwissenschaft / Cultural Studies and Business Administration (Wirtschaft): Romanistik - Französisch; Kultur und Wirtschaft: Französistik; Kulturwirt/Kulturwissenschaft / Cultural Studies and Business Administration (Wirtschaft): Romanistik - Spanisch; Kultur und Wirtschaft: Italianistik; Kultur und Wirtschaft: Hispanistik,not read
+20,stable,28,18,12,18,Kunst Lehramt an Grundschulen; Kunst Lehramt Grundschule; Kunst - Lehramt Grundschule; Kunst Grundschule; Kunst (Lehramt an Grundschulen),not read
+21,stable,41,11,25,28,"Religionslehre, katholische Lehramt an Berufskollegs; Religionslehre, evangelische Lehramt an Berufskollegs; Religionslehre (katholische) (Lehramt an Berufskollegs); Katholische Religionslehre (Berufskollegs); Evangelische Religionslehre (Berufskollegs)",not read
+22,stable,64,35,35,36,Architektur; Architektur und Kunst; Architektur: Wohnungsbau; Stadtplanung; Architektur: Projektentwicklung,good
+23,stable,15,12,7,8,Musiktheorie/Gehörbildung; Musiktheorie und Gehörbildung; Gehörbildung; Musiktheorie; Musiktheorie / Gehörbildung,mixed
+24,stable,22,14,10,13,Komposition; Komposition Musik; Multimediale Komposition; Komposition mit neuen Medien,good
+25,stable,18,13,17,7,"Logopädie; Sprachtherapie; Logopädie, dual; Akademische Sprachtherapie/Logopädie; Lehr- und Forschungslogopädie",not read
+26,stable,14,9,10,10,Geschichtswissenschaft; Wissenschaftsgeschichte; Historische Grundwissenschaften; Wissenschafts- und Technikgeschichte (kombinatorisch); Geschichte der Naturwissenschaft und Technik,not read
+27,stable,29,22,20,27,Geschichte; Europäische Geschichte; Neuere und Neueste Geschichte; Geschichte (kombinatorisch); Global History,not read
+28,stable,16,16,3,28,"Coaching, Beratung & Change; Beratung & Sozialmanagement; Beratung und Coaching; Coaching und Führung; Arbeit - Beratung - Organisation",not read
+29,stable,26,11,15,13,"Theologie/Religionspädagogik, evangelisch Lehramt Grundschule; Theologie/Religionspädagogik, evangelische Lehramt Grundschule; Theologie/Religionspädagogik, katholisch Lehramt Grundschule; Theologie/Religionspädagogik, katholische Lehramt Grundschule; Theologie/Religionspädagogik, evangelische Grundschule",not read
+30,stable,26,8,13,18,"Religionslehre, katholische Lehramt an Grundschulen; Religionslehre, evangelische Lehramt an Grundschulen; Religionslehre (katholische) (Lehramt an Grundschulen); Katholische Religionslehre (Grundschule); Religionslehre (evangelische) (Lehramt an Grundschulen)",not read
+31,stable,22,15,10,16,Sport Lehramt an Grundschulen; Sport Lehramt Grundschule; Sport - Lehramt Grundschule; Sport - Grundschule; Sport Grundschule,not read
+32,stable,28,16,12,17,Chemie Lehramt; Chemie (Lehramt); Chemie; Chemie (Lehramt an Gymnasien); Chemie Lehramt (Gymnasien),not read
+33,stable,28,14,17,17,Chemie (Lehramt an Berufskollegs); Chemie Lehramt an Berufskollegs; Chemie (Berufskollegs); Chemie Lehramt (berufsbildende Schulen); Chemie Berufliche Bildung,not read
+34,stable,186,87,133,126,Erziehungswissenschaften/Pädagogik; Erziehungs- und Bildungswissenschaften; Erziehungswissenschaften; Erziehungswissenschaft; Pädagogik/Bildungswissenschaft,not read
+35,stable,16,9,2,19,Mittelalter- und Frühneuzeitstudien: Kunstgeschichte; Mittelalter- und Frühneuzeit-Studien; Mittelalter- und Renaissancestudien; Mittelalter- und Frühneuzeitstudien: Kirchen- und Religionsgeschichte; Mittelalter- und Frühneuzeitstudien: Philosophie,not read
+36,stable,14,3,8,6,Lehramt an Gymnasien - Naturwissenschaftliche Bildung Mathematik/Chemie; Lehramt an Gymnasien - Naturwissenschaftliche Bildung Mathematik/Physik; Lehramt an Gymnasien - Naturwissenschaftliche Bildung Mathematik/Informatik; Lehramt an Gymnasien - Naturwissenschaftliche Bildung Mathematik/Sport; Lehramt an Gymnasien  Naturwissenschaftliche Bildung Biologie/Chemie,not read
+37,stable,25,13,12,18,Geschichte; Geschichte (Lehramt); Geschichte (Gymnasium); Geschichte (Lehramt an Gymnasien); Geschichte (Gymnasien und Gesamtschulen),not read
+38,stable,18,10,8,12,"Musikwissenschaft; Musikwissenschaft / Sound Studies; Musikwissenschaft (Teilstudiengang, 120 LP); Musikwissenschaft: Kulturen der Musik im historischen, medialen und globalen Kontext , 120 LP; Musik- und Klangkulturen der Moderne",not read
+39,stable,54,27,30,47,Musikwissenschaft; Kulturelle Musikwissenschaft; Musikalische Kultur; Historische Musikwissenschaft; Angewandte Musikwissenschaft,not read
+40,stable,58,19,51,30,"Slavistik/Osteuropastudien - Schwerpunkt Russistik; Slavistik; Slavistik/Osteuropastudien - Schwerpunkt Polonistik; Russisch/Russistik - Kombinationsstudiengang Sprache, Literatur, Kultur; Slavische Studien",not read
+41,stable,21,11,13,18,Wirtschaftspädagogik; Wirtschaftspädagogik (Wirtschaftspädagogik I); Wirtschaftspädagogik I; Wirtschaftspädagogik mit integriertem Wahlfach (Wirtschaftspädagogik II); Berufs- und Wirtschaftspädagogik,not read
+42,stable,15,11,7,8,Musik Lehramt für sonderpädagogische Förderung; Musik Lehramt für Sonderpädagogische Förderung; Musik Lehramt Sonderpädagogik; Musik (Sonderpädagogische Förderung); Musik (Lehramt für Sonderpädagogik),not read
+43,stable,55,6,41,16,"Geschichte - Kombinationsstudiengang Geschichts- und Kulturwissenschaften; Geschichte - Kombinationsstudiengang Sprache, Literatur, Kultur; Kunstgeschichte - Kombinationsstudiengang Sprache, Literatur, Kultur; Kunstgeschichte - Kombinationsstudiengang Geschichts- und Kulturwissenschaften; Türkische Sprachen und Kulturen - Kombinationsstudiengang Geschichts- und Kulturwissenschaften",not read
+44,stable,61,21,53,29,"Klassische Philologie; Lateinische Philologie; Philologie, lateinische; Latinistik; Klassische Philologie: Latinistik",not read
+45,stable,26,13,16,15,"Technik Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen; Technik; Technik - Lehramt Sekundarstufe I; Technik Lehramt an Gymnasien und Gesamtschulen; Technik Lehramt Sekundarstufe I",not read
+46,stable,22,13,9,14,Sport (Lehramt); Sport; Sport (Lehramt an Gymnasien); Sportwissenschaft; Sport (Hauptfach),not read
+47,stable,17,13,21,7,"Entertainment-, Event- und Sportbusiness; Eventmanagement und -technik; Veranstaltungstechnik und -management; Veranstaltungsmanagement; Betriebswirtschaft und Kultur-, Freizeit-, Sportmanagement",mixed
+48,stable,24,20,28,36,Sportmanagement; Sports Management; Sportökonomie; Sportwissenschaft; International Sports Management,not read
+49,stable,16,13,18,7,"Religionspädagogik/Gemeindepädagogik; Ev. Theologie und Religionspädagogik; Soziale Arbeit und Religionspädagogik; Religions-, Gemeindepädagogik und Soziale Arbeit; Religionspädagogik und kirchliche Bildungsarbeit",not read
+50,stable,31,9,20,13,"Theologie/Religionspädagogik, evangelisch Lehramt Sekundarstufe I; Theologie/Religionspädagogik, evangelische Lehramt Sekundarstufe I; Theologie/Religionspädagogik, katholisch Lehramt Sekundarstufe I; Theologie/Religionspädagogik, katholische Lehramt Sekundarstufe I; Theologie/Religionspädagogik, evangelisch - Lehramt Sekundarstufe I",not read
+51,stable,48,25,46,14,Tourismusmanagement; Internationales Tourismus- und Eventmanagement; International Tourism Management; Business Travel Management; International Tourism Studies,not read
+52,stable,20,15,20,5,Physician Assistant; Physician Assistant (PA) - Medizinische Assistenz; Physician Assistant - Klinische Notfallmedizin; Physician Assistant - Ambulante Versorgung; Physician Assistance - Arztassistenz für Gesundheitsfachberufe,not read
+53,stable,33,18,45,3,"Physiotherapie; Ergotherapie; Angewandte Therapiewissenschaften Ergo- und Physiotherapie; Ergotherapie, Physiotherapie; Physiotherapy",not read
+54,stable,16,15,17,1,"Physiotherapie; Physiotherapiewissenschaft; Physiotherapie DUAL; Physiotherapie (dual - ausbildungsintegrierend); Physiotherapy, NL",not read
+55,stable,31,23,24,17,Mechatronik; Elektrotechnik/Mechatronik; Mechatronik - Allgemeine Mechatronik; Mechatronik dual; Mechatronik - Energiewirtschaft,good
+56,stable,57,29,30,40,Architektur; Architektur und Städtebau; Architecture and Urban Design; Architektur und Innenarchitektur; Architecture,mixed
+57,stable,16,4,9,9,"Konservierung und Restaurierung von archäologischen, ethnolgischen und kunsthandwerklichen Objekten; Konservierung und Restaurierung von Kunstwerken auf Papier, Archiv- und Bibliotheksgut; Konservierung und Restaurierung von Gemälden und gefassten Skulpturen; Konservierung und Restaurierung von Kunst und Kulturgut; Konservierung und Restaurierung",not read
+58,stable,39,21,20,28,"Biologie (Lehramt an Gymnasien und Gesamtschulen); Biologie Lehramt an Gymnasien und Gesamtschulen; Biologie Gymnasien und Gesamtschulen; Biologie (Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen); Biologie (lehramtsbezogen)",not read
+59,stable,28,14,15,16,Biologie; Biologie Lehramt an Berufskollegs; Biologie Lehramt (berufsbildende Schulen); Biologie - Gymnasien und Gesamtschulen; Biologie (Berufskollegs),not read
+60,stable,22,12,9,13,Biologie Lehramt; Biologie; Biologie (Lehramt); Biologie (Lehramt an Gymnasien); Biologie (Gymnasium),not read
+61,stable,35,20,21,23,Philosophie; Philosophie/Ethik; Philosophie / Ethik; Philosophie/Ethik (Lehramt an Gymnasien); Philosophie/Ethik (Gymnasium),not read
+62,stable,28,14,16,18,"Philosophie / Praktische Philosophie (Lehramt an Gymnasien und Gesamtschulen); Philosophie / Praktische Philosophie Lehramt an Gymnasien und Gesamtschulen; Philosophie/Praktische Philosophie Lehramt an Gymnasien und Gesamtschulen; Philosophie, praktische Lehramt an Gymnasien und Gesamtschulen; Philosophie, praktische Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen",not read
+63,stable,20,12,20,19,Soziologie; Sociology; Soziologie (einjährig),not read
+64,stable,35,18,21,24,Luft- und Raumfahrttechnik; Aeronautical Engineering; Aerospace Technologies; Luftfahrttechnik; Aerospace,good
+65,stable,34,20,22,32,Geschichte; Geschichte (Erst- oder Zweitfach); Geschichte / Histoire (dt.-frz. Studiengang); Ur- und Frühgeschichte; Geschichte - Vergangenheit und Gegenwart,not read
+66,stable,51,20,24,35,Jazz; Jazz/Popularmusik; Musik - Jazz und Populäre Musik; Jazz und Aktuelle Musik; Jazz / Pop,not read
+67,stable,38,18,13,27,Gesang / Musiktheater; Gesang/Musiktheater; Gesang Musiktheater; Gesang; Musical,not read
+68,stable,16,14,10,6,Gesang; Gesang Musik; Gesang/Oper; Operngesang; Oper,not read
+69,stable,30,17,17,20,"Geographie (H/R); Geographie - Lehramt Sekundarstufe I; Geographie (Lehramt); Geographie Lehramt an Haupt-, Real- und Gesamtschulen; Geographie Lehramt an Haupt-, Real- und Gesamtschule",not read
+70,stable,29,14,15,21,Geographie; Geographie (Gymnasium); Geographie (Hauptfach); Geographie (Gymnasien und Gesamtschulen); Geografie Lehramt (Gymnasien),not read
+71,stable,23,16,14,14,Geschichte; Geschichte (Lehramt an Gymnasien und Gesamtschulen); Geschichte Lehramt an Gymnasien und Gesamtschulen; Geschichte (Lehramt); Geschichte (lehramtsbezogen),not read
+72,stable,26,18,11,18,"Geschichte Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen; Geschichte Lehramt an Haupt-, Real- und Gesamtschule; Geschichte Lehramt an Haupt-, Real- und Gesamtschulen; Geschichte (Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen); Geschichte",not read
+73,stable,16,11,13,8,Informatik (Lehramt an Gymnasien und Gesamtschulen); Informatik Lehramt an Gymnasien und Gesamtschulen; Informatik (lehramtsbezogen); Informatik; Informatik - Lehramt Gymnasium,not read
+74,stable,16,10,6,12,"Informatik (Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen); Informatik Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen; Informatik (Haupt-, Real-, Sekundar- und Gesamtschule); Informatik - Lehramt Sekundarstufe I; Informatik (H/R)",not read
+75,stable,16,8,10,10,Nordamerikastudien; North American Studies; Angewandte Nordamerikastudien; Lateinamerikastudien; Interdisziplinäre Lateinamerikastudien,not read
+76,stable,104,38,72,74,English and American Studies; Anglistik/Amerikanistik; English and American Studies / English Linguistics; English and American Studies/Anglistik und Amerikanistik; Anglistik / Amerikanistik,not read
+77,stable,38,20,16,28,Mathematik; Mathematik (Lehramt); Mathematik Lehramt; Mathematik (Lehramt an Gymnasien); Mathematik (Gymnasium),not read
+78,stable,18,5,3,15,Naturwissenschaft und Technik; Technik; Naturwissenschaft und Technik Lehramt; Naturwissenschaft und Technik (Hauptfach); Naturwissenschaft und Technik (Erweiterungsfach),not read
+79,stable,14,11,8,18,Sozialmanagement; Nonprofit Management; Management Sozialer Dienstleistungen (auch online); Management Sozialer Dienstleistungen; Public und Nonprofit-Management,not read
+80,stable,13,11,1,12,Neurosciences; Neuroscience; Neurosciences (Neurowissenschaften); Neurowissenschaften; Medical Neurosciences (Medizinische Neurowissenschaften),good
+81,stable,23,16,15,13,Physik (Lehramt an Gymnasien und Gesamtschulen); Physik Lehramt an Gymnasien und Gesamtschulen; Physik Lehramt; Physik; Physik (Lehramt),not read
+82,stable,23,16,12,14,"Physik Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen; Physik (Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen); Physik Lehramt an Haupt-, Real- und Gesamtschulen; Physik Lehramt an Haupt-, Real- und Gesamtschule; Physik (Haupt-, Real-, Sekundar- und Gesamtschule)",not read
+83,stable,67,35,60,48,Berufspädagogik für Gesundheitsberufe; Berufspädagogik für Pflege- und Gesundheitsberufe; Berufspädagogik im Gesundheitswesen; Pflegepädagogik; Pädagogik für Gesundheits- und Pflegeberufe,not read
+84,stable,144,91,112,71,Wirtschaftsinformatik; Wirtschaft und Informatik; Wirtschaftsinformatik/ Business Intelligence; Wirtschaftswissenschaftliche Informatik; Wirtschaftsinformatik - Digital Business & Analytics,good
+85,stable,24,22,13,13,"Wirtschaftspsychologie; Wirtschaftspsychologie (berufsbegleitend); Angewandte Wirtschaftspsychologie; Wirtschaft, Psychologie und Management; Business Psychology",not read
+86,stable,15,11,1,17,Liedgestaltung; Opernkorrepetition; Musiktheaterkorrepetition; Korrepetition; Musik - Liedbegleitung/Korrepetition,not read
+87,stable,27,15,16,18,Mathematik (Lehramt an Berufskollegs); Mathematik Lehramt an Berufskollegs; Mathematik Lehramt (berufsbildende Schulen); Mathematik (Berufskollegs); Mathematik (Lehramt Berufspädagogik),not read
+88,stable,20,8,10,18,Sozialpädagogik Lehramt an Berufskollegs; Sozialpädagogik (Lehramt an berufsbildenden Schulen); Sozialpädagogik Lehramt an Berufsbildenden Schulen für; Pädagogik Lehramt an Berufskollegs; Sozialpädagogik - Lehramt an Berufskollegs (BK),not read
+89,stable,24,14,11,16,Physik; Physik (Lehramt); Physik Lehramt; Physik (Lehramt an Gymnasien); Physik Lehramt (Gymnasien),not read
+90,stable,33,18,17,19,Physik (Lehramt an Berufskollegs); Physik Lehramt an Berufskollegs; Physik (Lehramt Berufspädagogik); Physik Lehramt (berufsbildende Schulen); Physik (Berufskollegs),not read
+91,stable,30,24,15,32,Human Resource Management; Human Resources Management; Human Resources Management & Personalpsychologie; Personalmanagement; Personal & Arbeit,not read
+92,stable,34,12,15,24,"Religionslehre, katholische Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen; Religionslehre, katholische Lehramt an Haupt-, Real- und Gesamtschulen; Religionslehre, katholische Lehramt an Haupt-, Real- und Gesamtschule; Religionslehre, evangelische Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen; Religionslehre, evangelische Lehramt an Haupt-, Real- und Gesamtschule",not read
+93,stable,21,8,16,10,"Religionslehre, katholische Lehramt an Gymnasien und Gesamtschulen; Religionslehre, evangelische Lehramt an Gymnasien und Gesamtschulen; Religionslehre (katholische) (Lehramt an Gymnasien und Gesamtschulen); Religionslehre, katholische; Religionslehre (evangelische) (Lehramt an Gymnasien und Gesamtschulen)",not read
+94,stable,19,7,8,12,Deutsch - Lehramt Sekundarstufe I; Deutsch Lehramt Sekundarstufe I; Europalehramt Sekundarstufe I; Lehramt Sekundarstufe I; Deutsch Sekundarstufe I und Europalehramt,not read
+95,stable,21,12,10,13,"Französisch Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen; Französisch Lehramt an Haupt-, Real- und Gesamtschulen; Französisch Lehramt an Haupt-, Real- und Gesamtschule; Französisch (Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen); Französisch - Lehramt Sekundarstufe I",not read
+96,stable,55,39,37,27,Maschinenbau; Allgemeiner Maschinenbau; Maschinenbau (berufsbegleitend); Maschinenbau - Allgemeiner Maschinenbau; Maschinenbau Online,good
+97,stable,13,9,5,10,Nanoscience; Nano-Science; Nanoscience and Nanotechnology; Nanotechnologie; Nanostrukturwissenschaft,not read
+98,stable,22,10,14,13,Mathematik Lehramt für sonderpädagogische Förderung; Mathematik Lehramt für Sonderpädagogische Förderung; Mathematik für das Lehramt für sonderpädagogische Förderung; Mathematik (Sonderpädagogische Förderung); Mathematik Lehramt Sonderpädagogik,not read
+99,stable,80,52,79,39,"Soziale Arbeit; Soziale Arbeit, Dual; Soziale Arbeit und Pädagogik; Soziale Arbeit (dual - praxisintegrierend); Soziale Arbeit mit dem Schwerpunkt Jugendarbeit",not read
+100,stable,59,23,37,35,Ernährungs- und Lebensmittelwissenschaften; Ernährungswissenschaften; Ökotrophologie; Ernährungswissenschaft; Ernährung und Gesundheit,not read
+101,stable,15,12,10,15,Digitales Gesundheitsmanagement; Digital and Public Health; Digital Health and Data Science; Digital Health; Gesundheitsmanagement und Digital Health,mixed
+102,stable,36,21,15,23,Informatik; Informatik Lehramt; Informatik (Lehramt); Informatik (Lehramt an Gymnasien); Informatik (Gymnasium),not read
+103,stable,39,28,25,31,Wirtschaftswissenschaft; Wirtschaftswissenschaften; Economics; Management and Economics; Economic Research,not read
+104,stable,16,13,12,15,Economics (Volkswirtschaftslehre); Volkswirtschaftslehre; Volkswirtschaftslehre (VWL); Economics; Internationale Ökonomie und Nachhaltigkeit,not read
+105,stable,30,24,13,37,Sustainability Management; Nachhaltigkeitsmanagement; Nachhaltigkeit; Sustainability Economics and Management; Nachhaltigkeitsökonomik,not read
+106,stable,24,10,13,14,Ernährungs- und Hauswirtschaftswissenschaft Lehramt an Berufskollegs; Lehramt an beruflichen Schulen - Ernährungs- und Hauswirtschaftswissenschaft; Lehramt an Berufskollegs mit der beruflichen Fachrichtung Ernährungs- und Hauswirtschaftswissenschaft; Berufliche und Betriebliche Bildung mit den beruflichen Fachrichtungen Agrarwirtschaft/ Ernährung und Hauswirtschaft; Lehramt an beruflichen Schulen - Agrarwirtschaft,not read
+107,stable,16,7,3,13,Höheres Lehramt an Beruflichen Schulen - Ingenieurpädagogik (Elektrotechnik/Informationstechnik); Höheres Lehramt an Beruflichen Schulen - Ingenieurpädagogik (Medientechnik/Wirtschaft); Höheres Lehramt an Beruflichen Schulen - Ingenieurpädagogik (Elektrische Energietechnik/Physik); Höheres Lehramt an Beruflichen Schulen - Ingenieurpädagogik (Informatik/Wirtschaft); Höheres Lehramt an Beruflichen Schulen - Ingenieurpädagogik (Mechatronik),not read
+108,stable,46,25,33,32,Physik; Physics; Allgemeine Physik; Physik (Lehramt Gymnasium); Physik und Wirtschaft,good
+109,stable,34,15,19,23,Landschaftsarchitektur; Landschaftsarchitektur und Umweltplanung; Landschaftsbau; Landschaftsarchitektur und Ökologische Planung; Freiraumplanung,mixed
+110,stable,16,11,7,19,"Translation; Übersetzen, literarisches; Literaturübersetzen; Medientext und Medienübersetzung; Gebärdensprachdolmetschen",not read
+111,stable,16,9,8,12,Russisch; Russisch (Lehramt); Russisch (Gymnasium); Russisch (Lehramt an Gymnasien); Slavistik/Unterrichtsfach Russisch,not read
+112,stable,86,51,41,61,"Logistikmanagement; Logistik, Infrastruktur und Mobilität; Supply Chain Management; Logistik-Management; Logistik",not read
+113,stable,21,14,3,22,Parodontologie und Implantattherapie; Orale Implantologie und Parodontologie; Zahnmedizinische Prothetik; Endodontologie; Kinderzahnheilkunde,not read
+114,stable,14,7,5,9,Komparatistik; Komparatistik - Vergleichende Literatur- und Kulturwissenschaft; Komparatistik / Vergleichende Literatur- und Kulturwissenschaft; Internationale Literaturen; Komparatistik / Europäische Literatur (dt.-frz. Studiengang),not read
+115,stable,42,20,27,32,"Public Management; Public Administration; Public Management, berufsbegleitend; Öffentliche Verwaltung; Public Administration - Policemanagement",not read
+116,stable,52,45,44,20,Soziale Arbeit; Soziale Arbeit - Soziale Dienste; Social Work; Soziale Arbeit dual; Soziale Arbeit Dual,not read
+117,stable,16,8,8,11,Textil- und Bekleidungstechnik; Textile Produkte; Bekleidung - Technik und Management; Textiles Ingenieurwesen; Textile and Clothing Management,not read
+118,stable,68,29,46,30,Musikpädagogik; Instrumental‐/Gesangspädagogik; Instrumental- und Gesangspädagogik; Instrumental-/Gesangspädagogik; Instrumental- / Gesangspädagogik,not read
+119,stable,21,3,12,9,"Archäologien (Teilstudiengang, 60 LP); Archäologien (Teilstudiengang, 120 LP); Geschichte (Teilstudiengang, 60 LP); Geschichte (Teilstudiengang, 120 LP); Geschichte (Teilstudiengang, 90 LP)",not read
+120,stable,17,11,16,2,Ingenieurpädagogik; Ingenieur-Pädagogik; Ingenieurpädagogik Maschinenbau - Automatisierungstechnik; Ingenieurpädagogik Elektrotechnik - Informationstechnik; Ingenieurpädagogik (Metalltechnik),good
+121,stable,16,11,13,4,Angewandte Physik; Angewandte Mathematik und Physik; Angewandte Mathematik; Angewandte Physik (mit Schwerpunkt Informatik); Angewandte Physik - Angewandte Ingenieurwissenschaften,mixed
+122,stable,20,8,11,10,Physik Lehramt für Sonderpädagogische Förderung; Physik für das Lehramt für sonderpädagogische Förderung; Physik Lehramt für sonderpädagogische Förderung; Physik Lehramt Sonderpädagogik; Physik (Sonderpädagogische Förderung),not read
+123,stable,37,16,25,24,Informatik (Lehramt an Berufskollegs); Informatik (Berufskollegs); Informatik Lehramt an Berufskollegs; Informatik Lehramt (berufsbildende Schulen); Informatik Berufliche Bildung,not read
+124,stable,19,11,9,16,Economics; International Economics; European Economics; Economics and Finance; Economic Systems,not read
+125,stable,21,16,21,6,"Volkswirtschaftslehre; Volkswirtschaftslehre (VWL); Volkswirtschaftslehre (VWL) (2-Fächer); Volkswirtschaftslehre, internationale",not read
+126,stable,13,8,6,10,"Medizinphysik; Medizinische Physik; Physik, Technik und Medizin; Physikalische Technik - Medizinphysik; Medizinische Strahlenwissenschaft/Medical Radiation Sciences",good
+127,stable,14,9,8,7,Politikwissenschaft Lehramt Sekundarstufe I; Politikwissenschaft - Lehramt Sekundarstufe I; Politikwissenschaft Bildung im Sekundarbereich (Bezug Lehramt Sekundarstufe I); Politikwissenschaft (mit Lehramtsoption); Politik,not read
+128,stable,25,16,14,16,Englisch Lehramt an Grundschulen; Englisch Lehramt Grundschule; Englisch (Lehramt an Grundschulen); Englisch - Grundschule; Englisch - Lehramt Grundschule,not read
+129,stable,15,10,7,8,Englisch Lehramt an Gymnasien und Gesamtschulen; Englisch; Englisch Lehramt an Gymnasien; Englisch (Lehramt an Gymnasien und Gesamtschulen); Englisch (lehramtsbezogen),not read
+130,stable,39,13,25,28,Englisch (Lehramt an Berufskollegs); Englisch (Berufskollegs); Deutsch (Lehramt an Berufskollegs); Englisch Lehramt an Berufskollegs; Deutsch (Berufskollegs),not read
+131,stable,14,8,7,7,"Sprachliche Grundbildung, Lernbereich Lehramt an Grundschulen; Lernbereich Sprachliche Grundbildung Lehramt an Grundschulen; Lernbereich I: Sprachliche Grundbildung (Lehramt an Grundschulen); Lernbereich I, Sprachliche Grundbildung - Grundschule; Sprachliche Grundbildung Grundschullehramt",not read
+132,stable,28,23,23,20,Digital Marketing; Management und Marketing; Marketing; Marketing Management; Digitales Marketing,mixed
+133,stable,13,9,11,2,Polizeivollzugsdienst; Polizeivollzugsdienst/Police Service; Gehobener Polizeivollzugsdienst; Höherer Polizeivollzugsdienst; Polizeivollzugsdienst (Aufsteiger),not read
+134,stable,17,9,8,14,Griechisch; Griechisch (Gymnasium); Griechisch (Lehramt an Gymnasien); Griechisch Lehramt an Gymnasien und Gesamtschulen; Griechische Studien,not read
+135,stable,89,47,59,69,Social Sciences; Sozialwissenschaften; Sozialwissenschaft; Soziologie; Sozial- und Bevölkerungswissenschaften,not read
+136,stable,19,14,11,11,Biochemie; Biologie; Biochemistry; Stem Cell Biology; Toxikologie,not read
+137,stable,29,26,17,35,Deutsch als Fremdsprache/Deutsch als Zweitsprache; Deutsch als Zweit- und Fremdsprache; Deutsch als Fremdsprache; Deutsch als Fremd- und Zweitsprache/Interkulturelle Literaturwissenschaft; Interkulturelle Germanistik,not read
+138,stable,82,58,83,37,Pflegewissenschaft; Pflege; Pflegewissenschaften; Pflegemanagement; Pflege (ausbildungsintegrierend),not read
+139,stable,15,10,7,9,Gitarre; Gitarre Musik; Gitarre (künstlerisch); Gitarre solo; Musik - Gitarre,not read
+140,stable,41,18,20,24,Politikwissenschaft; Politikwissenschaft (Lehramt); Sozialkunde; Lehramt Gymnasium: Politikwissenschaft; Wirtschaft-Politik/Sozialwissenschaften Lehramt an Gymnasien und Gesamtschulen,not read
+141,stable,14,9,7,7,Wirtschaftswissenschaften; Wirtschaftswissenschaft; Wirtschaftswissenschaft (Lehramt); Wirtschaftswissenschaften Lehramt; Wirtschaftswissenschaft (Lehramt an Gymnasien),not read
+142,stable,38,15,21,29,Deutsch - Lehramt Grundschule; Deutsch Lehramt Grundschule; Deutsch Grundschule; Lehramt an Grundschulen; Deutsch Lehramt Primarstufe,not read
+143,stable,33,7,20,13,Sozialwissenschaftlicher Sachunterricht Lehramt Grundschule; Sozialwissenschaftlicher Sachunterricht mit Schwerpunkt Politikwissenschaft Lehramt Grundschule; Sozialwissenschaftlicher Sachunterricht mit Schwerpunkt in Politikwissenschaft Lehramt Grundschule; Sozialwissenschaftlicher Sachunterricht mit Schwerpunkt in Geographie Lehramt Grundschule; Sozialwissenschaftlicher Sachunterricht mit Schwerpunkt Geographie Lehramt Grundschule,not read
+144,stable,35,6,21,14,Naturwissenschaftlich-technischer Sachunterricht mit Schwerpunkt in Biologie Lehramt Grundschule; Naturwissenschaftlich-technischer Sachunterricht mit Schwerpunkt in Technik Lehramt Grundschule; Naturwissenschaftlich-technischer Sachunterricht mit Schwerpunkt Technik Lehramt Grundschule; Naturwissenschaftlich-technischer Sachunterricht mit Schwerpunkt Biologie Lehramt Grundschule; Naturwissenschaftlich-technischer Sachunterricht mit Schwerpunkt in Physik Lehramt Grundschule,not read
+145,stable,26,14,22,19,Deutsch Lehramt an Gymnasien und Gesamtschulen; Deutsch; Deutsch (Lehramt an Gymnasien und Gesamtschulen); Deutsch (lehramtsbezogen); Deutsch - Lehramt Gymnasium,not read
+146,stable,19,13,6,17,"Englisch (Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen); Englisch Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen; Englisch Lehramt an Haupt-, Real- und Gesamtschulen; Englisch Lehramt an Haupt-, Real- und Gesamtschule; Englisch (Lehramt an Haupt- und Realschulen) (Lehramt an Haupt- und Realschulen)",not read
+147,stable,18,8,11,10,Englisch Lehramt für sonderpädagogische Förderung; Englisch Lehramt für Sonderpädagogische Förderung; Englisch Lehramt Sonderpädagogik; Englisch Sonderpädagogik (Bezug Lehramt Sonderpädagogik); Englisch Sonderpädagogik,not read
+148,stable,22,11,9,15,"Bildungswissenschaften (Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen); Bildungswissenschaften (Lehramt an Gymnasien und Gesamtschulen); Bildungswissenschaften Gymnasien und Gesamtschulen; Bildungswissenschaften Lehramt an Haupt-, Real- und Gesamtschulen; Bildungswissenschaften Lehramt an Gymnasien und Gesamtschulen",not read
+149,stable,15,11,8,7,Angewandte Informatik; Angewandte Informatik/Infotronik; Angewandte Bioinformatik; Angewandte Informatik (Öffentlicher Dienst); Angewandte Statistik,good
+150,stable,15,14,8,11,Bioinformatik; Bioinformatics; Bioinformatik/Bioinformatics; Biology - Bioinformatics; Life Science Informatics,good
+151,stable,44,23,30,39,Kunstgeschichte; Kunstgeschichte und Bildwissenschaften; Kunstgeschichte und visuelle Kulturen; Kunstgeschichte der Moderne und Gegenwart; Internationaler Kunstgeschichte und Museologie,not read
+152,stable,17,5,6,11,Sonderpädagogische Fachrichtung: Förderschwerpunkt Lernen Lehramt für sonderpädagogische Förderung; Förderschwerpunkt Lernen für das Lehramt für sonderpädagogische Förderung; Förderschwerpunkt Lernen Lehramt für sonderpädagogische Förderung; Förderschwerpunkt Lernen (Sonderpädagogische Förderung); Förderschwerpunkt Lernen - Lehramt für sonderpädagogische Förderung (SP),not read
+153,stable,102,50,51,88,Politikwissenschaft; Politik und Gesellschaft; Politikwissenschaften; International Relations; Politik- und Demokratieforschung,not read
+154,stable,36,19,28,26,Politikwissenschaft; Politik; Political Science; Politik und Wirtschaft; Politische Theorie,not read
+155,stable,54,26,37,40,"Germanistik; Literaturwissenschaft, Germanistische; Literaturwissenschaft: Germanistik; Deutsche Sprache und Literatur / Germanistik; Germanistik: Sprache, Literatur, Medien",not read
+156,stable,40,23,25,34,Kulturwissenschaft; Kulturwissenschaften und künstlerische Praxis; Kultur und Transformationsmanagement; Kultur und Management; Kulturanalyse und Kulturvermittlung,not read
+157,stable,41,16,19,29,Deutsch; Deutsch (Lehramt); Deutsch (Gymnasien und Gesamtschulen); Deutsch (Lehramt an Gymnasien); Deutsch (Gymnasium),not read
+158,stable,12,7,7,6,Bühnenbild; Kostümbild; Bühnenbild - Szenischer Raum; Film / Szenenbild; Szenografie,not read
+159,stable,15,9,8,10,"Sicherheit und Gefahrenabwehr; Sicherheitstechnik; Arbeits-, Betriebs- und Anlagensicherheit; Security & Safety Engineering; Defence & Security",not read
+160,stable,32,18,17,23,Elektrotechnik (Lehramt an berufsbildenden Schulen); Elektrotechnik (Lehramt an Berufskollegs); Elektrotechnik Lehramt (berufsbildende Schulen); Elektrotechnik (Lehramt Berufspädagogik); Elektrotechnik Berufliche Bildung,not read
+161,stable,19,10,12,13,Metalltechnik (Lehramt an berufsbildenden Schulen); Metalltechnik Berufliche Bildung; Metalltechnik (Lehramt Berufspädagogik); Lehramt an beruflichen Schulen - Metalltechnik; Metalltechnik (Lehramt an berufsbildenden Schulen) Lehramt an Berufsbildenden Schulen für,not read
+162,stable,53,14,54,4,BWL; Betriebswirtschaft (BWL); Betriebswirtschaftslehre (BWL); BWL - International Business; BWL - Bank,good
+163,stable,25,14,20,12,Kunst - Pädagogik - Therapie; Kunstpädagogik; Kunsttherapie; Kunstwissenschaft und Kunstvermittlung; Künste im Sozialen. Kunsttherapie,not read
+164,stable,19,13,12,12,Bildende Kunst; Freie Kunst; Kunstwissenschaft und Bildende Kunst; Bildende Künste; Kunst,good
+165,stable,22,12,10,19,"Theaterwissenschaft; Theaterforschung und kulturelle Praxis; Dramaturgie; Angewandte Theaterwissenschaft; Theater-, Tanz- und Performance Forschung",not read
+166,stable,19,11,7,13,"Tanz; Tanzwissenschaft; Tanz, Kontext, Choreographie; Tanz/Tanzpädagogik; Tanzvermittlung",not read
+167,stable,28,21,6,33,Mathematics; Mathematik / Mathematics; Mathematical Physics; Mathematics in Science and Engineering; Computational Sciences,mixed
+168,stable,27,9,17,12,Schiffbau und Maritime Technik; Schiffbau und Meerestechnik; Schiffbau; Schiffsbetriebstechnik; Naval Architecture and Ocean Engineering,not read
+169,stable,67,37,48,35,Immobilien- und Facility Management; Immobilien- und Facilitymanagement; Immobilienwirtschaft; Immobilientechnik und Immobilienwirtschaft; Immobilien- und Baumanagement,not read
+170,stable,18,7,13,12,Film; Film- und Fernsehproduktion; Film und Fernsehen; Film / VFX & Animation; Animation,good
+171,stable,14,9,10,16,Wirtschaftsmathematik; Mathematik und Wirtschaftsmathematik; Finanz- und Wirtschaftsmathematik; Business Mathematics; Management Science and Mathematics,good
+172,stable,27,17,22,15,Wirtschaftsmathematik; Finanz- und Versicherungsmathematik; Finance and Management; Wirtschaftsmathematik (Ein-Fach); Wirtschaftsmathematik-Aktuarwissenschaften,good
+173,stable,22,12,10,17,Geowissenschaften; Geologische Wissenschaften; Geosciences; Earth Sciences; Wasserwissenschaften,good
+174,stable,69,45,53,43,Wirtschaftsingenieurwesen; Wirtschaftsingenieurwesen - Allgemeines Wirtschaftsingenieurwesen; Wirtschaftsingenieurwesen (berufsbegleitend); Wirtschaftsingenieurwesen - Bau; Wirtschaftsingenieurwesen (Bau),good
+175,stable,20,11,13,12,Computerlinguistik; Computerlinguistik / Computational Linguistics; Computational Humanities; Digital Humanities; Digital Humanities (2-Fächer),mixed
+176,stable,30,19,19,16,Kommunikations- und Medienwissenschaft; Medien- und Kommunikationswissenschaft; Medien und Kommunikationswissenschaft; Kommunikations- und Medienforschung; Kommunikationswissenschaft,mixed
+177,stable,19,9,16,4,Holzingenieurwesen; Holzbau-Ingenieurwesen; Holztechnik; Holztechnik - Holz- und Kunststofftechnik; Holz- und Holzwerkstofftechnik,good
+178,stable,15,11,11,12,Verkehrsingenieurwesen; Verkehrsingenieurwesen und Mobilität; Mobilitätsmanagement; Verkehrswirtschaftsingenieurwesen; Verkehrswesen,not read
+179,stable,37,25,19,34,Europäische Studien; European Studies; Frankreichstudien; Europäische Studien / Études Européennes; Ost-West Studien. Europa im Diskurs,not read
+180,stable,42,26,26,36,Medienwissenschaften; Medienwissenschaft; Medienkulturwissenschaft; Kunst- und Medienwissenschaft; Filmwissenschaft,mixed
+181,stable,35,18,20,26,Geowissenschaften; Geologische Wissenschaften; Geosciences; Angewandte Geowissenschaften; Geomaterials and Geochemistry,not read
+182,stable,30,19,27,22,"Mathematik; Mathematics; Mathematik und Anwendungsgebiete; Mathematische Modellierung, Simulation und Optimierung; Mathematik (Landau)",good
+183,stable,50,4,47,11,"Gitarre, künstlerisch-pädagogische Studienrichtung; Violine, künstlerische Studienrichtung; Violine, künstlerisch-pädagogische Studienrichtung; Gitarre, künstlerische Studienrichtung; Flöte, künstlerisch-pädagogische Studienrichtung",not read
+184,stable,34,13,21,21,Forstwissenschaften und Waldökologie; Forstwirtschaft; Ökosystemmanagement; Umweltnaturwissenschaften; Forstwissenschaften/Forest Sciences,not read
+185,stable,166,78,133,82,Wirtschaftsingenieurwesen; Wirtschaftsingenieurwesen - Industrie; Wirtschaftsingenieurwesen / Maschinenbau; Wirtschaftsingenieurwesen Maschinenbau; Wirtschaftsingenieurwesen Elektrotechnik,good
+186,stable,22,20,5,33,Technologiemanagement; Technical Management; Technik-Management & Optimierung; Technisches Innovations- und Produktmanagement; Technologie Management,mixed
+187,stable,24,14,23,9,Wirtschaftsingenieurwesen Elektrotechnik; Wirtschaftsingenieurwesen/Elektrotechnik; Wirtschaftsingenieurwesen - Elektrotechnik; Wirtschaftsingenieurwesen Elektrotechnik und Informationstechnik; Wirtschaftsingenieurwesen Elektro- und Informationstechnik,good
+188,stable,37,26,19,36,International Marketing Management; International Marketing; Marketing- und Brand Management; International Marketing and Communication; Digital and International Marketing,good
+189,stable,18,10,18,6,Digital Engineering; Digital Engineering Elektrotechnik; Digital Engineering Maschinenbau; Digital Engineering - Maschinenbau; Digital Engineering Mechatronik,good
+190,stable,26,19,5,25,"Biodiversität, Evolution und Ökologie; Biodiversität und Ökologie; Biologische Diversität und Ökologie; Biodiversität; Biowissenschaften",not read
+191,stable,23,14,16,16,Biologie; Biology; Plant Sciences; Biomedical Sciences; Ecosystem Sciences,good
+192,stable,33,21,20,26,Rechtswissenschaft; Deutsches Recht; Deutsch-Französisches Recht; Deutsches Recht und Rechtsvergleichung; Deutsch-Französischer Rechtswissenschaften,not read
+193,stable,131,58,78,83,Bauingenieurwesen; Bauingenieurwesen und Umweltingenieurwesen; Bauingenieurwesen und Umweltwissenschaften; Wirtschaftsingenieurwesen / Bauingenieurwesen; Bau- und Umweltingenieurwesen,good
+194,stable,37,27,33,24,Wirtschaftsrecht; Wirtschaftsrecht - Business Law; Wirtschaftsrecht/ Business Law and Economic Law (Sonstige); Wirtschaftsrecht - Steuern und Finanzen; Wirtschaft und Recht,not read
+195,stable,63,35,46,32,"Kommunikationsdesign; Visuelle Kommunikation; Grafikdesign & Visuelle Kommunikation; Kommunikationsgestaltung; Gestaltung, Kunst und Medien",mixed
+196,stable,21,16,20,19,Chemieingenieurwesen/Verfahrenstechnik; Verfahrenstechnik und Chemieingenieurwesen; Chemie- und Bioingenieurwesen; Verfahrenstechnik; Chemieingenieurwesen,good
+197,stable,14,10,5,9,Pharmazeutische Wissenschaften; Pharmaceutical Sciences and Technologies; Pharmaceutical Science; Pharmazeutische Forschung; Pharmazeutische Chemie,not read
+198,stable,37,20,19,23,Biotechnologie; Medizinische Biotechnologie; Biotechnologie/Biopharmazeutische Technologie; Pharmazeutische Biotechnologie; Biotechnologie / Bioingenieurwesen,not read
+199,stable,32,19,25,9,Medientechnik; Medieningenieurwissenschaften; Medientechnologie; Mediengestaltung und Produktion; Medientechnik und Medienproduktion,not read
+200,stable,26,22,13,19,Nachhaltigkeits- und Umweltmanagement; Sustainability Management and Technologies; Nachhaltige Unternehmensführung; Nachhaltige Betriebswirtschaft; Nachhaltige Ökonomie und Management,not read
+201,stable,32,22,11,23,Molekulare Medizin; Biomedizin; Molecular Medicine; Molekulare Biomedizin; Molecular Biomedicine,not read
+202,stable,25,15,8,24,Molekulare Biologie und Biotechnologie; Molecular Biosciences; Molekulare Biologie; Molekulare Biotechnologie; Biochemistry and Molecular Biology,mixed
+203,stable,50,35,42,23,"Angewandte Informatik; Informatik - Angewandte Informatik; Angewandte Informatik - mit interdisziplinärer Vertiefung; Informatik; Informatik, Angewandte",good
+204,stable,98,68,58,94,Digital Business; Digital Business und IT Management; Digital Business Management; Digital Management; Digital Business and Innovation Management,mixed
+205,stable,33,30,9,35,Entrepreneurship; Business Innovation & Entrepreneurship; Innovation and Entrepreneurship; Entrepreneurship and Innovation Management; Entrepreneurship & Innovation,good
+206,stable,29,21,20,23,Elektrotechnik; Elektrotechnik / Electrical Engineering; Electrical Engineering; Elektrotechnik - Energietechnik; Elektrotechnik (berufsbegleitend),good
+207,stable,43,19,28,28,Fahrzeugtechnik; Automotive Systems Engineering; Fahrzeugsysteme; Automobiltechnologie - Fahrzeugmechatronik und vernetzte Mobilität; Automotive Systems,good
+208,stable,29,21,20,14,Automobiltechnik; Fahrzeugtechnik; Fahrzeugtechnik und Mobilität; Fahrzeugentwicklung; Automotive Engineering,good
+209,stable,33,16,18,23,Journalistik; Journalismus; Journalismus und Unternehmenskommunikation; Management und Medien; Unternehmenskommunikation & Journalismus,mixed
+210,stable,36,26,28,22,Medieninformatik; Medien- und Kommunikationsinformatik; Softwaretechnik und Medieninformatik; Informatik - Medieninformatik; Digitale Medien,good
+211,stable,16,12,13,11,Energiemanagement; Ressourcenmanagement; Energie- Betriebsmanagement; Energiewirtschaft und Energiedatenmanagement; Energiewirtschaft,mixed
+212,stable,102,54,74,55,International Business Management; International Management; International Business and Management; International Business; Internationale Betriebswirtschaft,not read
+213,stable,38,30,26,25,International Business; International Business Management; International Management; International Business Administration; Internationales Management,not read
+214,stable,35,22,29,16,Chemieingenieurwesen; Chemie- und Bioingenieurwesen; Chemische Technik - Chemie und Bioingenieurwesen; Bio- und Chemieingenieurwissenschaften; Chemical Engineering,not read
+215,stable,13,12,9,7,Nachhaltige Chemie; Nachhaltige Chemie & Energie; Chemie für Nachhaltigkeit; Sustainable Chemistry; Nachhaltige Chemie und Materialien,not read
+216,stable,163,81,128,73,Maschinenbau; Maschinenbau und Design; Maschinenbau/Verfahrenstechnik; Allgemeiner Maschinenbau; Maschinenbau und Verfahrenstechnik,good
+217,stable,24,17,12,15,Engineering - Produktionstechnik; Mechanical Engineering and Management; Maschinenbau - Industrial Engineering; Mechanical Engineering; Industrial Engineering,mixed
+218,stable,45,25,32,32,Chemie; Chemistry; Technische Chemie; Chemie Plus; Wirtschaftschemie,not read
+219,stable,30,16,29,24,Linguistik; Allgemeine Sprachwissenschaft; Sprach- und Kommunikationswissenschaft; Sprachtheorie und Sprachvergleich; Sprachwissenschaft,not read
+220,stable,22,19,16,14,Informationstechnologie; Informatik; Information Technology; Informations- und Kommunikationstechnik; Informatik - Informationstechnik,mixed
+221,stable,22,19,16,15,Robotik und Automatisierung; Autonome Systeme; Automation and Robotics; Robotics; Robotik,good
+222,stable,23,17,13,22,Medienkulturwissenschaft; Literatur - Kunst - Medienkulturen; Medienkulturanalyse; Angewandte Kognitions- und Medienwissenschaft; Kulturanthropologie,not read
+223,stable,35,22,26,27,Cyber Security; Internet-Sicherheit; IT-Sicherheit; Informatik; Cyber Security Management,good
+224,stable,87,55,68,33,Mechatronik; Maschinenbau und Mechatronik; Automation/Mechatronik; Mechatronik und digitale Automation; Maschinenbau Mechatronik,good
+225,stable,36,25,11,29,International Business; International Business & Management; International Business and Economics; International Management; International Relations and Management,mixed
+226,stable,26,16,19,14,"Elektrotechnik und Informationstechnik; Elektro- und Informationstechnik; Elektrotechnik, Elektronik und Informationstechnik; Elektrotechnik/Informationstechnik; Elektrotechnik und Informationstechnik - Elektronik",good
+227,stable,27,17,12,27,Computational Engineering Science; Computational Engineering; Computational Methods in Engineering; Computational Science and Engineering (CSE); Computational Sciences in Engineering (CSE),good
+228,stable,46,29,30,30,Biotechnologie; Molekulare Biotechnologie; Biotechnische Chemie; Industrielle Biotechnologie; Technische Biologie,not read
+229,stable,84,34,45,69,"Biochemistry; Biologie; Biologie, Molekulare; Biowissenschaften; Molekulare Biologie",not read
+230,stable,81,54,52,52,Erneuerbare Energien; Regenerative Energietechnik; Nachhaltige Energietechnik und-systeme; Nachhaltige Energiesysteme; Erneuerbare Energien und Energieeffizienz,good
+231,stable,36,24,20,26,Informatik; Ingenieurinformatik; Ingenieur-Informatik; IT-Systems Engineering; Computational Engineering,mixed
+232,stable,14,10,8,10,Software Engineering; Software Engineering (praxisintegriert); Software and Network Engineering; Web Engineering; Software Engineering (International),good
+233,mid-sized,64,26,33,46,"Mathematik Lehramt an Gymnasien und Gesamtschulen; Mathematik (Lehramt an Gymnasien und Gesamtschulen); Mathematik Lehramt; Mathematik Lehramt an Haupt-, Real- und Gesamtschulen; Mathematik (lehramtsbezogen)",not read
+234,mid-sized,12,9,11,6,Angewandte Mathematik und Informatik; Angewandte Mathematik; Angewandte Mathematik und Künstliche Intelligenz; Mathematik; Technomathematik,good
+235,mid-sized,10,7,4,7,Embedded Systems; Embedded Systems Engineering; Embedded Systems - Aerospace Engineering; Embedded Systems - Automotive Engineering; Embedded and Autonomous Systems,good
+236,mid-sized,28,19,28,9,Geographie; Physische Geographie; Humangeographie; Geographie (2 Fächer); Mensch-Klima-Umwelt,good
+237,mid-sized,33,24,21,21,"Energietechnik; Energie- und Umwelttechnik: Energietechnik; Energie-, Gebäude- und Umwelttechnik; Gebäude- und Energietechnik; Energie- und Umwelttechnik",good
+238,mid-sized,30,13,19,20,Sport; Sport Lehramt (berufsbildende Schulen); Sport (Lehramt Berufspädagogik); Sport - Lehramt an Berufskollegs (BK); Sport Lehramt an Berufskollegs,not read
+239,mid-sized,27,19,17,11,Biochemie; Biologie; Chemie; Chemische Biotechnologie; Medizinische Biologie,not read
+240,mid-sized,21,11,23,3,Wirtschaftswissenschaften - Studienprofil Betriebswirtschaftslehre; Wirtschaftswissenschaften - Studienprofil Volkswirtschaftslehre; Wirtschaftswissenschaften - Studienprofil Business Analytics (Wirtschaftsinformatik); Wirtschaftswissenschaften; Wirtschaftswissenschaften - Studienprofil Business Information Systems (Wirtschaftsinformatik),not read
+241,mid-sized,25,13,21,18,Sozial- und Kulturanthropologie; Kultur- und Sozialanthropologie; Ethnologie; Kulturanthropologie; Ethnologie/Social and Cultural Anthropology,not read
+242,mid-sized,80,57,67,41,"Informatik; Informatik / Computer Science; Informatik (Ausbildungs-, Praxis- und Berufsintegrierend); Informatik-Ingenieurwesen; IT-Engineering/Technische Informatik",good
+243,mid-sized,152,104,144,62,Betriebswirtschaftslehre; Betriebswirtschaft; Business Administration; Business Management; Betriebswirtschaftslehre (BWL),not read
+244,mid-sized,14,11,5,11,Mechatronics; Mechatronik/Systems Engineering; Mechanical and Process Engineering; Mechatronics and Robotics; Mechatronics and Robotics (international profile),good
+245,mid-sized,16,13,14,4,Mediendesign; Medien - Mediendesign; Medienwissenschaft; Digitale Medienkultur; Editorial Design,mixed
+246,mid-sized,26,19,16,20,Werkstoffwissenschaft; Materialwissenschaft und Werkstofftechnik; Materialwissenschaften; Materialwissenschaft; Angewandte Materialwissenschaft,good
+247,mid-sized,56,44,42,33,"Wirtschaftspsychologie; Wirtschaftspychologie; Psychologie: Wirtschafts-, Organisations- und Sozialpsychologie; Arbeits- und Organisationspsychologie; Business Management und Wirtschaftspsychologie",not read
+248,mid-sized,16,9,19,8,"Sportwissenschaft: Gesundheit, Bewegung und Leistung im Sport; Sportwissenschaft; Bewegungswissenschaft; Sport/Angewandte Sportwissenschaft; Bewegungs- und Sportwissenschaft",not read
+249,mid-sized,13,5,12,1,Soziale Arbeit - Soziale Arbeit in Pflege und Rehabilitation; Soziale Arbeit - Kinder und Jugendhilfe; Soziale Arbeit - Kinder- und Jugendarbeit; Soziale Arbeit - Erziehungshilfen / Kinder- und Jugendhilfe; Soziale Arbeit - Netzwerk und Sozialraumarbeit,not read
+250,mid-sized,30,18,21,13,Agrarwirtschaft; Agrarwissenschaften; Landwirtschaft; Nachhaltige Agrarwirtschaft; Agrar- und Lebensmittelwirtschaft,not read
+251,mid-sized,15,12,12,8,Media Management; Medienmanagement; Medienmanagement und Digitales Marketing; Medien- und Eventmanagement; Event- und Musikmanagement (Medienmanagement),good
+252,mid-sized,15,11,17,7,Wirtschaftsingenieurwesen Maschinenbau; Wirtschaftsingenieurwesen / Maschinenbau; Wirtschaftsingenieurwesen - Maschinenbau; Wirtschaftsingenieurwesen/Maschinenbau; Wirtschaftsingenieurwesen - Fachrichtung Maschinenbau,good
+253,mid-sized,25,15,16,14,International Management; International Business Management; Global Management; International Management dt.-französisch; International Management dt.-italienisch,not read
+254,mid-sized,138,16,72,86,Sonderpädagogik Lehramt Sonderpädagogik; Lehramt Sonderpädagogik Lehramt Sonderpädagogik; Lernen Sonderpädagogik; Deutsch Sonderpädagogik; Lernen Lehramt Sonderpädagogik,not read
+255,mid-sized,20,13,8,15,Materials Science; Materials Science and Engineering; Materials Engineering; Materialwissenschaften; Materialwissenschaft,good
+256,mid-sized,17,13,7,15,Stadtplanung; Stadtplanung und Städtebau; Stadt- und Regionalentwicklung; Architektur und Stadtplanung; Stadt- und Regionalplanung,good
+257,mid-sized,14,7,3,12,Agrarwissenschaften; Agrarwirtschaft/ Landwirtschaft; Landwirtschaft und Umwelt; Tierwissenschaften; Crop Sciences,not read
+258,mid-sized,14,9,8,10,Wirtschaftswissenschaft Lehramt Sekundarstufe I; Wirtschaftslehre Lehramt Sekundarstufe I; Wirtschaftslehre - Lehramt Sekundarstufe I; Wirtschaftswissenschaften; Wirtschaft (H/R),not read
+259,mid-sized,13,6,7,11,Lehramt an beruflichen Schulen - Gesundheits- und Pflegewissenschaft; Pflegewissenschaft (Lehramt an berufsbildenden Schulen) (Lehramt an berufsbildenden Schulen); Pflege (Lehramt an berufsbildenden Schulen); Pflegewissenschaft Berufliche Bildung; Pflegewissenschaft (Lehramt an berufsbildenden Schulen) Lehramt an Berufsbildenden Schulen für,not read
+260,mid-sized,12,10,13,3,Heilpädagogik & inklusive Bildung; Heilpädagogik/ Inklusive Pädagogik; Heilpädagogik und Inklusive Pädagogik; Heilpädagogik; Heilpädagogik / Inclusion Studies,not read
+261,mid-sized,23,19,11,18,Soziale Arbeit; Soziale Arbeit - Sozialmanagement; Soziale Arbeit und Management; Forschung in der Sozialen Arbeit; Wissenschaft Soziale Arbeit,not read
+262,mid-sized,125,70,81,88,Betriebswirtschaft; Betriebswirtschaftslehre; Betriebswirtschaft & Management; Business Management; Business Administration,good
+263,mid-sized,60,40,42,39,Management im Gesundheitswesen; Gesundheitsökonomie; Gesundheitsmanagement; Gesundheitsökonomie und Management; Gesundheitsmanagement und Gesundheitsökonomie,not read
+264,mid-sized,10,7,1,9,"Islamische Religionslehre Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen; Religionslehre, evangelische Lehramt an Haupt-, Real- und Gesamtschulen; Islamische Religionslehre - Haupt-, Real-, Sekundar- und Gesamtschule; Islamische Religionslehre Lehramt an Gymnasien und Gesamtschulen; Islamische Religion (Lehramt an Haupt- und Realschulen) (Lehramt an Haupt- und Realschulen)",not read
+265,mid-sized,25,18,21,14,"Evangelische Theologie; Theologie; Evangelische Theologie Theology; Theologie, evangelische; Katholische Theologie",not read
+266,mid-sized,50,17,29,32,Maschinenbautechnik (Lehramt an Berufskollegs); Bautechnik (Lehramt an berufsbildenden Schulen); Bautechnik (Berufskollegs); Bautechnik (Lehramt Berufspädagogik); Lehramt an Berufskollegs mit der beruflichen Fachrichtung Maschinenbautechnik,not read
+267,mid-sized,49,22,29,30,"Kunst (Lehramt an Gymnasien und Gesamtschulen); Kunst Lehramt an Gymnasien und Gesamtschulen; Kunst (Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen); Kunst Lehramt an Haupt-, Real- und Gesamtschulen; Kunst Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen",not read
+268,mid-sized,12,12,12,3,Informatik - Software und System Engineering; Informatik: Software- und Systemtechnik; Informatik/Softwaretechnik; Softwareentwicklung; Informatik,good
+269,mid-sized,58,28,33,33,"Musik (Lehramt an Grundschulen); Musik Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen; Musik Lehramt an Sekundarschulen/ Gymnasien; Musik Lehramt an Haupt-, Real- und Gesamtschulen; Musik (Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen)",not read
+270,mid-sized,16,12,11,9,Musiktheorie; Musik - Musiktheorie; Musiktheorie Musik; Musiktheorie (künstlerisch); Musiktheorie/Komposition,not read
+271,mid-sized,31,22,29,22,Germanistik; Germanistik (2-Fächer); Germanistik (Erst- oder Zweitfach); Deutsche Philologie; Germanistische Linguistik (kombinatorisch),not read
+272,mid-sized,90,57,78,42,Wirtschaftsinformatik; Wirtschafts- und Industrieinformatik; Wirtschaftsinformatik - Business IT; Wirtschaftsinformatik - Verwaltungsinformatik; Wirtschaftsinformatik Online,good
+273,mid-sized,17,6,12,5,Kunstgeschichte (2-Fächer); Kunstgeschichte (2 Fächer); Geschichte (2-Fächer); Geschichte (2 Fächer); Kunstgeschichte (Zwei-Fach / Hauptfach),not read
+274,mid-sized,83,47,54,42,Medizintechnik; Biomedical Engineering; Biomedizinische Technik; Medizintechnik/Medical Engineering; Medizintechnik/Biomedical Engineering,good
+275,mid-sized,38,28,36,24,"Psychologie; Psychologie - Arbeits- und Organisationspsychologie; Psychologie mit Schwerpunkt Arbeit, Bildung/Entwicklung, Recht und Gesundheit; Psychologie (polyvalent); Psychologie m. Schwerpunkt: Arbeits-, Organisations- u. Gesundheitspsychologie",not read
+276,mid-sized,49,48,2,60,Psychologie mit Schwerpunkt Klinische Psychologie und Psychotherapie; Psychologie mit dem Schwerpunkt Klinische Psychologie und Psychotherapie; Klinische Psychologie und Psychotherapie; Psychologie: Schwerpunkt Klinische Psychologie und Psychotherapie; Psychologie: Klinische Psychologie und Psychotherapie,not read
+277,mid-sized,13,8,7,8,"Theologie/Religionspädagogik, islamische Lehramt Grundschule; Theologie/Religionspädagogik, islamisch Lehramt Grundschule; Islamische Theologie/ Religionspädagogik Lehramt Grundschule; Theologie/Religionspädagogik, islamisch - Lehramt Grundschule; Theologie/Religionspädagogik, islamische Grundschule",not read
+278,mid-sized,35,20,21,17,Lebensmitteltechnologie; Lebensmittelwirtschaft; Lebensmittelwissenschaft und Biotechnologie; Lebensmittelwissenschaften; Lebensmitteltechnologie (berufsbegleitend),not read
+279,mid-sized,10,8,3,8,Systems Engineering; Systems Engineering und Management; Systems Engineering (praxis- und berufsintegrierend); Systems Engineering for Manufacturing,good
+280,mid-sized,45,20,17,34,Klavier; Klavier Musik; Musik - Klavier; Klavier-Kammermusik; Klavier (künstlerisch),not read
+281,mid-sized,12,8,15,7,"Romanistik; Romanistik: Sprachen, Literaturen, Medien (Spanisch,Französisch); Romanistik interkulturell; Romanistik: Kulturkontakte und Kommunikation; Romanistik / Digital Humanities",not read
+282,mid-sized,11,6,9,5,Altorientalistik; Altorientalistik (Alte Welt); Alter Orient; Antike und Orient; Altorientalische Philologie,not read
+283,mid-sized,73,53,39,67,Data Science; Computer Science; Data Science und Künstliche Intelligenz; Data Science and Machine Learning; Artificial Intelligence & Data Science,good
+284,mid-sized,18,12,12,9,Medienwissenschaften; Medieninformatik; Medienwissenschaft (Verbund); Digital Media; Digitale Medien/Mediengestaltung,mixed
+285,mid-sized,30,19,15,18,Physikalische Technik; Physikalische Technologien / Energiesysteme; Technische Physik; Optical Engineering; Photonic Engineering,mixed
+286,mid-sized,43,22,20,33,"Literaturwissenschaft, vergleichende; Allgemeine und vergleichende Literaturwissenschaft; Allgemeine und Vergleichende Literaturwissenschaft; Sprache, Literatur, Kultur; Literaturwissenschaft, allgemeine und vergleichende (Komparatistik)",not read
+287,mid-sized,48,33,36,22,"Psychologie; Psychology; Psychology, neuro-cognitive; Psychologie - Kindheit und Jugend; Psychologie und Psychotherapie",good
+288,mid-sized,19,6,12,7,Biologie Lehramt Sekundarstufe I; Biologie - Lehramt Sekundarstufe I; Englisch Lehramt Sekundarstufe I; Englisch - Lehramt Sekundarstufe I; Biologie Bildung im Sekundarbereich (Bezug Lehramt Sekundarstufe I),not read
+289,mid-sized,35,20,28,22,Italianistik; Italienisch; Romanische Sprachen und Literaturen; Italienische Philologie; Romanische Sprachwissenschaft,not read
+290,mid-sized,28,19,23,15,Medizinische Informatik; Medizininformatik/Medical Informatics; Medizininformatik; Medizinische Informationstechnik; Gesundheits- und Medizininformatik,good
+291,mid-sized,33,17,20,22,"Wirtschaft-Politik/Sozialwissenschaften Lehramt an Gymnasien und Gesamtschulen; Sozialwissenschaften (Lehramt an Gymnasien und Gesamtschulen); Wirtschaft-Politik Lehramt an Haupt-, Real- und Gesamtschulen; Wirtschaft-Politik / Sozialwissenschaft mit Lehramtsoption Gymnasien und Gesamtschulen; Sozialkunde Lehramt",not read
+292,mid-sized,10,7,11,2,"Lusitanistik/Portugiesisch - Fach im Studiengang Romanistik; Portugiesisch/Lusitanistik - Kombinationsstudiengang Sprache, Literatur, Kultur; Portugiesisch; Romanistik: Portugiesisch; Portugiesisch/Lusitanistik - Kombinationsstudiengang Geschichts- und Kulturwissenschaften",not read
+293,mid-sized,49,12,22,37,"Deutsch Lehramt an Haupt-, Real- und Gesamtschulen; Deutsch Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen; Deutsch Lehramt an Haupt-, Real- und Gesamtschule; Spanisch Lehramt an Gymnasien und Gesamtschulen; Spanisch Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen",not read
+294,mid-sized,10,9,9,4,Technische Informatik; Informatik und Systems-Engineering; Informatik - Technische Informatik; Informatik Technischer Systeme; Industrial Informatics,good
+295,mid-sized,55,27,30,37,Chemie (Lehramt an Gymnasien und Gesamtschulen); Chemie (Lehramt); Chemie Lehramt an Gymnasien und Gesamtschulen; Chemie Lehramt; Chemie,not read
+296,mid-sized,20,17,19,15,"Management und Marketing; Marketingmanagement; Unternehmensmanagement; Marketing & Management; Management, Führung und Vertrieb",mixed
+297,mid-sized,15,15,15,3,Engineering Science; Mechanical Engineering; Engineering; Engineering technischer Systeme; Ingenieurwissenschaften,good
+298,mid-sized,12,10,3,17,General Management; Management; Executive General Management,not read
+299,mid-sized,12,3,5,7,Sonderpädagogische Fachrichtung: Förderschwerpunkt Körperliche und motorische Entwicklung Lehramt für sonderpädagogische Förderung; Sonderpädagogische Fachrichtung: Förderschwerpunkt Körperliche und motorische Entwicklung Lehramt für Sonderpädagogische Förderung; Förderschwerpunkt körperliche und motorische Entwicklung - Lehramt für sonderpädagogische Förderung (SP); Sonderpädagogische Fachrichtung: Förderschwerpunkt Körperliche und motorische Entwicklung Lehramt an Berufskollegs I; Körperliche und motorische Entwicklung Lehramt Sonderpädagogik,not read
+300,mid-sized,35,25,27,13,"Bauingenieurwesen; Bauingenieurwesen, internationales; Bauingenieurwesen - Planen, Bauen, Betreiben; Bauingenieurwesen Dual; Gebäudephysik",good
+301,mid-sized,11,7,9,5,"Bioverfahrenstechnik; Bio-, Pharma- und Prozesstechnik; Verfahrens- und Prozesstechnik; Biotechnologie; Pharmazeutische Bioprozesstechnik",not read
+302,mid-sized,43,15,23,25,Spanisch; Italienisch; Spanisch (Lehramt); Italienisch (Lehramt); Lehramt Gymnasium: Spanisch,not read
+303,mid-sized,26,22,4,28,"Finanzen, Rechnungswesen und Steuern; Steuer- und Rechnungswesen; Finance; Finanzen, Wirtschaftsprüfung, Controlling und Steuern; Controlling",not read
+304,mid-sized,11,2,6,5,"Sport Lehramt an Gymnasien und Gesamtschulen; Sport Lehramt an Grundschulen; Sport Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen; Sport Lehramt für sonderpädagogische Förderung; Sport Lehramt an Berufskollegs",not read
+305,mid-sized,21,14,17,8,"Umweltschutztechnik; Umwelttechnik; Bio- und Umweltverfahrenstechnik; Environmental Engineering; Umwelttechnik (ausbildungs-, praxis- und berufsintegrierend)",not read
+306,mid-sized,25,12,9,18,Orgel; Orgel Musik; Orgel/Orgelimprovisation; Orgel/ Orgelimprovisation; Orgelimprovisation,not read
+307,mid-sized,32,17,20,24,Sprachwissenschaft; Linguistik; Allgemeine und Angewandte Sprachwissenschaft; Allgemeine und Vergleichende Sprachwissenschaft; Linguistics,not read
+308,mid-sized,25,20,21,12,Kommunikation und Soziale Medien; Medien und Kommunikation; Medienkommunikation; Kommunikationswissenschaft; Management und Medien,good
+309,mid-sized,35,30,20,21,Wirtschaftsrecht; Wirtschaft und Recht; Handels- und Gesellschaftsrecht; Law and Economics; Europäisches Recht,not read
+310,mid-sized,54,19,28,34,Dirigieren; Dirigieren (Orchesterleitung); Orchesterdirigieren; Dirigieren Orchester; Chordirigieren,not read
+311,mid-sized,20,16,12,13,"Steuerrecht und Steuerlehre; Unternehmenssteuerrecht; Steuern und Wirtschaftsprüfung; Wirtschaftsprüfung, Steuern, Recht und Finanzen; Rechnungswesen Steuern Wirtschaftsrecht - Wirtschaftsprüfung",not read
+312,mid-sized,11,11,3,10,Computer Science; Informatik/Computer Science; Informatik / Computer Science; Computer Science International; International Computer Science,good
+313,mid-sized,11,9,4,8,Kognitive Neurowissenschaften; Cognitive Science; Kognitionswissenschaft; Psychologie mit Schwerpunkt Kognitive Neurowissenschaft; Cognitive Neuroscience,not read
+314,mid-sized,11,9,7,6,Landschaftswissenschaften; Landschaftsentwicklung; Umweltwissenschaften; Landschaftsnutzung und Naturschutz; Umweltmonitoring,not read
+315,mid-sized,17,10,9,11,Spanisch Lehramt an Berufskollegs; Spanisch (Lehramt an Berufskollegs); Spanisch (Berufskollegs); Spanisch (Lehramt an berufsbildenden Schulen) (Lehramt an berufsbildenden Schulen); Spanisch,not read
+316,mid-sized,12,8,8,4,Philosophie (2 Fächer); Philosophie (2-Fächer); Philosophie 2 Fächer; Philosophie 2 Hauptfächer; Philosophie (Zwei-Fach / Hauptfach),not read
+317,mid-sized,17,15,8,13,Information and Communications Engineering; Electrical and Information Engineering; Computer Engineering; Electrical Engineering and Information Technology; Information Engineering,mixed
+318,mid-sized,16,12,12,8,Mathematik und Informatik; Informatik; Mathematik; Mathematik-Informatik; Naturwissenschaftliche Informatik,mixed
+319,mid-sized,32,22,27,19,Sportwissenschaft; Sportwissenschaft - Bewegung und Gesundheit; Sport Bildungswissenschaften; Bewegungswissenschaft und Biomechanik; Sportwissenschaft und Gesundheit,not read
+320,mid-sized,19,6,10,11,Französisch Lehramt an Berufskollegs I; Französisch Lehramt an Berufskollegs; Deutsch Lehramt an Berufskollegs I; Französisch (Berufskollegs); Französisch (Lehramt an Berufskollegs),not read
+321,mid-sized,11,2,7,4,"Kunst - Lehramt an Grundschulen (G); Kunst - Lehramt an Gymnasien und Gesamtschulen (GyGe); Kunst - Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen (HRSGe); Kunst - Lehramt für sonderpädagogische Förderung (SP); Kunst - Lehramt an Berufskollegs (BK)",not read
+322,mid-sized,11,7,7,6,Empirische Kulturwissenschaft; Empirische Kulturwissenschaft und Europäische Ethnologie; Vergleichende Kulturwissenschaft; Kulturwissenschaften; Kultur - Digitalisierung - Metropole,not read
+323,mid-sized,33,18,17,25,Englisch; Englisch (Lehramt an Gymnasien); Englisch (Lehramt); Lehramt Gymnasium: Englisch; Englisch (Gymnasien und Gesamtschulen),not read
+324,mid-sized,16,12,14,7,Produktdesign; Design; Gestaltung; Produkt-Design; Design: Produkt und Kommunikation,good
+325,mid-sized,22,17,6,21,"Taxation; Auditing, Finance and Taxation; Accounting, Auditing and Taxation; Business Taxation; Steuerlehre",not read
+326,mid-sized,17,17,6,16,Gesundheitswissenschaft; Public Health; Health Sciences; Gesundheitswissenschaften - Public Health Public Health; Public Health - Gesundheitsförderung und Prävention,not read
+327,mid-sized,18,17,6,19,"Finance and Accounting; Financial Management, Accounting & Taxation; Accounting and Finance; Finance; Finance & Management",not read
+328,mid-sized,10,9,0,10,Business Management; Management; Management International,not read
+329,mid-sized,40,20,21,26,Geoinformation; Geodäsie und Geoinformatik; Geoinformatik; Geomatik; Geoinformatik und Vermessung,good
+330,mid-sized,11,11,11,4,Angewandte Künstliche Intelligenz; Angewandte Informatik und Künstliche Intelligenz; Künstliche Intelligenz; Angewandte Informatik und künstliche Intelligenz; Angewandte KI,good
+331,mid-sized,125,80,103,44,Elektrotechnik; Elektrotechnik und Informationstechnik; Elektro- und Informationstechnik; Elektrotechnik/ Informationstechnik; Informations- und Elektrotechnik,good
+332,mid-sized,14,11,9,6,Elektromobilität; Elektrotechnik und Elektromobilität; Elektrotechnik - Elektromobilität; Elektrotechnik; Elektromobilität und Fahrzeugelektrifizierung,good
+333,mid-sized,20,16,11,14,Gesundheitswissenschaften; Public Health; Public Health/Gesundheitswissenschaften; Gesundheitsförderung und -management; Gesundheitsförderung und Prävention,not read
+334,mid-sized,18,14,15,5,Produktdesign; Industriedesign; Industrial Design; Design; Produktentwicklung und Technisches Design,good
+335,mid-sized,14,13,7,9,Musikpädagogik; Musikpädagogik - kompakt; Musik (Sonderpädagogische Förderung); Musikwissenschaft und Musikvermittlung; Klavierpädagogik,not read
+336,mid-sized,36,13,22,27,Wirtschaftswissenschaften (Lehramt an Berufskollegs); Wirtschaftswissenschaften Lehramt an Berufskollegs; Wirtschaftswissenschaft (Berufskollegs); Wirtschaftslehre / Politik Lehramt an Berufskollegs; Wirtschaftslehre/Politik Lehramt an Berufskollegs,not read
+337,mid-sized,20,3,12,8,Bildungswissenschaften; Englisch Bildungswissenschaften; Philosophie Bildungswissenschaften; Deutsch; Französisch Bildungswissenschaften,not read
+338,mid-sized,24,18,24,20,Gesundheitsmanagement; Medizinmanagement; Management und Versorgung im Gesundheitswesen; Management in der Gesundheitsversorgung; Management im Gesundheitswesen,not read
+339,mid-sized,24,14,15,10,Innenarchitektur; Innenarchitektur-Raumkunst; Innenarchitektur und Möbeldesign; Innenausbau; Innenarchitektur Conceptional Design,good
+340,mid-sized,11,6,8,6,Skandinavistik; Skandinavistik/Nordeuropastudien; Skandinavische Literatur- und Kulturgeschichte; Skandinavistik mit Schwerpunkt Mediävistik; Skandinavistik/Nordeuropastudien (2-Fächer),not read
+341,mid-sized,39,22,21,27,"Sport Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen; Sport Lehramt; Sport Lehramt an Gymnasien und Gesamtschulen; Sport - Lehramt Sekundarstufe I; Sport (Haupt-, Real-, Sekundar- und Gesamtschule)",not read
+342,mid-sized,13,13,4,9,Business Analytics & Data Science; Data Science: Business Analytics; Data Science und Business Analytics (berufsbegleitend); Management and Data Science; Data Science & Business,good
+343,mid-sized,10,6,6,8,Technomathematik; Computational Mathematics; Mathematical Data Science; Mathematics for Technology and Data Science; Computational and Applied Mathematics,good
+344,mid-sized,10,6,7,8,Islamwissenschaft und Arabistik; Islamwissenschaft / Arabistik; Islamwissenschaft; Islamwissenschaft (Islamic Studies); Arabistik/Islamwissenschaft,not read
+345,mid-sized,10,7,3,8,Kunst Lehramt an Gymnasien; Künstlerisches Lehramt mit Bildender Kunst; Kunst (Gymnasien und Gesamtschulen); Kunst (Lehramt an Gymnasien) (Lehramt an Gymnasien); Bildende Kunst,not read
+346,mid-sized,10,9,11,0,Betriebswirtschaftslehre (praxisintegriert dual); Betriebswirtschaft dual; Betriebswirtschaftslehre - dual; Betriebswirtschaftslehre dual; Betriebswirtschaftslehre (DUAL),not read
+347,mid-sized,25,15,13,18,Französisch; Französisch (Lehramt); Lehramt Gymnasium: Französisch; Französisch (Gymnasium); Französisch (Gymnasien und Gesamtschulen),not read
+348,mid-sized,16,7,8,11,Fertigungstechnik (Berufskollegs); Fertigungstechnik (Lehramt an Berufskollegs); Fertigungstechnik Lehramt an Berufskollegs; Fertigungstechnik; Lebensmitteltechnik Lehramt an Berufskollegs,not read
+349,mid-sized,34,13,24,26,"Klassische Archäologie; Prähistorische und Historische Archäologie; Ur- und Frühgeschichtliche Archäologie; Archäologie, klassische; Archäologische Wissenschaften",not read
+350,mid-sized,27,18,14,17,"Mathematische Grundbildung, Lernbereich Lehramt an Grundschulen; Mathematik Lehramt Grundschule; Mathematik Lehramt an Grundschulen; Lernbereich Mathematische Grundbildung Lehramt an Grundschulen; Mathematik Grundschule",not read
+351,mid-sized,24,16,25,10,Französistik; Romanistik / Französisch; Französisch; Frankoromanistik; Romanistik (Französisch/Spanisch),not read
+352,mid-sized,44,31,26,25,Umweltingenieurwesen; Umwelttechnik; Umweltingenieurwissenschaften; Umweltingenieurwesen und -management; Umweltingenieurwesen - Bau,good
+353,mid-sized,12,8,7,8,Sachunterricht (Lehramt an Grundschulen); Sachunterricht Grundschullehramt; Sachunterricht; Sachunterricht (Lehramt an Grundschulen) (Lehramt an Grundschulen); Sachunterricht Lehramt an Grundschulen,not read
+354,mid-sized,10,7,5,6,Kunst (Lehramt an Berufskollegs); Kunst Lehramt an Berufskollegs; Kunst (Berufskollegs); Lehramt Bildende Kunst; Kunst mit Lehramtsoption Berufskolleg,not read
+355,mid-sized,26,9,19,19,Französische Philologie (lehramtsbezogen); Französisch (Lehramt an Gymnasien und Gesamtschulen); Französisch Lehramt an Gymnasien; Französisch Lehramt an Gymnasien und Gesamtschulen; Französisch,not read
+356,mid-sized,11,8,8,5,Altertumswissenschaften; Geschichtswissenschaften; Alte Welt; Kultur der Antike; Altertumswissenschaften (Ein-Fach),not read
+357,mid-sized,28,18,33,8,Hispanistik; Spanisch; Romanistik / Spanisch; Hispanistik/Spanisch - als Fach im Studiengang Romanistik; Spanische Philologie,not read
+358,mid-sized,14,4,7,8,Islamische Religionslehre; Islamische Religionslehre Lehramt an Berufskollegs; Islamische Religionslehre - Gymnasien und Gesamtschulen; Islamische Religionslehre Lehramt an Gymnasien und Gesamtschulen; Islamische Religionslehre BK,not read
+359,mid-sized,12,8,7,6,Chemie Lehramt für sonderpädagogische Förderung; Chemie (Sonderpädagogische Förderung); Chemie Lehramt für Sonderpädagogische Förderung; Chemie Lehramt Sonderpädagogik; Chemie Sonderpädagogik,not read
+360,mid-sized,15,7,7,8,"Kirchenmusik, Evangelische; evangelische Kirchenmusik; Kirchenmusik, evangelische; Evangelische Kirchenmusik; Kirchenmusik evangelische und katholische",not read
+361,mid-sized,13,5,8,5,Alltagskultur und Gesundheit Lehramt Sekundarstufe I; Alltagskultur und Gesundheit - Lehramt Sekundarstufe I; Alltagskultur und Gesundheit Bildung im Sekundarbereich (Bezug Lehramt Sekundarstufe I); Alltagskultur und Gesundheit; Alltagskultur und Gesundheit Lehramt Primarstufe,not read
+362,mid-sized,12,5,7,5,"Natur- und Gesellschaftswissenschaften, Lernbereich Lehramt an Grundschulen; Lernbereich Natur- und Gesellschaftswissenschaften Lehramt an Grundschulen; Lernbereich III - Natur- und Gesellschaftswissenschaften (Sachunterricht) mit Lehramtsoption Grundschule; Natur- und Gesellschaftswissenschaften (Sachunterricht) (Grundschule); Natur- und Gesellschaftwissenschaften (Sachunterricht - Schwerpunkt Naturwissenschaften und Technik) (Grundschule)",not read
+363,rare,3,2,1,2,Mikrosystemtechnik; Sensor Systems Technology,mixed
+364,rare,5,4,1,5,Umweltgeographie im globalen Wandel; Umwelt und globaler Wandel; Global Change Ecology; Geographie des Globalen Wandels; Global Change: Ecosystem Science and Policy,good
+365,rare,5,2,4,2,"Deutsch - Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen (HRSGe); Englisch - Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen (HRSGe); Deutsch Lehramt Sekundarstufe I",not read
+366,rare,3,3,2,4,Human Factors; Psychologie - Human Factors; Mensch-Technik-Interaktion,good
+367,rare,2,2,1,1,Gesang (Opernklasse/Konzertklasse); Musik - Oper und Konzert,not read
+368,rare,3,3,2,4,Informationssystemtechnik; Informationstechnik / Medizintechnik; Infotronic Systems Engineering,mixed
+369,rare,5,5,3,5,Elektrische Energiesysteme und Elektromobilität; Elektrische Energiesysteme; Elektromobilität und Regenerative Energietechnik; Erneuerbare Energien und Energiemanagement,good
+370,rare,8,7,6,8,Sonderpädagogik; Rehabilitationspädagogik; Heilpädagogik (1 Fach); Frühe Hilfen und Inklusion; Rehabilitationswissenschaften,not read
+371,rare,2,2,0,2,"English-Speaking Cultures: Language, Text, Media; National and Transnational Studies: Literature, Culture, Language",mixed
+372,rare,4,4,0,5,Polymer science; Polymer Science; Polymerwissenschaften,not read
+373,rare,2,2,1,1,"Psychologie und Soziologie nachhaltiger Transformation; Psychology focusing on Organisation - Transformation Processes in Work, Society and Environment",not read
+374,rare,4,4,2,8,Geologie; Ingenieur- und Hydrogeologie; Hydro Science and Engineering; Wasserwissenschaften,not read
+375,rare,8,6,5,4,"Orchesterinstrumente; Instrumentalmusik; Orchesterinstrumente (inkl. Gitarre, Blockflöte, Saxophon); Musik - Orchesterinstrumente inkl. Gitarre",not read
+376,rare,8,7,11,3,Game Design; Game Development and Research; Medienkonzeption; Games & Immersive Media; Medien- und Spielekonzeption,good
+377,rare,9,7,8,5,Biomedizinische Wissenschaften; Biomedical Sciences; Biomedizinische Chemie; Life Science; Bioinformatik,not read
+378,rare,2,2,0,2,Exhibition Design; Kommunikation im Raum,not read
+379,rare,2,2,3,0,Design; Fotografie,mixed
+380,rare,7,6,2,6,"Electrical and Electronic Engineering, ISE; Electrical Engineering and Information Technology; Electrical Engineering; Electrical and Computer Engineering; Electronics Engineering",good
+381,rare,8,7,9,2,Informationsdesign; Information and Communication Design; Media & Interaction Design; Design and Interaction; Informationstechnologie und Design,mixed
+382,rare,3,3,1,2,Management Sozialer Innovationen; Leitung und Innovation in Sozialer Arbeit und Kindheitspädagogik; Gesundheit und Innovation in der Sozialen Arbeit,mixed
+383,rare,3,2,0,3,Environmental Protection and Agricultural Food Production; Organic Agriculture and Food Systems; Sustainable Land Management and Conservation,not read
+384,rare,8,6,3,7,Bioeconomy; Biotechnology; Biotechnologie und Umwelttechnik; Biomass Technology; Biotechnologie und angewandte Ökologie,not read
+385,rare,7,6,4,4,Public Relations & Kommunikation; Communication Management; Informationsmanagement und Unternehmenskommunikation; Kommunikationsmanagement und -analyse; Strategische Kommunikation,good
+386,rare,5,4,4,1,Intermedia Design; Design interaktiver Medien; Intermedia Design mit Praxissemester; Interactive Media & Games; Digitales Storytelling (interaktiv/audiovisuell),mixed
+387,rare,8,5,9,2,Finanzwirtschaft - Bank; Bank (Bankwirtschaft & Bankmanagement); Finanzwirtschaft - Versicherungsmanagement; Banking and Finance; Insurance and Banking,not read
+388,rare,7,5,5,2,Textildesign; Textile Design; Textil- und Material-Design; Fashion and Textile Design; Materielle Kultur: Textil,mixed
+389,rare,3,3,2,1,"Management Sciences (dt.-frz. Studiengang); Kosmetikwissenschaften und -Management; Management, Economics and Social Sciences",not read
+390,rare,2,2,1,1,Finanz- und Versicherungsmathematik; Finance and Information Management (FIM),not read
+391,rare,4,4,2,3,Baumanagement; Bauprozessmanagement; Baubetriebswirtschaft; Management [Bau Immobilien Infrastruktur],good
+392,rare,5,3,4,1,Maschinenbau; Maschinenbau (Dualer Studiengang); Maschinenbau - Fachrichtung Mechatronik; Maschinenbau mit Schwerpunkt Digitalisierung,not read
+393,rare,7,3,3,4,Violine; Violine Musik; Viola Musik; Viola; Violoncello,not read
+394,rare,7,7,1,7,Interkulturelle Europastudien; Transcultural Studies; European Migration and Intercultural Relations; Intercultural German Studies; Intercultural Arts Management,not read
+395,rare,4,4,3,4,"Sprachstrukturen und Sprachkulturen im romanistischen Kontext; Europäische Kommunikationskulturen Italienisch/Tradizione e interpretazione dei testi letterari. Curriculum internazionale; Italienischstudien Interdisziplinär: Medien, Sprache, Kultur (Erst- oder Zweitfach); Italienisch und Deutsch: Sprache, Medien, Translation",not read
+396,rare,5,5,3,2,"Betriebswirtschaft · Logistik Management; International Logistics and Management; Business Management & Logistics; BWL/Einkauf, Logistik und Supply Chain Management; Betriebswirtschaftslehre (technische Linien)",not read
+397,rare,5,5,2,4,Sustainable Process Engineering; Sustainable Energy and Processes; Renewable Energy Systems - Environmental and Process Engineering; Process Engineering - Umwelt / Lebensmittel,not read
+398,rare,3,2,2,1,"Wirtschaft und Politik Ostasiens; International Political Economy of East Asia; Integrierte Ostasienstudien: Wirtschaft, Politik und Sprachen",not read
+399,rare,9,7,10,3,"Rechts- und Wirtschaftswissenschaften; Wirtschaft und Recht; Recht und Wirtschaft; Rechtswissenschaft; Law, Economics and Governance",not read
+400,rare,2,2,0,2,Interdisciplinary Neuroscience; Kognitive und Integrative Systemneurowissenschaften,not read
+401,rare,9,6,5,7,Geoökologie; Geoökologie/Geoecology; Geoökologie- Umweltnaturwissenschaften; Landschaftsökologie; Planetary Sciences and Space Exploration,not read
+402,rare,2,2,0,2,Communication and Information Technology; Information Technology,good
+403,rare,3,2,2,4,"Alternswissenschaften / Gerontologie; Gerontologie, Gesundheit und Care; Gerontologie: Altern nachhaltig gestalten",not read
+404,rare,3,3,3,0,Bio- und Medizininformatik; Medical Engineering and Data Science; Informatik in Kultur und Gesundheit,not read
+405,rare,8,3,5,3,Physik Lehramt Grundschule; Technik Lehramt Grundschule; Technik Lehramt an Grundschulen; Technik - Lehramt Grundschule; Physik - Lehramt Grundschule,not read
+406,rare,5,2,4,3,"Sprachwissenschaft, Historische und Allgemeine; Historisch-Vergleichende Sprachwissenschaft/Indo-European Linguistics; Historisch-Vergleichende Sprachwissenschaft Nebenfach; Sprachwissenschaft, Vergleichende Indoeuropäische; Historisch-Vergleichende Sprachwissenschaft Hauptfach",not read
+407,rare,5,4,3,2,"Künstliche Intelligenz und industrielle Digitalisierung; Robotics, Cognition, Intelligence; Elektronik für künstliche Intelligenz; Electronics Engineering for Artificial Intelligence - International; Computational Engineering",mixed
+408,rare,7,4,3,4,Media Art and Design; Medienkunst/Mediengestaltung; Experimental Media; Media Engineering; Digital Media Design,good
+409,rare,9,8,13,3,"Evangelische Theologie; Katholische Theologie; Theologie, katholische; Theologie, katholisch",not read
+410,rare,5,4,1,4,Kommunikationsmanagement; Strategische Kommunikation; Kommunikation und Management; Public Relations,good
+411,rare,7,5,5,3,Informations- und Kommunikationstechnik; Information and Communication Systems; Telekommunikationsinformatik; Kommunikationstechnologie; Communications and Signal Processing,good
+412,rare,2,2,1,1,Geographien der Nachhaltigkeit; Nachhaltigkeitswissenschaften - Sustainability Studies,not read
+413,rare,6,5,0,7,Elektrotechnik und Energiesysteme; Elektrische Systeme; Energy Systems; Energie- und Automatisierungssysteme; Intelligente Systeme,mixed
+414,rare,8,7,7,4,Automation und Robotik; Automation and IT; Technische Informatik und Robotik; Automatisierungstechnik und Industrie 4.0; Automation and Industrial Internet of Things,good
+415,rare,2,2,0,2,Insolvenzrecht und Reorganisationsverfahren; Unternehmensrestrukturierung und Insolvenzmanagement,not read
+416,rare,3,3,0,5,Gesundheit und Diversity in der Arbeit; Arbeitssschutz und betriebliches Gesundheitsmanagement; Management Sicherheit und Gesundheit bei der Arbeit,not read
+417,rare,2,2,0,2,Advanced Functional Materials; Advanced Materials,not read
+418,rare,3,3,0,4,"Europäisches Recht und Rechtsvergleich; Rechtsvergleichende Studien zum deutschen, europäischen und chinesischen Recht; Europäisches und Internationales Recht",not read
+419,rare,3,2,1,3,"Islamische Studien; Arabistik/Islamwissenschaft (Teilstudiengang, 45/75 LP)",not read
+420,rare,3,2,1,2,"Kunst- und Kulturgeschichte; Kunstgeschichte. Forschung, Theorie, Praxis",not read
+421,rare,2,2,2,0,Informatik dual,good
+422,rare,3,2,5,0,Volkswirtschaftlehre (Nebenfach); Betriebswirtschaftslehre (Nebenfach); Volkswirtschaftslehre (VWL),not read
+423,rare,4,2,0,4,Sustainable Energy - Vertiefungsrichtung Transition; Sustainable Energy - Vertiefungsrichtung Engineering; Sustainable Energy - Vertiefungsrichtung Development; Sustainable Development,not read
+424,rare,2,2,2,0,BWL/Nachhaltigkeit und Ressourceneffizienz; Nachhaltige BWL - Digital Business/ Personalmanagement/ Wirtschaftspsychologie,not read
+425,rare,5,4,1,5,Business Analytics & AI; Analytics and Artificial Intelligence; Business Analytics & Econometrics; KI & Business Analytics; Analytics in Business and Financial Markets,good
+426,rare,2,2,0,2,Geothermie; GeoThermie/GeoEnergie,not read
+427,rare,2,2,0,2,Advanced Engineering and Engineering Management; Advanced Systems Design (Systemtechnik),mixed
+428,rare,2,2,1,1,Serious Games & Digital Knowledge; Digital Reality,not read
+429,rare,2,2,1,1,Keltologie,not read
+430,rare,7,5,8,6,Geographie; Physische Geographie; Geographie (2 Fächer),good
+431,rare,3,2,1,2,"Mechanical Engineering, ISE; Sustainable Maritime Engineering",not read
+432,rare,3,3,2,2,Digital Humanities - Sprachwissenschaften; Medien - Digitale Medien; Digital Leadership,mixed
+433,rare,2,2,2,0,Geschichte,not read
+434,rare,7,4,4,4,Umweltinformatik; Umweltinformatik - ausbildungsbegleitend; Umweltmodellierung; Betriebliche Umweltinformatik,good
+435,rare,6,3,5,1,Indologie/Südasienstudien; Buddhistische und Südasiatische Studien; Indologie/South Asian Studies; Modernes Südasien; Vormodernes Südasien,not read
+436,rare,8,7,8,4,Bioingenieurwesen; Biomechanik und Engineering; Biomechanik; Orthobionik; Biomechatronik,mixed
+437,rare,7,4,5,4,Archäologische Wissenschaften; Archäologische Wissenschaften (mit Schwerpunktsetzung); Archäologische Wissenschaften Hauptfach; Kunstgeschichte; Archäologie und Kunstgeschichte der Spätantiken und Byzantinischen Welt,not read
+438,rare,7,5,3,4,Mechatronische Systeme; Mechatronische Systementwicklung; Mechatronische und cyberphysische Systeme; Elektronische und Mechatronische Systeme; Mechatronische Systeme - Kooperatives Ingenieurstudium,good
+439,rare,3,3,2,2,Psychologie; Psychologie: Psychological Science,not read
+440,rare,4,3,4,1,"Management im Rettungswesen; Management im Gesundheits-, Sozial- und Rettungswesen; Digitales Rettungsmanagement; Rettungswesen und Notfallversorgung",not read
+441,rare,2,2,0,2,Versicherungsrecht; Medizinrecht,not read
+442,rare,6,4,6,5,Bibliotheks- und Informationsmanagement; Bibliothek und Digitale Information; Informationsmanagement; Bibliotheks- und Informationswissenschaft,good
+443,rare,5,4,4,1,Medienproduktion; Medieningenieur; Media: Conception & Production,good
+444,rare,3,3,3,0,Elektrotechnik mit Orientierungssemester; Orientierungssemester für Frauen; Technik +O,mixed
+445,rare,2,2,0,3,Management; Part-Time Management,not read
+446,rare,3,3,4,1,Allgemeine und Digitale Forensik; Digitale Forensik; Wirtschaftsforensik,mixed
+447,rare,3,3,3,0,Deutsch-Französischer Rechtswissenschaft: Economics and Institutions; Deutsch-Franzöischer Nationales und Europäisches Wirtschaftsrecht Law; Deutsches und Französisches Recht,not read
+448,rare,3,3,0,3,Kammermusik; Klavier-Kammermusik (einschl. Klavierduo),not read
+449,rare,5,4,0,5,"Wirtschaftsgeographie, Mobilität und Raumentwicklungspolitik; Wirtschaftsgeographie; Wirtschaftsgeographie und Raumentwicklungspolitik; Geographie",good
+450,rare,9,8,6,5,Industrial Engineering und Management; Industrial Engineering; Internationales Wirtschaftsingenieurwesen; Industrial Engineering (3-semestrig); Industrial Engineering (4-semestrig),not read
+451,rare,4,4,1,5,Nachhaltige Gebäudetechnik; Sustainable Engineering of Infrastructure; Nachhaltige Ingenieurwissenschaft; Healthy and Sustainable Buildings,not read
+452,rare,4,3,1,6,"Controlling, Finanzen und Risikomanagement; Controlling und Risikomanagement; Controlling und Finanzen; Versicherungsmanagement",not read
+453,rare,4,3,3,1,Maschinenbau - Wirtschaftsingenieurwesen; Entwicklung und Management im Maschinen- und Automobilbau; Wirtschaftsingenieurwesen - Maschinenbau (berufsbegleitendes Verbundstudium); Mobilität und Logistik,mixed
+454,rare,2,2,3,0,Gesundheitspsychologie; Prävention und Gesundheitsförderung (dual),not read
+455,rare,2,2,0,4,Medical Immunosciences and Infection; Molecular Medicine/Molekulare Medizin,not read
+456,rare,7,6,2,5,Nahoststudien (Middle Eastern Studies); Arabistik und Islamwissenschaft; Nahoststudien; Naher und Mittlerer Osten; Arabistik und Islamwissenschaft (2-Fächer),not read
+457,rare,6,5,2,6,Management and Technology; Business Innovation & Technology; Management and Information Technology; Prozessmanagement; Business Intelligence and Process Management,mixed
+458,rare,2,2,0,2,Historische Tasteninstrumente; Tasteninstrumente,not read
+459,rare,2,2,0,2,Creative Direction,good
+460,rare,8,7,7,2,Künstliche Intelligenz; Künstliche Intelligenz Technologie; Künstliche Intelligenz in den Ingenieurwissenschaften; Künstliche Intelligenz und Informationsmanagement; Künstliche Intelligenz und Data Science,good
+461,rare,8,5,6,5,"Chemie und Biotechnologie; Chemie und Biotechnologie, Dual; Bioanalytik; Molekulare und Angewandte Biotechnologie; Bio- und Umwelttechnik",not read
+462,rare,5,5,4,4,Medien- und Wirtschaftspsychologie; Medienpsychologie; Medienpsychologie und Digital Business; Medien- und Lernpsychologie (bisher Medien- und Instruktionspsychologie),good
+463,rare,9,6,8,4,"Gebäudetechnik; Gebäude-, Energie- und Klimatechnik; Gebäudeenergie- und -informationstechnik; Energie-, Gebäude- und Umweltmanagement; Technische Gebäudeausrüstung und Versorgungstechnik",good
+464,rare,5,3,5,4,"Digitale Systeme; Digitale Systeme ausbildungs-, praxis- und berufsintegrierend; Digital Technologies; Digitale Technologien",good
+465,rare,2,2,0,2,Innovation Management; Business Innovation Management (Innovationsmanagement),good
+466,rare,4,4,0,9,"Psychologie; Psychologie mit Schwerpunkt Arbeit, Wirtschaft und Gesellschaft; Psychologie: Schwerpunkt Arbeit, Gesundheit und Bildung",not read
+467,rare,6,6,6,1,Mechanical Engineering; International Engineering; Engineering Science; Mechanical Engineering (International),good
+468,rare,6,5,0,9,"Executive Management; Business Administration, Executive Executive; Executive in General Management; Executive Technology Management; Executive in Innovation and Business Creation",not read
+469,rare,2,2,1,2,Mathematics in Data Science; Mathematics,good
+470,rare,4,3,2,4,Theater (Lehramt für Sonderpädagogik); Theater (Lehramt an Grundschulen); Darstellendes Spiel Lehramt Sonderpädagogik; Theater (lehramtsbezogen),not read
+471,rare,4,4,1,3,International Environmental Sciences; International Environmental Engineering; International Engineering - Environmental Engineering; International Applied Ecology,not read
+472,rare,2,2,1,1,"Print Media and Packaging Technologies; Sustainable Printing, Packaging and Processing",not read
+473,rare,9,4,8,6,Sachunterricht/Interdisziplinäre Sachbildung; Sachunterricht - Lehramt für sonderpädagogische Förderung (SP); Sachunterricht/Interdisziplinäre Sachbildung (Lehramt); Sachunterricht - Lehramt an Grundschulen (G); Sachunterricht (im Sonderpädagogik),not read
+474,rare,3,2,1,4,Computational Neuroscience; Cognitive Computing; Neural and Behavioural Sciences,mixed
+475,rare,6,4,4,5,Nanotechnologie; Micro- and Nanoengineering; Micro- and Nanotechnologies; Nanotechnology,good
+476,rare,2,2,0,3,Arzneimittelforschung; Arzneimittelforschung/Drug Research,not read
+477,rare,2,2,1,1,Business Administration,not read
+478,rare,8,3,4,4,"Produktion, Logistik, Absatz (kleine berufliche Fachrichtung) mit Lehramtsoption Berufskolleg; Produktion / Logistik / Absatz (Lehramt an Berufskollegs); Produktion, Logistik, Absatz (Berufskollegs); Wirtschaftspädagogik mit Lehramtsoption Berufskolleg; Wirtschaftswissenschaft mit Lehramtsoption Berufskolleg",not read
+479,rare,3,3,1,2,Personal- und Kommunikationspsychologie; Kommunikationspsychologie; Kommunikationspsychologie und -management,not read
+480,rare,4,4,3,2,Sustainable Leadership; Betriebswirtschaft - Nachhaltigkeitsmanagement; Bio-Lebensmittelwirtschaft und Nachhaltigkeitsmanagement; Sustainable Business and Law,not read
+481,rare,3,3,1,2,Sozialethik im Gesundheitswesen; Soziale Arbeit; Ethik in der medizinischen Versorgung,not read
+482,rare,3,3,0,3,Prozessmanagement & Ressourceneffizienz; Prozess Engineering und Produktionsmanagement; Produktionsoptimierung,not read
+483,rare,3,2,2,2,Kulturwirtschaft / Intercultural Management Studies; Kulturwirtschaft/International Cultural and Business Studies; Kultur - Sprache - Medien,not read
+484,rare,2,2,0,2,Geodetic Engineering; Geoenvironmental Engineering (Geoumwelttechnik),mixed
+485,rare,2,2,1,1,Population-Based Medicine; Physician Assistance,not read
+486,rare,2,2,2,1,Bauerhalt und traditionelle Werktechniken; Bauen im Bestand,not read
+487,rare,2,2,0,2,Führung und Organisation; Führung in Dienstleistungsunternehmen,good
+488,rare,4,4,2,3,Applied Computer Science; Applied Research in Computer Science,good
+489,rare,2,2,0,2,Ethnologie und Soziologie; Social and Cultural Anthropology,not read
+490,rare,3,3,0,5,"Sustainability, Society and the Environment; Life Cycle and Sustainability; Umweltschutz",not read
+491,rare,3,2,2,1,"Angewandte deutsch-französische Studien: Kultur, Wirtschaft und Nachhaltigkeit; Angewandte Kultur- und Wirtschaftsstudien Deutsch-Französisch; Deutsch-Französische Studien: Sprache, Kultur, digitale Kompetenz",not read
+492,rare,2,2,1,1,Künstlerische Ausbildung; Künstlerische Ausbildung Musik KAM,not read
+493,rare,4,4,0,4,"Kriminalistik; Kriminologie und Gewaltforschung; Kriminologie (berufsbegleitend); Kriminologie, Kriminalistik und Polizeiwissenschaft Criminology, Criminalistics and Police Science",not read
+494,rare,5,2,3,3,Buchwissenschaft: Buch- und Medienforschung; Buchwissenschaft; Buchwissenschaft: Verlagspraxis,not read
+495,rare,3,2,1,2,Musik Lehramt an Sekundarschulen/ Gymnasien; Musik Lehramt an Grundschulen; Musik,not read
+496,rare,2,2,0,2,Ästhetik; Visuelle Ästhetik/Visuelle Medien,not read
+497,rare,5,5,7,1,Öffentliches Recht; Öffentliches Recht (Zwei-Fach / Nebenfach),not read
+498,rare,3,3,1,3,Digitalization and Law; Legal Tech,not read
+499,rare,3,3,2,2,Finance and Capital Markets; International Finance; Finance,not read
+500,rare,3,2,1,2,Altorientalistik Hauptfach; Altorientalistik - Kultur- und Religionsgeschichte des Alten Orients; Archäologie und Kulturgeschichte des vorderen Orients,not read
+501,rare,3,3,3,0,"Digital Engineering - Biomedizinische Technik; Digitale Biomedizin; Biomedical Technology / Digital Biomedical and Health Sciences (2 Kernfächer) [Biomedizin, Chemie]",mixed
+502,rare,3,2,2,2,Tonmeister; Tonmeister*in für audiovisuelle Medien,good
+503,rare,2,2,4,1,Politik und Gesellschaft; Politikwissenschaft (dt.-franz. integr. Studiengang),not read
+504,rare,3,2,1,2,BWL techn. (Technisch orientierte Betriebswirtschaftslehre); Betriebswirtschaftliche Forschung,not read
+505,rare,5,5,1,8,Informatik; Data Engineering and Analytics; Data Analytics and Decision Science,mixed
+506,rare,2,2,2,0,Betriebswirtschaft - Industrie; Industrie (Duales Studium),not read
+507,rare,5,3,4,3,Visual Computing; Computervisualistik; Computervisualistik und Design; Visual Computing & Artificial Intelligence,good
+508,rare,3,2,2,2,Anthropology of the Americas; Sozial- und Kulturanthropologie; Altamerikanistik und Ethnologie,not read
+509,rare,3,2,1,2,Sektorales Management (kleine berufliche Fachrichtung) mit Lehramtsoption Berufskolleg; Sektorales Management (Berufskollegs),not read
+510,rare,7,4,9,1,"Nachhaltige Ingenieurwissenschaft; Nachhaltige Ingenieurwissenschaft (Dualer Studiengang); Nachhaltige Wirtschaftsingenieurwissenschaft; Ingenieurwissenschaften (Elektrotechnik, Maschinenbau, Umwelttechnik, Werkstofftechnik, Wirtschaftsingenieurwesen); Ingenieurwissenschaften",good
+511,rare,7,6,4,3,Schlagzeug; Schlagzeug Musik; Schlagwerk; Pauke/Schlagzeug; Schlagzeug / Pauken,not read
+512,rare,3,3,3,2,User Experience Design; Usability Engineering,good
+513,rare,4,2,4,0,"Elektromobilität und autonomes Fahren; E-Mobility and Autonomous Driving; Electromobility, Autonomous Driving and Mobile Robotics - International; Elektromobilität, autonomes Fahren und mobile Robotik",good
+514,rare,3,2,1,2,Animation and Game; 3D Animation for Film and Games,good
+515,rare,4,4,1,3,Nachhaltige Mobilität; Nachhaltige Elektromobilität; Sustainable Mobility Management,not read
+516,rare,2,2,2,0,Green Technology; Integrierte nachhaltige Gebäudetechnik,mixed
+517,rare,2,2,0,2,Informatik - Vertrauenswürdige Systeme; Informatik (dt.-frz. Studiengang),good
+518,rare,3,2,2,1,Deutsch Bildungswissenschaften; Deutsch Lehramt an Gemeinschaftsschulen; Sprache mit Lehramtsoption Sonderpädagogische Förderung,not read
+519,rare,6,4,3,4,Informationswissenschaft; Bibliotheks- und Informationswissenschaft; Informationsverarbeitung (2 Fächer); Information Systems; Internationales Informationsmanagement - Informationswissenschaft,mixed
+520,rare,5,4,2,4,Antike Sprachen und Kulturen; Antike Kulturen; Kulturwissenschaft der Antike; Archäologische Wissenschaften (Ein-Fach); Alte Geschichte und Papyrologie,not read
+521,rare,6,5,4,3,Brauwesen und Getränketechnologie; Brau- und Getränketechnologie; Getränketechnologie; Food Science,not read
+522,rare,6,6,3,5,Artificial Intelligence; Applied Artificial Intelligence,good
+523,rare,6,5,4,2,Meteorologie; Meteorologie und Geophysik; Umweltmeteorologie; Environmental Physics,good
+524,rare,4,4,2,2,"Kunst, Musik, Theater; Literatur - Kunst - Medien; Theater-, Film- und Medienwissenschaft; Kunstwissenschaft und Filmwissenschaft",mixed
+525,rare,2,2,1,1,Management von Finanzinstitutionen; Finance and Management,not read
+526,rare,3,3,3,0,Medizintechnik; Gesundheitselektronik,good
+527,rare,4,4,2,7,Quantum Engineering; Quantum Engineering (QE); Quantencomputing,good
+528,rare,3,3,1,5,Soziologie; Soziologie: Diversität und Gesellschaft; Demokratiewissenschaft,not read
+529,rare,5,4,3,3,Technische Kybernetik und Systemtheorie; Technische Kybernetik; Mechatronik und Robotik; Robotik und autonome Systeme,mixed
+530,rare,5,4,1,4,Pädagogik; Sonderpädagogik; Pädagogik (Gymnasien und Gesamtschulen); Lehramtsbezogener Gymnasium,not read
+531,rare,3,3,4,0,Steuern und Wirtschaftsprüfung; BWL / Wirtschaftsprüfung; BWL/Steuern und Wirtschaftsprüfung,not read
+532,rare,3,3,3,0,Dualer Studiengang Management im Handel; Duales Studium Handel und Internationales Management; Handels- und Vertriebsmanagement - dual,not read
+533,rare,6,4,5,2,Sozialrecht; Sozialrecht und Sozialwirtschaft; Sozialrecht - dual; Zivilrecht; Rechtswissenschaft (Nebenfach),not read
+534,rare,6,6,7,7,Soziale Arbeit - Sozialpädagogik; Sozial- und Organisationspädagogik; Sozialpädagogik (Berufskollegs); Sozialpädagogik Berufliche Bildung; Schulsozialarbeit,not read
+535,rare,3,2,1,2,Digitale Medien- und Kommunikationskulturen; Semiotik und Multimodale Kommunikation; Journalistik und Strategische Kommunikation,not read
+536,rare,2,2,0,2,International Law and Sustainability; Transnational Law,not read
+537,rare,9,9,1,8,"Financial Accounting, Controlling & Taxation (FACT); Finance, Auditing, Controlling, Taxation (FACT); Finance, Accounting, Controlling and Taxes (FACT); Finance, Accounting, Controlling & Taxation (FACT); FACT - Finance, Accounting, Corporate Law and Taxation",not read
+538,rare,8,5,6,3,Schauspiel; Regie Schauspiel; Historische Aufführungspraxis,not read
+539,rare,9,5,9,4,Archäologien; Archäologie; Archäologische Wissenschaften; Ägyptologie; ArchäoLogien und PHilologien in den Altertumswissenschaften (ALPHA),not read
+540,rare,3,2,2,1,Book and Media Publishing; Mediapublishing; Publishing Management,good
+541,rare,2,2,1,2,Analytische Chemie und Qualitätssicherung; Umwelt- und Gefahrstoffanalytik,not read
+542,rare,3,3,3,0,Nachhaltige Rohstoff- und Energieversorgung; Rohstoffgewinnung und Recycling; Nachwachsende Rohstoffe und Bioressourcen,not read
+543,rare,7,6,5,7,Stadtplanung; Urbanistik; Raumplanung; Planung und Partizipation,good
+544,rare,3,3,1,3,Development Studies; Sustainable Development Studies; Sustainable Development Management,not read
+545,rare,3,2,2,1,"Keramik, Glas- und Baustofftechnik; Hochleistungswerkstoffte: Glas und Keramik; Technologie und Anwendung nichtmetallischer Werkstoffe (Teilstudiengang vom Engineering)",not read
+546,rare,8,8,8,1,Green Engineering - Umwelt- und Verfahrenstechnik; Green Engineering - Energietechnik und Verfahrenstechnik; Green Engineering - Verfahrenstechnik; Green Process Engineering (Verfahrenstechnik); Green Engineering,good
+547,rare,3,2,1,3,Geschichte 2 Fächer; Kunstwissenschaft und Transkulturalität 2 Fächer; Russische Kultur (2-Fächer),not read
+548,rare,2,2,1,1,Philosophie - Werte und Normen (mit Lehramtsoption); Werte und Normen,not read
+549,rare,4,3,3,1,"Mode- und Textildesign, Studienrichtung Modedesign; Mode- und Textildesign, Studienrichtung Textildesign; Design - Teilstudiengang Modedesign, Kostümdesign Textildesign; Mode-Textil-Design-Studien",not read
+550,rare,3,3,0,3,Quantitative Finance and Data Science; Mathematical Finance and Actuarial Science; Aktuarwissenschaften,good
+551,rare,3,3,4,6,Inklusive Pädagogik und Elementarbildung; Blinden- und Sehbehindertenpädagogik; Sonderpädagogik,not read
+552,rare,2,2,1,1,Europäische Wirtschaftskommunikation; Intercultural Communication and European Studies,not read
+553,rare,3,2,4,0,Mathematik Lehramt Sekundarstufe I; Mathematik Lehramt Grundschule; Mathematik,not read
+554,rare,2,2,3,1,"Sprachen, Geschichte und Kulturen des Nahen Ostens; Geschichte, Sprachen und Kulturen des Vorderen Orients",not read
+555,rare,8,8,2,9,Water Resources and Environmental Engineering; Umweltingenieurwesen und Ressourcenmanagement; Water Science and Engineering; Ressourcenmanagement Wasser; Gewässerkunde und Wasserwirtschaft,not read
+556,rare,5,4,2,5,"Romanistik, vergleichende (Französisch) (Erst- oder Zweitfach); Frankoromanistik; Europäische Kommunikationskulturen (Französisch); Romanistik, vergleichende (Spanisch) (Erst- oder Zweitfach); Romanische Kulturräume",not read
+557,rare,2,2,3,0,Mode-Design; Modedesign Kostümdesign Textildesign,not read
+558,rare,3,3,0,3,"Internationale Migration und Interkulturelle Beziehungen; Migration, Diversität und Teilhabe (ehemals: Interkulturalität und Integration); Mehrsprachigkeit und kulturelle Vielfalt (MultiDiverse)",not read
+559,rare,9,4,6,4,Ur- und frühgeschichtliche Archäologie (2-Fächer); Archäologische Wissenschaften (2-Fächer); Archäologische Wissenschaften (Zwei-Fach / Hauptfach); Archäologie (2 Fächer); Archäologische Wissenschaften (Zwei-Fach / Nebenfach),not read
+560,rare,4,4,5,1,"Business Management - BWL; BWL - Management, Controlling und Information; BWL/Controlling, Accounting- und Finanzmanagement; BWL, Gründen - Führen - Steuern",not read
+561,rare,4,3,3,3,Statistik und Data Science; Statistik und Datenanalyse; Statistik,good
+562,rare,7,3,6,6,Musik Podium und Orchester; Musik-Pädagogik; Musik; Instrumental-/Vokalpädagogik; Instrument,not read
+563,rare,2,2,2,0,Elektrotechnik mit Praxissemester; Energie- und Gebäudetechnik im Praxisverbund,mixed
+564,rare,2,2,0,2,Humangeographie / Global Studies; Humangeographie - Stadt- und Regionalforschung,not read
+565,rare,3,2,3,0,International Engineering - Energy Engineering; International Electrical Engineering; International Engineering - Mechanical Engineering,not read
+566,rare,9,7,5,5,Integriertes Produktdesign; Integriertes Design; Integrated Design; Engineering Design; Integrierte Produktentwicklung,good
+567,rare,6,5,6,2,Angewandte Naturwissenschaft; Angewandte Naturwissenschaften; Angewandte Physik; Angewandte Chemie,mixed
+568,rare,3,3,1,3,Interkulturelle Kommunikation und Bildung; Interkulturelle Kommunikation; Interkulturelle Kommunikation und Management (Ein-Fach),not read
+569,rare,9,4,4,6,Ostasienwissenschaften; Modern East Asian Studies; Sprachen und Kulturen Ostasiens; Moderne Ostasienstudien: Gesellschaft - Wirtschaft - Politik; Contemporary East Asian Studies,not read
+570,rare,3,3,0,3,Empirische Mehrsprachigkeitsforschung; Mehrsprachigkeit und Regionalität,not read
+571,rare,3,2,2,1,Deutsch-Italienische Studien,not read
+572,rare,2,2,0,2,Psychologie mit Schwerpunkt Lern- und Beratungspsychologie; Psychologie,not read
+573,rare,2,2,0,2,Information Systems Engineering and Management; Artifical Intelligence and Data Science for Digital Business Management,mixed
+574,rare,9,7,7,13,"Literaturwissenschaft, allgemeine und vergleichende; Literaturwissenschaft; Allgemeine und Vergleichende Literaturwissenschaft; Comparative Literature; Literaturwissenschaft/Komparatistik: Literatur in internationaler und transmedialer Perspektive",not read
+575,rare,9,4,6,5,Chinastudien; Südasienwissenschaft; Südostasienwissenschaft; East Asia; Regionalstudien China (Verbund),not read
+576,rare,2,2,0,2,European Legal Practice Joint Degree; Deutsches und Europäisches Recht und Rechtspraxis (German and European Law and Legal Practice-M.LL.P.),not read
+577,rare,5,4,0,5,Psychologie mit Schwerpunkt Rechtspsychologie; Rechtspsychologie: Begutachtung und Intervention; Rechtspsychologie mit dem Schwerpunkt Begutachtung im Straf- und Zivilverfahren; Rechtspsychologie mit dem Schwerpunkt Psychologie im Straf- und Maßregelvollzug,not read
+578,rare,2,2,0,3,Energy Science; Quantum Science,mixed
+579,rare,2,2,1,1,Theaterpädagogik,not read
+580,rare,7,7,7,6,"Angewandte Psychologie; Angewandte Psychologie, Coaching & Consulting",not read
+581,rare,5,2,3,2,Hören Sonderpädagogik (Bezug Lehramt Sonderpädagogik); Lernen bei Blindheit und Sehbehinderung Sonderpädagogik (Bezug Lehramt Sonderpädagogik); Lernen bei Blindheit und Sehbehinderung; Hören; Hören und Kommunikation mit Lehramtsoption Sonderpädagogische Förderung,not read
+582,rare,3,3,1,4,"Bioinformatik; Bioinformatik , 120 LP",not read
+583,rare,2,2,0,2,Marketing and Artificial Intelligence; Advanced Sales Management and Intelligence,not read
+584,rare,6,4,4,2,Weinbau & Oenologie; Weinbau und Oenologie; Weinwirtschaft; Internationale Weinwirtschaft; Weinmarketing und Management,not read
+585,rare,3,3,0,5,Strategic Marketing Management; Public Relations und Digitales Marketing; Strategic Communication & Leadership,mixed
+586,rare,3,3,1,4,Electrical Systems Engineering; Electrical Engineering and Embedded Systems; Electrical Engineering - Connected Systems,good
+587,rare,3,3,3,0,Environmental and Resource Management; Environment and Energy; Umwelt- und Ressourcentechnologie,mixed
+588,rare,5,5,2,4,Compliance; Compliance & Corporate Security; Business Law & Compliance; Wirtschaftsrecht,not read
+589,rare,2,2,1,3,Classical Cultures; Classical Studies,not read
+590,rare,3,3,2,3,International Economics and Economic Policy; International Economic Policy; International Economics and Public Policy,not read
+591,rare,9,7,3,15,Unternehmensführung / Business Management; Business Management; Unternehmensführung & Controlling; Wirtschaft & Management; Unternehmensführung,good
+592,rare,3,3,0,3,Applied Physics; Applied Photonics; Applied Materials Science,mixed
+593,rare,8,5,6,7,Ägyptologie und Koptologie; Ägyptologie; Ägyptologie und Koptologie (2-Fächer); Altertumswissenschaften/ Ägyptologie,not read
+594,rare,4,3,2,2,"Wirtschaftsrecht - Arbeitsrecht und Personal; Arbeitsrecht und Personalmanagement; Wirtschaftsrecht - Arbeitsrecht und Personal (ausbildungs-, praxis- und berufsintegrierend); Unternehmensrecht im internationalen Kontext",not read
+595,rare,8,6,5,5,Elektrotechnik Lehramt an Berufskollegs; Energie- und Automatisierungstechnik; Energietechnik Lehramt an Berufskollegs; Elektrotechnik/Informationstechnik-plus; Automatisierungstechnik (Berufskollegs),not read
+596,rare,5,3,3,4,Interkulturelle Kommunikation; International Communication and Business; Internationale Kommunikation und Übersetzen; Interkulturelle Kommunikation/Interkulturelle Kompetenz,not read
+597,rare,4,4,2,3,Computational Social Science; Social Data Science & Communication; Social and Economic Data Science,good
+598,rare,2,2,2,0,Asian Studies and International Management Studienrichtung China / Southeast Asia & India; International Business Management East Asia,not read
+599,rare,2,2,0,2,Europäische Wirtschaftspolitik; Political Economy of European Integration,not read
+600,rare,4,4,1,3,Produktentwicklung; Produktentwicklung und Fertigung; Interdisziplinäre Produktentwicklung; Produktentwicklung und Technisches Design dual,not read
+601,rare,2,2,1,4,Digitale Methodik in den Geistes- und Kulturwissenschaften,not read
+602,rare,2,2,1,1,Precision Farming; Digital Farming,not read
+603,rare,3,2,3,0,Bionik; Bionik dual; Materialwissenschaften und Bionik,good
+604,rare,2,2,2,0,Kunst/Kunstpädagogik (2-Fächer); Kunst 2 Hauptfächer,not read
+605,rare,4,3,3,6,Data Science; Mathematics and Computer Science; Computational and Data Science; Computer Science and Artificial Intelligence,mixed
+606,rare,5,4,5,2,Grundschulbildung (Lehramt Grundschule); Deutsch Lehramt Grundschule; Lehramt Primarstufe; Lernbereich Sprachliche Grundbildung - Lehramt an Grundschulen (G); Grundschulbildung 5 FS,not read
+607,rare,2,2,2,1,Internationale Soziale Arbeit; International Social Work,not read
+608,rare,8,5,5,5,"Vorderasiatische Archäologie; Archäologie, vorderasiatische; Altertumswissenschaften/ Vorderasiat. Archäologie; Vorderasiatische Altertumskunde; Vorderasiatische Archäologie und Palästina-Archäologie",not read
+609,rare,4,2,2,2,Orchesterinstrumente (künstlerisch) Profil Blechblasinstrumente; Orchesterinstrumente (künstlerisch-pädagogisch) Profil Blechblasinstrumente; Blechblasinstrumente,not read
+610,rare,2,2,1,1,Posaune Musik; Posaune,not read
+611,rare,3,3,0,3,Gesundheits- und Versorgungswissenschaften; Versorgungsforschung im Gesundheitswesen; Versorgungssteuerung im Gesundheitswesen-Health Care Management,not read
+612,rare,3,2,2,1,Orthopädie- und Rehabilitationstechnik; Technische Orthopädie,not read
+613,rare,7,5,3,5,Wasserwirtschaft; Water Engineering; Energie- & Wasserwirtschaft; Wasser- und Bodenmanagement (Umweltingenieurwesen); Integrated Water Resources Management,good
+614,rare,4,3,4,1,Augenoptik/Optometrie,good
+615,rare,4,3,3,1,Sustainable Systems Engineering; Sustainable Engineering - Angewandte Ingenieurwissenschaften; Sustainable Power Engineering,mixed
+616,rare,2,2,0,2,AI Engineering of Autonomous Systems; Artificial Intelligence for Smart Sensors and Actuators,good
+617,rare,2,2,1,1,Interior Design; Transportation Interior Design,not read
+618,rare,2,2,2,4,Informatik; Informatik - Gymnasien und Gesamtschulen,not read
+619,rare,2,2,1,1,Information Design; Identity Design,not read
+620,rare,2,2,1,1,Sozial- und Kulturanthropologie; Sozial- und Kulturanthropologie Nebenfach,not read
+621,rare,2,2,3,2,Sustainable Engineering and Future Technologies; Digitalization & Sustainability in Materials Science & Engineering,not read
+622,rare,2,2,2,0,Wirtschaft-Politik - Lehramt für sonderpädagogische Förderung (SP); Wirtschaft-Politik mit Lehramtsoption Sonderpädagogische Förderung,not read
+623,rare,7,6,4,3,"Modedesign; Mode-Design; Mode; MODE:konzept.design.kommunikation; Design (Produktdesign, Modedesign)",good
+624,rare,5,3,3,5,Komposition; Elektronische Komposition,not read
+625,rare,2,2,2,0,Bauingenieurwesen mit Praxissemester; Bauingenieurwesen mit Orientierungssemester,not read
+626,rare,4,2,3,3,"Archäologie, klassische (Erst- oder Zweitfach); Archäologie, klassische (Nebenfach); Archäologie, klassische",not read
+627,rare,4,3,1,4,Musiktherapie; Music Therapy,not read
+628,rare,2,2,2,0,"Gartenbau; Gartenbau - Produktion, Handel, Dienstleistungen",not read
+629,rare,2,2,0,2,"Filmkultur: Archivierung, Programmierung, Präsentation; Filmkulturerbe",not read
+630,rare,7,2,4,3,Inklusive Pädagogik (Gymnasium/Oberschule) (Lehramt); Inklusive Pädagogik im Primarbereich (Lehramt); Sonderpädagogik und inklusive Bildung (Schwerp. 1) für das Lehramt für sonderpädagogische Förderung; Inklusive Pädagogik; Inklusive Pädagogik im Primarbereich,not read
+631,rare,5,4,6,1,"Energie- und Umwelttechnik; Umwelt- und Verfahrenstechnik; Energie-, Umwelt- und Verfahrenstechnik; Nachhaltige Energie- und Wasserstoffsysteme; Wasserstoff- und Verfahrenstechnik",not read
+632,rare,2,2,1,1,"Humangeographie-Raumkonflikte,Raumplanung,Raumentwicklung; Geographie: Landnutzungskonflikte",not read
+633,rare,2,2,1,1,Tuba Musik; Tuba,not read
+634,rare,7,5,3,5,Umwelt- und Georessourcenmanagement; Georessourcenmanagement; Umweltmanagement; Umweltsysteme und Ressourcenmanagement; Climate Change Management and Engineering,good
+635,rare,2,2,3,1,"Interprofessionelle Gesundheitsvorsorge und Bewegungsförderung; Interprofessionelle Gesundheitsversorgung (Physiotherapie, Ergotherapie, Logopädie, Pflege)",not read
+636,rare,2,2,1,1,Interdisziplinäre Mittelalterstudien; Interdisziplinärer,not read
+637,rare,3,3,0,4,Business Administration (Full-time); Full-Time; Management Analytics (Full-Time),mixed
+638,rare,2,2,1,1,Naturwissenschaftlich-technischer Sachunterricht mit Schwerpunkt Alltagskultur und Gesundheit Lehramt Grundschule; Sachunterricht Grundschulen,not read
+639,rare,2,2,0,2,"Angewandte Forschung in den Ingenieurwissenschaften; Angewandte Wissenschaft in Technik, Wirtschaft und Gesellschaft",not read
+640,rare,3,2,1,2,Transformation Design; Design in der digitalen Gesellschaft; Organisationsdesign,mixed
+641,rare,2,2,0,2,Applied Earth Observation and Geoanalysis (EAGLE); Applied & Environmental Geoscience (AEG),not read
+642,rare,3,2,3,1,"International Business Law; International Business Law (ausbildungs-, praxis- und berufsintegrierend); International Economic Law Double Degree",not read
+643,rare,3,3,1,2,Recht der Digitalisierung; Wirtschaftsrecht: Vertragsgestaltung und Digitalisierung,not read
+644,rare,2,2,1,1,Data Science und Künstliche Intelligenz - AI System Development; AI Management in Computer Science for Business,not read
+645,rare,8,5,5,5,"Streichinstrumente; Streichinstrumente (Violine, Viola, Violoncello, Kontrabass); Orchesterinstrumente (künstlerisch) Streichinstrumente",not read
+646,rare,2,2,0,2,Marktorientierte Unternehmensführung,not read
+647,rare,2,2,1,2,Produktentwicklung / Konstruktion; Produktentwicklung,not read
+648,rare,6,4,4,5,"Künstliche Intelligenz in der Medizin; Künstliche Intelligenz in der Medizin ausbildungs-, praxis- und berufsintegrierend; Intelligent & Autonomous Systems; AI in Biomedicine; Intelligent Systems",mixed
+649,rare,6,4,4,2,Darstellendes Spiel; Theater (lehramtsbezogen); Theater (Lehramt für die Sekundarstufe I und II),not read
+650,rare,2,2,0,2,Circular Engineering and Economy; Technology of Circular Economy,not read
+651,rare,3,2,1,2,Geoinformation und Umwelt; Umweltinformation - GIS; Geographische Umweltforschung,mixed
+652,rare,8,6,3,7,Literatur und Kultur in Europa; Europäische Literaturen und Kulturen / European Literatures and Cultures; Europäische Kulturgeschichte; Europäische Gesellschaften und Kulturen; Sprachen und Kulturen Europas,not read
+653,rare,6,4,5,2,BWL/Media Management und Digital Media; Betriebswirtschaft · Marketing & Communications; BWL/Marketingkommunikation und Digital Marketing; Medienmanagement; BWL/Marketing,mixed
+654,rare,4,2,2,3,"Nutzpflanzenwissenschaften; Pflanzenproduktion; Angewandte Pflanzenbiologie - Gartenbau, Pflanzentechnologie; Angewandte Pflanzenwissenschaften",not read
+655,rare,2,2,0,2,"Human Movement Analytics - Biomechanics, Motor Control, and Learning; Human Movement Science",not read
+656,rare,2,2,1,1,"Kritische Soziale Arbeit - gesellschaftlicher Wandel, Intersektionalität und Diversität; Soziale Arbeit",not read
+657,rare,4,3,3,2,"Verpackungstechnik; Verpackungstechnik, Umwelt und Design; Verpackungstechnik und Management; Verpackungstechnologie und Nachhaltigkeit",not read
+658,rare,2,2,0,2,Risikomanagement - Management von unternehmerischen Risiken; Risiko- und Compliancemanagement,not read
+659,rare,2,2,2,4,Maschinenbau Produktion; Produktionstechnik,good
+660,rare,3,2,1,2,Sales Engineering and Product Management; Industrial Engineering and Management,mixed
+661,rare,2,2,1,1,Vermessungswesen; Vermessungstechnik,not read
+662,rare,2,2,1,2,Design Management; Designmanagement,good
+663,rare,2,2,0,2,"Accounting, Finance & Sustainability; Accounting and Finance",not read
+664,rare,2,2,1,1,Musik,not read
+665,rare,5,2,2,3,Historische Instrumente (künstlerisch); Historisches Instrument Basic; Historisches Instrument Advanced; Historische Instrumente (künstlerisch-pädagogisch); Historische Instrumente und Barockgesang,not read
+666,rare,3,2,0,3,Advanced Information Technology; Advanced Information Technology (berufsbegleitend); AI and Advanced Information Technologies,good
+667,rare,4,3,3,2,Biophysik; Physik (Biophysik),good
+668,rare,8,6,8,5,Lebensmittelchemie,not read
+669,rare,5,5,3,5,Kunstwissenschaften; Kunst und Kommunikation; Kunst und Kunstvermittlung; Kunst- und Designwissenschaft; Kunst,mixed
+670,rare,2,2,2,0,Arboristik & urbanes Waldmanagement; Arboristik,not read
+671,rare,3,3,2,1,OnlineMedien; Online-Medien-Management; Online-Kommunikation,good
+672,rare,3,3,3,1,Technische Informatik,good
+673,rare,6,4,3,4,Risk and Insurance; Insurance; Insurance and Risk Management; Versicherungswirtschaft; Versicherungsrecht,not read
+674,rare,4,3,1,3,Mathematische Biometrie; Medical Biometry/Biostatistics,not read
+675,rare,4,3,3,1,Rechtswissenschaft für die öffentliche Verwaltung; Rechtswissenschaften - integrierter; Rechtswissenschaft - integrierter,not read
+676,rare,2,2,1,1,Anwendungsorientierte interkulturelle Sprachwissenschaft; Internationales Informationsmanagement - Sprachwissenschaft und Interkulturelle Kommunikation,not read
+677,rare,2,2,2,0,"Kirchenmusik, evangelische; evangelische Kirchenmusik mit Schwerpunkt Blechblasinstrument",not read
+678,rare,3,3,3,0,Informatik im Praxisverbund; Informatik mit Praxissemester,good
+679,rare,2,2,0,2,"Corporate Controlling; Business Analytics, Controlling & Consulting",not read
+680,rare,2,2,0,2,"Mannheim Finance, Accounting and Taxation (MMFACT); Accounting, Controlling, Finance (MACF)",not read
+681,rare,3,2,2,2,Angewandte Geographie; Angewandte Humangeographie,good
+682,rare,2,2,0,2,Economic Policy; Economic Policy Consulting,not read
+683,rare,3,2,1,2,"Kommunikationspsychologie und Nachhaltigkeit; Projektmanagement: Kommunikation, Psychologie und Nachhaltigkeit; Psychology & Sustainability",mixed
+684,rare,3,3,2,1,Creative Technologies; Creative Engineering,mixed
+685,rare,2,2,0,2,Transnational European and East Asian Culture and History; Interdisciplinary Studies on Eastern Europe,mixed
+686,rare,3,3,1,2,Medical Photonics; Optics and Photonics; Biophotonik,good
+687,rare,4,4,1,3,Iranian Studies; Iranistik/Iranian Studies; Iranian and Persianate Studies; Persisch,not read
+688,rare,2,2,0,2,"Climate and Atmospheric Sciences, ehemals Meteorologie; Atmospheric and Climate Sciences",not read
+689,rare,2,2,2,0,"Physik grüner Technologien; Green Technologies: Energie, Wasser, Klima",mixed
+690,rare,2,2,1,1,MINT-Lehramt PLUS; MINT für Regelschulen,not read
+691,rare,7,5,3,4,Agrarmanagement; Land- und Ernährungswirtschaft - Agrarmanagement; Landwirtschaft/Agrarmanagement (berufsbegleitend); Produktionsmanagement Agrarwirtschaft; Agrarmanagement (berufsbegleitend),good
+692,rare,2,2,1,1,Neue Medien und interkulturelle Kommunikation; Wirtschaftskommunikation,not read
+693,rare,3,3,4,3,Sicherheitsmanagement; Risiko- und Sicherheitsmanagement; Integrated Safety and Security Management,good
+694,rare,3,3,4,1,"Umweltsystemwissenschaft; Umweltsysteme und Nachhaltigkeit - Monitoring, Modellierung und Management; Umweltsystemwissenschaften - Geoökologie",not read
+695,rare,3,2,2,3,Green Engineering and Sustainable Management; Sustainable Engineering and Management; Advanced Green Engineering and Sustainable Management,not read
+696,rare,2,2,1,1,"Philosophie, praktische Lehramt an Haupt-, Real-, Sekundar- und Gesamtschulen; Philosophie, praktische LA HRSGe",not read
+697,rare,2,2,0,2,Klavier Solist; Solist,not read
+698,rare,3,3,0,3,Produktion und Management; Management von Produktion und Supply Chain; Logistics Engineering and Management,not read
+699,rare,2,2,2,1,Geschichte Bildung im Sekundarbereich (Bezug Lehramt Sekundarstufe I); Geschichte (lehramtsbezogen),not read
+700,rare,2,2,2,0,Biomedizintechnik mit Praxis-/Auslandsstudiensemester; Biotechnologie mit Praxis- oder Auslandssemester,not read
+701,rare,6,4,3,8,"Sport, Bewegung und Gesundheit; Präventions-, Rehabilitations- und Fitnesssport; Sport und Gesundheit in Prävention und Therapie; Sport- und Bewegungstherapie, Prävention und bewegungsbezogene Gesundheitsforschung; Nachhaltige Gesundheitsförderung durch Sport",not read
+702,rare,8,5,3,5,Bildungswissenschaften (Lehramt an Grundschulen); Bildungswissenschaften Lehramt an Grundschulen; Bildungswissenschaften Lehramt Grundschule; Bildungswissenschaften Grundschulen; Bildungswissenschaften (Grundschule),not read
+703,rare,4,3,4,0,Kooperatives Ingenieurstudium Elektrotechnik; Elektrotechnik - Kooperative Ingenieurausbildung; Elektrotechnik kooperativ; Kooperatives Ingenieurstudium Medientechnik,mixed
+704,rare,3,2,3,0,Vermessung; Vermessung (ausbildungsbegleitend); Geovisualisierung,mixed
+705,rare,2,2,0,2,Agricultural Sciences in the Tropics and Subtropics; Sustainable International Agriculture,not read
+706,rare,3,3,0,3,Microbiology; Microbiology and Infection Biology; Mikrobiologie und Biochemie,not read
+707,rare,2,2,0,2,Ingenieurpädagogik für Ingenieurinnen und Ingenieure; Berufliche Bildung Berufliche Bildung/ Ingenieurwissenschaft,not read
+708,rare,2,2,0,2,Quantitative Economics; Quantitative Accounting and Finance,not read
+709,rare,4,3,0,4,"Mikrosystemtechnik; Microsystems Engineering; Mikromedizintechnik; Maschinenbau / Mikrotechnik, Gerätetechnik und Technische Optik",not read
+710,rare,2,2,0,3,Strategische Produkt- und Innovationsentwicklung; Management and Innovation,mixed
+711,rare,3,2,2,2,Osteopathie,not read
+712,rare,2,2,0,2,Innovation Management (MIM); Management (MIM),good
+713,rare,3,3,1,2,Philosophie (2-Fächer/ Profil Lehramt an Gymnasien); Philosophie / Ethik; Philosophie/Praktische Philosophie Lehramt an Gymnasien und Gesamtschulen,not read
+714,rare,3,2,1,2,Kunst (in der Sonderpädagogik); Kunst (im Sonderpädagogik),not read
+715,rare,5,4,3,2,Smart Systems Engineering; Smart Systems; Smart Materials and Systems; Smart and Sustainable Systems,good
+716,rare,5,3,2,3,"Finanz- und Rechnungswesen, Steuern (Lehramt an Berufskollegs); Finanz- und Rechnungswesen, Steuern (Berufskollegs); Finanz- und Rechnungswesen (kleine berufliche Fachrichtung) mit Lehramtsoption Berufskolleg",not read
+717,rare,2,2,2,0,Gender Studies und feministische Wissenschaften Nebenfach; Gender Studies (Nebenfach),not read
+718,rare,6,5,1,6,"Exercise Science and Training; Sport and Exercise Sciences for Health and Performance; Sports, Exercise and Human Performance; Human Movement in Sports and Exercise; Clinical Exercise Science",not read
+719,rare,3,2,0,3,"Wirtschaftsgeographie, Innovation und Nachhaltigkeit; Wirtschaftsgeographie; Wirtschaftsgeographie - Double Degree Track",not read
+720,rare,3,2,1,2,Literarisches Schreiben und Kulturjournalismus; Literarisches Schreiben und Lektorieren; Literaturvermittlung in den Medien,not read
+721,rare,7,4,4,4,Koreastudien/ Ostasienwissenschaften; Koreanistik/Korean Studies; Ostasien / Schwerpunkt Koreanistik; Koreanisch; Integrierte Koreastudien,not read
+722,rare,4,2,1,3,Informationstechnologierecht und Recht des geistigen Eigentums; IT Law and Intellectual Property Law; European and Transnational Intellectual Property and Information Technology Law,not read
+723,rare,6,6,7,4,"Soziale Arbeit - Kinder- und Jugendhilfe; Soziale Arbeit in der Kinder- und Jugendhilfe; Soziale Arbeit - Bildung in Kindheit und Jugend; Soziale Arbeit - Schwerpunkt Kindheit und Familie; Soziale Arbeit mit Kindern, Jugendlichen und Familien",not read
+724,rare,2,2,2,1,Betriebswirtschaftslehre - Industrielles Management; Internationale Betriebswirtschaftslehre - International Business Administration (IBA),good
+725,rare,2,2,0,3,Psychologie - Rechtspsychologie; Psychologie: Rechtspsychologie,not read
+726,rare,4,4,3,3,Data Engineering; Electronics and Data Engineering; Engineering Physics and Data Science,mixed
+727,rare,2,2,2,0,User Experience Design and Content Creation; Augmented and Virtual Reality Design,mixed
+728,rare,3,3,3,0,Diakoniewissenschaft; Soziale Arbeit & Diakonie; Theologie/Soziale Arbeit im interkulturellen Kontext,not read
+729,rare,9,6,4,6,Geophysik; Geophysics; Applied Geophysics; Physik des Erdsystems,good
+730,rare,2,2,0,2,Automatisierte Energiesysteme; Dezentrale Energiesysteme und Energieeffizienz,good
+731,rare,2,2,4,0,Modemarketing; Fashion Management,good
+732,rare,8,6,6,5,Angewandte Gesundheitswissenschaften; Angewandte Gesundheitswissenschaft; Angewandte Sportwissenschaft; Angewandte Ernährungswissenschaft,not read
+733,rare,4,4,4,1,"Afrikanische Sprachen, Medien und Kommunikation; African Languages and Cultures/Afrikanische Sprachen und Kulturen; Sprachen und Kulturen Afrikas (2 Fächer)",not read
+734,rare,7,6,8,4,Medien- und Kommunikationsmanagement; Kultur- und Medienmanagement; Medien- und Bildungsmanagement; Journalismus und Medienwirtschaft; Kultur- und Medienmanagement (KMM),mixed
+735,rare,2,2,0,2,Integrierter Deutsch-Französischer Geschichte; Deutsch-Französischer Geschichtswissenschaften,not read
+736,rare,4,3,3,2,Elektrotechnik - Erneuerbare Energien und Systemtechnik (dt.-frz. Studiengang); Elektrotechnik (Dualer Studiengang); Elektrotechnik,good
+737,rare,2,2,1,1,Kontrabass Musik; Kontrabass,not read
+738,rare,3,3,2,5,Computational Science; Computational Sciences; Computational Sciences - Rechnergestützte Naturwissenschaften,good
+739,rare,2,2,2,0,Industrial Engineering; Electrical Engineering and Information Technology,mixed
+740,rare,4,3,5,0,Technisches Produktmanagement/Technisches Design (TP); Technisches Produktmanagement/Technisches Design (TD); Technisches Design; Material + Technisches Design,good
+741,rare,5,5,5,0,Hebammenkunde,not read
+742,rare,5,3,4,4,Meteorologie; Meteorology; Meterology,not read
+743,rare,2,2,1,1,Energieeffizientes Bauen und Sanieren; Energieeffizientes Gebäudedesign,not read
+744,rare,6,6,3,3,International Management; Betriebswirtschaft/Internationales Management; Business Administration; International Business Studies; Business Administration and Service Management,mixed
+745,rare,9,7,7,8,Verfahrenstechnik; Prozesstechnik; Verfahrenstechnik (berufsbegleitend); Prozesstechnik (berufsbegleitend); Process Engineering,good
+746,rare,7,5,4,3,Akkordeon; Akkordeon Musik; Akkordeon (künstlerisch); Akkordeon (künstlerisch-pädagogisch),not read
+747,rare,2,2,2,0,Produkt- und Objektdesign; Objekt- und Raumdesign,mixed
+748,rare,9,6,4,6,Ethik Lehramt Sekundarstufe I; Ethik - Lehramt Sekundarstufe I; Ethik Bildung im Sekundarbereich (Bezug Lehramt Sekundarstufe I); Ethik Sekundarstufe I und Europalehramt; Philosophie/Ethik (Realschule Plus),not read
+749,rare,4,3,2,3,Computer Science; Informatik,good
+750,rare,3,3,3,0,Wirtschaftsinformatik mit Praxissemester; Wirtschaftsinformatik mit Praxis- oder Auslandssemester; Wirtschaftsinformatik im Praxisverbund,good
+751,rare,2,2,1,2,Arabistik; Arabisch,not read
+752,rare,3,3,1,2,Musikvermittlung/Musikmanagement; Musik und Vermittlung; Musikvermittlung,not read
+753,rare,6,6,8,2,Physikalische Technik; Ingenieurwissenschaften; Technik; Ingenieurwissenschaften (Engineering Science); Engineering Science,mixed
+754,rare,6,5,6,0,Soziologie (2-Fächer); Soziologie (Zwei-Fach / Hauptfach); Soziologie (Zwei-Fach / Nebenfach); Soziologie (Erst- oder Zweitfach); Sozialwissenschaften 2 Hauptfächer,not read
+755,rare,3,2,3,0,Umwelttechnik; Umwelttechnik International,good
+756,rare,6,4,2,4,"Blockflöte; Blockflöte Musik; Blockflöte, Traversflöte; Flöte; Querflöte Musik",not read
+757,rare,2,2,2,2,Games Engineering; Informatik - Game Engineering,good
+758,rare,4,3,2,2,Cembalo/ Hammerflügel; Cembalo; Cembalo/Fortepiano Musik,not read
+759,rare,2,2,2,0,Medizinische Informatik mit Praxissemester; Medizintechnik mit Praxissemester,mixed
+760,rare,4,2,2,2,Orchesterinstrumente (künstlerisch) Profil Holzblasinstrumente; Holzblasinstrumente; Orchesterinstrumente (künstlerisch-pädagogisch) Profil Holzblasinstrumente,not read
+761,rare,4,4,6,2,Nachhaltige Materialtechnologie und Produktentwicklung; Materialien für Nachhaltigkeit; Nachhaltige Werkstofftechnik; Nachhaltige Materialien und verfahrenstechnische Prozesse,good
+762,rare,3,2,1,2,Ernährungslehre Lehramt an Gymnasien und Gesamtschulen; Ernährung und Verbraucherbildung Lehramt an Gemeinschaftsschulen,not read
+763,rare,2,2,0,2,Advanced Management,not read
+764,rare,2,2,2,0,Soziale Arbeit,not read
+765,rare,6,5,3,4,"Earth and Environmental Sciences; Environmental Sciences; Environmental Science - Soil, Water and Biodiversity; Climate, Earth, Water, Sustainability; Earth Sciences and Sustainable Management of Environmental Resources",good
+766,rare,2,2,0,2,"Management and Technology of Water and Waste Water, ISE; Engineering for Renewable Energy, Water and Waste Management",not read
+767,rare,2,2,1,1,Pferdewissenschaft; Pferdewissenschaften,not read
+768,rare,7,5,4,6,Umweltwissenschaften; Umweltnaturwissenschaften; Umweltwissenschaften/Environmental Sciences; Umweltbiowissenschaften (Ein-Fach); Environmental Sciences (Ein-Fach),good
+769,rare,7,4,5,2,Musikwissenschaft (2 Fächer); Musikwissenschaft 2 Fächer; Musikwissenschaft (2-Fächer); Musikvermittlung (2 Fächer); Musik 2 Hauptfächer,not read
+770,rare,6,5,3,4,Polymer Engineering; Polymer Technology; Angewandte Polymerwissenschaften; Polymer Science; Plastics Engineering (Kunststofftechnik),good
+771,rare,2,2,2,1,"Latein: die römische Literatur, Kultur und Gesellschaft im europäischen Kontext Gymnasien und Gesamtschulen; Latein",not read
+772,rare,3,2,2,1,Comparative and Global Law; International and Comparative Law; Comparative and European Law,not read
+773,rare,2,2,1,1,Fernsehjournalismus und Dokumentarfilm; Audiovisuelles Publizieren,not read
+774,rare,2,2,2,0,"FrankoMedia - Französische Sprache, Literatur und Medienkultur; Angewandte deutsch-französische Medienkommunikation",not read
+775,rare,9,8,3,8,Gender Studies; Gender & Queer Studies; Gender and Queer Studies; Geschlechterstudien/Gender Studies; International Gender Studies,not read
+776,rare,2,2,1,1,Informatik und Design; Digital Design,not read
+777,rare,4,4,3,1,Creative Communication and Brand Management; Creativity and Management; Creative Industries Management; Creative Management and Innovation,mixed
+778,rare,3,2,2,1,Koreanistik (2-Fächer); Koreanistik; Koreastudien (Nebenfach),not read
+779,rare,2,2,1,1,Angewandte Umweltinformatik und Erdbeobachtung; Angewandte Nachhaltigkeit,not read
+780,rare,2,2,0,2,"Mathematical Modeling, Simulation and Optimization; Scientific Computing",good
+781,rare,6,6,1,7,Microelectronics and Microsystems; Microelectronic Systems; Electrical and Microsystems Engineering; Mikrosystemtechnik; Microelectronics and Chip Design,good
+782,rare,2,2,1,3,International Sustainability Management,good
+783,rare,2,2,0,2,Angewandte Physische Geographie - Geosystemwandel und Geosystemschutz; Geosysteme im Wandel,good
+784,rare,2,2,1,2,Geospatial Technologies; Geotechnik und Angewandte Geologie,mixed
+785,rare,3,3,0,3,Medizinrecht,not read
+786,rare,2,2,0,3,Applied Epidemiology; Epidemiologie,not read
+787,rare,2,2,1,2,"Humangeographie; Human Geography: Globalisation, Media and Culture",not read
+788,rare,9,7,5,4,"Harfe; Harfe Musik; Harfe, künstlerische Studienrichtung",not read
+789,rare,2,2,1,3,Projektmanagement Bau; Projektmanagement,good
+790,rare,7,7,0,7,Applied Research in Engineering Sciences,good
+791,rare,6,6,6,1,Wirtschaftsingenieurwesen; Wirtschaftsingenieurwesen/Technischer Vertrieb; Technischer Vertrieb; Wirtschaftsingenieurwesen Internationaler Vertrieb und Einkauf; Sales Engineering,not read
+792,rare,2,2,2,2,Gesundheitspsychologie; Rehabilitationspsychologie,not read
+793,rare,5,5,3,4,Artificial Intelligence; Artificial Intelligence and Intelligent Systems; Artificial Intelligence and Robotics; Applied Artificial Intelligence; Informatics and AI Engineering,good
+794,rare,6,2,2,4,Künstlerische Ausbildung/Alte Musik Instrumental; Künstlerische Ausbildung/Instrumental; Künstlerische Ausbildung Musik KAM; Künstlerische Ausbildung/Alte Musik Gesang,not read
+795,rare,5,4,2,3,Deutsch-Französische Studien; Interkulturelle Studien. Deutschland und Frankreich; Interkulturelle deutsch-französische Studien / Études interculturelles franco-allemandes; Deutsch-Französische Literatur- und Kulturstudien,not read
+796,rare,2,2,0,3,Leadership; Management und Führungskompetenz,not read
+797,rare,2,2,1,1,BWL/Konsumentenpsychologie und Marktforschung; Konsumentenpsychologie und Marktforschung,not read
+798,rare,3,2,2,2,"African Studies: Language, Arts, Philosophy; African Literary and Cultural Studies",not read
+799,rare,3,2,4,1,Technische Betriebswirtschaftslehre; Internationale Technische Betriebswirtschaft; Technische Betriebswirtschaft/Automobilindustrie,not read
+800,rare,2,2,1,1,Klarinette Musik; Klarinette,not read
+801,rare,6,4,4,4,Holztechnik (Lehramt an berufsbildenden Schulen); Holztechnik Lehramt (berufsbildende Schulen); Holztechnik Lehramt an Berufskollegs; Holztechnik,not read
+802,rare,2,2,0,2,Aufbaustudiengang Grundzüge des deutschen Rechts; Deutsches Recht für ausländische Studierende,not read
+803,rare,2,2,2,3,Digitales Verwaltungsmanagement; Digitale Verwaltung,good
+804,rare,3,2,3,2,"Sport, Medien- und Kommunikationsforschung; Kommunikation und digitale Medien im Sport; Sportjournalismus",good
+805,rare,2,2,0,3,Epidemiologie,not read
+806,rare,2,2,1,1,Green Building Engineering; Green Building - Nachhaltiges Bauen und Gebäudetechnik,not read
+807,rare,5,4,0,6,Strategisches Management und Transformation; Strategic Management; Strategisches Management; Unternehmensentwicklung; Strategic Management and Leadership,good
+808,rare,2,2,0,2,Natural Products and Drug Chemistry; Drug Discovery and Development,good
+809,rare,4,4,2,3,Design,good
+810,rare,7,5,2,6,Physics of the Earth and Atmosphere; Erd- und Klimaphysik; Climate Physics: Meteorology and Physical Oceanography; Meteorologie und Klimaphysik; Meteorology and Climate Physics,good
+811,rare,3,3,2,2,Mittelstandsmanagement; Management mittelständischer Unternehmen,good
+812,rare,6,6,4,6,Applied Data Science; Data Science; Applied Economics and Data Science; Applied Data Science & Business Analytics; Applied Data Science & Artificial Intelligence,mixed
+813,rare,3,3,1,3,Naturschutz und Landschaftsplanung; Landschaftsökologie; Urbanes Pflanzen- und Freiraummanagement,mixed
+814,rare,6,5,2,6,Produktentwicklung im Maschinenbau; Maschinenbau - Produktentwicklung u. Technische Planung; Digitale Produktentwicklung - Maschinenbau; Digitale Produktentwicklung,good
+815,rare,2,2,2,0,Service Engineering dual; Service Engineering,good
+816,rare,2,2,1,1,Fahrzeugentwicklung für nachhaltige Mobilität; Automobilentwicklung,not read
+817,rare,2,2,2,0,Volkswirtschaftslehre; Business Administration and Economics (BWL/VWL),not read
+818,rare,3,2,1,2,Drehbuch/Dramaturgie; Dramaturgie,not read
+819,rare,3,2,2,1,Schmuck; Design - Produkt und Schmuck; Jewellery,good
+820,rare,3,2,0,3,Wirtschaftswissenschaft; Economics and Management; Economics and Finance,not read
+821,rare,6,4,4,3,Medizintechnik; Medizintechnik - Technologien und Entwicklungsprozesse; Medizinisch-Technische Informatik; Medizintechnik - Regulatory Affairs,not read
+822,rare,3,3,3,1,Wirtschaftschemie; Chemie mit Schwerpunkt Wirtschaftswissenschaften,good
+823,rare,4,2,2,2,Farbtechnik / Raumgestaltung / Oberflächentechnik (Berufskollegs); Farbtechnik und Raumgestaltung; Farbtechnik / Raumgestaltung / Oberflächentechnik 2 Hauptfächer,not read

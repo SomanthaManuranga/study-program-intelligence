@@ -1,0 +1,64 @@
+{
+ "catalogue lines": 27210,
+ "catalogue entries": 22093,
+ "bachelor and master in Germany": 20374,
+ "same university, title and degree removed": 502,
+ "all offers": 19872,
+ "full-time offers": 14902,
+ "groups": 824,
+ "full-time offers in a group": 13579,
+ "full-time offers without a group": 1323,
+ "fewest universities in a group": 2,
+ "groups with bachelor and master": 651,
+ "groups by kind": {
+  "mid-sized": {
+   "groups": 130,
+   "full-time offers": 3702,
+   "median size": 20.0,
+   "smallest": 10,
+   "largest": 152
+  },
+  "rare": {
+   "groups": 461,
+   "full-time offers": 1814,
+   "median size": 3.0,
+   "smallest": 2,
+   "largest": 9
+  },
+  "stable": {
+   "groups": 233,
+   "full-time offers": 8063,
+   "median size": 28.0,
+   "smallest": 12,
+   "largest": 186
+  }
+ },
+ "checks": {
+  "A same offers": true,
+  "B no offer twice": true,
+  "C groups agree": true,
+  "D files unchanged": true
+ },
+ "difference in all offers": 0,
+ "difference in full-time offers": 0,
+ "offers in the group file without course content (title and subject only)": 10416,
+ "possible hidden doubles, all offers": 195,
+ "possible hidden doubles, full-time": 147,
+ "Informatik / Computer Science": {
+  "full-time offers with this exact title": 167,
+  "in a group": 160,
+  "groups": 18,
+  "largest": {
+   "242": 73,
+   "13": 39,
+   "102": 11,
+   "73": 5,
+   "312": 5
+  }
+ },
+ "groups judged by an AI reader": {
+  "judged": 273,
+  "good": 186,
+  "mixed": 87
+ }
+}

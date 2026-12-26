@@ -1,0 +1,64 @@
+group,why shown,offers,where,title,university
+185,good,166,closest,Wirtschaftsingenieurwesen Bachelor,BTU Cottbus-Senftenberg
+185,good,166,closest,Wirtschaftsingenieurwesen - Industrie Bachelor,Ernst-Abbe-Hochschule Jena
+185,good,166,closest,Wirtschaftsingenieurwesen / Maschinenbau Bachelor,FH Münster
+185,good,166,closest,Wirtschaftsingenieurwesen Maschinenbau Bachelor of Engineering,Hochschule Kempten
+185,good,166,closest,Wirtschaftsingenieurwesen Elektrotechnik Bachelor,Hochschule Fulda
+185,good,166,farthest,Global Foresight and Technology Management Master,Technische Hochschule Ingolstadt
+185,good,166,farthest,Fachübersetzen (Wirtschaft oder Technik) Bachelor of Arts,Technische Hochschule Würzburg-Schweinfurt
+216,good,163,closest,Maschinenbau Master,Fachhochschule Dortmund
+216,good,163,closest,Maschinenbau und Design Bachelor,Hochschule Emden/ Leer
+216,good,163,closest,Maschinenbau/Verfahrenstechnik Bachelor,Hochschule für Technik und Wirtschaft des Saarlandes
+216,good,163,closest,Allgemeiner Maschinenbau Bachelor,Hochschule Pforzheim
+216,good,163,closest,Maschinenbau und Verfahrenstechnik Bachelor,Universität Bremen
+216,good,163,farthest,Internationaler Studiengang Maschinenbau mit Schwerpunkt Wirtschaftsraum China Bachelor,Hochschule Bremen
+216,good,163,farthest,"Maschinenbau (Mühldorf am Inn, Traunstein) Bachelor of Engineering",Technische Hochschule Rosenheim
+84,good,144,closest,Wirtschaftsinformatik Bachelor of Science,Technische Hochschule Deggendorf
+84,good,144,closest,Wirtschaft und Informatik Bachelor,Hochschule Zittau/ Görlitz
+84,good,144,closest,Wirtschaftsinformatik/ Business Intelligence Bachelor of Science (B.Sc.),Hochschule der Bayerischen Wirtschaft für angewandte Wissenschaften
+84,good,144,closest,Wirtschaftswissenschaftliche Informatik Master of Science,Universität Mainz
+84,good,144,closest,Wirtschaftsinformatik - Digital Business & Analytics - Master,Universität Ulm
+84,good,144,farthest,"Goethe MBA - Digital Transformation, Data Science, Sustainability Master of Business Administration",Universität Frankfurt am Main
+84,good,144,farthest,IT Management and SAP Consulting Bachelor of Science,accadis Hochschule
+204,mixed,98,closest,Digital Business Bachelor of Arts,Technische Hochschule Ingolstadt
+204,mixed,98,closest,Digital Business und IT Management Bachelor,Westfälische Hochschule
+204,mixed,98,closest,Digital Business Management Bachelor,Universität Hohenheim
+204,mixed,98,closest,Digital Management Bachelor,Hochschule Emden/ Leer
+204,mixed,98,closest,Digital Business and Innovation Management Master,FH Münster
+204,mixed,98,farthest,Blockchain & Distributed Ledger Technologies (DLT) Master of Science,Hochschule Mittweida
+204,mixed,98,farthest,Smart Production and Digital Management (Bachelor of Science),Private Berufsakademie Fulda - University of Cooperative Education gGmbH
+195,mixed,63,closest,Kommunikationsdesign Bachelor of Arts,Technische Hochschule Würzburg-Schweinfurt
+195,mixed,63,closest,Visuelle Kommunikation Bachelor,Hochschule Hannover
+195,mixed,63,closest,Grafikdesign & Visuelle Kommunikation Bachelor of Arts,Berlin International University of Applied Sciences
+195,mixed,63,closest,Kommunikationsgestaltung Bachelor of Arts,Hochschule für Gestaltung Schwäbisch Gmünd
+195,mixed,63,closest,"Gestaltung, Kunst und Medien Bachelor of Arts",Merz Akademie Stuttgart
+195,mixed,63,farthest,Communication and Design for Sustainability Master of Arts (M.A.),Hochschule Neu-Ulm
+195,mixed,63,farthest,Nordic Green - Design for Sustainable Transition Master,Hochschule Wismar
+56,mixed,57,closest,Architektur Bachelor of Science,Leibniz Universität Hannover
+56,mixed,57,closest,Architektur und Städtebau Master of Science,Leibniz Universität Hannover
+56,mixed,57,closest,Architecture and Urban Design Master of Science,Leibniz Universität Hannover
+56,mixed,57,closest,Architektur und Innenarchitektur Bachelor,Hochschule Düsseldorf
+56,mixed,57,closest,Architecture Bachelor,Technische Hochschule Ingolstadt
+56,mixed,57,farthest,Angewandte Landschafts- und Feldarchäologie Master of Science,Hochschule für Technik und Wirtschaft Berlin
+56,mixed,57,farthest,Heritage Conservation and Site Management Master,BTU Cottbus-Senftenberg
+242,Informatik split,80,closest,Informatik Bachelor,Universität Augsburg
+242,Informatik split,80,closest,Informatik / Computer Science Master,RPTU Kaiserslautern-Landau
+242,Informatik split,80,closest,"Informatik (Ausbildungs-, Praxis- und Berufsintegrierend) Bachelor",Westfälische Hochschule
+242,Informatik split,80,closest,Informatik-Ingenieurwesen Bachelor,TU Hamburg
+242,Informatik split,80,closest,IT-Engineering/Technische Informatik Bachelor,NORDAKADEMIE Hochschule der Wirtschaft
+242,Informatik split,80,farthest,Computer Science Master of Science,Universität Marburg
+242,Informatik split,80,farthest,"Informatik, Dual Bachelor of Science (B.Sc.)",Hochschule Niederrhein
+13,Informatik split,63,closest,Informatik Bachelor of Science,Universität Bonn
+13,Informatik split,63,closest,Allgemeine Informatik Master,Frankfurt University of Applied Sciences
+13,Informatik split,63,closest,Informatik Master of Education (berufliche Bildung),Universität Bayreuth
+13,Informatik split,63,closest,Informatik Dual Bachelor,Fachhochschule Dortmund
+13,Informatik split,63,closest,Informatik dual Bachelor,Frankfurt University of Applied Sciences
+13,Informatik split,63,farthest,Applied Statistics Master (Ein-Fach),Universität Trier
+13,Informatik split,63,farthest,Natural Language Processing Master (Ein-Fach),Universität Trier
+102,Informatik split,36,closest,Informatik Bachelor of Education,Universität Mannheim
+102,Informatik split,36,closest,Informatik Master Lehramt,Universität Ulm
+102,Informatik split,36,closest,Informatik Bachelor (Lehramt),Universität Konstanz
+102,Informatik split,36,closest,Informatik (Lehramt an Gymnasien) Master of Education,Universität Göttingen
+102,Informatik split,36,closest,Informatik Master of Education (Gymnasium),Universität Trier
+102,Informatik split,36,farthest,Erweiterungsfach Lehramt Gymnasium: Informatik Master of Education,Universität Mannheim
+102,Informatik split,36,farthest,Informatik (Lehramt Gymnasium) Master of Education,Universität Koblenz

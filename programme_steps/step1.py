@@ -110,7 +110,8 @@ def main() -> None:
     chosen += [(int(g), "Informatik split") for g in split.index[:LARGEST]]
     e = examples(grouped, chosen)
 
-    groups = t[["kind", "members", "member institutions", "bachelor", "master", "central titles"]].copy()
+    names = {"kind": "how found", "members": "full-time offers", "member institutions": "universities", "bachelor": "bachelor, all study forms", "master": "master, all study forms", "central titles": "central titles"}
+    groups = t[list(names)].rename(columns=names)
     groups["AI reader"] = read["mixed"].map({True: "mixed", False: "good"}).reindex(groups.index).fillna("not read")
     groups.to_csv(RES / "step1_groups.csv", encoding="utf-8", lineterminator="\n")
     e.to_csv(RES / "step1_examples.csv", index=False, encoding="utf-8", lineterminator="\n")
