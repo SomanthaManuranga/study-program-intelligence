@@ -1,0 +1,41 @@
+{
+ "cases": 1285,
+ "cases by level": {
+  "master": 672,
+  "bachelor": 613
+ },
+ "cases left at": {
+  "1 teacher training": 244,
+  "2 far from EMI, by computer": 647,
+  "3 already at OTH, by computer": 50,
+  "4 mixed group": 99,
+  "5 not EMI's field, by reading": 129,
+  "6 same subject at OTH, by reading": 14,
+  "7 not full-time at two universities": 6
+ },
+ "cases after point 4": 245,
+ "kinds after joining": 175,
+ "kinds left at": {
+  "5 not EMI's field, by reading": 101,
+  "6 same subject at OTH, by reading": 8,
+  "7 not full-time at two universities": 6
+ },
+ "kinds": 60,
+ "kinds by level": {
+  "master": 35,
+  "bachelor": 25
+ },
+ "groups behind the kinds": 96,
+ "full-time programmes in the kinds": 891,
+ "cases the old trend filter would remove": 17,
+ "checks": {
+  "A cases counted again": true,
+  "B numbers add up": true,
+  "C no effect of the old trend filter": true,
+  "D no OTH programme in a kind that is left": true
+ },
+ "reading R1": {
+  "good": 45,
+  "mixed": 15
+ }
+}

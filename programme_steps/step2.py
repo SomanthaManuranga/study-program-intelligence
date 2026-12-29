@@ -64,6 +64,7 @@ def main() -> None:
     k = pd.DataFrame(kinds)
     where = k.set_index(["kind", "level"])["left at"]
     c.loc[joined.index, "left at"] = [where[(x, lv)] for x, lv in zip(joined["candidate"], joined["level"])]
+    read = readings(a, k)
     left = k[k["left at"] == ""]
 
     old = joined[~joined["drop: trend"].astype(bool)]
@@ -76,13 +77,26 @@ def main() -> None:
     at = c["left at"].value_counts()
     out = {"cases": len(c), "cases by level": c["level"].value_counts().to_dict(), "cases left at": {p: int(at.get(p, 0)) for p in POINTS}, "cases after point 4": len(joined), "kinds after joining": len(k),
            "kinds left at": {p: int((k["left at"] == p).sum()) for p in POINTS[4:]}, "kinds": len(left), "kinds by level": left["level"].value_counts().to_dict(), "groups behind the kinds": sum(len(g.split("; ")) for g in left["groups"]),
-           "full-time programmes in the kinds": int(left["full-time programmes"].sum()), "cases the old trend filter would remove": int(c["drop: trend"].sum()), "checks": {n: bool(v) for n, v in checks.items()}}
+           "full-time programmes in the kinds": int(left["full-time programmes"].sum()), "cases the old trend filter would remove": int(c["drop: trend"].sum()), "checks": {n: bool(v) for n, v in checks.items()}, "reading R1": read}
     c[KEY + ["central titles", "candidate", "left at"]].rename(columns={"type": "group", "candidate": "kind"}).to_csv(RES / "step2_cases.csv", index=False, encoding="utf-8", lineterminator="\n")
     k.sort_values(["left at", "level", "full-time programmes"], ascending=[True, True, False]).to_csv(RES / "step2_kinds.csv", index=False, encoding="utf-8", lineterminator="\n")
     (RES / "step2.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(out, indent=1, ensure_ascii=False))
     if len(sys.argv) > 2 and sys.argv[1] == "sheet":
         sheets(Path(sys.argv[2]), o, a, c, left)
+
+
+def readings(a: pd.DataFrame, k: pd.DataFrame) -> dict:
+    """Reading R1 (step2_marks.csv): the share of the full-time programmes that belong to the kind."""
+    m = pd.read_csv(HERE / "step2_marks.csv").set_index(["kind", "level"])["titles of another subject"].fillna("")
+    k["belong to the kind %"], k["reading R1"] = float("nan"), ""
+    for i, r in k[k["left at"] == ""].iterrows():
+        p = a[a["assigned_type"].isin([int(g) for g in r["groups"].split("; ")]) & (a["level"] == r["level"]) & a["full_time"]]
+        other = {t for t in m[(r["kind"], r["level"])].split("|") if t}
+        assert other <= set(p["clean_title"]), (r["kind"], r["level"], other - set(p["clean_title"]))
+        share = 1 - p["clean_title"].isin(other).mean()
+        k.loc[i, "belong to the kind %"], k.loc[i, "reading R1"] = round(share * 100, 1), "good" if share >= 0.8 else "mixed"
+    return {x: int((k["reading R1"] == x).sum()) for x in ("good", "mixed")}
 
 
 def titles(p: pd.DataFrame) -> str:

@@ -846,3 +846,10 @@ Decided by: Soma (removal, last run, health check); Claude (the eight checks, wr
 Decision: a new analysis in `programme_steps/`; `programme_decision/` stays closed and unchanged. Four yes/no rules and two scores of 50 % each: students new to OTH today (2024, German and international together) and job growth from 2025 to 2035. Six steps; after each step Soma sees the result and decides whether to go on. The ranking is shown as five tables with different weights. Left out: student numbers for 2032 and trends, jobs in 2045, days to fill a job, a top-20 cut, a rule that jobs must not decline. Rules in `programme_steps/RULES.md`, committed before step 1 was run.
 Reason: Soma wants a version that is simple and can be checked step by step. It is not a blind test; what was known before is listed in the rules.
 Decided by: Soma (question, rules, scores, steps); Claude (the exact checks and examples of step 1).
+
+## 2026-12-29: Programme steps, step 2
+Decision: the earlier filters are used again, with two changes written before the run. The filter for falling student numbers is gone, because trends are left out (no effect: its 17 cases leave for other reasons). A kind now needs at least two universities that offer it full-time, because the question is about full-time programmes; the earlier count used all study forms.
+Result: 1,285 cases, 175 kinds, 60 kinds left (66 before). Four checks passed. The points of the scores are scaled over the kinds left after step 2, so over 60 and not 66.
+AI readings (not blind, no check by a person): 45 of the 60 kinds are good, 15 are mixed. Missing in the list, because of mixed groups or the computer filter: Technische Informatik MA, Bioinformatik MA, Kommunikationsdesign MA (12 or more universities each) and three small subjects. Close to an OTH programme: Data Science BA, Film BA, Robotik MA. The readings changed nothing.
+Open: Soma decides whether the missing subjects are added.
+Decided by: Soma (go-ahead for the plan of step 2); Claude (the exact rule, including the full-time point, reported to Soma).

@@ -43,7 +43,7 @@ Not known: how many of the 66 kinds have at least 20 students today, and what th
 
 ## 3. Two scores (1 to 5 points)
 
-The lowest value of the 66 kinds gets 1 point, the highest gets 5.
+The lowest value of the kinds left after step 2 gets 1 point, the highest gets 5. (66 kinds were expected; 60 are left.)
 
 | Score | Weight in the main table |
 |---|---|

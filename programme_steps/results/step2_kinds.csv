@@ -1,0 +1,176 @@
+kind,level,titles,groups,full-time programmes,"universities, full-time","programmes, all study forms",EMI's field (AI mark),same subject at OTH,OTH programmes in the groups,left at,belong to the kind %,reading R1
+13,bachelor,informatik,13; 149; 203; 242; 268; 312; 421; 488,153,114,194,yes,,0,,99.3,good
+283,bachelor,data science,283,31,27,39,yes,,0,,90.3,good
+221,bachelor,Robotik und Automatisierung; Autonome Systeme; Automation and Robotics,221; 414; 464,20,15,28,yes,,0,,90.0,good
+290,bachelor,Medizinische Informatik; Medizininformatik/Medical Informatics; Medizininformatik,290,19,18,23,yes,,0,,100.0,good
+159,bachelor,Cyber Security; Internet-Sicherheit; IT-Sicherheit,223,17,17,26,yes,,0,,100.0,good
+189,bachelor,Digital Engineering; Digital Engineering Elektrotechnik; Digital Engineering Maschinenbau,189,15,9,18,partly,,0,,100.0,good
+227,bachelor,Computational Engineering Science; Computational Engineering; Computational Methods in Engineering,227; 232,15,13,20,yes,,0,,40.0,mixed
+308,bachelor,Kommunikation und Soziale Medien; Medien und Kommunikation; Medienkommunikation,308,15,15,21,partly,,0,,100.0,good
+170,bachelor,Film; Film- und Fernsehproduktion; Film und Fernsehen,170; 443,14,8,17,partly,,0,,71.4,mixed
+294,bachelor,informatik technische,294; 672; 678,13,13,15,yes,,0,,76.9,mixed
+230,bachelor,Elektrische Energiesysteme und Elektromobilität; Elektrische Energiesysteme; Elektromobilität und Regenerative Energietechnik,369; 463,10,7,11,yes,,0,,30.0,mixed
+251,bachelor,Media Management; Medienmanagement; Medienmanagement und Digitales Marketing,251,10,8,12,partly,,0,,100.0,good
+199,bachelor,Game Design; Game Development and Research; Medienkonzeption,376; 408,9,8,14,partly,,0,,55.6,mixed
+332,bachelor,Elektromobilität; Elektrotechnik und Elektromobilität; Elektrotechnik - Elektromobilität,332,9,8,9,yes,,0,,66.7,mixed
+150,bachelor,bioinformatik,150,6,6,8,partly,,0,,66.7,mixed
+235,bachelor,Embedded Systems; Embedded Systems Engineering; Embedded Systems - Aerospace Engineering,235,4,2,4,yes,,0,,100.0,good
+342,bachelor,Business Analytics & Data Science; Data Science: Business Analytics; Data Science und Business Analytics (berufsbegleitend),342,4,4,4,partly,,0,,100.0,good
+434,bachelor,Umweltinformatik; Umweltinformatik - ausbildungsbegleitend; Umweltmodellierung,434,4,3,4,partly,,0,,100.0,good
+513,bachelor,"Elektromobilität und autonomes Fahren; E-Mobility and Autonomous Driving; Electromobility, Autonomous Driving and Mobile Robotics - International",513,4,2,4,yes,,0,,100.0,good
+507,bachelor,Visual Computing; Computervisualistik; Computervisualistik und Design,507,3,3,4,yes,,0,,100.0,good
+715,bachelor,Smart Systems Engineering; Smart Systems; Smart Materials and Systems,715,3,3,3,yes,,0,,100.0,good
+279,bachelor,Systems Engineering; Systems Engineering und Management; Systems Engineering (praxis- und berufsintegrierend),279,2,2,3,partly,,0,,100.0,good
+512,bachelor,User Experience Design; Usability Engineering,512,2,2,3,partly,,0,,100.0,good
+653,bachelor,OnlineMedien; Online-Medien-Management; Online-Kommunikation,671,2,2,2,partly,,0,,100.0,good
+757,bachelor,Games Engineering; Informatik - Game Engineering,757,2,2,2,yes,,0,,100.0,good
+13,master,informatik,13; 149; 203; 242; 268; 294; 312; 488; 517; 749,93,78,134,yes,,0,,90.3,good
+84,master,wirtschaftsinformatik,84; 272,80,66,113,partly,,0,,92.5,good
+226,master,elektrotechnik informationstechnik,226; 331; 380; 411,53,47,67,yes,,0,,100.0,good
+55,master,mechatronik,55; 224; 244,47,38,61,partly,,0,,87.2,good
+227,master,computational engineering,227; 232,31,24,37,yes,,0,,54.8,mixed
+7,master,medieninformatik,7; 210,24,22,37,yes,,0,,95.8,good
+329,master,Geoinformation; Geodäsie und Geoinformatik; Geoinformatik,329,21,17,26,yes,,0,,100.0,good
+159,master,Cyber Security; Internet-Sicherheit; IT-Sicherheit,223,18,14,27,yes,,0,,94.4,good
+160,master,elektrotechnik,206,16,14,23,yes,,0,,81.2,good
+221,master,Robotik und Automatisierung; Autonome Systeme; Automation and Robotics,221; 464,12,11,19,yes,,0,,58.3,mixed
+279,master,Systems Engineering; Systems Engineering und Management; Systems Engineering (praxis- und berufsintegrierend),279; 297,10,9,11,partly,,0,,80.0,good
+290,master,Medizinische Informatik; Medizininformatik/Medical Informatics; Medizininformatik,290,9,9,15,yes,,0,,77.8,mixed
+342,master,Business Analytics & Data Science; Data Science: Business Analytics; Data Science und Business Analytics (berufsbegleitend),342,9,9,9,partly,,0,,100.0,good
+158,master,Film; Film- und Fernsehproduktion; Film und Fernsehen,170,8,7,12,partly,,0,,100.0,good
+195,master,Game Design; Game Development and Research; Medienkonzeption,376; 408,7,6,7,partly,,0,,42.9,mixed
+235,master,Embedded Systems; Embedded Systems Engineering; Embedded Systems - Aerospace Engineering,235,6,6,7,yes,,0,,100.0,good
+251,master,Media Management; Medienmanagement; Medienmanagement und Digitales Marketing,251,5,5,8,partly,,0,,100.0,good
+332,master,Elektromobilität; Elektrotechnik und Elektromobilität; Elektrotechnik - Elektromobilität,332,5,4,6,yes,,0,,100.0,good
+369,master,Elektrische Energiesysteme und Elektromobilität; Elektrische Energiesysteme; Elektromobilität und Regenerative Energietechnik,369; 463,5,5,9,yes,,0,,60.0,mixed
+781,master,Microelectronics and Microsystems; Microelectronic Systems; Electrical and Microsystems Engineering,781,5,5,7,yes,,0,,80.0,good
+189,master,Digital Engineering; Digital Engineering Elektrotechnik; Digital Engineering Maschinenbau,189,4,3,6,yes,,0,,100.0,good
+425,master,Business Analytics & AI; Analytics and Artificial Intelligence; Business Analytics & Econometrics,425,4,3,5,partly,,0,,100.0,good
+438,master,Mechatronische Systeme; Mechatronische Systementwicklung; Mechatronische und cyberphysische Systeme,438,4,4,4,partly,,0,,100.0,good
+434,master,Umweltinformatik; Umweltinformatik - ausbildungsbegleitend; Umweltmodellierung,434,3,3,4,partly,,0,,66.7,mixed
+474,master,Computational Science; Computational Sciences; Computational Sciences - Rechnergestützte Naturwissenschaften,738,3,3,5,partly,,0,,100.0,good
+527,master,Quantum Engineering; Quantum Engineering (QE); Quantencomputing,527,3,3,7,partly,,0,,100.0,good
+586,master,Electrical Systems Engineering; Electrical Engineering and Embedded Systems; Electrical Engineering - Connected Systems,586,3,3,4,yes,,0,,100.0,good
+666,master,Advanced Information Technology; Advanced Information Technology (berufsbegleitend); AI and Advanced Information Technologies,666,3,2,3,yes,,0,,100.0,good
+402,master,Communication and Information Technology; Information Technology,402,2,2,2,yes,,0,,100.0,good
+469,master,Mathematics in Data Science; Mathematics,469,2,2,2,partly,,0,,50.0,mixed
+507,master,Visual Computing; Computervisualistik; Computervisualistik und Design,507,2,2,3,yes,,0,,100.0,good
+514,master,Animation and Game; 3D Animation for Film and Games,514,2,2,2,partly,,0,,100.0,good
+616,master,AI Engineering of Autonomous Systems; Artificial Intelligence for Smart Sensors and Actuators,616,2,2,2,yes,,0,,100.0,good
+715,master,Smart Systems Engineering; Smart Systems; Smart Materials and Systems,715,2,2,2,yes,,0,,50.0,mixed
+730,master,Automatisierte Energiesysteme; Dezentrale Energiesysteme und Energieeffizienz,730,2,2,2,partly,,0,,100.0,good
+193,bachelor,bauingenieurwesen,193; 300,95,61,105,no,,0,"5 not EMI's field, by reading",,
+12,bachelor,physik,12; 108,54,40,70,no,,0,"5 not EMI's field, by reading",,
+6,bachelor,mathematik,6; 182; 234,50,42,73,no,,0,"5 not EMI's field, by reading",,
+22,bachelor,architektur,22,32,30,35,no,,0,"5 not EMI's field, by reading",,
+275,bachelor,psychologie,287,29,26,36,no,,0,"5 not EMI's field, by reading",,
+69,bachelor,geographie,236; 430; 681,27,22,38,no,,0,"5 not EMI's field, by reading",,
+324,bachelor,design,324; 566; 623; 809,21,20,25,no,,0,"5 not EMI's field, by reading",,
+8,bachelor,chemie,8,20,19,29,no,,0,"5 not EMI's field, by reading",,
+64,bachelor,Luft- und Raumfahrttechnik; Aeronautical Engineering; Aerospace Technologies,64,20,14,21,no,,0,"5 not EMI's field, by reading",,
+246,bachelor,Werkstoffwissenschaft; Materialwissenschaft und Werkstofftechnik; Materialwissenschaften,246; 255,18,17,24,no,,0,"5 not EMI's field, by reading",,
+120,bachelor,Ingenieurpädagogik; Ingenieur-Pädagogik; Ingenieurpädagogik Maschinenbau - Automatisierungstechnik,120,15,10,16,no,,0,"5 not EMI's field, by reading",,
+196,bachelor,verfahrenstechnik,196; 745,15,14,27,no,,0,"5 not EMI's field, by reading",,
+4,bachelor,philosophie,5,14,14,31,no,,0,"5 not EMI's field, by reading",,
+339,bachelor,Innenarchitektur; Innenarchitektur-Raumkunst; Innenarchitektur und Möbeldesign,339,14,13,15,no,,0,"5 not EMI's field, by reading",,
+334,bachelor,Produktdesign; Industriedesign; Industrial Design,334,13,12,15,no,,0,"5 not EMI's field, by reading",,
+132,bachelor,marketing,188,12,11,19,no,,0,"5 not EMI's field, by reading",,
+58,bachelor,biologie,191,11,11,16,no,,0,"5 not EMI's field, by reading",,
+173,bachelor,geowissenschaften,173; 729,11,9,14,no,,0,"5 not EMI's field, by reading",,
+24,bachelor,Komposition; Komposition Musik; Multimediale Komposition,24,10,10,10,no,,0,"5 not EMI's field, by reading",,
+163,bachelor,Bildende Kunst; Freie Kunst; Kunstwissenschaft und Bildende Kunst,164,9,9,12,no,,0,"5 not EMI's field, by reading",,
+186,bachelor,Entrepreneurship; Business Innovation & Entrepreneurship; Innovation and Entrepreneurship,205,7,7,9,no,,0,"5 not EMI's field, by reading",,
+217,bachelor,engineering mechanical,467,6,6,6,no,,0,"5 not EMI's field, by reading",,
+510,bachelor,Nachhaltige Ingenieurwissenschaft; Nachhaltige Ingenieurwissenschaft (Dualer Studiengang); Nachhaltige Wirtschaftsingenieurwissenschaft,510,6,4,9,no,,0,"5 not EMI's field, by reading",,
+117,bachelor,Technisches Produktmanagement/Technisches Design (TP); Technisches Produktmanagement/Technisches Design (TD); Technisches Design,740,5,3,5,no,,0,"5 not EMI's field, by reading",,
+126,bachelor,"Medizinphysik; Medizinische Physik; Physik, Technik und Medizin",126,5,5,6,no,,0,"5 not EMI's field, by reading",,
+171,bachelor,wirtschaftsmathematik,171,5,5,10,no,,0,"5 not EMI's field, by reading",,
+256,bachelor,Stadtplanung; Stadtplanung und Städtebau; Stadt- und Regionalentwicklung,256,5,5,7,no,,0,"5 not EMI's field, by reading",,
+109,bachelor,Stadtplanung; Urbanistik; Raumplanung,543,4,4,5,no,,0,"5 not EMI's field, by reading",,
+343,bachelor,Technomathematik; Computational Mathematics; Mathematical Data Science,343,4,4,6,no,,0,"5 not EMI's field, by reading",,
+442,bachelor,Bibliotheks- und Informationsmanagement; Bibliothek und Digitale Information; Informationsmanagement,442,4,4,6,no,,0,"5 not EMI's field, by reading",,
+523,bachelor,meteorologie,523,4,4,4,no,,0,"5 not EMI's field, by reading",,
+761,bachelor,Nachhaltige Materialtechnologie und Produktentwicklung; Materialien für Nachhaltigkeit; Nachhaltige Werkstofftechnik,761,4,4,6,no,,0,"5 not EMI's field, by reading",,
+184,bachelor,umweltwissenschaften,768,3,3,4,no,,0,"5 not EMI's field, by reading",,
+211,bachelor,Umwelt- und Georessourcenmanagement; Georessourcenmanagement; Umweltmanagement,634,3,3,3,no,,0,"5 not EMI's field, by reading",,
+385,bachelor,Public Relations & Kommunikation; Communication Management; Informationsmanagement und Unternehmenskommunikation,385,3,3,4,no,,0,"5 not EMI's field, by reading",,
+462,bachelor,Medien- und Wirtschaftspsychologie; Medienpsychologie; Medienpsychologie und Digital Business,462,3,3,4,no,,0,"5 not EMI's field, by reading",,
+603,bachelor,Bionik; Bionik dual; Materialwissenschaften und Bionik,603,3,2,3,no,,0,"5 not EMI's field, by reading",,
+614,bachelor,Augenoptik/Optometrie,614,3,3,4,no,,0,"5 not EMI's field, by reading",,
+169,bachelor,Baumanagement; Bauprozessmanagement; Baubetriebswirtschaft,391,2,2,2,no,,0,"5 not EMI's field, by reading",,
+213,bachelor,Betriebswirtschaftslehre - Industrielles Management; Internationale Betriebswirtschaftslehre - International Business Administration (IBA),724,2,2,2,no,,0,"5 not EMI's field, by reading",,
+502,bachelor,Tonmeister; Tonmeister*in für audiovisuelle Medien,502,2,2,2,no,,0,"5 not EMI's field, by reading",,
+540,bachelor,Book and Media Publishing; Mediapublishing; Publishing Management,540,2,2,2,no,,0,"5 not EMI's field, by reading",,
+597,bachelor,Computational Social Science; Social Data Science & Communication; Social and Economic Data Science,597,2,2,2,no,,0,"5 not EMI's field, by reading",,
+659,bachelor,Maschinenbau Produktion; Produktionstechnik,659,2,2,2,no,,0,"5 not EMI's field, by reading",,
+667,bachelor,Biophysik; Physik (Biophysik),667,2,2,3,no,,0,"5 not EMI's field, by reading",,
+693,bachelor,Sicherheitsmanagement; Risiko- und Sicherheitsmanagement; Integrated Safety and Security Management,693,2,2,4,no,,0,"5 not EMI's field, by reading",,
+731,bachelor,Modemarketing; Fashion Management,731,2,2,4,no,,0,"5 not EMI's field, by reading",,
+770,bachelor,Polymer Engineering; Polymer Technology; Angewandte Polymerwissenschaften,770,2,2,3,no,,0,"5 not EMI's field, by reading",,
+804,bachelor,"Sport, Medien- und Kommunikationsforschung; Kommunikation und digitale Medien im Sport; Sportjournalismus",804,2,2,3,no,,0,"5 not EMI's field, by reading",,
+811,bachelor,Mittelstandsmanagement; Management mittelständischer Unternehmen,811,2,2,2,no,,0,"5 not EMI's field, by reading",,
+814,bachelor,Produktentwicklung im Maschinenbau; Maschinenbau - Produktentwicklung u. Technische Planung; Digitale Produktentwicklung - Maschinenbau,814,2,2,2,no,,0,"5 not EMI's field, by reading",,
+815,bachelor,Service Engineering dual; Service Engineering,815,2,2,2,no,,0,"5 not EMI's field, by reading",,
+819,bachelor,Schmuck; Design - Produkt und Schmuck; Jewellery,819,2,2,2,no,,0,"5 not EMI's field, by reading",,
+366,bachelor,Human Factors; Psychologie - Human Factors; Mensch-Technik-Interaktion,366,1,1,2,no,,0,"5 not EMI's field, by reading",,
+803,bachelor,Digitales Verwaltungsmanagement; Digitale Verwaltung,803,1,1,2,no,,0,"5 not EMI's field, by reading",,
+177,master,bauingenieurwesen,177; 193; 300,75,52,100,no,,0,"5 not EMI's field, by reading",,
+112,master,betriebswirtschaftslehre,162; 262,66,48,92,no,,0,"5 not EMI's field, by reading",,
+12,master,physik,12; 108,59,43,74,no,,0,"5 not EMI's field, by reading",,
+6,master,mathematik,6; 182; 234; 780,34,31,53,no,,0,"5 not EMI's field, by reading",,
+22,master,architektur,22,32,24,36,no,,0,"5 not EMI's field, by reading",,
+178,master,fahrzeugtechnik,207; 208,30,22,42,no,,0,"5 not EMI's field, by reading",,
+8,master,chemie,8; 196,28,26,46,no,,0,"5 not EMI's field, by reading",,
+246,master,materials science,246; 255,28,20,35,no,,0,"5 not EMI's field, by reading",,
+4,master,philosophie,5,27,20,41,no,,0,"5 not EMI's field, by reading",,
+305,master,Umweltingenieurwesen; Umwelttechnik; Umweltingenieurwissenschaften,352,23,22,25,no,,0,"5 not EMI's field, by reading",,
+173,master,geowissenschaften,173; 729,21,12,23,no,,0,"5 not EMI's field, by reading",,
+308,master,Kommunikation und Soziale Medien; Medien und Kommunikation; Medienkommunikation,308; 410; 804,17,15,18,no,,0,"5 not EMI's field, by reading",,
+324,master,design,324; 334; 566; 809,17,16,20,no,,0,"5 not EMI's field, by reading",,
+24,master,komposition,24,12,11,13,no,,0,"5 not EMI's field, by reading",,
+171,master,wirtschaftsmathematik,171,9,7,16,no,,0,"5 not EMI's field, by reading",,
+126,master,"Medizinphysik; Medizinische Physik; Physik, Technik und Medizin",126,8,8,10,no,,0,"5 not EMI's field, by reading",,
+343,master,Technomathematik; Computational Mathematics; Mathematical Data Science,343,6,6,8,no,,0,"5 not EMI's field, by reading",,
+69,master,geographie,449,5,4,5,no,,0,"5 not EMI's field, by reading",,
+523,master,Physics of the Earth and Atmosphere; Erd- und Klimaphysik; Climate Physics: Meteorology and Physical Oceanography,810,5,5,6,no,,0,"5 not EMI's field, by reading",,
+745,master,Verfahrenstechnik; Prozesstechnik; Verfahrenstechnik (berufsbegleitend),745,5,5,8,no,,0,"5 not EMI's field, by reading",,
+211,master,Umwelt- und Georessourcenmanagement; Georessourcenmanagement; Umweltmanagement,634,4,4,5,no,,0,"5 not EMI's field, by reading",,
+363,master,Nanotechnologie; Micro- and Nanoengineering; Micro- and Nanotechnologies,475,4,3,5,no,,0,"5 not EMI's field, by reading",,
+385,master,Public Relations & Kommunikation; Communication Management; Informationsmanagement und Unternehmenskommunikation,385,4,4,4,no,,0,"5 not EMI's field, by reading",,
+555,master,Wasserwirtschaft; Water Engineering; Energie- & Wasserwirtschaft,613,4,3,5,no,,0,"5 not EMI's field, by reading",,
+691,master,Agrarmanagement; Land- und Ernährungswirtschaft - Agrarmanagement; Landwirtschaft/Agrarmanagement (berufsbegleitend),691,4,4,4,no,,0,"5 not EMI's field, by reading",,
+550,master,Quantitative Finance and Data Science; Mathematical Finance and Actuarial Science; Aktuarwissenschaften,550,3,3,3,no,,0,"5 not EMI's field, by reading",,
+623,master,Modedesign; Mode-Design; Mode,623,3,3,3,no,,0,"5 not EMI's field, by reading",,
+120,master,Ingenieurpädagogik; Ingenieur-Pädagogik; Ingenieurpädagogik Maschinenbau - Automatisierungstechnik,120,2,2,2,no,,0,"5 not EMI's field, by reading",,
+205,master,Innovation Management; Business Innovation Management (Innovationsmanagement),465,2,2,2,no,,0,"5 not EMI's field, by reading",,
+366,master,Human Factors; Psychologie - Human Factors; Mensch-Technik-Interaktion,366,2,2,4,no,,0,"5 not EMI's field, by reading",,
+442,master,bibliotheks informationswissenschaft,442,2,2,5,no,,0,"5 not EMI's field, by reading",,
+459,master,Creative Direction,459,2,2,2,no,,0,"5 not EMI's field, by reading",,
+462,master,Medien- und Wirtschaftspsychologie; Medienpsychologie; Medienpsychologie und Digital Business,462,2,2,4,no,,0,"5 not EMI's field, by reading",,
+487,master,Führung und Organisation; Führung in Dienstleistungsunternehmen,487,2,2,2,no,,0,"5 not EMI's field, by reading",,
+597,master,Computational Social Science; Social Data Science & Communication; Social and Economic Data Science,597,2,2,3,no,,0,"5 not EMI's field, by reading",,
+667,master,Biophysik; Physik (Biophysik),667,2,2,2,no,,0,"5 not EMI's field, by reading",,
+686,master,Medical Photonics; Optics and Photonics; Biophotonik,686,2,2,2,no,,0,"5 not EMI's field, by reading",,
+710,master,innovation management,712,2,2,2,no,,0,"5 not EMI's field, by reading",,
+783,master,Angewandte Physische Geographie - Geosystemwandel und Geosystemschutz; Geosysteme im Wandel,783,2,2,2,no,,0,"5 not EMI's field, by reading",,
+789,master,Projektmanagement Bau; Projektmanagement,789,2,2,3,no,,0,"5 not EMI's field, by reading",,
+808,master,Natural Products and Drug Chemistry; Drug Discovery and Development,808,2,2,2,no,,0,"5 not EMI's field, by reading",,
+502,master,Tonmeister; Tonmeister*in für audiovisuelle Medien,502,1,1,2,no,,0,"5 not EMI's field, by reading",,
+693,master,Sicherheitsmanagement; Risiko- und Sicherheitsmanagement; Integrated Safety and Security Management,693,1,1,3,no,,0,"5 not EMI's field, by reading",,
+782,master,International Sustainability Management,782,1,1,3,no,,0,"5 not EMI's field, by reading",,
+803,master,Digitales Verwaltungsmanagement; Digitale Verwaltung,803,1,1,3,no,,0,"5 not EMI's field, by reading",,
+217,master,Maschinenbau Produktion; Produktionstechnik,659,0,0,4,no,,0,"5 not EMI's field, by reading",,
+160,bachelor,elektrotechnik,206; 237; 736,37,29,44,yes,Elektro- und Informationstechnik,0,"6 same subject at OTH, by reading",,
+187,bachelor,Wirtschaftsingenieurwesen Elektrotechnik; Wirtschaftsingenieurwesen/Elektrotechnik; Wirtschaftsingenieurwesen - Elektrotechnik,187,17,14,23,partly,Wirtschaftsingenieurwesen,0,"6 same subject at OTH, by reading",,
+368,bachelor,"Electrical and Electronic Engineering, ISE; Electrical Engineering and Information Technology; Electrical Engineering",380; 411,6,5,7,yes,Elektro- und Informationstechnik,0,"6 same subject at OTH, by reading",,
+522,bachelor,artificial intelligence,522; 793,5,5,6,yes,Künstliche Intelligenz,0,"6 same subject at OTH, by reading",,
+438,bachelor,Mechatronische Systeme; Mechatronische Systementwicklung; Mechatronische und cyberphysische Systeme,438,3,2,3,partly,Mechatronik und digitale Automation,0,"6 same subject at OTH, by reading",,
+187,master,Wirtschaftsingenieurwesen Elektrotechnik; Wirtschaftsingenieurwesen/Elektrotechnik; Wirtschaftsingenieurwesen - Elektrotechnik,187,7,7,9,partly,Wirtschaftsingenieurwesen - Digital Engineering & Management,0,"6 same subject at OTH, by reading",,
+522,master,artificial intelligence,522; 793,6,6,9,yes,Künstliche Intelligenz,0,"6 same subject at OTH, by reading",,
+330,master,intelligenz kuenstliche,330; 460,5,5,6,yes,Künstliche Intelligenz,0,"6 same subject at OTH, by reading",,
+527,bachelor,Quantum Engineering; Quantum Engineering (QE); Quantencomputing,527,1,1,2,partly,,0,7 not full-time at two universities,,
+738,bachelor,Computational Science; Computational Sciences; Computational Sciences - Rechnergestützte Naturwissenschaften,738,0,0,2,partly,,0,7 not full-time at two universities,,
+561,master,Statistik und Data Science; Statistik und Datenanalyse; Statistik,561,1,1,3,partly,,0,7 not full-time at two universities,,
+662,master,Design Management; Designmanagement,662,1,1,2,partly,,0,7 not full-time at two universities,,
+736,master,Elektrotechnik - Erneuerbare Energien und Systemtechnik (dt.-frz. Studiengang); Elektrotechnik (Dualer Studiengang); Elektrotechnik,736,1,1,2,yes,,0,7 not full-time at two universities,,
+757,master,Games Engineering; Informatik - Game Engineering,757,0,0,2,yes,,0,7 not full-time at two universities,,
