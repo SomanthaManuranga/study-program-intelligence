@@ -106,3 +106,53 @@ If a check fails, the difference is explained before step 2. Also reported, with
 **Examples:** an AI reader judged 273 groups by their titles (`docs/funnel_type_coherence.csv`). Shown are the three largest good
 groups and the three largest mixed groups, each with the five titles closest to its centre and the two farthest away. Added are the
 three largest groups of the split check, because they matter for EMI.
+
+## 7. Exact rule of step 2
+
+**Known before this rule was written:** the 1,285 cases, the 66 kinds and their names, and how many cases each earlier filter
+removed. Not known: how many of the 66 kinds two universities offer full-time, and what the readings below find.
+
+**Reused** from the earlier analyses: the computer filters (`data/interim/funnel2_screen.csv`), the joining of groups with the same
+main title (`funnel4_units.csv`), the AI marks of the groups (`docs/funnel_type_coherence.csv`) and the AI marks for EMI's field and
+for the same subject at OTH (`docs/simple_marks.csv`).
+
+A **case** is one group at one level (bachelor or master) that at least two universities offer. A **kind** is one or more cases
+of the same level that are joined because they are the same subject. A case leaves at the first of these points that applies:
+
+| No. | Point | A case or kind leaves if |
+|---|---|---|
+| 1 | Teacher training | at least half of its programmes are for school teachers; a faculty cannot start one alone |
+| 2 | Far from EMI, by computer | its titles and topics are not similar to the module titles of EMI (a generous limit: it kept 95 % of the cases marked as EMI's field) |
+| 3 | Already at OTH, by computer | an OTH programme of this level is in the group or as close to its centre as a typical member; or the case has the same main title as such a case |
+| 4 | Mixed group | an AI reader found that fewer than 80 % of 10 titles are the same kind of programme |
+| - | Joining | the cases that are left are joined to kinds |
+| 5 | Not EMI's field, by reading | the AI mark is "no" (EMI's field: electrical engineering, computing, media technology and media design) |
+| 6 | Same subject at OTH, by reading | an OTH programme of the same level has the same subject |
+| 7 | Not full-time | fewer than two universities offer it full-time at this level |
+
+Points 1 to 6 are the earlier ones. **Two changes:** the old filter "student numbers fall by more than 3 % a year" is gone, because
+trends are left out. Point 7 is new, because the question is about full-time programmes and the cases were counted with all
+study forms.
+
+**Checks**
+
+| No. | Check | Target |
+|---|---|---|
+| A | The cases are counted again from the programme file | 1,285 |
+| B | Every case leaves at one point or belongs to one kind | the numbers add up |
+| C | The list without the old trend filter is the same as with it | no difference |
+| D | No OTH programme of the same level is in a group of a kind that is left | 0 |
+
+**Readings by AI (Claude).** They are not blind, because the kinds and earlier results are known. They report; they do not
+change the list. If one finds an error, Soma decides.
+
+| No. | What is read | Question |
+|---|---|---|
+| R1 | all titles of the full-time programmes of every kind that is left | do at least 80 % of the programmes belong to the kind? |
+| R2 | all programmes of OTH, next to the list | does OTH already offer the same subject at this level? |
+| R3 | the mixed groups that left at point 4 | is there a subject in EMI's field, offered full-time by at least two universities, that is missing in the list and not at OTH? |
+| R4 | the cases that left only at point 2 and have a word of EMI's field in their main title | the same question |
+| R5 | programmes with the same main title as a kind that is left, but in another group | how many are there, and where? Informatik is shown apart |
+
+Words for R4: informati, computer, software, data, daten, cyber, elektro, electr, medien, media, robot, automati, mechatron,
+intelligen, digital.
