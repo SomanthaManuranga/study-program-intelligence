@@ -317,20 +317,20 @@ sources:
     access: public PDFs via joint/fetch.py; manifest docs/joint_refs_manifest.json
     status: downloaded
 
-  # Read for the programme steps (programme_steps/STEP3.md, "Masters"); not used in the calculation so far.
+  # Used for the masters in the programme steps (programme_steps/RULES.md, section 11).
   - id: by_pruefungen_hochschulen_2024
     owner: Bayerisches Landesamt für Statistik
     url: https://statistik.bayern.de/mam/produkte/veroffentlichungen/statistische_berichte/b3320c_202400.pdf
-    table: "Prüfungen an den Hochschulen in Bayern im Prüfungsjahr 2024 (B III 3-2 j 2024): Tabelle 3 (final exams by subject group, degree and nationality)"
-    use: share of master exams in the final exams of Germans, by subject group
+    table: "Prüfungen an den Hochschulen in Bayern im Prüfungsjahr 2024 (B III 3-2 j 2024): Tabelle 3 (final exams by subject group, degree and nationality), Tabelle 5 (final exams by subject)"
+    use: Germans who start a master for every German final exam, by official subject (programme_steps/step3_exams_subjects.csv, step3_exams_groups.csv)
     access: public PDF, read once; the host has no robots.txt (404)
-    status: read, numbers in docs/decision_log.md
+    status: used in programme_steps/step3.py
 
   - id: wissenschaft_weltoffen_2026
     owner: DAAD and DZHW
     url: https://www.pedocs.de/volltexte/2026/37081/pdf/Netz_et_al_2026_Wissenschaft_weltoffen_2026.pdf
     table: "figure B2.4 (international beginners by degree, study year 2024) and page 52 (people who stop a master)"
-    use: check of the international number of bachelors and masters; Germans who stop a master
+    use: Germans who stop a master (7 of 100); check of the international number of bachelors and masters
     licence: CC BY-SA 4.0
     access: public PDF, read once; robots.txt allows /volltexte/
-    status: read, numbers in docs/decision_log.md
+    status: used in programme_steps/step3.py
