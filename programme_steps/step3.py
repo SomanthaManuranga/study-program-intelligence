@@ -19,7 +19,7 @@ from programme_decision.students import CAMPUS, International
 from study_program_intelligence.analysis.demand_split import load as statistics
 from study_program_intelligence.analysis.funnel_capture import NEW_SITE, ORIGINS, TRANSITION, anchor_of, huff, pool_tables, sites_of
 from study_program_intelligence.analysis.funnel_common import config
-from study_program_intelligence.analysis.funnel_units import load_step2, pool_weights
+from study_program_intelligence.analysis.funnel_units import load_step2, map_label, pool_weights
 from study_program_intelligence.analysis.options import origins
 
 from .step1 import HERE, RES
@@ -28,6 +28,7 @@ LIMIT, WORDS = 20.0, ((25.0, "clearly above"), (20.0, "just above"), (16.0, "jus
 JOINED = {(160, "master"): [160, 226]}                                    # two kinds of step 2 that are one subject
 ADDED = {1001: ("yes", r"^(?:technische informatik|computer engineering)\b|(?:/|fachrichtung )technische informatik"),
          1002: ("partly", r"\bbioinformati"), 1003: ("partly", r"kommunikationsdesign|visuelle kommunikation|communication design")}      # AI mark for EMI's field, title rule
+MAIN_SUBJECT = 0.5                                                         # extra test: a subject that half of a kind's programmes have
 TOO_HIGH = 1.6                                                             # German numbers against OTH's official average, earlier check H2
 
 
@@ -40,6 +41,7 @@ class Count:
         self.table = pool_tables(self.d, self.inter.smap, statistics(), TRANSITION)
         self.pools = {lv: origins(o) for lv, o in ORIGINS.items()}
         self.w = config()["capture"]["w_substitute"]["central"]
+        self.subjects = self.d["subjects"].astype(str).map(lambda s: {self.inter.smap[map_label(x)] for x in s.split("; ")})
 
     def titled(self, pattern: str) -> np.ndarray:
         """Master programmes by title, without teacher training."""
@@ -47,7 +49,9 @@ class Count:
         teacher = d["title"].str.contains("Lehramt|Master of Education", case=False)
         return (d["level"].eq("master") & d["clean_title"].str.lower().str.contains(pattern, regex=True) & ~teacher).to_numpy()
 
-    def of(self, level: str, groups: list[int], members: np.ndarray | None = None) -> dict:
+    def of(self, level: str, groups: list[int], members: np.ndarray | None = None, version: str = "step 3") -> dict:
+        """The numbers of one kind. version: "step 3" counts the closest OTH programme; "A", "B" and "C" are the extra test
+        with all related OTH programmes (RULES.md, section 9)."""
         d, at = self.d, self.d["level"].eq(level).to_numpy()
         if members is None:
             members, centre, radius = d["assigned_type"].isin(groups).to_numpy() & at, self.cent[groups], self.t["radius_90"].to_numpy()[groups]
@@ -61,9 +65,21 @@ class Count:
         there = np.where(oth & at)[0]                                       # the closest OTH programme of this level
         near = np.zeros(len(d), bool)
         near[there[np.argmin(dist[there].min(axis=1))]] = True
-        comp, site = sites_of(d, similar), sites_of(d, near)
-        is_oth = np.r_[np.zeros(len(comp), bool), np.ones(len(site), bool)]
-        h = huff(self.pools[level], np.r_[comp["lat"], site["lat"]], np.r_[comp["lon"], site["lon"]], np.where(is_oth, self.w, 1.0), is_oth, np.zeros(len(is_oth), bool), NEW_SITE[level])
+        comp, related, others = sites_of(d, similar), near, []
+        if version != "step 3":
+            share = self.subjects[members].explode().value_counts() / members.sum()
+            main = set(share.index[share >= MAIN_SUBJECT])
+            same = self.subjects.map(lambda s: bool(s & main)).to_numpy() & at
+            related = near | (oth & same)
+            if version == "C":                                              # related programmes of the others, at places not counted yet
+                o = sites_of(d, same & ~oth & ~similar & ~d["distance_only"].to_numpy(bool))
+                known = set(zip(comp["institution"], comp["city"]))
+                others = [o[[x not in known for x in zip(o["institution"], o["city"])]]]
+        site = d.loc[related & d["lat"].notna().to_numpy(), ["lat", "lon"]] if version == "B" else sites_of(d, related)
+        places = pd.concat([x[["lat", "lon"]] for x in (comp, *others, site)])
+        is_oth = np.arange(len(places)) >= len(places) - len(site)
+        pull = np.where(np.arange(len(places)) < len(comp), 1.0, self.w)
+        h = huff(self.pools[level], places["lat"].to_numpy(), places["lon"].to_numpy(), pull, is_oth, np.zeros(len(is_oth), bool), NEW_SITE[level])
         bav = comp["state"].eq("Bayern").to_numpy()
         place = h["new"] / h["sites"][:len(comp)][bav].mean() if bav.any() else 1.0
         w = pool_weights(d[members], self.inter.smap)
@@ -73,7 +89,7 @@ class Count:
         return {"full-time programmes": len(f), "universities, full-time": f["institution"].nunique(), "OTH programmes in it": int((members & oth).sum()), "German per Bavarian programme": a["anchor"], "place factor": place,
                 "international per programme": abroad, "from the closest OTH programme %": 100 * h["a"], "closest OTH programme by text": d.loc[near, "title"].iloc[0],
                 "German new to OTH": a["anchor"] * place * keep, "international new to OTH": abroad * keep, "students new to OTH": (a["anchor"] * place + abroad) * keep,
-                "thin data": bool(a["offers"] < 2 or bav.sum() <= 1)}
+                "thin data": bool(a["offers"] < 2 or bav.sum() <= 1)} | ({} if version == "step 3" else {"related": "; ".join(d.loc[related, "title"] + " (" + d.loc[related, "city"].str.split(r"[ ,]", regex=True).str[0] + ")")})
 
 
 def the_list() -> pd.DataFrame:

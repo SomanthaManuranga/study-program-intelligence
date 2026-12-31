@@ -233,3 +233,38 @@ programmes in its subjects, or at most one Bavarian place with a similar program
 | E | Realistic size: our median for a kind that stays against OTH's official average per programme in Amberg | within a factor of 2, German and international |
 
 **Also reported:** how many kinds would stay if the German numbers were 1.6 times too high, which is what the earlier check found.
+
+## 9. Extra test of step 3: all related OTH programmes
+
+**Why:** step 3 counts only the **one** closest OTH programme as a source of students who would come to OTH anyway. OTH can have several
+related programmes. Soma asked for a test with all of them, for all 62 kinds.
+
+**Known before this rule was written:** Informatik BA, tried by hand with four related OTH programmes picked by reading, falls from 23.6 to
+19.4 (one place per city) or 17.2 (each programme counted on its own). This is why the test is made. For the other 61 kinds only the list of
+related programmes was seen, no student number.
+
+**Related** is an OTH programme of the same level that
+
+- is the closest one by its text (as in step 3), or
+- has a main subject of the kind. A main subject is an official subject of the study catalogue that at least half of the kind's
+  programmes have.
+
+The rule is the same for all kinds. Nothing is picked by hand.
+
+**Three versions.** The rest of the calculation is the one of section 8.
+
+| Version | What counts |
+|---|---|
+| A (main) | all related OTH programmes, as one place per city with half the pull. Other universities are also counted once per city |
+| B (strictest) | every related OTH programme on its own with half the pull |
+| C (both sides) | as A, and the related programmes of the other universities also count, once per university and city with half the pull. In A and B only OTH's related programmes count, which is stricter for OTH than for the others |
+
+**What happens with the result:** the rule of step 3 and the list of kinds that stay are not changed by this test. A kind that stays in step 3
+and falls below 20.0 in version A gets the flag "below 20 with all related OTH programmes". Soma then decides if version A becomes the rule. If
+so, it becomes the rule for all 62 kinds.
+
+| No. | Check | Target |
+|---|---|---|
+| A | With only the closest programme the code gives the numbers of step 3 | difference at most 0.001 students, 62 of 62 |
+| B | Version A is never higher than step 3, and version B never higher than version A | 62 of 62 |
+| C | Every kind has at least one related OTH programme, and the closest one is among them | 62 of 62 |
