@@ -111,10 +111,11 @@ Two things are different for a master.
 The official number of beginners counts a person only once in life. A German who starts a master was counted years before, so another number is needed. Example Informatik
 MA: 3,246 final exams, half of them is 1,623, spread over 69 master programmes = 23.5.
 
-**The 50 is our own choice, and it is probably too high.** The table counts all final exams, so also people who have just finished a master or a doctorate. The Bavarian
-statistics office has numbers for the technical subjects with Informatik (winter 2024/25, table 2.2): 8,780 people started a master, and 5,748 of them had studied in Germany before. Even
-if all of these were German, this is only about 33 for every 100 final exams (17,221 in 2025). Our estimate is 27. These are numbers of a winter semester only, like the numbers of the bachelors.
-With 30 instead of 50, 20 programmes stay, and six masters leave: Wirtschaftsinformatik MA, Business Analytics & Data Science MA, Medienmanagement MA, Business Analytics & AI MA, Computational Science MA, Visual Computing MA. **Open: Soma decides if this is corrected before step 4.**
+**The 50 is our own choice, and it is too high.** The table counts all final exams, so also people who have just finished a master or a doctorate. The Bavarian statistics office shows
+what these exams are (exam year 2024, Germans only). Of 100 final exams in the technical subjects with Informatik, 58 are bachelor exams, 37 are master exams and 5 are others. About 7 % stop a
+master before the end, so about **40** people start one. Other subjects have fewer master exams: 29 of 100 in business, law and social sciences, 31 in mathematics and science, 12 in art and
+design. Sources: exams in Bavaria 2024 (B3320C 202400, table 3); people who stop: Wissenschaft weltoffen 2026, page 52.
+With 40 instead of 50 for every master, 23 programmes stay, and three masters leave: Medienmanagement MA, Business Analytics & Data Science MA, Computational Science MA. **Open: Soma decides if this is corrected before step 4.**
 
 ## The 26 programmes that stay
 
@@ -208,7 +209,7 @@ One assumption is changed at a time. The list above does not change. The rule gi
 | Shortest distance | 5 km | **our own choice**: inside a town the distance does not matter | 2 km | 25 | 26.6 | 13.5 |
 | | | | 10 km | 33 | 27.7 | 21.5 |
 | Region of the German students | Bavaria | about 86 % of OTH's German students come from Bavaria | Germany | 17 | 27.7 | 17.6 |
-| German students of a master | 50 per 100 final exams | **our own choice, and probably too high** (see "Masters") | 30 | 20 | 26.9 | 17.2 |
+| German students of a master | 50 per 100 final exams | **our own choice, and too high** (see "Masters") | 30 | 20 | 26.9 | 17.2 |
 | | | | 70 | 38 | 26.9 | 17.2 |
 | International students | as at the campus Amberg | Destatis, table 21311-0002 | as in Germany on average | 40 | 30.4 | 20.7 |
 | German numbers | as calculated | a check says that they are probably too high (see "How sure are we?") | 1.6 times lower | 9 | 18.8 | 12.8 |

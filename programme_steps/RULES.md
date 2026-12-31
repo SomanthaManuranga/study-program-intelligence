@@ -343,7 +343,8 @@ not change the list.
 ### Added after the run: one open point (the calculation was not changed)
 
 Section 8 says for a master: half of the German graduates of the subject, because every second one goes on to a master. This was not exact. The
-official table counts **all** final exams, also those of people who have just finished a master or a doctorate. Official Bavarian numbers point to about 30
-people for every 100 final exams, not 50 (STEP3.md, "Masters"). With 30, six masters more would leave.
+official table counts **all** final exams, also those of people who have just finished a master or a doctorate. Official Bavarian numbers point to about 40
+people for every 100 final exams in the technical subjects, not 50, and to fewer in business, science and design (STEP3.md, "Masters"). With 40 for every
+master, three masters more would leave. (Corrected: the first version of this note said about 30; the reason is in the decision log.)
 
 Soma decides before step 4 if this is corrected. If yes, the new rule is written and committed before the new run.
