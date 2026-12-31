@@ -1,26 +1,29 @@
-"""Step 3: students new to OTH today, for the 62 kinds (programme_steps/RULES.md, section 8).
+"""Step 3: students new to OTH today, for the 62 kinds (programme_steps/RULES.md, sections 8 and 10).
 
     python -m programme_steps.step3        # from the repository root; needs the project's data/ folder
 
-One function counts every kind, so the added and the joined kinds are treated like the others. The 58 unchanged kinds are
-compared with the numbers of the earlier version. Outputs in programme_steps/results/: step3.json, step3_kinds.csv.
+One function counts every kind, so the added and the joined kinds are treated like the others. All assumptions stand in
+`Setting`; step3_whatif.py changes them one at a time. The results of the first run and of the extra test (RULES.md,
+section 9) are kept in results/step3_first_run/. Outputs in programme_steps/results/: step3.json, step3_kinds.csv.
 """
 
 from __future__ import annotations
 
 import json
 import warnings
+from dataclasses import dataclass, replace
 
 import numpy as np
 import pandas as pd
 
 from programme_decision.health import FIRST_YEARS, YEAR
 from programme_decision.students import CAMPUS, International
+from study_program_intelligence.analysis.catchment import haversine
 from study_program_intelligence.analysis.demand_split import load as statistics
-from study_program_intelligence.analysis.funnel_capture import NEW_SITE, ORIGINS, TRANSITION, anchor_of, huff, pool_tables, sites_of
+from study_program_intelligence.analysis.funnel_capture import BETA, ORIGINS, TRANSITION, anchor_of, huff, pool_tables, sites_of
 from study_program_intelligence.analysis.funnel_common import config
 from study_program_intelligence.analysis.funnel_units import load_step2, map_label, pool_weights
-from study_program_intelligence.analysis.options import origins
+from study_program_intelligence.analysis.options import AMBERG, WEIDEN, origins
 
 from .step1 import HERE, RES
 
@@ -28,8 +31,50 @@ LIMIT, WORDS = 20.0, ((25.0, "clearly above"), (20.0, "just above"), (16.0, "jus
 JOINED = {(160, "master"): [160, 226]}                                    # two kinds of step 2 that are one subject
 ADDED = {1001: ("yes", r"^(?:technische informatik|computer engineering)\b|(?:/|fachrichtung )technische informatik"),
          1002: ("partly", r"\bbioinformati"), 1003: ("partly", r"kommunikationsdesign|visuelle kommunikation|communication design")}      # AI mark for EMI's field, title rule
-MAIN_SUBJECT = 0.5                                                         # extra test: a subject that half of a kind's programmes have
+MAIN_SUBJECT = 0.5                                                         # a subject that at least half of a kind's programmes have
 TOO_HIGH = 1.6                                                             # German numbers against OTH's official average, earlier check H2
+FIRST = RES / "step3_first_run"
+
+
+@dataclass(frozen=True)
+class Setting:
+    """The assumptions of the calculation. The defaults are the rule of RULES.md, section 10."""
+
+    weiden: bool = False          # True: a new bachelor is in Amberg or Weiden, whichever is nearer
+    oth: str = "related"          # OTH programmes that count: "related" (one place per city), "closest", "each" (each on its own), "both sides" (related ones of other universities too)
+    pull: float = 0.5             # pull of a related programme; the new programme and a similar programme have 1
+    strength: float = 1.6         # strength of the distance: twice as far = about a third of the pull
+    shortest: float = 5.0         # km; nobody is nearer than this
+    region: str = "BY"            # German students of Bavaria ("BY") or Germany ("DE")
+    to_master: float = 0.5        # German graduates who start a master
+    campus: bool = True           # international students as at the campus Amberg; False: as in Germany on average
+
+
+RULE, FIRST_RUN = Setting(), Setting(weiden=True, oth="closest")
+
+
+def distance_model(people: pd.DataFrame, places: np.ndarray, pull: np.ndarray, is_oth: np.ndarray, new: list[tuple[float, float]], strength: float, shortest: float) -> dict:
+    """Who would choose the new programme? The young people of every district are shared among all places by
+    pull / distance ** strength (Huff model). people: number ("mass") and position of every district; for a master the
+    students at every university of applied sciences. places: lat and lon of the existing programmes. The new programme has
+    the pull 1. Without it, its students would be shared among the other places in the same way."""
+    number = people["mass"].to_numpy(float)
+
+    def reach(where: np.ndarray) -> np.ndarray:
+        km = haversine(people["lat"].to_numpy()[:, None], people["lon"].to_numpy()[:, None], where[:, 0], where[:, 1])
+        return np.maximum(km, shortest) ** -strength
+
+    others, own = reach(places) * pull, reach(np.array(new)).max(axis=1)
+    everything = others.sum(axis=1) + own
+    chosen = number * own / everything                                      # of every district: how many choose the new programme
+    at_oth = others[:, is_oth].sum(axis=1) / others.sum(axis=1)             # the part of them that would be at OTH without it
+    return {"new": float(chosen.sum()), "places": (number[:, None] * others / everything[:, None]).sum(axis=0), "from OTH": float((chosen * at_oth).sum() / chosen.sum()), "districts": chosen}
+
+
+def old_model(people, places, pull, is_oth, new, strength, shortest) -> dict:
+    """The same with the function of the earlier analyses (shortest distance fixed at 5 km), for check B."""
+    h = huff(people, places[:, 0], places[:, 1], pull, is_oth, np.zeros(len(pull), bool), new, beta=strength)
+    return {"new": h["new"], "places": h["sites"], "from OTH": h["a"]}
 
 
 class Count:
@@ -39,9 +84,9 @@ class Count:
         self.d, self.t, self.emb, self.cent = load_step2()
         self.inter = International()
         self.table = pool_tables(self.d, self.inter.smap, statistics(), TRANSITION)
-        self.pools = {lv: origins(o) for lv, o in ORIGINS.items()}
-        self.w = config()["capture"]["w_substitute"]["central"]
+        self.people = {lv: origins(o) for lv, o in ORIGINS.items()}
         self.subjects = self.d["subjects"].astype(str).map(lambda s: {self.inter.smap[map_label(x)] for x in s.split("; ")})
+        assert (config()["capture"]["w_substitute"]["central"], BETA, TRANSITION) == (RULE.pull, RULE.strength, RULE.to_master)
 
     def titled(self, pattern: str) -> np.ndarray:
         """Master programmes by title, without teacher training."""
@@ -49,9 +94,13 @@ class Count:
         teacher = d["title"].str.contains("Lehramt|Master of Education", case=False)
         return (d["level"].eq("master") & d["clean_title"].str.lower().str.contains(pattern, regex=True) & ~teacher).to_numpy()
 
-    def of(self, level: str, groups: list[int], members: np.ndarray | None = None, version: str = "step 3") -> dict:
-        """The numbers of one kind. version: "step 3" counts the closest OTH programme; "A", "B" and "C" are the extra test
-        with all related OTH programmes (RULES.md, section 9)."""
+    def kind(self, r: dict, s: Setting = RULE, model=distance_model) -> dict:
+        """The numbers of one row of the_list()."""
+        if r["kind"] in ADDED:
+            return self.of(r["level"], [], self.titled(ADDED[r["kind"]][1]), s, model)
+        return self.of(r["level"], [int(g) for g in r["groups"].split("; ")], None, s, model)
+
+    def of(self, level: str, groups: list[int], members: np.ndarray | None, s: Setting, model) -> dict:
         d, at = self.d, self.d["level"].eq(level).to_numpy()
         if members is None:
             members, centre, radius = d["assigned_type"].isin(groups).to_numpy() & at, self.cent[groups], self.t["radius_90"].to_numpy()[groups]
@@ -60,36 +109,41 @@ class Count:
             centre = own.mean(axis=0, keepdims=True)
             centre = centre / np.linalg.norm(centre)
             radius = np.array([np.percentile(1 - own @ centre[0], 90)])
-        dist, oth = 1 - self.emb @ centre.T, d["is_oth"].to_numpy(bool)
-        similar = ~oth & ~d["distance_only"].to_numpy(bool) & at & (members | (dist <= radius[None, :]).any(axis=1))
-        there = np.where(oth & at)[0]                                       # the closest OTH programme of this level
-        near = np.zeros(len(d), bool)
-        near[there[np.argmin(dist[there].min(axis=1))]] = True
-        comp, related, others = sites_of(d, similar), near, []
-        if version != "step 3":
-            share = self.subjects[members].explode().value_counts() / members.sum()
-            main = set(share.index[share >= MAIN_SUBJECT])
-            same = self.subjects.map(lambda s: bool(s & main)).to_numpy() & at
-            related = near | (oth & same)
-            if version == "C":                                              # related programmes of the others, at places not counted yet
-                o = sites_of(d, same & ~oth & ~similar & ~d["distance_only"].to_numpy(bool))
-                known = set(zip(comp["institution"], comp["city"]))
-                others = [o[np.array([x not in known for x in zip(o["institution"], o["city"])], dtype=bool)]]
-        site = d.loc[related & d["lat"].notna().to_numpy(), ["lat", "lon"]] if version == "B" else sites_of(d, related)
-        places = pd.concat([x[["lat", "lon"]] for x in (comp, *others, site)])
-        is_oth = np.arange(len(places)) >= len(places) - len(site)
-        pull = np.where(np.arange(len(places)) < len(comp), 1.0, self.w)
-        h = huff(self.pools[level], places["lat"].to_numpy(), places["lon"].to_numpy(), pull, is_oth, np.zeros(len(is_oth), bool), NEW_SITE[level])
+        dist, oth, taught = 1 - self.emb @ centre.T, d["is_oth"].to_numpy(bool), ~d["distance_only"].to_numpy(bool)
+        similar = ~oth & taught & at & (members | (dist <= radius[None, :]).any(axis=1))
+
+        # the OTH programmes of this level that count: the closest by text, and those with a main subject of the kind
+        there = np.where(oth & at)[0]
+        closest = np.zeros(len(d), bool)
+        closest[there[np.argmin(dist[there].min(axis=1))]] = True
+        share = self.subjects[members].explode().value_counts() / members.sum()
+        main = set(share.index[share >= MAIN_SUBJECT])
+        same = self.subjects.map(lambda x: bool(x & main)).to_numpy() & at
+        count = closest if s.oth == "closest" else closest | (oth & same)
+
+        comp, others = sites_of(d, similar), []
+        if s.oth == "both sides":                                          # related programmes of the others, at places not counted yet
+            o, known = sites_of(d, same & ~oth & ~similar & taught), set(zip(comp["institution"], comp["city"]))
+            others = [o[np.array([x not in known for x in zip(o["institution"], o["city"])], dtype=bool)]]
+        site = d.loc[count & d["lat"].notna().to_numpy(), ["lat", "lon"]] if s.oth == "each" else sites_of(d, count)
+        places = pd.concat([x[["lat", "lon"]] for x in (comp, *others, site)]).to_numpy(float)
+        n = np.arange(len(places))
+        m = model(self.people[level], places, np.where(n < len(comp), 1.0, s.pull), n >= len(places) - len(site), [AMBERG, WEIDEN] if s.weiden and level == "bachelor" else [AMBERG], s.strength, s.shortest)
+
         bav = comp["state"].eq("Bayern").to_numpy()
-        place = h["new"] / h["sites"][:len(comp)][bav].mean() if bav.any() else 1.0
+        average = float(m["places"][:len(comp)][bav].mean()) if bav.any() else np.nan
+        place = m["new"] / average if bav.any() else 1.0                    # nothing to compare with in Bavaria: an average place
         w = pool_weights(d[members], self.inter.smap)
-        a, i = anchor_of(w, self.table, level), self.inter.of(w)
-        keep, abroad = 1 - h["a"], i["per programme in Germany"] * self.inter.attraction["Amberg"]
-        f = d[members & d["full_time"].to_numpy(bool)]
-        return {"full-time programmes": len(f), "universities, full-time": f["institution"].nunique(), "OTH programmes in it": int((members & oth).sum()), "German per Bavarian programme": a["anchor"], "place factor": place,
-                "international per programme": abroad, "from the closest OTH programme %": 100 * h["a"], "closest OTH programme by text": d.loc[near, "title"].iloc[0],
-                "German new to OTH": a["anchor"] * place * keep, "international new to OTH": abroad * keep, "students new to OTH": (a["anchor"] * place + abroad) * keep,
-                "thin data": bool(a["offers"] < 2 or bav.sum() <= 1)} | ({} if version == "step 3" else {"related": "; ".join(d.loc[related, "title"] + " (" + d.loc[related, "city"].str.split(r"[ ,]", regex=True).str[0] + ")")})
+        a = anchor_of(w, {(level, "BY"): self.table[(level, s.region)], (level, "DE"): self.table[(level, "DE")]}, level)
+        german = a["anchor"] * (s.to_master / TRANSITION if level == "master" else 1.0)
+        abroad = self.inter.of(w)["per programme in Germany"] * (self.inter.attraction["Amberg"] if s.campus else 1.0)
+        keep, f = 1 - m["from OTH"], d[members & d["full_time"].to_numpy(bool)]
+        return {"full-time programmes": len(f), "universities, full-time": f["institution"].nunique(), "OTH programmes in it": int((members & oth).sum()), "German per Bavarian programme": german,
+                "similar places in Germany": len(comp), "similar places in Bavaria": int(bav.sum()), "young people for OTH": m["new"], "young people for an average similar place": average, "place factor": place,
+                "international per programme": abroad, "would come to OTH anyway %": 100 * m["from OTH"], "closest OTH programme by text": d.loc[closest, "title"].iloc[0],
+                "related OTH programmes": "; ".join(d.loc[count, "title"] + " (" + d.loc[count, "city"].str.split(r"[ ,]", regex=True).str[0] + ")"),
+                "German new to OTH": german * place * keep, "international new to OTH": abroad * keep, "students new to OTH": (german * place + abroad) * keep,
+                "thin data": bool(a["offers"] < 2 or bav.sum() <= 1), "districts": m.get("districts")}
 
 
 def the_list() -> pd.DataFrame:
@@ -120,27 +174,34 @@ def official() -> dict:
 def main() -> None:
     warnings.simplefilter("ignore")
     c, k = Count(), the_list()
-    n = pd.DataFrame([c.of(r["level"], [int(g) for g in r["groups"].split("; ")] if r["groups"] else [], c.titled(ADDED[r["kind"]][1]) if r["kind"] in ADDED else None) for r in k.to_dict("records")])
-    k = pd.concat([k, n], axis=1)
-    s = k["students new to OTH"]
-    k["size"] = [next(word for low, word in WORDS if x >= low) for x in s]
-    k["stays"] = s >= LIMIT
-    old = pd.read_csv(HERE.parent / "programme_decision" / "results" / "ranking.csv").set_index(["candidate", "level"])["students 2024"]
-    same = k[k["change"] == ""]
-    gap = max(abs(x - old[(kd, lv)]) for x, kd, lv in zip(same["students new to OTH"], same["kind"], same["level"]))
-    o, stay = official(), k[k["stays"]]
+    rows = k.to_dict("records")
+    k = pd.concat([k, pd.DataFrame([c.kind(r) for r in rows]).drop(columns="districts")], axis=1)
+    total = k["students new to OTH"]
+    number = lambda s, model=distance_model: np.array([c.kind(r, s, model)["students new to OTH"] for r in rows])
+    old = k[["kind", "level"]].merge(pd.read_csv(FIRST / "step3_related.csv"), on=["kind", "level"], how="left", validate="1:1")
+    before = {"closest": "step 3", "related": "A related, one place per city", "each": "B related, each on its own", "both sides": "C related, both sides"}
+    gap_a = max(float(np.abs(number(replace(FIRST_RUN, oth=o)) - old[col].to_numpy()).max()) for o, col in before.items())
+    gap_b = float(np.abs(number(RULE, old_model) - total).max())
+    ma = k["level"].eq("master").to_numpy()
+    gap_c = float(np.abs(total - old[before["related"]])[ma].max())
+
+    k["first run"] = old["step 3"]
+    k["size"] = [next(word for low, word in WORDS if x >= low) for x in total]
+    k["stays"] = total >= LIMIT
+    o, stay, was = official(), k[k["stays"]], k["first run"] >= LIMIT
     at = c.d["is_oth"] & c.d["city"].eq(CAMPUS["Amberg"][1])
-    ba, part = stay[stay["level"] == "bachelor"], 1 - stay["from the closest OTH programme %"] / 100
+    ba, part = stay[stay["level"] == "bachelor"], 1 - stay["would come to OTH anyway %"] / 100
     size = {"German per bachelor programme, OTH": o["Deutsche"] / int((at & c.d["level"].eq("bachelor")).sum()), "German per bachelor programme, ours": float((ba["German new to OTH"] / part[ba.index]).median()),
             "international per programme, OTH": o["Ausländer"] / int(at.sum()), "international per programme, ours": float((stay["international new to OTH"] / part).median())}
     size |= {"German, factor": size["German per bachelor programme, ours"] / size["German per bachelor programme, OTH"], "international, factor": size["international per programme, ours"] / size["international per programme, OTH"]}
     lower = k["German new to OTH"] / TOO_HIGH + k["international new to OTH"]
-    checks = {"A same numbers as the earlier version": len(same) == 58 and gap <= 0.05, "B German and international above 0": bool((k[["German new to OTH", "international new to OTH"]] > 0).all().all()),
-              "C the numbers add up": len(k) == 62 and int(k["stays"].sum() + (~k["stays"]).sum()) == 62, "D no OTH programme in a changed kind": int(k.loc[k["change"] != "", "OTH programmes in it"].sum()) == 0,
-              "E realistic size": max(max(size[x], 1 / size[x]) for x in ("German, factor", "international, factor")) <= 2}
+    checks = {"A the settings of the first run give its numbers": gap_a <= 0.001, "B the old function gives the same numbers": gap_b <= 0.001, "C masters as in version A": gap_c <= 0.001 and int(ma.sum()) == 37,
+              "D numbers above 0 and they add up": bool((k[["German new to OTH", "international new to OTH"]] > 0).all().all()) and len(k) == 62 == int(k["stays"].sum() + (~k["stays"]).sum()),
+              "E realistic size": max(max(size[x], 1 / size[x]) for x in ("German, factor", "international, factor")) <= 2, "F no OTH programme in a changed kind": int(k.loc[k["change"] != "", "OTH programmes in it"].sum()) == 0}
     out = {"kinds": len(k), "stay": int(k["stays"].sum()), "leave": int((~k["stays"]).sum()), "stay by level": stay["level"].value_counts().to_dict(), "size": {w: int((k["size"] == w).sum()) for _, w in WORDS},
+           "stay in the first run": int(was.sum()), "leave since the first run": k.loc[was & ~k["stays"], "name"].tolist(), "stay since the first run": k.loc[~was & k["stays"], "name"].tolist(),
            "stay and mixed": int(stay["mixed"].sum()), "stay and close to an OTH programme": int(stay["close to OTH programme (AI reading)"].ne("").sum()), "stay with thin data": int(stay["thin data"].sum()),
-           "campus factor for international students": c.inter.attraction["Amberg"], "largest difference to the earlier version": round(gap, 4), "size check": {a: round(b, 2) for a, b in size.items()},
+           "campus factor for international students": c.inter.attraction["Amberg"], "largest differences in the checks A, B, C": [round(x, 5) for x in (gap_a, gap_b, gap_c)], "size check": {a: round(b, 2) for a, b in size.items()},
            f"stay if the German numbers are {TOO_HIGH} times too high": int((lower >= LIMIT).sum()), "these": k.loc[lower >= LIMIT, "name"].tolist(), "checks": {a: bool(b) for a, b in checks.items()}}
     num = k.select_dtypes("float").columns
     k[num] = k[num].round(3)
