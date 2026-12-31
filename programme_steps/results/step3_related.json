@@ -1,0 +1,47 @@
+{
+ "kinds": 62,
+ "stay in step 3": 31,
+ "stay in A": 27,
+ "stay in B": 18,
+ "stay in C": 31,
+ "fall below 20 in A": [
+  "Informatik BA",
+  "Data Science BA",
+  "Computational Engineering BA",
+  "Smart Systems BA"
+ ],
+ "fall below 20 in B": [
+  "Informatik BA",
+  "Data Science BA",
+  "Robotik und Automatisierung BA",
+  "Computational Engineering BA",
+  "Elektromobilität BA",
+  "Embedded Systems BA",
+  "Elektromobilität und autonomes Fahren BA",
+  "Smart Systems BA",
+  "Systems Engineering BA",
+  "Games Engineering BA",
+  "Business Analytics & Data Science MA",
+  "Computational Science MA",
+  "Visual Computing MA"
+ ],
+ "fall below 20 in C": [
+  "Data Science BA",
+  "Business Analytics & Data Science MA",
+  "Computational Science MA",
+  "Visual Computing MA"
+ ],
+ "new above 20 in C": [
+  "Umweltinformatik BA",
+  "Advanced Information Technology MA",
+  "Animation and Game MA",
+  "Smart Systems MA"
+ ],
+ "kinds with the same number in A": 50,
+ "largest difference to step 3": 0.00049,
+ "checks": {
+  "A the code gives the numbers of step 3": true,
+  "B never higher": true,
+  "C the closest programme is among the related": true
+ }
+}

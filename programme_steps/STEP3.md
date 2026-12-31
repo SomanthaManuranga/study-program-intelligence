@@ -117,6 +117,50 @@ The numbers are not exact enough to say that they are really different from 20.
 - **Full-time is not separated** in the official tables. Students and programmes are counted with all study forms.
 - For a master, the German number is an assumption (half of the graduates of the subject).
 
+## Extra test: all related OTH programmes
+
+Rule: [RULES.md](RULES.md), section 9, committed before the run. Code: `python -m programme_steps.step3_related`. All numbers:
+[results/step3_related.csv](results/step3_related.csv).
+
+Step 3 counts only the closest OTH programme as a source of students who would come to OTH anyway. This test counts all related ones.
+The list of step 3 is not changed by it.
+
+| Version | What counts | Kinds with at least 20 |
+|---|---|---|
+| Step 3 | the closest OTH programme | 31 |
+| A (main) | all related OTH programmes, one place per city | 27 |
+| B (strictest) | every related OTH programme on its own | 18 |
+| C (both sides) | as A, and the related programmes of the other universities too | 31, but not the same ones: 4 fall below 20 and 4 rise above it |
+
+In version A 50 of the 62 kinds keep their number. These 12 change:
+
+| Kind | Step 3 | A | B | C | In version A |
+|---|---|---|---|---|---|
+| Online-Medien BA | 40.0 | 33.7 | 26.8 | 40.8 | stays |
+| IT-Sicherheit BA | 31.8 | 27.4 | 25.0 | 28.1 | stays |
+| Elektromobilität und autonomes Fahren BA | 30.3 | 25.9 | 18.8 | 26.1 | stays |
+| Games Engineering BA | 30.1 | 21.7 | 13.1 | 26.7 | stays |
+| Systems Engineering BA | 30.0 | 23.8 | 12.2 | 28.9 | stays |
+| Business Analytics & AI MA | 28.7 | 25.0 | 25.0 | 24.7 | stays |
+| Embedded Systems BA | 27.9 | 22.8 | 12.9 | 33.9 | stays |
+| Smart Systems BA | 25.3 | 16.9 | 10.6 | 31.5 | **falls below 20** |
+| Computational Engineering BA | 23.8 | 18.5 | 16.7 | 20.0 | **falls below 20** |
+| Informatik BA | 23.6 | 19.4 | 16.4 | 20.1 | **falls below 20** |
+| Data Science BA | 23.0 | 18.2 | 17.1 | 19.1 | **falls below 20** |
+| Umweltinformatik BA | 18.9 | 14.5 | 9.3 | 25.0 | was already below |
+
+**Four kinds get the flag "below 20 with all related OTH programmes":** Informatik BA, Data Science BA, Computational Engineering BA and Smart Systems BA.
+
+- **Informatik BA is right at the limit:** 23.6 in step 3, 19.4 in A, 16.4 in B, 20.1 in C.
+- Version A is stricter for OTH than for the other universities, because only OTH's related programmes count. Version C treats both sides the
+  same.
+- "Related" comes from the official subjects in the catalogue. Some programmes are related only on paper: Steuerrecht und Steuerlehre MA counts for
+  Business Analytics & AI MA. Data Science BA falls only because Digital Technology and Management in Weiden is listed under Data Science.
+- Checks: 3 of 3 passed. With only the closest programme the code gives the numbers of step 3 for all 62 kinds; A is never above step 3 and B never above
+  A; the closest programme is always among the related ones.
+
+Open: Soma decides if version A becomes the rule for all 62 kinds, or if the list stays and the four kinds carry the flag.
+
 ## The changed kinds
 
 | Kind | Programmes, full-time | New to OTH | |

@@ -86,3 +86,24 @@ def test_step3_report_uses_the_counted_numbers():
         assert f"| {r['name']} | {r['German new to OTH']:.1f} | {r['international new to OTH']:.1f} | **{r['students new to OTH']:.1f}** | {r['size']} |" in text
     assert f"{N3['stay']} of the 62 kinds" in text and f"only {N3['stay if the German numbers are 1.6 times too high']} of the 31 kinds stay" in text
     assert f"{N3['stay with thin data']} of the 31 have thin data" in text
+
+
+N3R = json.loads((HERE / "results" / "step3_related.json").read_text(encoding="utf-8"))
+R = pd.read_csv(HERE / "results" / "step3_related.csv", keep_default_na=False)
+A, B, C_ = "A related, one place per city", "B related, each on its own", "C related, both sides"
+
+
+def test_step3_extra_test_follows_the_rule():
+    assert all(N3R["checks"].values()) and len(R) == 62
+    now = R.merge(S, on=["kind", "level"], validate="1:1")
+    assert ((now["step 3"] - now["students new to OTH"]).abs() < 0.002).all() and (now["stays in step 3"] == now["stays"]).all()
+    assert (R[A] <= R["step 3"]).all() and (R[B] <= R[A]).all()
+    assert (R["below 20 with all related OTH programmes"] == ((R["step 3"] >= 20) & (R[A] < 20))).all()
+    assert [int((R[x] >= 20).sum()) for x in (A, B, C_)] == [N3R["stay in A"], N3R["stay in B"], N3R["stay in C"]]
+
+
+def test_step3_extra_test_report_uses_the_counted_numbers():
+    text = (HERE / "STEP3.md").read_text(encoding="utf-8")
+    for r in R[(R["step 3"] - R[A]) >= 0.05].to_dict("records"):
+        assert f"| {r['name']} | {r['step 3']:.1f} | {r[A]:.1f} | {r[B]:.1f} | {r[C_]:.1f} |" in text
+    assert all(name in text for name in N3R["fall below 20 in A"]) and len(N3R["fall below 20 in A"]) == 4
