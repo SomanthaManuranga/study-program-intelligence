@@ -74,7 +74,7 @@ class Count:
             if version == "C":                                              # related programmes of the others, at places not counted yet
                 o = sites_of(d, same & ~oth & ~similar & ~d["distance_only"].to_numpy(bool))
                 known = set(zip(comp["institution"], comp["city"]))
-                others = [o[[x not in known for x in zip(o["institution"], o["city"])]]]
+                others = [o[np.array([x not in known for x in zip(o["institution"], o["city"])], dtype=bool)]]
         site = d.loc[related & d["lat"].notna().to_numpy(), ["lat", "lon"]] if version == "B" else sites_of(d, related)
         places = pd.concat([x[["lat", "lon"]] for x in (comp, *others, site)])
         is_oth = np.arange(len(places)) >= len(places) - len(site)
