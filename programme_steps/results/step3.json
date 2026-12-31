@@ -1,0 +1,62 @@
+{
+ "kinds": 62,
+ "stay": 26,
+ "leave": 36,
+ "stay by level": {
+  "bachelor": 16,
+  "master": 10
+ },
+ "size": {
+  "clearly above": 15,
+  "just above": 11,
+  "just below": 18,
+  "clearly below": 18
+ },
+ "stay in the first run": 31,
+ "leave since the first run": [
+  "Informatik BA",
+  "Data Science BA",
+  "Robotik und Automatisierung BA",
+  "Computational Engineering BA",
+  "Smart Systems BA"
+ ],
+ "stay since the first run": [],
+ "stay and mixed": 6,
+ "stay and close to an OTH programme": 3,
+ "stay with thin data": 13,
+ "campus factor for international students": 0.6076695497224793,
+ "largest differences in the checks A, B, C": [
+  0.0005,
+  0.0,
+  0.00048
+ ],
+ "size check": {
+  "German per bachelor programme, OTH": 17.85,
+  "German per bachelor programme, ours": 34.07,
+  "international per programme, OTH": 6.19,
+  "international per programme, ours": 5.82,
+  "German per bachelor programme, ours, all bachelors that were counted": 26.51,
+  "German, factor": 1.91,
+  "international, factor": 0.94
+ },
+ "stay if the German numbers are 1.6 times too high": 9,
+ "these": [
+  "Digital Engineering BA",
+  "Film BA",
+  "Game Design BA",
+  "Business Analytics & Data Science BA",
+  "Online-Medien BA",
+  "Game Design MA",
+  "Digital Engineering MA",
+  "Quantum Engineering MA",
+  "Kommunikationsdesign MA"
+ ],
+ "checks": {
+  "A the settings of the first run give its numbers": true,
+  "B the old function gives the same numbers": true,
+  "C masters as in version A": true,
+  "D numbers above 0 and they add up": true,
+  "E realistic size": true,
+  "F no OTH programme in a changed kind": true
+ }
+}

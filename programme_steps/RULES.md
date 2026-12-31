@@ -339,3 +339,11 @@ not change the list.
 | International students per programme | as at the campus Amberg | as in Germany on average |
 | German numbers | as calculated | 1.6 times lower |
 | Limit | 20 | 15; 25 |
+
+### Added after the run: one open point (the calculation was not changed)
+
+Section 8 says for a master: half of the German graduates of the subject, because every second one goes on to a master. This was not exact. The
+official table counts **all** final exams, also those of people who have just finished a master or a doctorate. Official Bavarian numbers point to about 30
+people for every 100 final exams, not 50 (STEP3.md, "Masters"). With 30, six masters more would leave.
+
+Soma decides before step 4 if this is corrected. If yes, the new rule is written and committed before the new run.

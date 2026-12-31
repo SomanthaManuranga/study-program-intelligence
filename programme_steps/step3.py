@@ -46,7 +46,7 @@ class Setting:
     strength: float = 1.6         # strength of the distance: twice as far = about a third of the pull
     shortest: float = 5.0         # km; nobody is nearer than this
     region: str = "BY"            # German students of Bavaria ("BY") or Germany ("DE")
-    to_master: float = 0.5        # German graduates who start a master
+    to_master: float = 0.5        # Germans who start a master per final exam; the table counts all exams (bachelor, master, doctorate)
     campus: bool = True           # international students as at the campus Amberg; False: as in Germany on average
 
 
@@ -68,7 +68,8 @@ def distance_model(people: pd.DataFrame, places: np.ndarray, pull: np.ndarray, i
     everything = others.sum(axis=1) + own
     chosen = number * own / everything                                      # of every district: how many choose the new programme
     at_oth = others[:, is_oth].sum(axis=1) / others.sum(axis=1)             # the part of them that would be at OTH without it
-    return {"new": float(chosen.sum()), "places": (number[:, None] * others / everything[:, None]).sum(axis=0), "from OTH": float((chosen * at_oth).sum() / chosen.sum()), "districts": chosen}
+    return {"new": float(chosen.sum()), "places": (number[:, None] * others / everything[:, None]).sum(axis=0), "from OTH": float((chosen * at_oth).sum() / chosen.sum()),
+            "districts": np.c_[number, chosen, (number - chosen) * at_oth, chosen * at_oth]}     # young people; choose the new programme; choose a related OTH programme; of the second: would be at OTH anyway
 
 
 def old_model(people, places, pull, is_oth, new, strength, shortest) -> dict:
@@ -143,7 +144,8 @@ class Count:
                 "international per programme": abroad, "would come to OTH anyway %": 100 * m["from OTH"], "closest OTH programme by text": d.loc[closest, "title"].iloc[0],
                 "related OTH programmes": "; ".join(d.loc[count, "title"] + " (" + d.loc[count, "city"].str.split(r"[ ,]", regex=True).str[0] + ")"),
                 "German new to OTH": german * place * keep, "international new to OTH": abroad * keep, "students new to OTH": (german * place + abroad) * keep,
-                "thin data": bool(a["offers"] < 2 or bav.sum() <= 1), "districts": m.get("districts")}
+                "thin data": bool(a["offers"] < 2 or bav.sum() <= 1), "districts": m.get("districts"),
+                "others": comp[bav].assign(**{"young people": m["places"][:len(comp)][bav]})[["institution", "city", "young people"]].to_dict("records")}
 
 
 def the_list() -> pd.DataFrame:
@@ -175,7 +177,7 @@ def main() -> None:
     warnings.simplefilter("ignore")
     c, k = Count(), the_list()
     rows = k.to_dict("records")
-    k = pd.concat([k, pd.DataFrame([c.kind(r) for r in rows]).drop(columns="districts")], axis=1)
+    k = pd.concat([k, pd.DataFrame([c.kind(r) for r in rows]).drop(columns=["districts", "others"])], axis=1)
     total = k["students new to OTH"]
     number = lambda s, model=distance_model: np.array([c.kind(r, s, model)["students new to OTH"] for r in rows])
     old = k[["kind", "level"]].merge(pd.read_csv(FIRST / "step3_related.csv"), on=["kind", "level"], how="left", validate="1:1")
@@ -193,6 +195,8 @@ def main() -> None:
     ba, part = stay[stay["level"] == "bachelor"], 1 - stay["would come to OTH anyway %"] / 100
     size = {"German per bachelor programme, OTH": o["Deutsche"] / int((at & c.d["level"].eq("bachelor")).sum()), "German per bachelor programme, ours": float((ba["German new to OTH"] / part[ba.index]).median()),
             "international per programme, OTH": o["Ausländer"] / int(at.sum()), "international per programme, ours": float((stay["international new to OTH"] / part).median())}
+    bachelors = k[k["level"] == "bachelor"]
+    size["German per bachelor programme, ours, all bachelors that were counted"] = float((bachelors["German new to OTH"] / (1 - bachelors["would come to OTH anyway %"] / 100)).median())
     size |= {"German, factor": size["German per bachelor programme, ours"] / size["German per bachelor programme, OTH"], "international, factor": size["international per programme, ours"] / size["international per programme, OTH"]}
     lower = k["German new to OTH"] / TOO_HIGH + k["international new to OTH"]
     checks = {"A the settings of the first run give its numbers": gap_a <= 0.001, "B the old function gives the same numbers": gap_b <= 0.001, "C masters as in version A": gap_c <= 0.001 and int(ma.sum()) == 37,

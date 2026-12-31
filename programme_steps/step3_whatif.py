@@ -35,25 +35,34 @@ TRIED = {"place: Amberg or Weiden, whichever is nearer": replace(RULE, weiden=Tr
          "graduates who start a master: 30 %": replace(RULE, to_master=0.3),
          "graduates who start a master: 70 %": replace(RULE, to_master=0.7),
          "international students: as in Germany on average": replace(RULE, campus=False)}
-EXAMPLES = {"Informatik BA": "Informatik", "IT-Sicherheit BA": "Informatik"}    # kind: its main official subject in the statistics
+EXAMPLES = {"Informatik BA": "Informatik", "IT-Sicherheit BA": "Informatik", "Informatik MA": "Informatik"}    # kind: its main official subject in the statistics
 
 
 def example(c: Count, r: dict, subject: str) -> dict:
-    """The numbers behind each part of the calculation, for one bachelor."""
-    x, code, people, geo = c.kind(r), c.inter.smap[subject], c.people[r["level"]], counties()
-    students, programmes = c.table[(r["level"], "BY")]
-    names = people.merge(geo[["lat", "lon", "county_name"]], on=["lat", "lon"], how="left", validate="1:1")["county_name"]
-    t = pd.DataFrame({"district": names, "school leavers": people["mass"], "km to Amberg": haversine(people["lat"], people["lon"], *AMBERG), "choose the new programme": x["districts"]})
-    t["share %"] = 100 * t["choose the new programme"] / t["school leavers"]
-    assert len(t) == 96 and abs(t["choose the new programme"].sum() - x["young people for OTH"]) < 1e-6
-    a = c.inter.attraction
-    out = {"main official subject": subject, "German beginners of the subject in Bavaria": int(students[code]), "Bavarian bachelor programmes of the subject": round(float(programmes[code]), 1),
+    """The numbers behind each part of the calculation, for one kind."""
+    x, code, level, a = c.kind(r), c.inter.smap[subject], r["level"], c.inter.attraction
+    students, programmes = c.table[(level, "BY")]
+    count = float(students[code]) / (1.0 if level == "bachelor" else RULE.to_master)
+    out = {"main official subject": subject, f"German {'beginners' if level == 'bachelor' else 'final exams'} of the subject in Bavaria": int(count), f"Bavarian {level} programmes of the subject": round(float(programmes[code]), 1),
            "foreign beginners of the subject in Germany": int(c.inter.first[code].loc[2024]), "programmes of the subject in Germany": round(float(c.inter.supply[code]), 1),
-           "foreign students at the campus Amberg": a["foreign students Amberg"], "programmes at the campus Amberg": a["programmes Amberg"], "foreign students in Germany": a["foreign students in Germany"], "programmes in Germany": a["programmes in Germany"],
-           "campus factor": round(float(a["Amberg"]), 3), "school leavers in Bavaria": int(people["mass"].sum()), "districts": len(t)}
+           "foreign students at the campus Amberg": a["foreign students Amberg"], "programmes at the campus Amberg": a["programmes Amberg"], "foreign students in Germany": a["foreign students in Germany"], "programmes in Germany": a["programmes in Germany"], "campus factor": round(float(a["Amberg"]), 3)}
+    t = pd.DataFrame(x["districts"], columns=["young people", "choose the new programme", "choose a related OTH programme", "of the new ones, would be at OTH anyway"])
+    assert abs(t["choose the new programme"].sum() - x["young people for OTH"]) < 1e-6
+    out |= {"young people in Bavaria": int(t["young people"].sum()), "districts": len(t)} if level == "bachelor" else {"students at Bavarian universities of applied sciences": int(t["young people"].sum()), "universities of applied sciences": len(t)}
     out |= {key: round(float(x[key]), 3) for key in ("German per Bavarian programme", "young people for OTH", "young people for an average similar place", "place factor", "international per programme", "would come to OTH anyway %", "German new to OTH", "international new to OTH", "students new to OTH")}
-    out |= {"of the young people for OTH, would be at OTH anyway": round(float(x["young people for OTH"] * x["would come to OTH anyway %"] / 100), 1), "similar places in Bavaria": x["similar places in Bavaria"], "similar places in Germany": x["similar places in Germany"], "related OTH programmes": x["related OTH programmes"]}
-    shown = pd.concat([t.nlargest(6, "choose the new programme"), t[t["district"].isin(["Nürnberg", "München, Landeshauptstadt", "Regensburg"])]]).drop_duplicates("district")
+    out |= {"of the young people for OTH, would be at OTH anyway": round(float(t.iloc[:, 3].sum()), 1), "similar places in Bavaria": x["similar places in Bavaria"], "similar places in Germany": x["similar places in Germany"], "related OTH programmes": x["related OTH programmes"]}
+    others = sorted(x["others"], key=lambda o: -o["young people"])
+    out |= {"the similar places in Bavaria": [f"{o['institution']} ({o['city'].split(',')[0]}): {o['young people']:.0f}" for o in others]}
+    if level == "master":
+        return out
+    people, geo = c.people[level], counties()
+    t.insert(0, "district", people.merge(geo[["lat", "lon", "county_name"]], on=["lat", "lon"], how="left", validate="1:1")["county_name"])
+    t.insert(1, "km to Amberg", haversine(people["lat"], people["lon"], *AMBERG))
+    for name, col in (("new programme %", 3), ("related OTH programme %", 4)):
+        t[name] = 100 * t.iloc[:, col] / t["young people"]
+    t["another university %"] = 100 - t["new programme %"] - t["related OTH programme %"]
+    assert len(t) == 96 and t["district"].notna().all()
+    shown = pd.concat([t.nlargest(6, "choose the new programme"), t[t["district"].isin(["Amberg", "Nürnberg", "München, Landeshauptstadt", "Regensburg"])]]).drop_duplicates("district")
     return out | {"some districts": shown.round(2).to_dict("records")}
 
 
