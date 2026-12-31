@@ -1,0 +1,63 @@
+kind,level,name,close to OTH programme (AI reading),why close,change,groups,EMI's field (AI mark),mixed,full-time programmes,"universities, full-time",OTH programmes in it,German per Bavarian programme,place factor,international per programme,from the closest OTH programme %,closest OTH programme by text,German new to OTH,international new to OTH,students new to OTH,thin data,size,stays
+342,bachelor,Business Analytics & Data Science BA,,,,342,partly,False,4,4,0,52.206,1.499,3.541,29.97,Handels- und Dienstleistungsmanagement Bachelor of Arts,54.787,2.48,57.267,True,clearly above,True
+170,bachelor,Film BA,Medienproduktion und Medientechnik BA,the kind holds programmes called Medienproduktion,,170; 443,partly,True,14,8,0,55.424,1.16,1.836,20.725,Medienproduktion und Medientechnik Bachelor of Engineering,50.979,1.456,52.435,True,clearly above,True
+189,bachelor,Digital Engineering BA,,,,189,partly,False,15,9,0,39.375,1.489,5.796,22.394,Mechatronik und digitale Automation Bachelor of Engineering,45.5,4.498,49.998,True,clearly above,True
+527,master,Quantum Engineering MA,,,,527,partly,False,3,3,0,30.581,1.737,5.854,30.964,International Energy Engineering Master of Engineering,36.661,4.041,40.702,True,clearly above,True
+653,bachelor,Online-Medien BA,,,,671,partly,False,2,2,0,54.725,1.0,2.975,30.724,Medienproduktion und Medientechnik Bachelor of Engineering,37.912,2.061,39.972,True,clearly above,True
+199,bachelor,Game Design BA,,,,376; 408,partly,True,9,8,0,34.772,1.295,2.097,18.416,Digital Design Bachelor of Arts,36.732,1.711,38.443,True,clearly above,True
+1003,master,Kommunikationsdesign MA,,,added,,partly,False,12,12,0,57.822,0.71,6.833,26.242,Medientechnik und Medienproduktion Master of Engineering,30.266,5.04,35.306,True,clearly above,True
+195,master,Game Design MA,,,,376; 408,partly,True,7,6,0,34.837,1.243,1.699,22.33,Medientechnik und Medienproduktion Master of Engineering,33.631,1.32,34.951,False,clearly above,True
+189,master,Digital Engineering MA,Wirtschaftsingenieurwesen - Digital Engineering & Management MA,part-time and with business,,189,yes,False,4,3,0,30.099,1.187,6.126,23.376,Wirtschaftsingenieurwesen - Digital Engineering & Management Master of Engineering,27.374,4.694,32.069,True,clearly above,True
+159,bachelor,IT-Sicherheit BA,,,,223,yes,False,17,17,0,30.412,1.013,6.574,14.986,Industrie-4.0-Informatik Bachelor of Engineering,26.191,5.589,31.779,False,clearly above,True
+251,bachelor,Medienmanagement BA,,,,251,partly,False,10,8,0,53.388,0.69,3.081,20.499,Medienproduktion und Medientechnik Bachelor of Engineering,29.273,2.449,31.722,False,clearly above,True
+513,bachelor,Elektromobilität und autonomes Fahren BA,,,,513,yes,False,4,2,0,37.298,0.871,5.869,20.936,Mechatronik und digitale Automation Bachelor of Engineering,25.692,4.64,30.332,False,clearly above,True
+757,bachelor,Games Engineering BA,,,,757,yes,False,2,2,0,30.747,1.231,6.467,32.205,Industrial Engineering Bachelor of Engineering,25.67,4.384,30.054,False,clearly above,True
+279,bachelor,Systems Engineering BA,,,,279,partly,False,2,2,0,35.864,1.107,6.569,35.216,Technical Engineering Bachelor of Engineering,25.714,4.256,29.97,True,clearly above,True
+230,bachelor,Elektrische Energiesysteme BA,,,,369; 463,yes,True,10,7,0,36.883,0.815,3.848,14.258,Elektro- und Informationstechnik Bachelor of Engineering,25.769,3.3,29.068,False,clearly above,True
+425,master,Business Analytics & AI MA,,,,425,partly,False,4,3,0,34.324,1.0,6.529,29.812,Künstliche Intelligenz Master of Science,24.091,4.583,28.674,True,clearly above,True
+235,bachelor,Embedded Systems BA,,,,235,yes,False,4,2,0,41.192,1.0,6.231,41.219,Elektro- und Informationstechnik Bachelor of Engineering,24.213,3.662,27.875,True,clearly above,True
+294,bachelor,Technische Informatik BA,,,,294; 672; 678,yes,True,13,13,0,30.568,0.771,6.715,13.45,Technical Engineering Bachelor of Engineering,20.388,5.812,26.199,False,clearly above,True
+715,bachelor,Smart Systems BA,,,,715,yes,False,3,3,0,38.408,1.0,5.428,42.175,Medical Engineering Bachelor,22.209,3.139,25.348,True,clearly above,True
+332,bachelor,Elektromobilität BA,,,,332,yes,True,9,8,0,45.245,0.577,6.741,22.891,Motorsport Engineering Bachelor of Engineering,20.124,5.198,25.321,False,clearly above,True
+84,master,Wirtschaftsinformatik MA,Information Systems & Management MA,OTH offers it only beside a job,,84; 272,partly,False,80,66,0,28.86,0.753,4.505,4.306,Digital Business Management Master of Business Administration,20.808,4.311,25.119,False,clearly above,True
+507,master,Visual Computing MA,,,,507,yes,False,2,2,0,22.793,1.692,6.391,44.982,Künstliche Intelligenz Master of Science,21.216,3.516,24.732,True,just above,True
+227,bachelor,Computational Engineering BA,,,,227; 232,yes,True,15,13,0,32.179,0.655,6.375,13.435,Maschinenbau Bachelor of Engineering,18.253,5.518,23.771,False,just above,True
+251,master,Medienmanagement MA,,,,251,partly,False,5,5,0,32.003,0.757,3.082,13.362,Digital Marketing Master of Business Administration,20.992,2.67,23.663,False,just above,True
+13,bachelor,Informatik BA,"Medieninformatik, Künstliche Intelligenz, Industrie-4.0-Informatik and Angewandte Wirtschaftsinformatik BA",four special programmes,,13; 149; 203; 242; 268; 312; 421; 488,yes,False,153,114,0,30.794,0.711,6.593,17.195,Angewandte Wirtschaftsinformatik Bachelor of Science,18.13,5.459,23.589,False,just above,True
+290,bachelor,Medizinische Informatik BA,,,,290,yes,False,19,18,0,29.679,0.756,5.11,14.671,Medizintechnik Bachelor of Engineering,19.146,4.36,23.506,False,just above,True
+308,bachelor,Medien und Kommunikation BA,,,,308,partly,False,15,15,0,42.254,0.604,2.565,16.796,Medienproduktion und Medientechnik Bachelor of Engineering,21.237,2.134,23.371,False,just above,True
+283,bachelor,Data Science BA,Künstliche Intelligenz BA,the catalogue lists it under Data Science too,,283,yes,False,31,27,0,31.188,0.652,6.519,14.286,Künstliche Intelligenz Bachelor of Science,17.436,5.588,23.024,False,just above,True
+221,bachelor,Robotik und Automatisierung BA,,,,221; 414; 464,yes,False,20,15,0,29.117,0.692,5.682,13.785,Elektro- und Informationstechnik Bachelor of Engineering,17.361,4.899,22.26,False,just above,True
+342,master,Business Analytics & Data Science MA,,,,342,partly,False,9,9,0,29.058,0.766,3.686,16.813,Digital Business Management Master of Business Administration,18.51,3.066,21.577,True,just above,True
+474,master,Computational Science MA,,,,738,partly,False,3,3,0,23.643,0.802,6.284,20.069,Künstliche Intelligenz Master of Science,15.162,5.023,20.184,False,just above,True
+150,bachelor,Bioinformatik BA,,,,150,partly,True,6,6,0,32.401,0.649,6.067,26.423,Geoinformatik und Landmanagement Bachelor of Engineering,15.462,4.464,19.926,False,just below,False
+469,master,Mathematics in Data Science MA,,,,469,partly,True,2,2,0,23.81,0.928,5.957,29.321,Künstliche Intelligenz Master of Science,15.624,4.21,19.835,False,just below,False
+666,master,Advanced Information Technology MA,,,,666,yes,False,3,2,0,29.294,1.0,6.937,45.546,IT und Automation Master of Engineering,15.952,3.777,19.729,True,just below,False
+235,master,Embedded Systems MA,,,,235,yes,False,6,6,0,24.786,1.0,6.76,37.49,IT und Automation Master of Engineering,15.494,4.226,19.72,True,just below,False
+616,master,AI Engineering of Autonomous Systems MA,Artificial Intelligence for Industrial Applications MA,"similar, but wider",,616,yes,False,2,2,0,23.607,0.821,6.832,25.21,IT und Automation Master of Engineering,14.491,5.11,19.601,False,just below,False
+781,master,Microelectronics MA,,,,781,yes,False,5,5,0,23.535,0.737,6.778,19.131,Medizintechnik Master of Science,14.021,5.482,19.503,False,just below,False
+434,bachelor,Umweltinformatik BA,,,,434,partly,False,4,3,0,29.074,1.0,6.328,46.558,Geoinformatik und Landmanagement Bachelor of Engineering,15.538,3.382,18.92,True,just below,False
+586,master,Electrical Systems Engineering MA,,,,586,yes,False,3,3,0,26.621,0.675,6.774,23.629,International Energy Engineering Master of Engineering,13.726,5.174,18.899,False,just below,False
+279,master,Systems Engineering MA,,,,279; 297,partly,False,10,9,0,30.637,0.621,5.084,22.758,Applied Research in Engineering Sciences Master of Engineering,14.696,3.927,18.623,True,just below,False
+159,master,IT-Sicherheit MA,,,,223,yes,False,18,14,0,23.427,0.749,6.586,24.754,IT und Automation Master of Engineering,13.204,4.956,18.16,False,just below,False
+332,master,Elektromobilität MA,,,,332,yes,False,5,4,0,26.621,0.602,6.774,22.579,IT und Automation Master of Engineering,12.416,5.245,17.661,False,just below,False
+221,master,Robotik und Automatisierung MA,IT und Automation MA,automation is part of both,,221; 464,yes,True,12,11,0,24.198,0.685,5.941,25.799,IT und Automation Master of Engineering,12.298,4.408,16.706,False,just below,False
+434,master,Umweltinformatik MA,,,,434,partly,True,3,3,0,23.169,1.0,6.442,43.635,Umwelttechnologie Master of Engineering,13.059,3.631,16.69,True,just below,False
+438,master,Mechatronische Systeme MA,,,,438,partly,False,4,4,0,22.602,0.596,4.723,9.651,Medizintechnik Master of Science,12.169,4.267,16.436,False,just below,False
+369,master,Elektrische Energiesysteme MA,,,,369; 463,yes,True,5,5,0,24.179,0.596,5.002,21.516,Umwelttechnologie Master of Engineering,11.308,3.926,15.233,True,clearly below,False
+55,master,Mechatronik MA,,,,55; 224; 244,partly,False,47,38,0,24.714,0.621,4.704,27.275,IT und Automation Master of Engineering,11.165,3.421,14.586,False,clearly below,False
+290,master,Medizinische Informatik MA,,,,290,yes,True,9,9,0,18.66,0.605,5.364,12.472,Medizintechnik Master of Science,9.885,4.695,14.58,False,clearly below,False
+1002,master,Bioinformatik MA,,,added,,partly,False,11,11,0,24.369,0.527,4.664,16.767,Medizintechnik Master of Science,10.692,3.882,14.574,True,clearly below,False
+507,bachelor,Visual Computing BA,,,,507,yes,False,3,3,0,10.983,1.686,2.749,37.715,Digital Design Bachelor of Arts,11.534,1.712,13.246,True,clearly below,False
+13,master,Informatik MA,,,,13; 149; 203; 242; 268; 294; 312; 488; 517; 749,yes,False,93,78,0,23.465,0.614,6.618,38.385,IT und Automation Master of Engineering,8.876,4.078,12.954,False,clearly below,False
+715,master,Smart Systems MA,,,,715,yes,True,2,2,0,26.573,1.0,6.784,61.397,Educational Technology Master of Engineering,10.258,2.619,12.877,True,clearly below,False
+514,master,Animation and Game MA,,,,514,partly,False,2,2,0,29.52,1.0,1.539,58.665,Medientechnik und Medienproduktion Master of Engineering,12.202,0.636,12.838,True,clearly below,False
+227,master,Computational Engineering MA,,,,227; 232,yes,True,31,24,0,26.323,0.526,6.079,36.019,IT und Automation Master of Engineering,8.86,3.89,12.749,False,clearly below,False
+730,master,Dezentrale Energiesysteme MA,,,,730,partly,False,2,2,0,21.071,1.0,1.467,46.44,International Energy Engineering Master of Engineering,11.286,0.786,12.072,True,clearly below,False
+1001,master,Technische Informatik MA,IT und Automation MA,the catalogue lists it under Technische Informatik,added,,yes,False,10,10,0,23.58,0.535,5.93,35.138,IT und Automation Master of Engineering,8.186,3.846,12.033,False,clearly below,False
+160,master,Elektrotechnik MA,IT und Automation MA,OTH's master for its bachelor in Elektro- und Informationstechnik,joined,206; 226; 331; 380; 411,yes,False,69,57,0,24.898,0.516,6.342,41.065,IT und Automation Master of Engineering,7.576,3.737,11.313,False,clearly below,False
+158,master,Film MA,,,,170,partly,False,8,7,0,24.184,0.529,2.1,29.754,Medientechnik und Medienproduktion Master of Engineering,8.993,1.475,10.468,True,clearly below,False
+329,master,Geoinformatik MA,,,,329,yes,False,21,17,0,16.556,0.642,2.306,25.361,Künstliche Intelligenz Master of Science,7.931,1.721,9.653,False,clearly below,False
+7,master,Medieninformatik MA,Medientechnik und Medienproduktion MA,a specialisation there,,7; 210,yes,False,24,22,0,17.254,0.515,4.403,35.487,Medientechnik und Medienproduktion Master of Engineering,5.73,2.841,8.571,False,clearly below,False
+512,bachelor,User Experience Design BA,Digital Design BA,UX is one of its two profiles,,512,partly,False,2,2,0,12.406,0.638,2.545,28.148,Digital Design Bachelor of Arts,5.687,1.829,7.516,True,clearly below,False
+402,master,Communication and Information Technology MA,,,,402,yes,False,2,2,0,1.92,1.0,3.42,38.912,IT und Automation Master of Engineering,1.173,2.089,3.262,True,clearly below,False

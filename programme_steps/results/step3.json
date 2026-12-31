@@ -1,0 +1,52 @@
+{
+ "kinds": 62,
+ "stay": 31,
+ "leave": 31,
+ "stay by level": {
+  "bachelor": 21,
+  "master": 10
+ },
+ "size": {
+  "clearly above": 21,
+  "just above": 10,
+  "just below": 14,
+  "clearly below": 17
+ },
+ "stay and mixed": 7,
+ "stay and close to an OTH programme": 5,
+ "stay with thin data": 14,
+ "campus factor for international students": 0.6076695497224793,
+ "largest difference to the earlier version": 0.0005,
+ "size check": {
+  "German per bachelor programme, OTH": 17.85,
+  "German per bachelor programme, ours": 32.5,
+  "international per programme, OTH": 6.19,
+  "international per programme, ours": 5.85,
+  "German, factor": 1.82,
+  "international, factor": 0.95
+ },
+ "stay if the German numbers are 1.6 times too high": 14,
+ "these": [
+  "IT-Sicherheit BA",
+  "Digital Engineering BA",
+  "Film BA",
+  "Medienmanagement BA",
+  "Game Design BA",
+  "Business Analytics & Data Science BA",
+  "Elektromobilität und autonomes Fahren BA",
+  "Systems Engineering BA",
+  "Online-Medien BA",
+  "Games Engineering BA",
+  "Game Design MA",
+  "Digital Engineering MA",
+  "Quantum Engineering MA",
+  "Kommunikationsdesign MA"
+ ],
+ "checks": {
+  "A same numbers as the earlier version": true,
+  "B German and international above 0": true,
+  "C the numbers add up": true,
+  "D no OTH programme in a changed kind": true,
+  "E realistic size": true
+ }
+}

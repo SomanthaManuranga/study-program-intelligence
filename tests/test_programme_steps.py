@@ -56,3 +56,33 @@ def test_step2_report_uses_the_counted_numbers():
         rest -= n
         assert f"| {n:,} | {rest:,}" in text
     assert f"{N2['kinds']} kinds are left" in text and f"{N2['reading R1']['good']} of {N2['kinds']} kinds are good" in text
+
+
+N3 = json.loads((HERE / "results" / "step3.json").read_text(encoding="utf-8"))
+S = pd.read_csv(HERE / "results" / "step3_kinds.csv", keep_default_na=False)
+
+
+def test_step3_list_is_step2_with_the_agreed_changes():
+    before = set(zip(K.loc[K["left at"] == "", "kind"], K.loc[K["left at"] == "", "level"]))
+    now = set(zip(S["kind"], S["level"]))
+    assert before - now == {(226, "master")} and now - before == {(1001, "master"), (1002, "master"), (1003, "master")}
+    assert len(S) == N3["kinds"] == 62 and S["name"].is_unique
+
+
+def test_step3_kinds_follow_the_rule():
+    assert all(N3["checks"].values()) and len(N3["checks"]) == 5
+    total = S["students new to OTH"]
+    assert ((total >= 20) == S["stays"]).all() and S["stays"].sum() == N3["stay"] == 62 - N3["leave"]
+    assert (total - S["German new to OTH"] - S["international new to OTH"]).abs().max() < 0.002
+    again = (S["German per Bavarian programme"] * S["place factor"] + S["international per programme"]) * (1 - S["from the closest OTH programme %"] / 100)
+    assert ((again - total).abs() < 0.06).all()
+    word = pd.cut(total, [0, 16, 20, 25, 1000], right=False, labels=["clearly below", "just below", "just above", "clearly above"])
+    assert (word.astype(str) == S["size"]).all()
+
+
+def test_step3_report_uses_the_counted_numbers():
+    text = (HERE / "STEP3.md").read_text(encoding="utf-8")
+    for r in S.to_dict("records"):
+        assert f"| {r['name']} | {r['German new to OTH']:.1f} | {r['international new to OTH']:.1f} | **{r['students new to OTH']:.1f}** | {r['size']} |" in text
+    assert f"{N3['stay']} of the 62 kinds" in text and f"only {N3['stay if the German numbers are 1.6 times too high']} of the 31 kinds stay" in text
+    assert f"{N3['stay with thin data']} of the 31 have thin data" in text

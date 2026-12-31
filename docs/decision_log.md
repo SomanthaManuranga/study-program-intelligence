@@ -859,3 +859,9 @@ Decision: the list goes from 60 to 62 kinds. Added: Technische Informatik MA, Bi
 Reason: the three subjects left step 2 only because their group was mixed or because the computer filter was a little too strict; the two Elektrotechnik kinds are one subject under two names. Written and committed before the student numbers of step 3 were looked at. It is not blind: the numbers of the 60 kinds exist in the earlier version, and eight of them are named in the rules.
 Source for the marks: the official list of study programmes and programme pages of OTH Amberg-Weiden (oth-aw.de, read on 31 December 2026, allowed by robots.txt). Answers of an OTH chatbot were only used as hints; one was wrong (it called a general Informatik bachelor the same as Elektro- und Informationstechnik).
 Decided by: Soma (the three subjects, the joining, the marks); Claude (title rule, words for the size, checks).
+
+## 2026-12-31: Programme steps, step 3
+Decision: no change to the rule after the run. A kind stays with at least 20.0 students new to OTH today (German and international together).
+Result: 31 of 62 kinds stay (21 bachelor, 10 master). Five checks passed. Of the added kinds Kommunikationsdesign MA stays (35.3); Bioinformatik MA (14.6), Technische Informatik MA (12.0) and the joined Elektrotechnik MA (11.3) leave. Informatik BA has 23.6 (23.5 by hand from the official files), IT-Sicherheit BA 31.8, Technische Informatik BA 26.2, Data Science BA 23.0.
+Limits: the German numbers are high (1.82 times OTH's official average per bachelor programme for the kinds that stay); if they are 1.6 times too high, 14 kinds stay and Informatik BA is not among them. Eight of the nine highest numbers rest on thin data. Six kinds miss the limit by half a student or less. The official tables do not separate full-time from part-time students. The marks are AI readings; no person has checked the list.
+Decided by: Soma (go-ahead); Claude (nothing changed after the run).

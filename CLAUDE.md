@@ -189,7 +189,8 @@ size reading, strict marking or electives as listed). Reasoning for the supervis
 PROGRAMME STEPS (branch soma/programme-steps, folder programme_steps/: RULES.md, stepN.py, STEPN.md, results/): the NEWEST analysis, IN WORK. A simpler
 version in six steps; after each step Soma sees a short table and says yes before the next one. Today's students (2024) 50 %, job growth to 2035 50 %, five
 weight tables. Step 1 done (14,902 full-time offers, 824 groups, 1,323 without a group; counted again, all checks passed). Step 2 done: 60 kinds new to OTH and in EMI's
-field (66 before; six are not offered full-time by two universities); 15 of the 60 are mixed; Soma decides about missing subjects (STEP2.md). Next: step 3.
+field; Soma added three masters and joined two kinds, so step 3 started with 62. Step 3 done: 31 of 62 bring at least 20 students new to OTH today
+(STEP3.md; German numbers probably too high, the highest numbers rest on thin data; no person has checked the list). Next: step 4, after Soma's yes.
 PROGRAMME DECISION (branch soma/programme-decision, folder programme_decision/: RULES.md, run.py, health.py, students.py, RESULT.md, results/): the version
 before, CLOSED; four yes/no rules, then students new to OTH (50 %) and job growth to 2035 (50 %, forecast of 2026). Informatik BA first (3.72), not a
 clear winner; then Business Analytics & AI MA 3.56, Technische Informatik BA 3.48, Visual Computing MA 3.48, Data Science BA 3.27, IT-Sicherheit BA 3.24.

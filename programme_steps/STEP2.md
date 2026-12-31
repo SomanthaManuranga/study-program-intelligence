@@ -89,3 +89,5 @@ teacher training).
 - Some kinds are near each other: Elektrotechnik MA is there three times, and Data Science BA is near Business Analytics & Data
   Science BA.
 - The readings changed nothing. Soma decides about the missing subjects.
+- **After this step** Soma decided: Technische Informatik MA, Bioinformatik MA and Kommunikationsdesign MA are added, and two of the
+  Elektrotechnik MA kinds are joined. Step 3 starts with 62 kinds (RULES.md, section 8).
