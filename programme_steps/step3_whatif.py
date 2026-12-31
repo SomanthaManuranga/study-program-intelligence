@@ -1,8 +1,8 @@
-"""What if an assumption of step 3 is different? One assumption at a time (programme_steps/RULES.md, section 10).
+"""What if an assumption of step 3 is different? One assumption at a time (programme_steps/RULES.md, sections 10 and 11).
 
     python -m programme_steps.step3_whatif        # from the repository root; needs the project's data/ folder
 
-Information only: the list of step 3 does not change. Also written: two worked examples with the numbers behind each part of the
+Information only: the list of step 3 does not change. Also written: worked examples with the numbers behind each part of the
 calculation. Outputs in programme_steps/results/: step3_whatif.json, step3_whatif.csv, step3_example.json.
 """
 
@@ -19,7 +19,7 @@ from study_program_intelligence.analysis.catchment import haversine
 from study_program_intelligence.analysis.options import AMBERG, counties
 
 from .step1 import RES
-from .step3 import LIMIT, RULE, TOO_HIGH, Count, the_list
+from .step3 import GROUPS, LATER, LIMIT, RULE, SUBJECTS, TOO_HIGH, Count, start_a_master, the_list
 
 TRIED = {"place: Amberg or Weiden, whichever is nearer": replace(RULE, weiden=True),
          "OTH programmes: only the closest": replace(RULE, oth="closest"),
@@ -32,20 +32,28 @@ TRIED = {"place: Amberg or Weiden, whichever is nearer": replace(RULE, weiden=Tr
          "shortest distance: 2 km": replace(RULE, shortest=2.0),
          "shortest distance: 10 km": replace(RULE, shortest=10.0),
          "German students: Germany": replace(RULE, region="DE"),
-         "graduates who start a master: 30 %": replace(RULE, to_master=0.3),
-         "graduates who start a master: 70 %": replace(RULE, to_master=0.7),
+         "start a master: 50 per 100 exams in every subject": replace(RULE, to_master=0.5),
+         "start a master: one number per subject group": replace(RULE, to_master="group"),
+         "start a master: 20 of 100 stop": replace(RULE, stop=0.2),
          "international students: as in Germany on average": replace(RULE, campus=False)}
-EXAMPLES = {"Informatik BA": "Informatik", "IT-Sicherheit BA": "Informatik", "Informatik MA": "Informatik"}    # kind: its main official subject in the statistics
+EXAMPLES = {"Informatik BA": "Informatik", "IT-Sicherheit BA": "Informatik", "Informatik MA": "Informatik", "Wirtschaftsinformatik MA": "Wirtschaftsinformatik"}    # kind: its main official subject in the statistics
 
 
 def example(c: Count, r: dict, subject: str) -> dict:
     """The numbers behind each part of the calculation, for one kind."""
     x, code, level, a = c.kind(r), c.inter.smap[subject], r["level"], c.inter.attraction
     students, programmes = c.table[(level, "BY")]
-    count = float(students[code]) / (1.0 if level == "bachelor" else RULE.to_master)
+    count = float(students[code])
     out = {"main official subject": subject, f"German {'beginners' if level == 'bachelor' else 'final exams'} of the subject in Bavaria": int(count), f"Bavarian {level} programmes of the subject": round(float(programmes[code]), 1),
            "foreign beginners of the subject in Germany": int(c.inter.first[code].loc[2024]), "programmes of the subject in Germany": round(float(c.inter.supply[code]), 1),
            "foreign students at the campus Amberg": a["foreign students Amberg"], "programmes at the campus Amberg": a["programmes Amberg"], "foreign students in Germany": a["foreign students in Germany"], "programmes in Germany": a["programmes in Germany"], "campus factor": round(float(a["Amberg"]), 3)}
+    if level == "master":                                                  # how many Germans start a master, for the main official subject
+        t = pd.read_csv(SUBJECTS).set_index("code").loc[code]
+        g = pd.read_csv(GROUPS).set_index("group").loc[t["group"]]
+        later, german = g[LATER] / g["exams"], g["German master exams"] / g["German exams"]
+        out |= {"exams of the subject in Bavaria 2024, everybody": int(t["exams"]), "of these after a first degree": int(t[LATER]), "whole group: exams after a first degree per 100 exams": round(100 * later, 1),
+                "whole group: German master exams per 100 German exams": round(100 * german, 1), "part we take": round(german / later, 4), "start a master per 100 German exams, main subject": round(100 * float(start_a_master(RULE.to_master, RULE.stop)[code]), 1),
+                "start a master per 100 German exams, all subjects of the kind": round(x["start a master per 100 German exams"], 1)}
     t = pd.DataFrame(x["districts"], columns=["young people", "choose the new programme", "choose a related OTH programme", "of the new ones, would be at OTH anyway"])
     assert abs(t["choose the new programme"].sum() - x["young people for OTH"]) < 1e-6
     out |= {"young people in Bavaria": int(t["young people"].sum()), "districts": len(t)} if level == "bachelor" else {"students at Bavarian universities of applied sciences": int(t["young people"].sum()), "universities of applied sciences": len(t)}

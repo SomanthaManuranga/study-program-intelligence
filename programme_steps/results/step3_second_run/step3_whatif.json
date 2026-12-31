@@ -1,0 +1,268 @@
+{
+ "the rule": {
+  "stay": 26
+ },
+ "place: Amberg or Weiden, whichever is nearer": {
+  "stay": 27,
+  "leave": [],
+  "stay too": [
+   "Robotik und Automatisierung BA"
+  ]
+ },
+ "OTH programmes: only the closest": {
+  "stay": 28,
+  "leave": [],
+  "stay too": [
+   "Informatik BA",
+   "Smart Systems BA"
+  ]
+ },
+ "OTH programmes: each one on its own": {
+  "stay": 18,
+  "leave": [
+   "Elektromobilität BA",
+   "Embedded Systems BA",
+   "Elektromobilität und autonomes Fahren BA",
+   "Systems Engineering BA",
+   "Games Engineering BA",
+   "Business Analytics & Data Science MA",
+   "Computational Science MA",
+   "Visual Computing MA"
+  ],
+  "stay too": []
+ },
+ "OTH programmes: related ones of other universities too": {
+  "stay": 27,
+  "leave": [
+   "Elektromobilität BA",
+   "Business Analytics & Data Science MA",
+   "Computational Science MA",
+   "Visual Computing MA"
+  ],
+  "stay too": [
+   "Umweltinformatik BA",
+   "Smart Systems BA",
+   "Advanced Information Technology MA",
+   "Animation and Game MA",
+   "Smart Systems MA"
+  ]
+ },
+ "pull of a related OTH programme: a quarter": {
+  "stay": 37,
+  "leave": [],
+  "stay too": [
+   "Bioinformatik BA",
+   "Umweltinformatik BA",
+   "Smart Systems BA",
+   "Systems Engineering MA",
+   "Embedded Systems MA",
+   "Microelectronics MA",
+   "Umweltinformatik MA",
+   "Electrical Systems Engineering MA",
+   "Advanced Information Technology MA",
+   "Mathematics in Data Science MA",
+   "AI Engineering of Autonomous Systems MA"
+  ]
+ },
+ "pull of a related OTH programme: the same": {
+  "stay": 17,
+  "leave": [
+   "Medien und Kommunikation BA",
+   "Elektromobilität BA",
+   "Embedded Systems BA",
+   "Systems Engineering BA",
+   "Games Engineering BA",
+   "Business Analytics & Data Science MA",
+   "Business Analytics & AI MA",
+   "Computational Science MA",
+   "Visual Computing MA"
+  ],
+  "stay too": []
+ },
+ "strength of the distance: 1.3": {
+  "stay": 38,
+  "leave": [],
+  "stay too": [
+   "Informatik BA",
+   "Data Science BA",
+   "Robotik und Automatisierung BA",
+   "Computational Engineering BA",
+   "Bioinformatik BA",
+   "Systems Engineering MA",
+   "Embedded Systems MA",
+   "Microelectronics MA",
+   "Electrical Systems Engineering MA",
+   "Advanced Information Technology MA",
+   "Mathematics in Data Science MA",
+   "AI Engineering of Autonomous Systems MA"
+  ]
+ },
+ "strength of the distance: 1.95": {
+  "stay": 25,
+  "leave": [
+   "Computational Science MA"
+  ],
+  "stay too": []
+ },
+ "shortest distance: 2 km": {
+  "stay": 25,
+  "leave": [
+   "Computational Science MA"
+  ],
+  "stay too": []
+ },
+ "shortest distance: 10 km": {
+  "stay": 33,
+  "leave": [],
+  "stay too": [
+   "Informatik BA",
+   "Data Science BA",
+   "Robotik und Automatisierung BA",
+   "Computational Engineering BA",
+   "Microelectronics MA",
+   "Electrical Systems Engineering MA",
+   "Mathematics in Data Science MA"
+  ]
+ },
+ "German students: Germany": {
+  "stay": 17,
+  "leave": [
+   "Medien und Kommunikation BA",
+   "Film BA",
+   "Elektrische Energiesysteme BA",
+   "Game Design BA",
+   "Elektromobilität BA",
+   "Embedded Systems BA",
+   "Systems Engineering BA",
+   "Business Analytics & Data Science MA",
+   "Game Design MA",
+   "Computational Science MA"
+  ],
+  "stay too": [
+   "Visual Computing BA"
+  ]
+ },
+ "graduates who start a master: 30 %": {
+  "stay": 20,
+  "leave": [
+   "Wirtschaftsinformatik MA",
+   "Business Analytics & Data Science MA",
+   "Medienmanagement MA",
+   "Business Analytics & AI MA",
+   "Computational Science MA",
+   "Visual Computing MA"
+  ],
+  "stay too": []
+ },
+ "graduates who start a master: 70 %": {
+  "stay": 38,
+  "leave": [],
+  "stay too": [
+   "IT-Sicherheit MA",
+   "Robotik und Automatisierung MA",
+   "Systems Engineering MA",
+   "Embedded Systems MA",
+   "Elektromobilität MA",
+   "Microelectronics MA",
+   "Mechatronische Systeme MA",
+   "Umweltinformatik MA",
+   "Electrical Systems Engineering MA",
+   "Advanced Information Technology MA",
+   "Mathematics in Data Science MA",
+   "AI Engineering of Autonomous Systems MA"
+  ]
+ },
+ "international students: as in Germany on average": {
+  "stay": 40,
+  "leave": [],
+  "stay too": [
+   "Informatik BA",
+   "Data Science BA",
+   "Robotik und Automatisierung BA",
+   "Computational Engineering BA",
+   "Bioinformatik BA",
+   "IT-Sicherheit MA",
+   "Systems Engineering MA",
+   "Embedded Systems MA",
+   "Elektromobilität MA",
+   "Microelectronics MA",
+   "Electrical Systems Engineering MA",
+   "Advanced Information Technology MA",
+   "Mathematics in Data Science MA",
+   "AI Engineering of Autonomous Systems MA"
+  ]
+ },
+ "German numbers: 1.6 times lower": {
+  "stay": 9,
+  "leave": [
+   "Medizinische Informatik BA",
+   "IT-Sicherheit BA",
+   "Medien und Kommunikation BA",
+   "Technische Informatik BA",
+   "Elektrische Energiesysteme BA",
+   "Medienmanagement BA",
+   "Elektromobilität BA",
+   "Embedded Systems BA",
+   "Elektromobilität und autonomes Fahren BA",
+   "Systems Engineering BA",
+   "Games Engineering BA",
+   "Wirtschaftsinformatik MA",
+   "Business Analytics & Data Science MA",
+   "Medienmanagement MA",
+   "Business Analytics & AI MA",
+   "Computational Science MA",
+   "Visual Computing MA"
+  ],
+  "stay too": []
+ },
+ "limit: 15": {
+  "stay": 45,
+  "leave": [],
+  "stay too": [
+   "Informatik BA",
+   "Data Science BA",
+   "Robotik und Automatisierung BA",
+   "Computational Engineering BA",
+   "Bioinformatik BA",
+   "Smart Systems BA",
+   "IT-Sicherheit MA",
+   "Robotik und Automatisierung MA",
+   "Systems Engineering MA",
+   "Embedded Systems MA",
+   "Elektromobilität MA",
+   "Elektrische Energiesysteme MA",
+   "Microelectronics MA",
+   "Mechatronische Systeme MA",
+   "Umweltinformatik MA",
+   "Electrical Systems Engineering MA",
+   "Advanced Information Technology MA",
+   "Mathematics in Data Science MA",
+   "AI Engineering of Autonomous Systems MA"
+  ]
+ },
+ "limit: 25": {
+  "stay": 15,
+  "leave": [
+   "Medizinische Informatik BA",
+   "Medien und Kommunikation BA",
+   "Technische Informatik BA",
+   "Elektromobilität BA",
+   "Embedded Systems BA",
+   "Systems Engineering BA",
+   "Games Engineering BA",
+   "Business Analytics & Data Science MA",
+   "Medienmanagement MA",
+   "Computational Science MA",
+   "Visual Computing MA"
+  ],
+  "stay too": []
+ },
+ "stay in every case": [
+  "Digital Engineering BA",
+  "Business Analytics & Data Science BA",
+  "Online-Medien BA",
+  "Digital Engineering MA",
+  "Quantum Engineering MA",
+  "Kommunikationsdesign MA"
+ ]
+}

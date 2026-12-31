@@ -386,8 +386,8 @@ After that as before: German final exams of the subject in Bavaria (2025) x this
   four semesters). The numbers are in [step3_exams_subjects.csv](step3_exams_subjects.csv) and [step3_exams_groups.csv](step3_exams_groups.csv). Which
   subject belongs to which group is from the official list of the Federal Statistical Office.
 
-**Why one number per subject, and not per subject group.** Claude told Soma "one number for each subject group". While this rule was written, this turned
-out to be not exact enough. In Wirtschaftsinformatik at most 33 of 100 German exams can be master exams (460 later exams, 1,393 German exams), but the
+**Why one number per subject, and not per subject group.** The idea that Soma agreed to was one number for each subject group. While this rule was written, this
+turned out to be not exact enough. In Wirtschaftsinformatik at most 33 of 100 German exams can be master exams (460 later exams, 1,393 German exams), but the
 number of its group is 37. The report has a table for every subject, so we use it.
 
 **Known before this rule was written**

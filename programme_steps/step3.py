@@ -1,10 +1,11 @@
-"""Step 3: students new to OTH today, for the 62 kinds (programme_steps/RULES.md, sections 8 and 10).
+"""Step 3: students new to OTH today, for the 62 kinds (programme_steps/RULES.md, sections 8, 10 and 11).
 
     python -m programme_steps.step3        # from the repository root; needs the project's data/ folder
 
 One function counts every kind, so the added and the joined kinds are treated like the others. All assumptions stand in
-`Setting`; step3_whatif.py changes them one at a time. The results of the first run and of the extra test (RULES.md,
-section 9) are kept in results/step3_first_run/. Outputs in programme_steps/results/: step3.json, step3_kinds.csv.
+`Setting`; step3_whatif.py changes them one at a time. The earlier results are kept: the first run and the extra test
+(RULES.md, section 9) in results/step3_first_run/, the second run (section 10) in results/step3_second_run/. Outputs in
+programme_steps/results/: step3.json, step3_kinds.csv.
 """
 
 from __future__ import annotations
@@ -12,6 +13,7 @@ from __future__ import annotations
 import json
 import warnings
 from dataclasses import dataclass, replace
+from functools import lru_cache
 
 import numpy as np
 import pandas as pd
@@ -33,12 +35,14 @@ ADDED = {1001: ("yes", r"^(?:technische informatik|computer engineering)\b|(?:/|
          1002: ("partly", r"\bbioinformati"), 1003: ("partly", r"kommunikationsdesign|visuelle kommunikation|communication design")}      # AI mark for EMI's field, title rule
 MAIN_SUBJECT = 0.5                                                         # a subject that at least half of a kind's programmes have
 TOO_HIGH = 1.6                                                             # German numbers against OTH's official average, earlier check H2
-FIRST = RES / "step3_first_run"
+FIRST, SECOND = RES / "step3_first_run", RES / "step3_second_run"
+SUBJECTS, GROUPS = HERE / "step3_exams_subjects.csv", HERE / "step3_exams_groups.csv"     # official exam numbers, Bavaria 2024
+LATER, EXAM_YEAR = "exams after a first degree", 2024                      # later exams: master exams and doctorates
 
 
 @dataclass(frozen=True)
 class Setting:
-    """The assumptions of the calculation. The defaults are the rule of RULES.md, section 10."""
+    """The assumptions of the calculation. The defaults are the rule of RULES.md, sections 10 and 11."""
 
     weiden: bool = False          # True: a new bachelor is in Amberg or Weiden, whichever is nearer
     oth: str = "related"          # OTH programmes that count: "related" (one place per city), "closest", "each" (each on its own), "both sides" (related ones of other universities too)
@@ -46,11 +50,25 @@ class Setting:
     strength: float = 1.6         # strength of the distance: twice as far = about a third of the pull
     shortest: float = 5.0         # km; nobody is nearer than this
     region: str = "BY"            # German students of Bavaria ("BY") or Germany ("DE")
-    to_master: float = 0.5        # Germans who start a master per final exam; the table counts all exams (bachelor, master, doctorate)
+    to_master: float | str = "subject"   # Germans who start a master per German final exam: "subject" (every official subject has its own number), "group" (one per subject group), or one number for all
+    stop: float = 0.07            # part of the people who start a master and stop it
     campus: bool = True           # international students as at the campus Amberg; False: as in Germany on average
 
 
-RULE, FIRST_RUN = Setting(), Setting(weiden=True, oth="closest")
+RULE, SECOND_RUN, FIRST_RUN = Setting(), Setting(to_master=0.5), Setting(weiden=True, oth="closest", to_master=0.5)
+
+
+@lru_cache
+def start_a_master(how: float | str, stop: float) -> pd.Series | float:
+    """Germans who start a master for every German final exam, per official subject (RULES.md, section 11)."""
+    if not isinstance(how, str):
+        return how
+    t, g = pd.read_csv(SUBJECTS).set_index("code"), pd.read_csv(GROUPS).set_index("group")
+    german = g["German master exams"] / g["German exams"]                   # German master exams per German exam, whole group
+    part = german / (g[LATER] / g["exams"])                                 # the same per later exam (German and foreign, with doctorates)
+    group = t["group"].map(german)
+    finish = group if how == "group" else (t[LATER] / t["exams"] * t["group"].map(part)).fillna(group)
+    return finish / (1 - stop)                                              # more people start than finish
 
 
 def distance_model(people: pd.DataFrame, places: np.ndarray, pull: np.ndarray, is_oth: np.ndarray, new: list[tuple[float, float]], strength: float, shortest: float) -> dict:
@@ -84,10 +102,10 @@ class Count:
     def __init__(self) -> None:
         self.d, self.t, self.emb, self.cent = load_step2()
         self.inter = International()
-        self.table = pool_tables(self.d, self.inter.smap, statistics(), TRANSITION)
+        self.table = pool_tables(self.d, self.inter.smap, statistics(), 1.0)     # German beginners (bachelor) or German final exams (master), and the programmes, per official subject
         self.people = {lv: origins(o) for lv, o in ORIGINS.items()}
         self.subjects = self.d["subjects"].astype(str).map(lambda s: {self.inter.smap[map_label(x)] for x in s.split("; ")})
-        assert (config()["capture"]["w_substitute"]["central"], BETA, TRANSITION) == (RULE.pull, RULE.strength, RULE.to_master)
+        assert (config()["capture"]["w_substitute"]["central"], BETA, TRANSITION) == (RULE.pull, RULE.strength, SECOND_RUN.to_master)
 
     def titled(self, pattern: str) -> np.ndarray:
         """Master programmes by title, without teacher training."""
@@ -135,11 +153,17 @@ class Count:
         average = float(m["places"][:len(comp)][bav].mean()) if bav.any() else np.nan
         place = m["new"] / average if bav.any() else 1.0                    # nothing to compare with in Bavaria: an average place
         w = pool_weights(d[members], self.inter.smap)
-        a = anchor_of(w, {(level, "BY"): self.table[(level, s.region)], (level, "DE"): self.table[(level, "DE")]}, level)
-        german = a["anchor"] * (s.to_master / TRANSITION if level == "master" else 1.0)
+        table = {(level, "BY"): self.table[(level, s.region)], (level, "DE"): self.table[(level, "DE")]}
+        a, start = anchor_of(w, table, level), np.nan
+        if level == "master":                                              # so far final exams per programme; only a part of them starts a master
+            part, exams = start_a_master(s.to_master, s.stop), a["anchor"]
+            assert not isinstance(part, pd.Series) or set(w) <= set(part.index)
+            a = anchor_of(w, {k: (x.mul(part, fill_value=0.0), offers) for k, (x, offers) in table.items()}, level)
+            start = 100 * a["anchor"] / exams
+        german = a["anchor"]
         abroad = self.inter.of(w)["per programme in Germany"] * (self.inter.attraction["Amberg"] if s.campus else 1.0)
         keep, f = 1 - m["from OTH"], d[members & d["full_time"].to_numpy(bool)]
-        return {"full-time programmes": len(f), "universities, full-time": f["institution"].nunique(), "OTH programmes in it": int((members & oth).sum()), "German per Bavarian programme": german,
+        return {"full-time programmes": len(f), "universities, full-time": f["institution"].nunique(), "OTH programmes in it": int((members & oth).sum()), "German per Bavarian programme": german, "start a master per 100 German exams": start,
                 "similar places in Germany": len(comp), "similar places in Bavaria": int(bav.sum()), "young people for OTH": m["new"], "young people for an average similar place": average, "place factor": place,
                 "international per programme": abroad, "would come to OTH anyway %": 100 * m["from OTH"], "closest OTH programme by text": d.loc[closest, "title"].iloc[0],
                 "related OTH programmes": "; ".join(d.loc[count, "title"] + " (" + d.loc[count, "city"].str.split(r"[ ,]", regex=True).str[0] + ")"),
@@ -180,32 +204,41 @@ def main() -> None:
     k = pd.concat([k, pd.DataFrame([c.kind(r) for r in rows]).drop(columns=["districts", "others"])], axis=1)
     total = k["students new to OTH"]
     number = lambda s, model=distance_model: np.array([c.kind(r, s, model)["students new to OTH"] for r in rows])
-    old = k[["kind", "level"]].merge(pd.read_csv(FIRST / "step3_related.csv"), on=["kind", "level"], how="left", validate="1:1")
+    old, second = (k[["kind", "level"]].merge(pd.read_csv(f), on=["kind", "level"], how="left", validate="1:1") for f in (FIRST / "step3_related.csv", SECOND / "step3_kinds.csv"))
+    second = second["students new to OTH"]
     before = {"closest": "step 3", "related": "A related, one place per city", "each": "B related, each on its own", "both sides": "C related, both sides"}
-    gap_a = max(float(np.abs(number(replace(FIRST_RUN, oth=o)) - old[col].to_numpy()).max()) for o, col in before.items())
+    gap_a = max([float(np.abs(number(SECOND_RUN) - second).max()), *(float(np.abs(number(replace(FIRST_RUN, oth=o)) - old[col].to_numpy()).max()) for o, col in before.items())])
     gap_b = float(np.abs(number(RULE, old_model) - total).max())
-    ma = k["level"].eq("master").to_numpy()
-    gap_c = float(np.abs(total - old[before["related"]])[ma].max())
+    ba = k["level"].eq("bachelor").to_numpy()
+    gap_c = float(np.abs(total - second)[ba].max())
+    st, report = statistics(), pd.read_csv(SUBJECTS).dropna(subset=["exams"]).set_index("code")["exams"]
+    st = st[(st["kind"] == "graduates") & (st["region"] == "BY") & (st["year"] == EXAM_YEAR)].groupby("code")["value"].sum()
+    gap_g = int((st.reindex(report.index) - report).abs().max())
 
-    k["first run"] = old["step 3"]
+    k["first run"], k["second run"] = old["step 3"], second
     k["size"] = [next(word for low, word in WORDS if x >= low) for x in total]
     k["stays"] = total >= LIMIT
-    o, stay, was = official(), k[k["stays"]], k["first run"] >= LIMIT
+    o, stay = official(), k[k["stays"]]
     at = c.d["is_oth"] & c.d["city"].eq(CAMPUS["Amberg"][1])
-    ba, part = stay[stay["level"] == "bachelor"], 1 - stay["would come to OTH anyway %"] / 100
-    size = {"German per bachelor programme, OTH": o["Deutsche"] / int((at & c.d["level"].eq("bachelor")).sum()), "German per bachelor programme, ours": float((ba["German new to OTH"] / part[ba.index]).median()),
+    new, part = stay[stay["level"] == "bachelor"], 1 - stay["would come to OTH anyway %"] / 100
+    size = {"German per bachelor programme, OTH": o["Deutsche"] / int((at & c.d["level"].eq("bachelor")).sum()), "German per bachelor programme, ours": float((new["German new to OTH"] / part[new.index]).median()),
             "international per programme, OTH": o["Ausländer"] / int(at.sum()), "international per programme, ours": float((stay["international new to OTH"] / part).median())}
     bachelors = k[k["level"] == "bachelor"]
     size["German per bachelor programme, ours, all bachelors that were counted"] = float((bachelors["German new to OTH"] / (1 - bachelors["would come to OTH anyway %"] / 100)).median())
     size |= {"German, factor": size["German per bachelor programme, ours"] / size["German per bachelor programme, OTH"], "international, factor": size["international per programme, ours"] / size["international per programme, OTH"]}
     lower = k["German new to OTH"] / TOO_HIGH + k["international new to OTH"]
-    checks = {"A the settings of the first run give its numbers": gap_a <= 0.001, "B the old function gives the same numbers": gap_b <= 0.001, "C masters as in version A": gap_c <= 0.001 and int(ma.sum()) == 37,
+    checks = {"A the settings of the first and the second run give their numbers": gap_a <= 0.001, "B the old function gives the same numbers": gap_b <= 0.001, "C no bachelor changes": gap_c <= 0.001 and int(ba.sum()) == 25,
               "D numbers above 0 and they add up": bool((k[["German new to OTH", "international new to OTH"]] > 0).all().all()) and len(k) == 62 == int(k["stays"].sum() + (~k["stays"]).sum()),
-              "E realistic size": max(max(size[x], 1 / size[x]) for x in ("German, factor", "international, factor")) <= 2, "F no OTH programme in a changed kind": int(k.loc[k["change"] != "", "OTH programmes in it"].sum()) == 0}
+              "E realistic size": max(max(size[x], 1 / size[x]) for x in ("German, factor", "international, factor")) <= 2, "F no OTH programme in a changed kind": int(k.loc[k["change"] != "", "OTH programmes in it"].sum()) == 0,
+              "G the two official sources have the same exams per subject": gap_g == 0}
+    since = {}
+    for run in ("first", "second"):
+        was = k[f"{run} run"] >= LIMIT
+        since |= {f"stay in the {run} run": int(was.sum()), f"leave since the {run} run": k.loc[was & ~k["stays"], "name"].tolist(), f"stay since the {run} run": k.loc[~was & k["stays"], "name"].tolist()}
     out = {"kinds": len(k), "stay": int(k["stays"].sum()), "leave": int((~k["stays"]).sum()), "stay by level": stay["level"].value_counts().to_dict(), "size": {w: int((k["size"] == w).sum()) for _, w in WORDS},
-           "stay in the first run": int(was.sum()), "leave since the first run": k.loc[was & ~k["stays"], "name"].tolist(), "stay since the first run": k.loc[~was & k["stays"], "name"].tolist(),
+           **since,
            "stay and mixed": int(stay["mixed"].sum()), "stay and close to an OTH programme": int(stay["close to OTH programme (AI reading)"].ne("").sum()), "stay with thin data": int(stay["thin data"].sum()),
-           "campus factor for international students": c.inter.attraction["Amberg"], "largest differences in the checks A, B, C": [round(x, 5) for x in (gap_a, gap_b, gap_c)], "size check": {a: round(b, 2) for a, b in size.items()},
+           "campus factor for international students": c.inter.attraction["Amberg"], "largest differences in the checks A, B, C": [round(x, 5) for x in (gap_a, gap_b, gap_c)], "official subjects compared in check G": len(report), "size check": {a: round(b, 2) for a, b in size.items()},
            f"stay if the German numbers are {TOO_HIGH} times too high": int((lower >= LIMIT).sum()), "these": k.loc[lower >= LIMIT, "name"].tolist(), "checks": {a: bool(b) for a, b in checks.items()}}
     num = k.select_dtypes("float").columns
     k[num] = k[num].round(3)
