@@ -107,3 +107,13 @@ def test_step3_extra_test_report_uses_the_counted_numbers():
     for r in R[(R["step 3"] - R[A]) >= 0.05].to_dict("records"):
         assert f"| {r['name']} | {r['step 3']:.1f} | {r[A]:.1f} | {r[B]:.1f} | {r[C_]:.1f} |" in text
     assert all(name in text for name in N3R["fall below 20 in A"]) and len(N3R["fall below 20 in A"]) == 4
+
+
+def test_step3_warning_is_on_the_four_kinds_of_the_extra_test():
+    text = (HERE / "STEP3.md").read_text(encoding="utf-8")
+    table = text.split("## The 31 kinds that stay")[1].split("## The 31 kinds that leave")[0]
+    warned = {line.split("|")[1].strip() for line in table.splitlines() if "**warning**" in line}
+    assert warned == set(N3R["fall below 20 in A"]) and len(warned) == 4
+    rules = (HERE / "RULES.md").read_text(encoding="utf-8").split("### Decision after the test")[1]
+    assert all(name in rules for name in warned)
+    assert f"{S.set_index('name').loc['Business Analytics & Data Science BA', 'German per Bavarian programme']:.0f} German beginners per programme" in " ".join(text.split())

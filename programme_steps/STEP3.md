@@ -7,6 +7,9 @@ Rule: [RULES.md](RULES.md), section 8, committed before the run. Code: `python -
 **Result: 31 of the 62 kinds bring at least 20 students new to OTH (21 bachelor, 10 master). 31 leave.** This is not a ranking: modules
 and jobs have not been looked at.
 
+**Four of the 31 stay with a warning:** Informatik BA, Data Science BA, Computational Engineering BA and Smart Systems BA. They fall below 20 when all
+related OTH programmes count (see the extra test below).
+
 ## How one number is made: Informatik BA
 
 | Part | Number | Where it comes from |
@@ -41,16 +44,16 @@ Calculated by hand from the official files, the number is 23.5. The small gap co
 | Business Analytics & AI MA | 24.1 | 4.6 | **28.7** | clearly above | thin data |
 | Embedded Systems BA | 24.2 | 3.7 | **27.9** | clearly above | thin data |
 | Technische Informatik BA | 20.4 | 5.8 | **26.2** | clearly above | mixed |
-| Smart Systems BA | 22.2 | 3.1 | **25.3** | clearly above | thin data |
+| Smart Systems BA | 22.2 | 3.1 | **25.3** | clearly above | thin data, **warning** |
 | Elektromobilität BA | 20.1 | 5.2 | **25.3** | clearly above | mixed |
 | Wirtschaftsinformatik MA | 20.8 | 4.3 | **25.1** | clearly above | close to OTH |
 | Visual Computing MA | 21.2 | 3.5 | **24.7** | just above | thin data |
-| Computational Engineering BA | 18.3 | 5.5 | **23.8** | just above | mixed |
+| Computational Engineering BA | 18.3 | 5.5 | **23.8** | just above | mixed, **warning** |
 | Medienmanagement MA | 21.0 | 2.7 | **23.7** | just above |  |
-| Informatik BA | 18.1 | 5.5 | **23.6** | just above | close to OTH |
+| Informatik BA | 18.1 | 5.5 | **23.6** | just above | close to OTH, **warning** |
 | Medizinische Informatik BA | 19.1 | 4.4 | **23.5** | just above |  |
 | Medien und Kommunikation BA | 21.2 | 2.1 | **23.4** | just above |  |
-| Data Science BA | 17.4 | 5.6 | **23.0** | just above | close to OTH |
+| Data Science BA | 17.4 | 5.6 | **23.0** | just above | close to OTH, **warning** |
 | Robotik und Automatisierung BA | 17.4 | 4.9 | **22.3** | just above |  |
 | Business Analytics & Data Science MA | 18.5 | 3.1 | **21.6** | just above | thin data |
 | Computational Science MA | 15.2 | 5.0 | **20.2** | just above |  |
@@ -109,8 +112,10 @@ The numbers are not exact enough to say that they are really different from 20.
 
 - **The German numbers are probably too high.** If they are 1.6 times too high, only 14 of the 31 kinds stay. Informatik BA, Technische
   Informatik BA and Data Science BA would then be below 20; IT-Sicherheit BA would stay.
-- **The highest numbers are the least certain.** Eight of the first nine kinds have thin data. A rare programme has few competitors in
-  the model, so it gets many students. The model does not know if people really want to study it. 14 of the 31 have thin data.
+- **The highest numbers are the least certain.** Eight of the first nine kinds have thin data, and 14 of the 31 have thin data. There are two
+  reasons for high numbers. A rare programme has few similar places in Bavaria, so its location counts as very good. And a special programme is
+  counted inside a big official subject: Business Analytics & Data Science BA is listed mostly under Betriebswirtschaft, so it already starts with
+  52 German beginners per programme. The model does not know if so many people want the special programme.
 - **Seven of the 31 are mixed** (step 2). Their number describes a mixture of subjects.
 - **Five of the 31 are close to an OTH programme:** Film BA, Digital Engineering MA, Wirtschaftsinformatik MA, Informatik BA, Data Science BA. More
   students than calculated could come from OTH itself.
@@ -159,7 +164,8 @@ In version A 50 of the 62 kinds keep their number. These 12 change:
 - Checks: 3 of 3 passed. With only the closest programme the code gives the numbers of step 3 for all 62 kinds; A is never above step 3 and B never above
   A; the closest programme is always among the related ones.
 
-Open: Soma decides if version A becomes the rule for all 62 kinds, or if the list stays and the four kinds carry the flag.
+**Decision (Soma):** the list and the numbers of step 3 stay, and the four kinds carry a warning. Step 6 shows the ranking with and without them
+([RULES.md](RULES.md), section 9).
 
 ## The changed kinds
 

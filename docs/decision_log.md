@@ -873,3 +873,10 @@ Result: 27 kinds instead of 31 have at least 20 students in the main version (on
 Limits: the main version is stricter for OTH than for the other universities. Some programmes are related only by their official subject.
 Open: Soma decides if the main version becomes the rule for all 62 kinds or if the four kinds only carry a flag.
 Decided by: Soma (the test); Claude (what counts as related, the three versions, written before the run).
+
+## 2026-12-31: Programme steps, the four kinds below 20 in the extra test stay with a warning
+Decision: the list of step 3 stays at 31 kinds, with the student numbers of step 3. Informatik BA, Data Science BA, Computational Engineering BA and Smart Systems BA carry a warning. Step 6 shows the ranking with and without them. If one of them is first, the result says that its student number is uncertain and names the first kind without the four (`programme_steps/RULES.md`, section 9).
+Reason: the limit and its rule were fixed before the test; the main version of the test is stricter for OTH than for the other universities; Informatik BA is at the limit (16.4 to 23.6 students, depending on the version).
+To be said openly: the result of the test was known, and the decision helps Informatik BA, which was first in the earlier version.
+Also corrected: STEP3.md gave only one reason for the highest numbers (few similar places in Bavaria). The second is the big official subject a special programme is counted in: Business Analytics & Data Science BA is listed mostly under Betriebswirtschaft and starts with 52 German beginners per programme. No number changed.
+Decided by: Soma (after a recommendation by Claude).

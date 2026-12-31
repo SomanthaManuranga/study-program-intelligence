@@ -62,7 +62,8 @@ after the changes in section 8.)
 5. Add the job growth to 2035.
 6. Ranking: five separate tables with the weights students/jobs 30/70, 40/60, **50/50**, 60/40 and 70/30, each with student points,
    job points, total and place, and a short summary of who is first in each. The 50/50 table gives the first place. First in all
-   five tables = "clear winner". Otherwise "leading option", and we say which weights change the result.
+   five tables = "clear winner". Otherwise "leading option", and we say which weights change the result. The ranking is shown with and
+   without the four kinds that carry a warning (section 9).
 
 **Left out on purpose:** student numbers for 2032 and any student trend, jobs in 2045, days to fill a job, a top-20 cut with a
 first score, and a rule that jobs must not decline.
@@ -268,3 +269,15 @@ so, it becomes the rule for all 62 kinds.
 | A | With only the closest programme the code gives the numbers of step 3 | difference at most 0.001 students, 62 of 62 |
 | B | Version A is never higher than step 3, and version B never higher than version A | 62 of 62 |
 | C | Every kind has at least one related OTH programme, and the closest one is among them | 62 of 62 |
+
+### Decision after the test (Soma)
+
+The list stays at 31 kinds, with the student numbers of step 3. The four kinds that fall below 20.0 in version A carry a **warning**:
+Informatik BA, Data Science BA, Computational Engineering BA and Smart Systems BA.
+
+In step 6 the ranking is shown with the four kinds and without them. The points of the others are the same in both, because the points are
+scaled over the 62 kinds. If one of the four is first, the result says that its student number is uncertain, and it names the first kind
+without the four.
+
+Known when this was decided: the result of the test, and that Informatik BA was first in the earlier version. The decision helps
+Informatik BA. The report has to say so if it comes first.
