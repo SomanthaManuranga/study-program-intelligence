@@ -62,8 +62,7 @@ after the changes in section 8.)
 5. Add the job growth to 2035.
 6. Ranking: five separate tables with the weights students/jobs 30/70, 40/60, **50/50**, 60/40 and 70/30, each with student points,
    job points, total and place, and a short summary of who is first in each. The 50/50 table gives the first place. First in all
-   five tables = "clear winner". Otherwise "leading option", and we say which weights change the result. The ranking is shown with and
-   without the four kinds that carry a warning (section 9).
+   five tables = "clear winner". Otherwise "leading option", and we say which weights change the result.
 
 **Left out on purpose:** student numbers for 2032 and any student trend, jobs in 2045, days to fill a job, a top-20 cut with a
 first score, and a rule that jobs must not decline.
@@ -160,6 +159,9 @@ Words for R4: informati, computer, software, data, daten, cyber, elektro, electr
 intelligen, digital.
 
 ## 8. Exact rule of step 3
+
+**Two parts of the calculation were corrected after the first run: the place (b) and the students who would come to OTH anyway (d). The rule that
+counts is in section 10.**
 
 ### Changes to the list before step 3 (decided by Soma)
 
@@ -270,7 +272,7 @@ so, it becomes the rule for all 62 kinds.
 | B | Version A is never higher than step 3, and version B never higher than version A | 62 of 62 |
 | C | Every kind has at least one related OTH programme, and the closest one is among them | 62 of 62 |
 
-### Decision after the test (Soma)
+### Decision after the test (Soma), replaced by section 10
 
 The list stays at 31 kinds, with the student numbers of step 3. The four kinds that fall below 20.0 in version A carry a **warning**:
 Informatik BA, Data Science BA, Computational Engineering BA and Smart Systems BA.
@@ -281,3 +283,59 @@ without the four.
 
 Known when this was decided: the result of the test, and that Informatik BA was first in the earlier version. The decision helps
 Informatik BA. The report has to say so if it comes first.
+
+## 10. Corrected rule of step 3 (this one counts)
+
+Section 8 stays as it is, except for two parts. Soma decided both changes before the new numbers were calculated.
+
+| Part | First run | Now |
+|---|---|---|
+| b Place | a new bachelor is in Amberg or in Weiden, whichever is nearer | only in **Amberg**, as for a master |
+| d New to OTH | without the share of the **one** closest OTH programme | without the share of **all related** OTH programmes (version A of section 9) |
+
+**Why the place changes.** The old setting was wrong. EMI teaches in Amberg: all 12 EMI programmes in the study catalogue are there, and a
+programme that shares 40 to 80 % of its lectures with EMI has to be where these lectures are. The setting was copied from the first analysis, which
+looked at OTH as a whole. No other reason is written down. OTH's existing programmes keep their own city: a programme in Weiden still counts in Weiden.
+
+**Why all related programmes count.** The goal is students who do not come from OTH's programmes, not only from one of them. With Amberg alone,
+the closest programme of Informatik BA is in Weiden, so only 4 % of its students would count as coming to OTH anyway, although OTH has Künstliche
+Intelligenz, Industrie-4.0-Informatik and Medieninformatik in Amberg.
+
+**Known before this rule was written**
+
+- only Amberg, but still only the closest OTH programme: 28 kinds stay. Data Science BA (19.5), Computational Engineering BA (19.3) and Robotik und
+  Automatisierung BA (18.1) leave, Informatik BA has 21.6
+- both cities, but all related OTH programmes (section 9): 27 kinds stay, Informatik BA has 19.4
+- so it is expected that Informatik BA leaves and that about 26 kinds stay
+
+Not known: the numbers with both changes together.
+
+**The decision** is the one of section 8: at least 20.0, not rounded. The warnings of section 9 are gone. A kind stays or leaves, and step 6 shows one
+ranking.
+
+**Step 3 is closed after this run.** An error in the calculation would be corrected, but the rule is not changed again, whatever the result is.
+
+| No. | Check | Target |
+|---|---|---|
+| A | With the settings of the first run, the new code gives the numbers of the first run and of the three versions of section 9 | difference at most 0.001 students, 4 x 62 numbers |
+| B | The distance model is written again for this run. The old function gives the same numbers | difference at most 0.001 students, 62 of 62 |
+| C | For a master only part d changes, so its number is the one of version A in section 9 | difference at most 0.001 students, 37 of 37 |
+| D | Every kind has a German and an international number above 0, and the kinds that stay and leave add up | 62 of 62 |
+| E | Realistic size, as in section 8 | within a factor of 2, German and international |
+| F | No OTH programme of the same level is in one of the four changed kinds | 0 |
+
+**What if an assumption is different?** One assumption is changed at a time, and everything else stays. This is information for the reader. It does
+not change the list.
+
+| Assumption | Rule | Tried instead |
+|---|---|---|
+| Place of the new programme | Amberg | Amberg or Weiden, whichever is nearer |
+| OTH programmes that count | all related ones, one place per city | only the closest; each one on its own; the related ones of the other universities too |
+| Pull of a related OTH programme | half of a new programme | a quarter; the same |
+| Strength of the distance | 1.6 | 1.3; 1.95 (both still fit the real student data) |
+| Shortest distance | 5 km | 2 km; 10 km |
+| Region of the German students | Bavaria | Germany |
+| German graduates who start a master | 50 % | 30 %; 70 % |
+| International students per programme | as at the campus Amberg | as in Germany on average |
+| German numbers | as calculated | 1.6 times lower |
+| Limit | 20 | 15; 25 |

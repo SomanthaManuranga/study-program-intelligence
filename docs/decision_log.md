@@ -880,3 +880,9 @@ Reason: the limit and its rule were fixed before the test; the main version of t
 To be said openly: the result of the test was known, and the decision helps Informatik BA, which was first in the earlier version.
 Also corrected: STEP3.md gave only one reason for the highest numbers (few similar places in Bavaria). The second is the big official subject a special programme is counted in: Business Analytics & Data Science BA is listed mostly under Betriebswirtschaft and starts with 52 German beginners per programme. No number changed.
 Decided by: Soma (after a recommendation by Claude).
+
+## 2026-12-31: Programme steps, step 3 corrected in two parts
+Decision: (1) a new EMI programme is only in Amberg, for a bachelor as for a master; in the first run a bachelor was in Amberg or Weiden, whichever is nearer. (2) All related OTH programmes count as a source of students who would come to OTH anyway (version A of the extra test), not only the closest one. The four warnings are gone, and step 6 shows one ranking. The exact rule is in `programme_steps/RULES.md`, section 10, committed before the new numbers were calculated.
+Reason: (1) was an error. All 12 EMI programmes in the study catalogue are in Amberg, and a programme that shares 40 to 80 % of its lectures with EMI has to be there. The setting was copied from the first analysis without a written reason; a question of Soma led to it. (2) With Amberg alone, the closest programme of Informatik BA is in Weiden, so only 4 % of its students would count as coming to OTH anyway, although OTH has three computing bachelors in Amberg.
+To be said openly: the effect of each change alone was known, and it was expected that Informatik BA leaves. Both changes together were not calculated before. This replaces the decision to keep four kinds with a warning.
+Decided by: Soma (both changes, after a recommendation by Claude).
