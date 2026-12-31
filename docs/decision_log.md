@@ -853,3 +853,9 @@ Result: 1,285 cases, 175 kinds, 60 kinds left (66 before). Four checks passed. T
 AI readings (not blind, no check by a person): 45 of the 60 kinds are good, 15 are mixed. Missing in the list, because of mixed groups or the computer filter: Technische Informatik MA, Bioinformatik MA, Kommunikationsdesign MA (12 or more universities each) and three small subjects. Close to an OTH programme: Data Science BA, Film BA, Robotik MA. The readings changed nothing.
 Open: Soma decides whether the missing subjects are added.
 Decided by: Soma (go-ahead for the plan of step 2); Claude (the exact rule, including the full-time point, reported to Soma).
+
+## 2026-12-31: Programme steps, changes to the list and rule of step 3
+Decision: the list goes from 60 to 62 kinds. Added: Technische Informatik MA, Bioinformatik MA and Kommunikationsdesign MA, defined by their titles. Joined: the two kinds Elektrotechnik MA and Elektro- und Informationstechnik MA. Eleven kinds get the mark "close to an OTH programme", which removes nothing. The exact rule of step 3 is in `programme_steps/RULES.md`, section 8.
+Reason: the three subjects left step 2 only because their group was mixed or because the computer filter was a little too strict; the two Elektrotechnik kinds are one subject under two names. Written and committed before the student numbers of step 3 were looked at. It is not blind: the numbers of the 60 kinds exist in the earlier version, and eight of them are named in the rules.
+Source for the marks: the official list of study programmes and programme pages of OTH Amberg-Weiden (oth-aw.de, read on 31 December 2026, allowed by robots.txt). Answers of an OTH chatbot were only used as hints; one was wrong (it called a general Informatik bachelor the same as Elektro- und Informationstechnik).
+Decided by: Soma (the three subjects, the joining, the marks); Claude (title rule, words for the size, checks).

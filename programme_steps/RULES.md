@@ -43,7 +43,8 @@ Not known: how many of the 66 kinds have at least 20 students today, and what th
 
 ## 3. Two scores (1 to 5 points)
 
-The lowest value of the kinds left after step 2 gets 1 point, the highest gets 5. (66 kinds were expected; 60 are left.)
+The lowest value of the kinds left after step 2 gets 1 point, the highest gets 5. (66 kinds were expected; 60 were left, 62
+after the changes in section 8.)
 
 | Score | Weight in the main table |
 |---|---|
@@ -156,3 +157,79 @@ change the list. If one finds an error, Soma decides.
 
 Words for R4: informati, computer, software, data, daten, cyber, elektro, electr, medien, media, robot, automati, mechatron,
 intelligen, digital.
+
+## 8. Exact rule of step 3
+
+### Changes to the list before step 3 (decided by Soma)
+
+The list goes from 60 to 62 kinds. The changes were decided before the student numbers of step 3 were looked at.
+
+| Change | Kinds | Reason |
+|---|---|---|
+| Three added | Technische Informatik MA, Bioinformatik MA, Kommunikationsdesign MA | they left step 2 only because their group was mixed or a hair below the computer limit (0.427 against 0.428) |
+| Two joined to one | Elektrotechnik MA (16 programmes) and Elektro- und Informationstechnik MA (53) | the same subject under two names |
+
+**The added kinds are defined by title**, because their groups are mixed or split: all master programmes in Germany whose title has
+
+| Kind | Words in the title |
+|---|---|
+| Technische Informatik MA | starts with "Technische Informatik" or "Computer Engineering", or names Technische Informatik after a slash or after "Fachrichtung" |
+| Bioinformatik MA | a word that starts with "Bioinformati" |
+| Kommunikationsdesign MA | "Kommunikationsdesign", "Visuelle Kommunikation" or "Communication Design" |
+
+Teacher training does not count. The centre of such a kind is the average of its full-time programmes, and its radius holds 90 % of
+them, as for the groups.
+
+**A mark "close to an OTH programme"** (`step3_list.csv`) comes from reading the OTH website and the catalogue (AI reading, 31 December
+2026). It is a warning and removes nothing.
+
+### Known before this rule was written
+
+The numbers of the 60 kinds were calculated in the earlier version and are stored in `programme_decision/results/ranking.csv`. Known to
+the writer of this rule are the eight values in section 1, and that a few masters (Robotik, Microelectronics, AI Engineering of Autonomous
+Systems, Embedded Systems) are near 20. Not known: the values of the three added kinds and of the joined kind, and how many kinds are left.
+
+### The calculation
+
+It is the one of `programme_decision/` with the setting "no trend". For every kind:
+
+| No. | Part | How |
+|---|---|---|
+| a | German students per programme | German beginners of its subjects in Bavaria, divided by the Bavarian programmes of these subjects |
+| b | Place | times a factor for Amberg-Weiden: how many people live near, and how near the other universities with a similar programme are |
+| c | International students per programme | foreign beginners of its subjects in all of Germany, divided by the programmes of these subjects in Germany, times a factor for the campus Amberg (its foreign students per programme against the German average) |
+| d | New to OTH | (a x b + c) without the share that would come from the closest OTH programme |
+
+**Newest data:** beginners of winter semester 2024/25. The statistics count beginners only once in a student's life, so for a master the
+German number is half of the German graduates of the subject in 2025 (assumption: every second one goes on to a master).
+
+**Full-time:** the official tables (Destatis 21311 and 21321) do not separate full-time from part-time students. So students and
+programmes are both counted with all study forms, and the result is an average over both. This is a limit.
+
+### The decision
+
+A kind stays if its number of students new to OTH is at least **20.0**, not rounded. German and international students are added first.
+
+Because the numbers are rough, every kind also gets one of four words. They are information; only the 20 decides.
+
+| Word | Students new to OTH |
+|---|---|
+| clearly above | 25 or more |
+| just above | 20 to 25 |
+| just below | 16 to 20 |
+| clearly below | under 16 |
+
+**Flags, also only information:** "mixed" (reading R1 of step 2); "close to an OTH programme"; "thin data" (fewer than two Bavarian
+programmes in its subjects, or at most one Bavarian place with a similar programme).
+
+### Checks
+
+| No. | Check | Target |
+|---|---|---|
+| A | The numbers of the 58 unchanged kinds are the ones of the earlier version | difference at most 0.05 students |
+| B | Every kind has a German and an international number above 0 | 62 of 62 |
+| C | Kinds that stay and kinds that leave add up | 62 |
+| D | No OTH programme of the same level is in one of the four changed kinds | 0 |
+| E | Realistic size: our median for a kind that stays against OTH's official average per programme in Amberg | within a factor of 2, German and international |
+
+**Also reported:** how many kinds would stay if the German numbers were 1.6 times too high, which is what the earlier check found.

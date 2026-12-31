@@ -1,0 +1,63 @@
+kind,level,name,close to OTH programme (AI reading),why close
+13,bachelor,Informatik BA,"Medieninformatik, Künstliche Intelligenz, Industrie-4.0-Informatik and Angewandte Wirtschaftsinformatik BA",four special programmes
+283,bachelor,Data Science BA,Künstliche Intelligenz BA,the catalogue lists it under Data Science too
+221,bachelor,Robotik und Automatisierung BA,,
+290,bachelor,Medizinische Informatik BA,,
+159,bachelor,IT-Sicherheit BA,,
+189,bachelor,Digital Engineering BA,,
+227,bachelor,Computational Engineering BA,,
+308,bachelor,Medien und Kommunikation BA,,
+170,bachelor,Film BA,Medienproduktion und Medientechnik BA,the kind holds programmes called Medienproduktion
+294,bachelor,Technische Informatik BA,,
+230,bachelor,Elektrische Energiesysteme BA,,
+251,bachelor,Medienmanagement BA,,
+199,bachelor,Game Design BA,,
+332,bachelor,Elektromobilität BA,,
+150,bachelor,Bioinformatik BA,,
+235,bachelor,Embedded Systems BA,,
+342,bachelor,Business Analytics & Data Science BA,,
+434,bachelor,Umweltinformatik BA,,
+513,bachelor,Elektromobilität und autonomes Fahren BA,,
+507,bachelor,Visual Computing BA,,
+715,bachelor,Smart Systems BA,,
+279,bachelor,Systems Engineering BA,,
+512,bachelor,User Experience Design BA,Digital Design BA,UX is one of its two profiles
+653,bachelor,Online-Medien BA,,
+757,bachelor,Games Engineering BA,,
+13,master,Informatik MA,,
+84,master,Wirtschaftsinformatik MA,Information Systems & Management MA,OTH offers it only beside a job
+160,master,Elektrotechnik MA,IT und Automation MA,OTH's master for its bachelor in Elektro- und Informationstechnik
+55,master,Mechatronik MA,,
+227,master,Computational Engineering MA,,
+7,master,Medieninformatik MA,Medientechnik und Medienproduktion MA,a specialisation there
+329,master,Geoinformatik MA,,
+159,master,IT-Sicherheit MA,,
+221,master,Robotik und Automatisierung MA,IT und Automation MA,automation is part of both
+279,master,Systems Engineering MA,,
+290,master,Medizinische Informatik MA,,
+342,master,Business Analytics & Data Science MA,,
+158,master,Film MA,,
+195,master,Game Design MA,,
+235,master,Embedded Systems MA,,
+251,master,Medienmanagement MA,,
+332,master,Elektromobilität MA,,
+369,master,Elektrische Energiesysteme MA,,
+781,master,Microelectronics MA,,
+189,master,Digital Engineering MA,Wirtschaftsingenieurwesen - Digital Engineering & Management MA,part-time and with business
+425,master,Business Analytics & AI MA,,
+438,master,Mechatronische Systeme MA,,
+434,master,Umweltinformatik MA,,
+474,master,Computational Science MA,,
+527,master,Quantum Engineering MA,,
+586,master,Electrical Systems Engineering MA,,
+666,master,Advanced Information Technology MA,,
+402,master,Communication and Information Technology MA,,
+469,master,Mathematics in Data Science MA,,
+507,master,Visual Computing MA,,
+514,master,Animation and Game MA,,
+616,master,AI Engineering of Autonomous Systems MA,Artificial Intelligence for Industrial Applications MA,"similar, but wider"
+715,master,Smart Systems MA,,
+730,master,Dezentrale Energiesysteme MA,,
+1001,master,Technische Informatik MA,IT und Automation MA,the catalogue lists it under Technische Informatik
+1002,master,Bioinformatik MA,,
+1003,master,Kommunikationsdesign MA,,
