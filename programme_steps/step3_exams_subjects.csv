@@ -1,0 +1,56 @@
+code,subject,name in the report,group,exams,exams after a first degree
+SF007,Angewandte Kunst,Angewandte Kunst,art and design,17,0
+SF017,Bauingenieurwesen/Ingenieurbau,Bauingenieurwesen/Ingenieurbau,technical,1686,776
+SF021,Betriebswirtschaftslehre,Betriebswirtschaftslehre,"business, law, social",8462,3517
+SF022,Informations-/Bibliothekswiss. (nicht f. Verw.-FH),Informations- und Bibliothekswiss. (nicht für Verwaltungsfachhochschulen),humanities,73,35
+SF026,Biologie,Biologie,science,1485,708
+SF032,Chemie,Chemie,science,1032,680
+SF033,Chemie-Ingenieurwesen/Chemieverfahrenstechnik,Chemie-Ingenieurwesen/Chemieverfahrenstechnik,technical,398,219
+SF035,Darstellende Kunst/Bühnenkunst/Regie,Darstellende Kunst/Bühnenkunst/Regie,art and design,42,25
+SF048,Elektrotechnik/Elektronik,Elektrotechnik/Elektronik,technical,2273,1198
+SF049,Interdisz. Studien (Schwerp. Naturwissenschaften),Interdisziplin. Studien (Schwerpunkt Naturwissenschaften),science,239,
+SF054,Film und Fernsehen,Film und Fernsehen,art and design,63,0
+SF057,Luft- und Raumfahrttechnik,Luft- und Raumfahrttechnik,technical,333,156
+SF069,Grafikdesign/Kommunikationsgestaltung,Graphikdesign/Kommunikationsgestaltung,art and design,392,69
+SF072,Interdisz. Studien (Schwerp. Ingenieurwissensch.),Interdisziplinäre Studien (Schwerpunkt Ingenieurwissenschaften),technical,611,294
+SF079,Informatik,Informatik,technical,4075,2210
+SF104,Maschinenbau/-wesen,Maschinenbau/-wesen,technical,2791,1475
+SF105,Mathematik,Mathematik,science,1062,414
+SF118,Technomathematik,Technomathematik,science,83,40
+SF121,Medieninformatik,Medieninformatik,technical,269,106
+SF123,Ingenieurinformatik/Technische Informatik,Ingenieurinformatik/Technische Informatik,technical,491,331
+SF128,Physik,Physik,science,1408,879
+SF144,Technische Kybernetik,,technical,,
+SF148,Sozialwissenschaften,Sozialwissenschaften,"business, law, social",530,172
+SF149,Soziologie,Soziologie,"business, law, social",384,169
+SF155,Theaterwissenschaft,Theaterwissenschaft,art and design,142,32
+SF157,Mikroelektronik,,technical,,
+SF160,Computerlinguistik,Computerlinguistik,humanities,97,57
+SF171,Vermessungswesen (Geodäsie),Vermessungswesen (Geodäsie),technical,197,59
+SF184,Wirtschaftswissenschaften,Wirtschaftswissenschaften,"business, law, social",2873,1694
+SF191,Komposition,Komposition,art and design,14,7
+SF202,Fertigungs-/Produktionstechnik,Fertigungs-/Produktionstechnik,technical,137,85
+SF211,Energieverfahrenstechnik,Energieverfahrenstechnik,technical,307,112
+SF213,Versorgungstechnik,Versorgungstechnik,technical,59,0
+SF215,Gesundheitstechnik,Gesundheitstechnik,technical,406,216
+SF221,Bioinformatik,Bioinformatik,technical,100,42
+SF222,Kommunikations- und Informationstechnik,Kommunikations- und Informationstechnik,technical,124,96
+SF226,Verfahrenstechnik,Verfahrenstechnik,technical,166,82
+SF235,Fahrzeugtechnik,Fahrzeugtechnik,technical,380,190
+SF247,Medizinische Informatik,Medizinische Informatik,technical,182,93
+SF277,Wirtschaftsinformatik,Wirtschaftsinformatik,technical,1613,460
+SF282,Biotechnologie,Biotechnologie,science,447,221
+SF286,Mikrosystemtechnik,Mikrosystemtechnik,technical,68,51
+SF287,Neue Medien,Neue Medien,art and design,128,16
+SF294,Materialwissenschaften,Materialwissenschaft,technical,18,18
+SF302,Medienwissenschaft,Medienwissenschaft,humanities,463,91
+SF303,Kommunikationswissenschaft/Publizistik,Kommunikationswissenschaft/Publizistik,"business, law, social",628,236
+SF304,Medienwirtschaft/Medienmanagement,Medienwirtschaft/Medienmanagement,"business, law, social",450,167
+SF305,Medientechnik,Medientechnik,technical,235,42
+SF312,Statistik,Statistik,science,104,54
+SF316,Elektronische Energietechnik,Elektrische Energietechnik,technical,118,106
+SF370,Wirtschaftsingenieurw. m. ingenieurwiss.Schwerpkt.,Wirtschaftsingenieurwesen mit ingenieurwissenschaftlichem Schwerpunkt,technical,1833,874
+SF380,Mechatronik,Mechatronik,technical,801,310
+SF457,Umwelttechnik (einschließlich Recycling),Umwelttechnik (einschl. Recycling),technical,133,43
+SF458,Umweltschutz,Umweltschutz,technical,151,91
+SF464,Facility Management,Facility Management,"business, law, social",55,55

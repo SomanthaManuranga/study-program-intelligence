@@ -286,6 +286,8 @@ Informatik BA. The report has to say so if it comes first.
 
 ## 10. Corrected rule of step 3 (this one counts)
 
+**One number was corrected later, only for masters: section 11.**
+
 Section 8 stays as it is, except for two parts. Soma decided both changes before the new numbers were calculated.
 
 | Part | First run | Now |
@@ -348,3 +350,74 @@ people for every 100 final exams in the technical subjects, not 50, and to fewer
 master, three masters more would leave. (Corrected: the first version of this note said about 30; the reason is in the decision log.)
 
 Soma decides before step 4 if this is corrected. If yes, the new rule is written and committed before the new run.
+**Soma decided: it is corrected. The rule is in section 11.**
+
+## 11. Corrected number for masters
+
+Soma decided this after the result of section 10 was known. It changes **one** number: how many Germans start a master. Everything else in section 10
+stays, also the list of 62, the limit of 20 and the international number.
+
+**What was wrong.** For every 100 German final exams we counted 50 people who start a master, in every subject. This was our own guess. The table counts
+all final exams, also those of people who have just finished a master or a doctorate. And the subjects are very different.
+
+**The new number.** Every official subject gets its own number, from the official exam report for Bavaria (exam year 2024). "Later exams" are the exams
+after a first degree: master exams and doctorates, German and foreign.
+
+| No. | What we do | Informatik | Wirtschaftsinformatik |
+|---|---|---|---|
+| 1 | Later exams per 100 exams in the subject (table 5 of the report) | 2,210 of 4,075 = 54.2 | 460 of 1,613 = 28.5 |
+| 2 | We need only German master exams. For a whole subject group the report shows both numbers (table 3). In the technical subjects 47.8 of 100 exams are later exams, and 36.7 of 100 German exams are master exams. 36.7 is 77 % of 47.8, so we take 77 % | 54.2 x 0.77 = 41.7 | 28.5 x 0.77 = 21.9 |
+| 3 | About 7 of 100 people stop a master, so more people start than finish: divided by 0.93 | **44.8** | **23.6** |
+
+After that as before: German final exams of the subject in Bavaria (2025) x this number / 100, divided by the Bavarian master programmes of the subject.
+
+| Subject group | Later exams per 100 exams | German master exams per 100 German exams | Part we take |
+|---|---|---|---|
+| Technical subjects with Informatik | 47.8 | 36.7 | 77 % |
+| Business, law, social sciences | 35.8 | 28.8 | 80 % |
+| Mathematics and science | 50.7 | 30.7 | 60 % |
+| Art and design | 13.6 | 11.8 | 87 % |
+| Humanities | 30.6 | 16.2 | 53 % |
+
+- **Art and design:** only the universities of applied sciences are used. At the art and music colleges most exams are artistic degrees, and the report
+  does not divide them into bachelor and master.
+- **No number in the report** (three small subjects): the subject gets the number of its group.
+- **Sources:** Bavarian statistics office, report B3320C 202400, tables 3 and 5; the 7 %: Wissenschaft weltoffen 2026, page 52 (people who stop in the first
+  four semesters). The numbers are in [step3_exams_subjects.csv](step3_exams_subjects.csv) and [step3_exams_groups.csv](step3_exams_groups.csv). Which
+  subject belongs to which group is from the official list of the Federal Statistical Office.
+
+**Why one number per subject, and not per subject group.** Claude told Soma "one number for each subject group". While this rule was written, this turned
+out to be not exact enough. In Wirtschaftsinformatik at most 33 of 100 German exams can be master exams (460 later exams, 1,393 German exams), but the
+number of its group is 37. The report has a table for every subject, so we use it.
+
+**Known before this rule was written**
+
+- with 40 for every master, 23 kinds stay; Medienmanagement MA, Business Analytics & Data Science MA and Computational Science MA leave
+- the new numbers of the official subjects. With 50, Grafikdesign had 101 Germans per Bavarian master programme and Neue Medien 133; with the new numbers
+  both have about 32. Wirtschaftsinformatik, Medientechnik and Mathematik also lose much. Wirtschaftswissenschaften, Technische Informatik and
+  communication technology win a little. So masters can leave, and masters can also come in.
+- a harder way to separate German and foreign master exams gives nearly the same numbers in the big subjects (Informatik 42 and 42,
+  Wirtschaftsinformatik 22 and 22, Betriebswirtschaft 33 and 34). In small subjects with few Germans it differs more (Medizinische Informatik 39
+  and 31)
+
+Not known: the number of any kind with this rule.
+
+**The decision** is the same: at least 20.0, not rounded. No bachelor can change.
+
+**Step 3 is closed after this run**, as in section 10. This correction is the exception that section 10 allows: the old number was an error.
+
+| No. | Check | Target |
+|---|---|---|
+| A | With the old number (50 for every subject), the new code gives the numbers of section 10, of the first run and of the versions of section 9 | difference at most 0.001 students, 5 x 62 numbers |
+| B | The old distance function gives the same numbers | difference at most 0.001 students, 62 of 62 |
+| C | No bachelor changes | difference at most 0.001 students, 25 of 25 |
+| D | Every kind has a German and an international number above 0, and the kinds that stay and leave add up | 62 of 62 |
+| E | Realistic size, as in section 8 | within a factor of 2, German and international |
+| F | No OTH programme of the same level is in one of the four changed kinds | 0 |
+| G | The two official sources agree: exams per subject in the report and in the table of the Federal Statistical Office, 2024 | difference 0, every subject with a number |
+
+**What if** (information only, as in section 10; the two lines "30 %" and "70 %" are replaced):
+
+| Assumption | Rule | Tried instead |
+|---|---|---|
+| Germans who start a master, per 100 German final exams | own number for every subject | 50 for every subject (the old rule); one number for every subject group; 20 of 100 people stop a master instead of 7 |
