@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Course check, step 4</title>
+<style>
+:root{color-scheme:light;--bg:#f3f5f4;--card:#fff;--ink:#18211f;--soft:#55625e;--line:#d8dfdc;--main:#0d5f6b;--main-soft:#e3f0f1;--yes:#1f7a45;--yes-soft:#e2f3e8;--part:#8a5a00;--part-soft:#fbf0d6;--no:#a23a2c;--no-soft:#f9e7e3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #7fb8c0;outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);padding:10px 20px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+header strong{font-size:17px}
+#bar{flex:1 1 140px;min-width:120px;height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+#bar i{display:block;height:100%;background:var(--main);width:0}
+#count{font-variant-numeric:tabular-nums;color:var(--soft)}
+header label{display:flex;gap:8px;align-items:center;color:var(--soft)}
+header input{width:150px;padding:6px 9px;border:1px solid var(--line);border-radius:6px;color:var(--ink)}
+.btn{border:1px solid var(--main);background:var(--card);color:var(--main);border-radius:6px;padding:7px 14px;font-weight:600}
+.btn.full{background:var(--main);color:#fff}
+.wrap{display:grid;grid-template-columns:270px minmax(0,1fr);gap:24px;max-width:1240px;margin:0 auto;padding:20px}
+nav h2{font-size:14px;margin:16px 0 6px;color:var(--soft);font-weight:600}
+nav h2:first-child{margin-top:0}
+nav button{display:flex;gap:9px;width:100%;text-align:left;border:0;background:none;padding:5px 8px;border-radius:6px;font-size:14px;line-height:1.35}
+nav button:hover{background:#e7ecea}
+nav button[aria-current=true]{background:var(--main-soft);font-weight:600}
+nav b{flex:0 0 20px;height:20px;border-radius:50%;border:2px solid #b8c3bf;font-size:12px;line-height:16px;text-align:center;color:#fff}
+nav b.yes{background:var(--yes);border-color:var(--yes)}nav b.no{background:var(--no);border-color:var(--no)}nav b.unsure{background:var(--part);border-color:var(--part)}
+main{min-width:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px 26px;margin-bottom:16px}
+h1{font-size:25px;line-height:1.25;margin:0 0 4px;text-wrap:balance}
+.orig{color:var(--soft);margin:0 0 12px}
+.about{font-size:17px;margin:0 0 14px;max-width:68ch}
+.hint{background:var(--part-soft);border-radius:8px;padding:10px 14px;margin:0 0 14px;max-width:80ch}
+.need{background:var(--no-soft);border-radius:8px;padding:10px 14px;margin:0 0 14px;max-width:80ch}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 216px;gap:6px 20px;padding:12px 0;border-top:1px solid var(--line);align-items:start}
+.two .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.row.head{border-top:0;color:var(--soft);font-size:14px;font-weight:600;padding:4px 0 8px}
+.row .left{font-weight:600}
+.emi div+div{margin-top:5px}
+.emi span{color:var(--main);font-weight:600}
+.none{color:var(--soft);font-style:italic}
+.pick{display:flex;gap:6px}
+.pick button{flex:1;border:1px solid #b8c3bf;background:var(--card);border-radius:6px;padding:6px 4px;font-size:14px;font-weight:600}
+.pick button:hover{border-color:var(--main)}
+.pick .on.y{background:var(--yes-soft);border-color:var(--yes);color:var(--yes)}
+.pick .on.p{background:var(--part-soft);border-color:var(--part);color:var(--part)}
+.pick .on.n{background:var(--no-soft);border-color:var(--no);color:var(--no)}
+.pre{font-size:12px;color:var(--soft);margin-top:3px}
+.sum{border-top:1px solid var(--line);padding-top:14px;margin-top:2px;max-width:80ch}
+.sum strong{font-variant-numeric:tabular-nums}
+.meter{position:relative;height:12px;border-radius:6px;background:var(--line);margin:22px 0 8px;max-width:520px}
+.meter i{position:absolute;inset:0 auto 0 0;border-radius:6px;background:var(--main)}
+.meter em{position:absolute;left:66.667%;top:-5px;bottom:-5px;width:2px;background:var(--ink)}
+.meter small{position:absolute;left:66.667%;top:-23px;transform:translateX(-50%);font-size:12px;color:var(--soft);white-space:nowrap}
+.final h2{font-size:19px;margin:0 0 4px}
+.final p{margin:0 0 12px;color:var(--soft);max-width:75ch}
+.big{display:flex;flex-wrap:wrap;gap:10px}
+.big button{flex:1 1 190px;border:2px solid #b8c3bf;background:var(--card);border-radius:8px;padding:12px;font-weight:600}
+.big button:hover{border-color:var(--main)}
+.big .on.yes{background:var(--yes);border-color:var(--yes);color:#fff}.big .on.no{background:var(--no);border-color:var(--no);color:#fff}.big .on.unsure{background:var(--part);border-color:var(--part);color:#fff}
+textarea{width:100%;min-height:58px;border:1px solid var(--line);border-radius:6px;padding:8px 10px;margin-top:12px;resize:vertical}
+.say{margin-top:10px;color:var(--part)}
+.next{display:flex;justify-content:space-between;gap:10px;margin-top:14px}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600;color:var(--main)}
+details p{max-width:90ch;overflow-wrap:anywhere}
+ol{padding-left:22px}li{margin:6px 0;max-width:72ch}
+#msg{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:8px;padding:10px 18px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw}
+#msg.on{opacity:1}
+#out{width:100%;min-height:170px;font:13px/1.45 Consolas,monospace}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr);padding:12px;gap:12px}nav{display:flex;overflow-x:auto;gap:4px;padding-bottom:6px}nav h2{display:none}nav button{width:auto;flex:0 0 auto;padding:6px 8px}nav button span{display:none}nav button u{display:inline}.card{padding:18px 16px}.row,.two .row{grid-template-columns:minmax(0,1fr)}.row.head{display:none}header{position:static;padding:10px 12px}}
+nav u{text-decoration:none;color:var(--soft);font-variant-numeric:tabular-nums;flex:0 0 27px}
+@media(prefers-reduced-motion:reduce){#msg{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <strong>Course check, step 4</strong>
+  <div id="bar"><i></i></div><span id="count"></span>
+  <label>Who answers? <input id="name" autocomplete="off" placeholder="your name"></label>
+  <button class="btn full" id="finish">Give the answers to Claude</button>
+</header>
+<div class="wrap"><nav id="nav" aria-label="Courses"></nav><main id="main"></main></div>
+<div id="msg" role="status"></div>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+const D=JSON.parse(document.getElementById("data").textContent),C=D.courses,KEY="step4_check_v1",$=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let S={name:"",now:"start",a:{}},saves=true;
+try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&x.a)S=x;localStorage.setItem(KEY,JSON.stringify(S))}catch(e){saves=false}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){saves=false}};
+const A=id=>S.a[id]??={t:{},f:"",n:""};
+const PARTS=["Part 1: 25 open courses","Part 2: 4 courses with a laboratory","Part 3: 10 courses by chance"];
+const Q={
+ content:{q:"Does EMI teach at least two thirds of this content today?",h:"With one EMI course or with two together. Only the content counts, not the title and not the credits. Do you know an EMI course that fits better than the ones above? Then your answer counts. Write the course into the note.",b:{yes:"Yes, two thirds or more",no:"No, less than two thirds",unsure:"Not sure"}},
+ lecturer:{q:"Could one of today's EMI lecturers teach this course?",h:"Yes, if it belongs to EMI's fields: computing with mathematics and physics, electrical engineering, media and design. No, if it is mainly business, law or management.",b:{yes:"Yes, an EMI lecturer could",no:"No, a new professor is needed",unsure:"Not sure"}},
+ laboratory:{q:"Could EMI teach this course with the laboratories it has?",h:"It is not about the lecturer here, only about rooms and equipment.",b:{yes:"Yes, no laboratory is missing",no:"No, a laboratory is missing",unsure:"Not sure"}}};
+const val={y:1,p:.5,n:0};
+const mark=(c,i)=>A(c.id).t[i]??(c.topics[i].emi.length?"":"n");
+function share(c){                                   // the best result with at most two EMI courses
+  const all=c.topics.reduce((s,t)=>s+t.w,0),codes=[...new Set(c.topics.flatMap(t=>t.emi.map(e=>e[0])))];
+  const sum=f=>c.topics.reduce((s,t,i)=>s+(f(t)?t.w*(val[mark(c,i)]||0):0),0)/all;
+  let best={v:0,p:[]};
+  codes.forEach((x,i)=>codes.slice(i).forEach(y=>{const v=sum(t=>!t.emi.length||t.emi.some(e=>e[0]===x||e[0]===y));if(v>best.v+1e-9)best={v,p:x===y?[x]:[x,y]}}));
+  if(!best.p.length)best.v=sum(t=>!t.emi.length);
+  return{...best,any:sum(()=>true),open:c.topics.filter((t,i)=>!mark(c,i)).length}}
+const pct=v=>Math.round(v*100)+" %";
+function nav(){
+  const done=C.filter(c=>S.a[c.id]?.f).length;
+  $("#count").textContent=`${done} of ${C.length} answered`;$("#bar i").style.width=100*done/C.length+"%";
+  $("#nav").innerHTML=PARTS.map((p,k)=>`<h2>${p}</h2>`+C.filter(c=>c.part===k+1).map(c=>{const f=S.a[c.id]?.f||"";return`<button data-go="${c.id}" aria-current="${S.now===c.id}"><b class="${f}" aria-label="${f||"open"}">${{yes:"✓",no:"✕",unsure:"?"}[f]||""}</b><u>${c.id}</u><span>${esc(c.en)}</span></button>`}).join("")).join("");
+  $("#nav [aria-current=true]")?.scrollIntoView({block:"nearest",inline:"nearest"})}
+function start(){return`<div class="card"><h1>You compare, the page counts</h1>
+<p class="about">You see 39 courses of other universities. For each one you answer one question: does EMI teach this today?</p>
+<ol><li><b>Left:</b> the topics of the course, in short English.</li><li><b>Right:</b> the closest thing in EMI's courses. An AI searched it, so you do not have to search. It can miss something.</li><li><b>Click Yes, Partly or No</b> for every topic. The page counts for you.</li><li><b>Then give your answer</b> at the bottom. Your answer counts, not the number of the page.</li></ol>
+<p class="about">If you are unsure about a topic, open the original texts under the course. "Not sure" is a good answer too: then nothing is changed.</p>
+<p class="about">The page does not show what the AI readers answered, and not what your answer changes. So nothing pushes you.</p>
+<p class="hint">${saves?"Your answers are saved in this browser after every click. You can stop and continue later. Always open the file in the same browser.":"This window cannot save your answers. Please open the file in Chrome or Edge, or finish everything in one go."}</p>
+<button class="btn full" data-go="${(C.find(c=>!S.a[c.id]?.f)||C[0]).id}">${Object.values(S.a).some(x=>x.f)?"Continue":"Start with the first course"}</button></div>`}
+function sum(c){const r=share(c);if(r.open)return`<div class="sum">${r.open} ${r.open===1?"topic is":"topics are"} still open. After that you see the count here.</div>`;
+  const two=r.p.map(x=>`${esc(D.emi[x].title)} (${x})`).join(" + ");
+  return`<div class="sum"><div class="meter"><i style="width:${100*r.v}%"></i><em></em><small>two thirds</small></div>By your clicks EMI teaches <strong>${pct(r.v)}</strong>${two?` with ${two}`:""}. That is <strong>${r.v>=2/3-1e-9?"two thirds or more":"less than two thirds"}</strong>.${r.any>r.v+.005?` All EMI courses together would give ${pct(r.any)}, but only two may be added.`:""}</div>`}
+function say(c){const a=A(c.id);if(c.q!=="content"||!a.f||a.f==="unsure")return"";const r=share(c);if(r.open)return"";
+  return(r.v>=2/3-1e-9)!==(a.f==="yes")?`<div class="say">Your clicks say ${r.v>=2/3-1e-9?"Yes":"No"} (${pct(r.v)}), your answer says ${a.f==="yes"?"Yes":"No"}. That is fine if you have a reason. Please write it into the note.</div>`:""}
+function course(c){const a=A(c.id),q=Q[c.q],tick=c.q==="content",i=C.indexOf(c);
+  const rows=c.topics.map((t,k)=>{const m=mark(c,k),pre=!t.emi.length&&!(k in a.t);
+    return`<div class="row"><div class="left">${esc(t.t)}</div><div class="emi">${t.emi.length?t.emi.map(e=>`<div><span title="${e[0]}">${esc(D.emi[e[0]].title)}:</span> ${esc(e[1])}</div>`).join(""):'<div class="none">Nothing found in EMI\'s courses</div>'}</div>${tick?`<div><div class="pick" role="group" aria-label="Does EMI teach this topic?">${[["y","Yes"],["p","Partly"],["n","No"]].map(([v,w])=>`<button class="${v} ${m===v?"on":""}" aria-pressed="${m===v}" data-t="${k}" data-v="${v}">${w}</button>`).join("")}</div>${pre?'<div class="pre">Set by the page. Change it if you know better.</div>':""}</div>`:""}</div>`}).join("");
+  const codes=[...new Set(c.topics.flatMap(t=>t.emi.map(e=>e[0])))];
+  return`<div class="card"><h1>${esc(c.en)}</h1><p class="orig">${esc(c.title)}, ${esc(c.university)}, ${c.ects} credits</p><p class="about">${esc(c.about)}</p>
+${c.remark?`<p class="hint">${esc(c.remark)}</p>`:""}${c.needs?`<p class="need"><b>The course needs</b> ${esc(c.needs)}</p>`:""}
+<div class="${tick?"":"two"}"><div class="row head"><div>The course teaches</div><div>Closest in EMI's courses</div>${tick?"<div>Does EMI teach it?</div>":""}</div>${rows}</div>
+<div id="sum">${tick?sum(c):""}</div>${c.needs?`<p><b>EMI's laboratories:</b> ${D.labs.map(esc).join(", ")}. The list has only names, not the equipment.</p>`:""}</div>
+<div class="card final"><h2>${q.q}</h2><p>${q.h}</p><div class="big">${Object.entries(q.b).map(([k,v])=>`<button class="${k} ${a.f===k?"on":""}" aria-pressed="${a.f===k}" data-f="${k}">${v}</button>`).join("")}</div><div id="say">${say(c)}</div>
+<textarea id="note" aria-label="Note" placeholder="Note, if you want: why?">${esc(a.n)}</textarea>
+<div class="next"><button class="btn" data-go="${i?C[i-1].id:"start"}">Back</button><button class="btn full" data-go="${i<C.length-1?C[i+1].id:"end"}">${i<C.length-1?"Next course":"To the end"}</button></div></div>
+<details><summary>Original text of this course</summary><p>${esc(c.text)}</p>${c.cut?"<p class='none'>The saved text ends here.</p>":""}${c.pdf?`<p><a href="${esc(c.pdf)}" target="_blank" rel="noopener">Open the handbook, page ${c.page}</a></p>`:""}</details>
+${codes.map(x=>`<details><summary>Original text of EMI: ${esc(D.emi[x].title)} (${x})</summary><p>${esc(D.emi[x].text||"Only the title is known. The course is in the timetable, but not in EMI's handbook.")}</p></details>`).join("")}`}
+function csv(){const z=s=>`"${String(s).replace(/"/g,'""').replace(/\s+/g," ")}"`;
+  return["check no.,course no.,answer,topics,count %,note,name"].concat(C.filter(c=>S.a[c.id]&&(S.a[c.id].f||Object.keys(S.a[c.id].t).length)).map(c=>{const a=S.a[c.id],k=c.q==="content",r=k&&share(c);
+    return[c.id,c.row,a.f||"open",k?c.topics.map((t,i)=>i in a.t?a.t[i].toUpperCase():mark(c,i)||"-").join(""):"",k&&!r.open?Math.round(1000*r.v)/10:"",z(a.n),z(S.name)].join(",")})).join("\n")}
+function end(){const left=C.filter(c=>!S.a[c.id]?.f);return`<div class="card"><h1>Give the answers to Claude</h1>
+<p class="about">${left.length?`${left.length} of ${C.length} courses have no answer yet: ${left.map(c=>c.id).join(", ")}. You can also send a part now and the rest later.`:"All courses are answered. Thank you!"}</p>
+${S.name.trim()?"":'<p class="need">Please write your name at the top of the page first. Without a name we cannot say that a person checked it.</p>'}
+<ol><li>Click "Copy the answers".</li><li>Paste them into the chat with Claude and send.</li></ol>
+<p><button class="btn full" id="copy">Copy the answers</button> <button class="btn" id="file">Save as a file</button></p><textarea id="out" readonly aria-label="Answers">${esc(csv())}</textarea></div>`}
+function show(top=true){const c=C.find(x=>x.id===S.now);$("#main").innerHTML=c?course(c):S.now==="end"?end():start();nav();save();if(top)scrollTo(0,0)}
+const msg=t=>{$("#msg").textContent=t;$("#msg").classList.add("on");clearTimeout(msg.t);msg.t=setTimeout(()=>$("#msg").classList.remove("on"),2600)};
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const c=C.find(x=>x.id===S.now);
+  if(b.dataset.go){S.now=b.dataset.go;show()}
+  else if(b.id==="finish"){S.now="end";show()}
+  else if(b.dataset.v){const a=A(c.id),k=b.dataset.t;if(a.t[k]===b.dataset.v)delete a.t[k];else a.t[k]=b.dataset.v;show(false);document.querySelector(`[data-t="${k}"][data-v="${b.dataset.v}"]`).focus({preventScroll:true})}
+  else if(b.dataset.f){const a=A(c.id);a.f=a.f===b.dataset.f?"":b.dataset.f;show(false);document.querySelector(`[data-f="${b.dataset.f}"]`).focus({preventScroll:true})}
+  else if(b.id==="copy"){const o=$("#out"),ok=()=>msg("Copied. Now paste it into the chat.");const old=()=>{o.select();document.execCommand("copy")?ok():msg("Please select the text below and copy it with Ctrl + C.")};navigator.clipboard?navigator.clipboard.writeText(o.value).then(ok,old):old()}
+  else if(b.id==="file"){const l=document.createElement("a");l.href=URL.createObjectURL(new Blob(["\ufeff"+csv()],{type:"text/csv"}));l.download="step4_check_answers.csv";l.click();msg("Saved in your downloads folder.")}});
+document.addEventListener("input",e=>{if(e.target.id==="note"){A(S.now).n=e.target.value;save()}if(e.target.id==="name"){S.name=e.target.value;save()}});
+document.addEventListener("change",e=>{if(e.target.id==="name"&&S.now==="end")show(false)});
+$("#name").value=S.name;show();
+</script>
+</body>
+</html>

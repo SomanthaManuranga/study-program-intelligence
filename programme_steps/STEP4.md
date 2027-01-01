@@ -164,11 +164,17 @@ Five of the nine new readers ended before their own last look at their answers. 
   Soma and Poovallal get the full texts.
 - In Stuttgart, Würzburg and Aschaffenburg, students choose a track or a minimum of projects. We use all electives together.
 
-## For Soma and Poovallal
+## Check by a person (runs now, before step 5)
 
-Nothing has to be decided now. Programmes with "yes" and "open" both go on to step 5. Only if an open programme could come first in step 6, its courses are decided before a winner
-is named. An AI does not decide them.
+Soma wanted the check before step 5. This is the better order: nobody knows the ranking yet, so it cannot influence an answer. The rule is in RULES.md, section 13. It was written
+before the page was built. 39 courses are on the list ([step4_check_courses.csv](results/step4_check_courses.csv)):
 
-The list has 25 courses. For each one there is one question: **does EMI teach at least two thirds of this content today?** Both texts are next to each other in the local file
-`data/interim/programme_steps_reading/to_decide.md` (not in the repository, because it has texts of other universities). The answers go into
-[step4_to_decide.csv](results/step4_to_decide.csv), with a name.
+| part | courses | why |
+|---|---|---|
+| 1 | 25 | they decide the 6 open programmes |
+| 2 | 4 | one missing laboratory alone makes the programme a "no" |
+| 3 | 10 | drawn by chance from the courses where both AI readings agree. Person and AI must agree on at least 8 |
+
+The page `data/interim/programme_steps_reading/check/check.html` shows the topics of every course next to the closest lines of EMI's courses. It stays on our computers, because it has
+texts of other universities. An AI wrote the short English lists. For 13 courses they use the full text of the handbook, which the two AI readings had seen only in part.
+The page does not show the AI answers or what an answer changes. After the check, step 4 is calculated once more. Until then the results above do not change.

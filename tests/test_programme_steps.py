@@ -293,7 +293,16 @@ def test_step4_report_uses_the_counted_numbers():
     assert f"{n - d} of {n} courses ({N4['checks']['D readings agree %']} %)" in text and f"all {N4['mixes tried']:,} are" in " ".join(text.split())
     assert f"better for EMI in {N4['better for EMI in reading 2']} and worse in {N4['better for EMI in reading 1']}" in text
     assert f"**{len(N4['yes'])} of the 20 programmes keep all three rules" not in text and f"{len(N4['yes'])} of the 20 programmes keep all three rules" in text
-    assert f"The list has {N4['courses to decide']} courses" in text
+    assert f"| 1 | {N4['courses to decide']} | they decide the {len(N4['open'])} open programmes |" in text
+
+
+def test_step4_list_for_the_check_by_a_person():
+    k = pd.read_csv(HERE / "results" / "step4_check_courses.csv")
+    assert k["part"].value_counts().to_dict() == {1: 25, 3: 10, 2: 4} and k["course no."].is_unique
+    assert set(k.loc[k["part"] == 1, "course no."]) == set(D4["course no."])
+    agree = C4.set_index("course no.").loc[k.loc[k["part"] == 3, "course no."]]
+    assert (agree["reading 1"] == agree["reading 2"]).all()
+    assert not any(w in " ".join(k.columns) for w in ("programme", "reading", "answer"))      # the page does not show them
 
 
 def test_step4_what_decides_the_open_programmes():

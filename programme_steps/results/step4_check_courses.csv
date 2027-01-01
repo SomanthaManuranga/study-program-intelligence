@@ -1,0 +1,40 @@
+check no.,part,question,course no.,university,module,ects,kind
+A1,1,content,J0810,Hochschule für Technik und Wirtschaft Berlin,B9 Projekt A,15.0,compulsory
+A2,1,content,J0849,Hochschule für Technik und Wirtschaft Berlin,B13 Projekt B,15.0,compulsory
+A3,1,content,V0101,Technische Hochschule Mannheim,Cyber Security Entwicklungsprojekt (CEP),15.0,compulsory
+A4,1,content,V0187,Technische Hochschule Mannheim,Studienarbeit (STA),10.0,compulsory
+A5,1,content,V0014,Technische Hochschule Mannheim,Cyber Security Technologien (CST),5.0,compulsory
+A6,1,content,V0050,Technische Hochschule Mannheim,Kodierungstheorie (KDT),5.0,elective
+A7,1,lecturer,V0114,Technische Hochschule Mannheim,Cyber Security Consulting (CSC),5.0,elective
+A8,1,lecturer,V0158,Technische Hochschule Mannheim,Suchmaschinenoptimierung und Social Media Marketing (SEO),5.0,elective
+A9,1,content,V0405,Technische Hochschule Mannheim,Angewandte Projektarbeit: Visualisierung (APV),5.0,elective
+A10,1,content,V0566,Technische Hochschule Mannheim,Cloud Computing and Security (CCS),5.0,elective
+A11,1,content,J0798,Technische Hochschule Deggendorf,EMI-06 Principles of Electrical Engineering and Information Technology 2,10.0,compulsory
+A12,1,content,J0875,Technische Hochschule Deggendorf,EMI-33 Key Competencies,9.0,compulsory
+A13,1,content,J0790,Technische Hochschule Deggendorf,EMI-05 Mathematics 2,7.0,compulsory
+A14,1,content,J0897,Technische Hochschule Deggendorf,EMI-18 Physics 2,5.0,compulsory
+A15,1,content,J0949,Technische Hochschule Deggendorf,EMI-21 Control Techniques 2,5.0,compulsory
+A16,1,content,J0983,Technische Hochschule Deggendorf,EMI-15 Electronic Devices,5.0,compulsory
+A17,1,content,J0389,Technische Hochschule Augsburg,Methoden der Künstlichen Intelligenz,8.0,elective
+A18,1,content,J0168,Technische Hochschule Augsburg,Grundlagen der Informatik,6.0,compulsory
+A19,1,content,J0170,Technische Hochschule Augsburg,Angewandte Generative KI,5.0,elective
+A20,1,content,J0718,Hochschule Esslingen,Digitaltechnik 2,5.0,compulsory
+A21,1,content,J0767,Hochschule Esslingen,Sensoren und Aktoren,5.0,compulsory
+A22,1,content,J1274,Duale Hochschule Baden-Württemberg Stuttgart,Technische Informatik II,5.0,compulsory
+A23,1,content,J1324,Duale Hochschule Baden-Württemberg Stuttgart,Technologie Seminar Embedded Systems,5.0,elective
+A24,1,content,J1358,Duale Hochschule Baden-Württemberg Stuttgart,Sensorik und Aktorik,5.0,elective
+A25,1,content,J1386,Hochschule Albstadt-Sigmaringen,Data and Web Mining,6.0,compulsory
+B1,2,laboratory,J0866,Hochschule Kempten,GEB1121 Character Animation,5.0,compulsory
+B2,2,laboratory,J1163,Ostbayerische Technische Hochschule Regensburg,Medizinisches Praktikum (Hands-On Medicine),5.0,compulsory
+B3,2,laboratory,J1170,Ostfalia Hochschule,Werkstoffkunde,5.0,compulsory
+B4,2,laboratory,elektromobilitaet_ba_13,Technische Hochschule Ingolstadt,Grundlagen der Elektrochemie,7.0,compulsory
+C1,3,content,J1259,Technische Hochschule Köln,Projekt 4,12.0,compulsory
+C2,3,content,J0786,Hochschule Esslingen,Digitale Signalverarbeitung,5.0,compulsory
+C3,3,content,J0930,Technische Hochschule Deggendorf,EMI-27 Electric Machines,5.0,compulsory
+C4,3,content,J1000,Hochschule Coburg,Mathematics and Multivariate Statistics,5.0,compulsory
+C5,3,content,online_medien_ba_10,Hochschule der Medien Stuttgart,337108 Media & International Business,5.0,compulsory
+C6,3,content,J1278,Duale Hochschule Baden-Württemberg Stuttgart,Elektrotechnik II,5.0,compulsory
+C7,3,content,V0305,Westsächsische Hochschule Zwickau,SPR17720 Interaktives Storytelling,5.0,compulsory
+C8,3,content,V0179,Technische Hochschule Deggendorf,B-CY-23 Penetration Testing,5.0,compulsory
+C9,3,content,medienmanagement_ba_15,Technische Hochschule Würzburg-Schweinfurt,15 Strategische Kommunikation,5.0,compulsory
+C10,3,content,V0525,Universität des Saarlandes,Systemtheorie und Regelungstechnik 1,5.0,compulsory

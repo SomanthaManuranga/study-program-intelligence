@@ -234,6 +234,7 @@ data/processed/
 *.html
 !docs/**/*.html
 !app/funnel_dashboard/index.html
+!programme_steps/step4_check.html
 
 # Secrets and credentials
 .env
