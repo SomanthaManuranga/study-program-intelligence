@@ -724,3 +724,39 @@ If a page does not name jobs or may not be read by a program, the page says so.
 6. **The notes about today and AI** belong to the main job group. So they change for the two programmes, with the job titles that were already in the links: Medieninformatiker/in for 431 and Onlinemarketing-Manager/in for 921.
 7. **Two mistakes in our texts, without an effect on a link.** The title "Kommunikationswirt/in" is in group 922, not in 921 as section 14 says; the title in 921 is "Diplom-Kommunikationswirt/in (Uni)". And the text about Furtwangen on the page
    left out that the university also names web development, e-commerce and online marketing.
+
+## 16. Exact rule of step 6
+
+Written and saved before the ranking was calculated. Soma said yes to this plan on 1 January 2027.
+
+**Question:** which of the 10 programmes is the best, if we put the students and the jobs together?
+
+### Calculation
+
+1. Only the 10 programmes with "yes" in step 4 take part.
+2. **Student points** = 1 + 4 x (students - lowest) / (highest - lowest), with the students new to OTH of step 3, lowest and highest of all 62 programmes. **Job points** = the points of step 5 after the check of the links.
+3. **Score** = weight of the students x student points + weight of the jobs x job points. Nothing is rounded before the places are given.
+4. Five tables, students/jobs: 30/70, 40/60, **50/50**, 60/40, 70/30.
+
+### The words for the result
+
+- The **50/50** table gives the first place.
+- First in all five tables = **"clear winner"**. Otherwise **"leading option"**, and we say with which weights another programme is first.
+- If the first two of the 50/50 table are less than 0.10 points apart, we add **"too close to call"** and name both.
+- If the first programme has thin student data (step 3), we say so, and we also name the best programme with safer student data.
+- One sentence says if the links before the check of step 5 would give another first place. It changes nothing.
+
+### Film BA has no place
+
+Film BA stands in every table with its points, but without a place, and it cannot be first. Reason, written down in step 3 before the steps 4 and 5: its number of students (50.5) is not usable. It comes from one Bavarian programme, OTH's own Digital
+Design, which was counted as one third of a programme. Counted as a whole programme, Film BA would have about 18 students, and this is below the limit of 20. For information we say which place it would have with the number 50.5.
+
+This replaces the sentence "step 6 shows one ranking" of section 10 only for Film BA.
+
+### What is not blind
+
+All student numbers and all job points were known before this rule was written. So everybody could estimate the ranking, and it was clear that Film BA would be high with its number. The limit of 0.10 points was chosen without calculating a score.
+
+### Not done on purpose
+
+No other weights, no random draws, no new criteria.
