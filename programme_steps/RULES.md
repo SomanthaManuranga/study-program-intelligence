@@ -554,3 +554,40 @@ that are taken first. Then the other electives weigh more, and the part taught t
 a reader was changed.
 
 **What it changed:** one answer. IT-Sicherheit BA goes from "yes" to "open", because 3 of its 256 mixes have 80.2 % instead of at most 80 %.
+
+## 13. Check by a person, between step 4 and step 5
+
+Written before the page for the check was built and before a person answered. Soma asked for the check on 1 January 2027.
+
+**Changed:** section 12 says that Soma and Poovallal decide the courses of an open programme only if it could come first in step 6. Now they decide them **before step 5**.
+Reason: at this moment nobody knows which programme will be first, so the ranking cannot influence an answer.
+
+### Which courses
+
+| Part | Courses | Why a person looks at them | Question |
+|---|---|---|---|
+| 1 | the 25 courses of the six open programmes ([step4_to_decide.csv](results/step4_to_decide.csv)) | the two AI readings differ, and the course can change the answer | Does EMI teach at least two thirds of this content today, with one course or with two together? For two of them the readings differ on something else. There the question is: could an existing lecturer of EMI teach it? |
+| 2 | the 4 courses that alone make a programme a "no" because of a laboratory: Werkstoffkunde, Grundlagen der Elektrochemie, Medizinisches Praktikum, Character Animation | one course decides about a whole programme | Could EMI teach this course with the laboratories it has? |
+| 3 | 10 courses drawn by chance where both AI readings agree | until now nobody knows how often both AI readings make the same mistake | the same question as in part 1 |
+
+**How part 3 is drawn:** compulsory courses of the 14 programmes with "yes" or "open", with a text of at least 300 letters. First one course of every handbook is drawn, then 5
+where both readings say "taught today" and 5 where both say "an existing lecturer could teach it". Random number 2027.
+
+### What the person sees
+
+For every course a page shows its topics in short English. Next to each topic are the closest lines of EMI's courses. Both were written by an AI from the original texts, so that
+a person only has to compare. The full original texts are one click away. The page does not show the programme, the answers of the AI readers, or what an answer would change.
+It is still not a blind check: Soma has seen the result of step 4 and knows which courses decide.
+
+The page has texts of other universities. So it stays on the computer and is not in the repository.
+
+### How an answer is used
+
+1. The answer of a person replaces both AI readings of this course.
+2. "Not sure" changes nothing: the course stays as it is.
+3. If Soma and Poovallal answer separately and differ, they talk and give one answer. If they cannot agree, the course stays as it is.
+4. Part 2: if the laboratory is not missing, the course gets the result that it would have without the question of the laboratory.
+5. Then step 4 is calculated once more with the same rules. A programme that is still "open" goes on as "open".
+6. Part 3 is passed if a person and the AI readings agree on at least 8 of the 10 courses. If not, Soma is told before anything else is done, and decides whether more courses
+   are checked.
+7. The answers are saved with the name of the person. Only answers that a person gave are called a check by a person.

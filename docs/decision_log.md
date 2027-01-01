@@ -939,3 +939,9 @@ Correction after the first calculation: the rule says that every mix of the two 
 To be said openly: no person has checked a course. Five of the nine new readers ended before their own last look at their answers; all answers were saved and have no formal error. The readers saw at most 1,000 letters of every EMI course. Four of the six "no" rest on one single course that needs a laboratory.
 Open: 25 courses for Soma and Poovallal (`programme_steps/results/step4_to_decide.csv`), only needed if an open programme could come first. Question for the faculty: may EMI use the materials laboratory of mechanical engineering? If yes, Digital Engineering BA keeps all three rules.
 Decided by: Claude (repair of the code, as the written rule says); Soma decides if step 5 starts.
+
+## 2027-01-01: Programme steps, a person checks courses before step 5
+Decision: 39 courses go to Soma and Poovallal before step 5 starts: the 25 courses that decide the six open programmes, the 4 courses that alone make a programme a "no" because of a laboratory, and 10 courses drawn by chance where both AI readings agree. The rule and the use of the answers are in `programme_steps/RULES.md`, section 13, written before the page was built.
+Change: section 12 planned the decision only if an open programme could come first. Reason for doing it now: nobody knows the ranking yet, so it cannot influence an answer.
+Help on the page: an AI writes the topics of every course in short English and puts the closest lines of EMI's courses next to them. The person gives the answer. The page does not show the answers of the AI readers. It stays outside the repository, because it has texts of other universities.
+Decided by: Soma (check before step 5, as a page); Claude (details).
