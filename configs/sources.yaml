@@ -317,6 +317,22 @@ sources:
     access: public PDFs via joint/fetch.py; manifest docs/joint_refs_manifest.json
     status: downloaded
 
+  - id: ba_jobs_for_graduates
+    owner: Bundesagentur fuer Arbeit (Statistik)
+    url: https://statistik.arbeitsagentur.de/DE/Navigation/Statistiken/Themen-im-Fokus/Berufe/Akademikerinnen/Berufsgruppen-Nav.html
+    table: reports about jobs for graduates, chapters 2.1.2, 2.1.3, 2.2, 2.4 and 2.12 (August 2026)
+    use: note on unemployment and shortage today in step 5, no points
+    access: public PDFs; manifest docs/programme_steps_refs_manifest.json
+    status: used in programme_steps/step5_notes.csv
+
+  - id: iab_job_futuromat
+    owner: Institut fuer Arbeitsmarkt- und Berufsforschung (IAB)
+    url: https://job-futuromat.iab.de/
+    table: share of the main tasks of a job that computers could do; unemployed people and reported free jobs, end of 2024
+    use: note on AI in step 5, no points; read on 1 January 2027
+    access: public web tool, job pages read one by one in a browser
+    status: used in programme_steps/step5_notes.csv
+
   - id: programme_steps_job_pages
     owner: 20 universities in Germany, two for each of the 10 programmes of step 5
     url: see programme_steps/step5_check_texts.json

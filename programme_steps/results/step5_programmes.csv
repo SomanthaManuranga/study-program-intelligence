@@ -19,16 +19,17 @@ Business Analytics & AI MA,master,no,8.4455,3.5977,strong,6.2521,strong,yes
 Data Science BA,bachelor,not compared (fewer than 20 students),8.4455,3.5977,strong,6.2521,strong,yes
 Business Analytics & Data Science MA,master,not compared (fewer than 20 students),8.4455,3.5977,strong,6.2521,strong,yes
 Medieninformatik MA,master,not compared (fewer than 20 students),8.3397,3.5761,strong,4.8656,strong,yes
+Visual Computing MA,master,yes,8.3093,3.5699,strong,6.262,strong,yes
+Visual Computing BA,bachelor,not compared (fewer than 20 students),8.3093,3.5699,strong,6.262,strong,yes
 Computational Science MA,master,not compared (fewer than 20 students),7.9579,3.4982,strong,6.2747,strong,yes
 Computational Engineering BA,bachelor,not compared (fewer than 20 students),7.9579,3.4982,strong,6.2747,strong,yes
 Computational Engineering MA,master,not compared (fewer than 20 students),7.9579,3.4982,strong,6.2747,strong,yes
 AI Engineering of Autonomous Systems MA,master,not compared (fewer than 20 students),7.4765,3.4,strong,3.9645,strong,yes
 Mathematics in Data Science MA,master,not compared (fewer than 20 students),6.1272,3.1247,strong,5.5199,strong,yes
 Games Engineering BA,bachelor,no,5.6469,3.0267,strong,7.35,strong,yes
-Visual Computing MA,master,yes,4.8202,2.858,strong,4.9198,strong,yes
-Visual Computing BA,bachelor,not compared (fewer than 20 students),4.8202,2.858,strong,4.9198,strong,yes
 IT-Sicherheit BA,bachelor,yes,4.1504,2.7213,strong,7.7583,strong,yes
 IT-Sicherheit MA,master,not compared (fewer than 20 students),4.1504,2.7213,strong,7.7583,strong,yes
+Online-Medien BA,bachelor,yes,2.8926,2.4647,strong,1.7121,strong,yes
 Quantum Engineering MA,master,no,2.7021,2.4258,strong,3.0393,strong,yes
 Digital Engineering BA,bachelor,no,2.2116,2.3257,strong,1.4183,strong,yes
 Digital Engineering MA,master,yes,2.2116,2.3257,strong,1.4183,strong,yes
@@ -40,7 +41,6 @@ Medien und Kommunikation BA,bachelor,yes,1.1247,2.104,strong,1.4102,strong,yes
 Communication and Information Technology MA,master,not compared (fewer than 20 students),0.3258,1.941,strong,1.7723,strong,yes
 Film BA,bachelor,yes,-0.8422,1.7026,medium,4.0136,strong,no
 Film MA,master,not compared (fewer than 20 students),-0.8422,1.7026,medium,4.0136,strong,no
-Online-Medien BA,bachelor,yes,-1.1097,1.648,medium,-0.5387,medium,yes
 Medienmanagement BA,bachelor,yes,-1.1097,1.648,medium,-0.5387,medium,yes
 Medienmanagement MA,master,not compared (fewer than 20 students),-1.1097,1.648,medium,-0.5387,medium,yes
 Microelectronics MA,master,not compared (fewer than 20 students),-1.2048,1.6286,medium,-0.6992,medium,yes

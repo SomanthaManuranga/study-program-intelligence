@@ -973,3 +973,10 @@ Reason: the links carry the whole step 5 and an AI made them.
 The page shows for each programme what two universities say about the jobs, the 26 job groups of the links and 31 others that could fit. It shows no growth numbers, but it is not a blind check: Soma has seen the result of step 5.
 State: the page is ready, no answers yet.
 Decided by: Soma.
+
+## 2027-01-01: Programme steps, two links of step 5 changed after the check
+Decision: Visual Computing BA and MA get computer science (431) as main group before media design (232); Online-Medien BA gets marketing (921), media business (923) and computer science (431). Digital Engineering BA and MA keep their link, because the answers call it a close decision and "not sure" changes nothing. The other links stay.
+Reason: the universities name mostly image processing, AI and software for Visual Computing, and web development, e-commerce and online marketing for Online-Medien.
+Result: Visual Computing MA from +4.8 % (2.86 points) to +8.3 % (3.57); Online-Medien BA from -1.1 % (1.65, medium) to +2.9 % (2.46, strong). Now 6 strong, 3 medium, 1 weak. The result before the check is in programme_steps/results/step5_before_check/.
+To be said openly: an AI filled the page and all 57 answers are the same as its draft; Soma wrote in the chat that Soma checked them. The growth numbers were known, and both changes give more weight to the group that grows the most.
+Decided by: Soma (two of three proposed changes), on a proposal by Claude.

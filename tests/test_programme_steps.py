@@ -352,6 +352,22 @@ L5, J5 = pd.read_csv(HERE / "step5_links.csv"), pd.read_csv(HERE / "step5_jobs.c
 P5, T5 = (pd.read_csv(HERE / "results" / f).set_index("programme") for f in ("step5_programmes.csv", "step5_ten.csv"))
 
 
+B5, C5 = pd.read_csv(HERE / "results" / "step5_before_check" / "step5_links.csv"), pd.read_csv(HERE / "results" / "step5_person_check.csv")
+
+
+def test_step5_links_follow_the_check():
+    def link(d, group="job group", share="weight"):
+        return {n: list(zip(g[group], g[share].round(2))) for n, g in d.groupby("programme")}
+
+    before, now = link(B5), link(L5)
+    assert {n for n in now if now[n] != before[n]} == {"Visual Computing BA", "Visual Computing MA", "Online-Medien BA"}
+    assert now["Visual Computing BA"] == now["Visual Computing MA"]
+    kept = C5[C5["share in the new link %"].notna()].sort_values("place in the new link")
+    answers = link(kept.assign(share=kept["share in the new link %"] / 100), share="share")
+    assert {n for n in answers if answers[n] != now[n]} == {"Digital Engineering MA"}                       # close decision, not used (RULES.md, section 15)
+    assert len(C5) == 57 and C5["mark in the file"].str.contains("NOT checked by a person").all() and C5["how"].str.contains("filled by an AI").all()
+
+
 def test_step5_links_cover_all_kinds_with_the_fixed_weights():
     assert set(L5["programme"]) == set(S["name"]) and len(P5) == 62
     fixed = {1: [1.0], 2: [0.6, 0.4], 3: [0.5, 0.3, 0.2]}
@@ -369,7 +385,7 @@ def test_step5_growth_points_and_words():
     for n, r in P5.iterrows():
         assert abs(r["job growth 2025 to 2035 %"] - growth[n]) < 1e-3 and abs(r["job points"] - (1 + 4 * (growth[n] - low) / (high - low))) < 1e-3
         assert r["word"] == ("strong" if growth[n] > 0 else "medium" if growth[n] > everyone else "weak"), n
-    assert T5["word"].value_counts().to_dict() == {"strong": 5, "medium": 4, "weak": 1}
+    assert T5["word"].value_counts().to_dict() == {"strong": 6, "medium": 3, "weak": 1}
 
 
 def test_step5_same_forecast_as_the_earlier_version():
@@ -390,7 +406,7 @@ def test_step5_check_page_covers_the_ten_programmes_and_hides_the_result():
     x = json.loads((HERE / "step5_check_texts.json").read_text(encoding="utf-8"))
     assert sorted(p["name"] for p in x["programmes"]) == sorted(T5.index)
     for p in x["programmes"]:
-        now, more = set(L5.loc[L5["programme"] == p["name"], "job group"].astype(str)), {g for g, _ in p["more"]}
+        now, more = set(B5.loc[B5["programme"] == p["name"], "job group"].astype(str)), {g for g, _ in p["more"]}
         assert len(p["says"]) == 2 and not now & more and now | more <= set(x["groups"])
     shown = json.dumps(x, ensure_ascii=False) + (HERE / "step5_check.html").read_text(encoding="utf-8").split("<body>")[1]
     assert not re.search(r"[+−-]\d+[.,]\d+ ?%|2035|\b(strong|weak)\b", re.sub(r"</?strong>", "", shown))
