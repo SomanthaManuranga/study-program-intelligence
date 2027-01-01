@@ -425,3 +425,106 @@ Not known: the number of any kind with this rule.
 | Assumption | Rule | Tried instead |
 |---|---|---|
 | Germans who start a master, per 100 German final exams | own number for every subject | 50 for every subject (the old rule); one number for every subject group; 20 of 100 people stop a master instead of 7 |
+
+## 12. Exact rule of step 4
+
+**Known before this rule was written**
+
+- The result of the earlier comparison for 16 of the 20 programmes (`programme_decision/results/ranking.csv`): 10 keep the rules, 6 do not.
+- Who read the courses before: in five programmes every course already had two AI readers, and a third where the two differed (IT-Sicherheit BA,
+  Technische Informatik BA, Systems Engineering BA, Medien und Kommunikation BA, Business Analytics & Data Science BA). In the other eleven there was one reader.
+
+Not known: any number of the four programmes that were never compared, and any answer of the new reading.
+
+**Changed with Soma's yes, before the work:** the four programmes that were never compared are compared now, not only if one could come first. And the second
+reading is made for all 20 programmes, not only for six, so that the same rule counts for everybody.
+
+### What is compared
+
+EMI's courses with the **module handbook** of a real programme of the same kind at another German university. 21 handbooks of 16 programmes were read before.
+The four missing programmes get one handbook each: Online-Medien BA, Medienmanagement BA, Elektrische Energiesysteme BA, Elektromobilität BA.
+
+**Which handbook:** the full-time programmes of the kind whose title was not marked as another subject in step 2, at universities of applied sciences before
+universities, the nearest to Amberg first, one per university. The order is fixed in [step4_order.csv](results/step4_order.csv). At most five are tried, and the first
+usable one is taken. Usable means: public, allowed by the site's robots.txt, the current official handbook, and at least 80 % of the credits are described. If
+none is usable, the programme stays "not compared", and Soma is told.
+
+### What EMI teaches today
+
+Only courses in EMI's timetables of summer 2026 or winter 2026/27 count. The handbook of EMI only says what is in a course. A timetable course without a text in the
+handbook counts if its title names the same subject.
+
+### What a reader answers for every course
+
+The marking rules are the ones of the earlier readings (`docs/funnel_marking_rules.md`, version 4). From the answers the code makes one of four results:
+
+| Result | When |
+|---|---|
+| taught today | one EMI course, or two together, teach at least two thirds of the content. Languages and soft skills also count, because OTH has such courses |
+| an existing lecturer could teach it | not taught today, but EMI has a course with this topic, or the course is in EMI's field (computing with mathematics and physics, electrical engineering, media and design) |
+| needs a new professor | not taught, and not in EMI's field |
+| needs a laboratory EMI lacks | it cannot be taught without equipment that is not in the list of EMI's laboratories |
+
+### The numbers of a handbook
+
+1. Thesis, internship and practical semester do not count.
+2. Compulsory courses count with all their credits. Of the electives only the credits that a student has to take count, first those that EMI can teach.
+3. **Taught today** = credits of the courses taught today / all counted credits.
+4. **Credits for a new professor** = the part of the credits that needs a new professor x 165 for a bachelor, or x 60 for a master. This is what an OTH programme with 210 or
+   90 credits has without thesis and practical semester. So a programme with more or fewer credits is brought to the size of an OTH programme.
+5. The credits for a missing laboratory are counted in the same way.
+
+### Yes or no
+
+| Rule | Limit |
+|---|---|
+| Taught today | at least 40 % and at most 80 %, not rounded |
+| New professor | at most 45 credits a year. A course with 5 credits has 4 hours a week, and a professor teaches about 36 hours a week in two semesters together |
+| Laboratory EMI lacks | 0 credits |
+
+All three must hold **on every handbook** of the programme that was read.
+
+### Two readings
+
+- **Reading 1:** the earlier answers. For the four new programmes one new AI reader.
+- **Reading 2:** every course of all 25 handbooks is read again by new AI readers. They see the title, the credits and the text of a course, and EMI's courses. They do not see
+  the programme, the university, the earlier answers or any result.
+- Two readings **agree** on a course if the result is the same. Only the result counts in the calculation.
+
+Each programme gets one of three words. For this, the numbers are also calculated with the lowest and with the highest mix: where the readings differ, every course
+takes the less favourable or the more favourable of the two results.
+
+| Word | When |
+|---|---|
+| **yes** | the three rules hold with every mix of the two readings |
+| **no** | one of the rules is broken with every mix |
+| **open** | it depends on the courses where the readings differ |
+
+**Who decides:** in an open programme, Soma and Poovallal decide the courses where the readings differ. Only the courses that can change the answer are put to
+them. Their answers are saved with their names, and the result is calculated once more. An AI does not decide such a course.
+
+**Next steps:** programmes with "yes" and "open" go on to step 5. If an open programme could come first in step 6, its courses are decided before a winner is named.
+
+### Checks
+
+| No. | Check | Target |
+|---|---|---|
+| A | With the earlier answers, the new code gives the earlier numbers of the 16 programmes | difference at most 0.05 |
+| B | Every course has exactly one answer in each reading, and every EMI course that is named is in the timetables | no error |
+| C | The new handbooks add up: compulsory, electives to take, thesis and practical semester together are the credits of the programme, and at least 80 % are described | all |
+| D | The two readings agree | at least 80 % of the courses |
+| E | The readers' sheets name no university and no earlier answer | 0 |
+| F | Two programmes are calculated again with separate, simple code | difference at most 0.05 |
+
+### What if an assumption is different?
+
+Information only, one change at a time, as in step 3.
+
+| Assumption | Rule | Tried instead |
+|---|---|---|
+| Part that EMI already teaches | 40 to 80 % | 30 to 80; 50 to 80; 40 to 70; 40 to 90 |
+| New professors | at most one | none; half; two |
+| Missing laboratory | not allowed | allowed |
+| An existing lecturer could teach it | EMI's field is enough | EMI must already have a course or a timetable subject with this topic |
+| Electives | first those that EMI can teach | all electives in the same proportion |
+| Size of a course | only the content counts | EMI's courses must also have as many credits |
