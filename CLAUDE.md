@@ -202,7 +202,10 @@ answered. Question for the faculty: the materials laboratory of mechanical engin
 STEP5.md, RULES.md sections 14 and 15): strong Embedded Systems BA +8.6 %, Visual Computing MA +8.3 %, IT-Sicherheit BA +4.2 %, Online-Medien BA +2.9 %, Digital Engineering MA +2.2 %, Medien und Kommunikation BA +1.1 %; medium
 Film BA -0.8 %, Medienmanagement BA -1.1 %, Systems Engineering BA -1.4 %; weak Elektrische Energiesysteme BA -3.1 % (all jobs -2.8 %). Only growth gives points; jobs today and AI are notes. The 10 links were checked: an AI filled
 the page, Soma confirmed in the chat, two links changed (Visual Computing, Online-Medien; before: +4.8 % and -1.1 %, results/step5_before_check/). Never call this an independent or blind check.
-Next: step 6 (five ranking tables), after Soma's yes; its exact rule comes first, as RULES.md section 16.
+Step 6 done (five tables, STEP6.md, RULES.md section 16): Embedded Systems BA is the
+leading option (3.06), not a clear winner and too close to call against Visual Computing MA (2.99); then Online-Medien BA 2.90 (first if the students count 58 % or more) and IT-Sicherheit BA 2.74 (best with safer student data). The
+first three have thin student data. Film BA has no place, because its number (50.5) is not usable; with it, Film BA would be first in the main table. All six steps are done. Next: Soma decides what comes now (programme, report); not in the report, slides or
+dashboard yet.
 PROGRAMME DECISION (branch soma/programme-decision, folder programme_decision/: RULES.md, run.py, health.py, students.py, RESULT.md, results/): the version
 before, CLOSED; four yes/no rules, then students new to OTH (50 %) and job growth to 2035 (50 %, forecast of 2026). Informatik BA first (3.72), not a
 clear winner; then Business Analytics & AI MA 3.56, Technische Informatik BA 3.48, Visual Computing MA 3.48, Data Science BA 3.27, IT-Sicherheit BA 3.24.

@@ -1,0 +1,40 @@
+{
+ "first place, main table": "Embedded Systems BA",
+ "second place, main table": "Visual Computing MA",
+ "word": "leading option",
+ "points between first and second, main table": 0.0699,
+ "too close to call": true,
+ "first in each table (weight of the students)": {
+  "30": "Embedded Systems BA",
+  "40": "Embedded Systems BA",
+  "50": "Embedded Systems BA",
+  "60": "Online-Medien BA",
+  "70": "Online-Medien BA"
+ },
+ "first has thin student data": true,
+ "best with safer student data": "IT-Sicherheit BA",
+ "its place": 4,
+ "places of Film BA if it had one (students of Film BA)": {
+  "50.5": {
+   "30": 5,
+   "40": 3,
+   "50": 1,
+   "60": 1,
+   "70": 1
+  },
+  "40.1": {
+   "30": 6,
+   "40": 6,
+   "50": 5,
+   "60": 3,
+   "70": 1
+  }
+ },
+ "first with the links before the check of step 5": {
+  "30": "Embedded Systems BA",
+  "40": "Embedded Systems BA",
+  "50": "Embedded Systems BA",
+  "60": "Embedded Systems BA",
+  "70": "Embedded Systems BA"
+ }
+}

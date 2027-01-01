@@ -23,7 +23,7 @@ def table(students: pd.Series, jobs: pd.Series, weight: int, without: str | None
     """One table: points, score and place. The programme `without` keeps its row, but gets no place."""
     t = pd.DataFrame({"student points": students, "job points": jobs})
     t["score"] = (weight * t["student points"] + (100 - weight) * t["job points"]) / 100
-    t["place"] = t["score"].drop(without, errors="ignore").rank(ascending=False, method="min")
+    t["place"] = t.loc[t.index != without, "score"].rank(ascending=False, method="min")
     return t.sort_values("score", ascending=False)
 
 

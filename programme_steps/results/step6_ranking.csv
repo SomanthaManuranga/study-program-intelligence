@@ -1,0 +1,51 @@
+students %,jobs %,place,programme,students new to OTH,thin data,job growth 2025 to 2035 %,student points,job points,score
+30,70,1,Embedded Systems BA,23.48,True,8.5862,2.4981,3.6264,3.2879
+30,70,2,Visual Computing MA,22.373,True,8.3093,2.4148,3.5699,3.2234
+30,70,3,IT-Sicherheit BA,26.926,False,4.1504,2.7577,2.7213,2.7322
+30,70,4,Online-Medien BA,34.635,True,2.8926,3.3383,2.4647,2.7268
+30,70,,Film BA,50.467,True,-0.8422,4.5307,1.7026,2.551
+30,70,5,Digital Engineering MA,28.792,True,2.2116,2.8982,2.3257,2.4975
+30,70,6,Medien und Kommunikation BA,21.733,False,1.1247,2.3665,2.104,2.1828
+30,70,7,Medienmanagement BA,29.987,False,-1.1097,2.9882,1.648,2.0501
+30,70,8,Systems Engineering BA,23.607,True,-1.3702,2.5077,1.5949,1.8687
+30,70,9,Elektrische Energiesysteme BA,25.438,False,-3.0586,2.6456,1.2504,1.669
+40,60,1,Embedded Systems BA,23.48,True,8.5862,2.4981,3.6264,3.1751
+40,60,2,Visual Computing MA,22.373,True,8.3093,2.4148,3.5699,3.1078
+40,60,,Film BA,50.467,True,-0.8422,4.5307,1.7026,2.8338
+40,60,3,Online-Medien BA,34.635,True,2.8926,3.3383,2.4647,2.8141
+40,60,4,IT-Sicherheit BA,26.926,False,4.1504,2.7577,2.7213,2.7358
+40,60,5,Digital Engineering MA,28.792,True,2.2116,2.8982,2.3257,2.5547
+40,60,6,Medien und Kommunikation BA,21.733,False,1.1247,2.3665,2.104,2.209
+40,60,7,Medienmanagement BA,29.987,False,-1.1097,2.9882,1.648,2.1841
+40,60,8,Systems Engineering BA,23.607,True,-1.3702,2.5077,1.5949,1.96
+40,60,9,Elektrische Energiesysteme BA,25.438,False,-3.0586,2.6456,1.2504,1.8085
+50,50,,Film BA,50.467,True,-0.8422,4.5307,1.7026,3.1167
+50,50,1,Embedded Systems BA,23.48,True,8.5862,2.4981,3.6264,3.0623
+50,50,2,Visual Computing MA,22.373,True,8.3093,2.4148,3.5699,2.9923
+50,50,3,Online-Medien BA,34.635,True,2.8926,3.3383,2.4647,2.9015
+50,50,4,IT-Sicherheit BA,26.926,False,4.1504,2.7577,2.7213,2.7395
+50,50,5,Digital Engineering MA,28.792,True,2.2116,2.8982,2.3257,2.612
+50,50,6,Medienmanagement BA,29.987,False,-1.1097,2.9882,1.648,2.3181
+50,50,7,Medien und Kommunikation BA,21.733,False,1.1247,2.3665,2.104,2.2353
+50,50,8,Systems Engineering BA,23.607,True,-1.3702,2.5077,1.5949,2.0513
+50,50,9,Elektrische Energiesysteme BA,25.438,False,-3.0586,2.6456,1.2504,1.948
+60,40,,Film BA,50.467,True,-0.8422,4.5307,1.7026,3.3995
+60,40,1,Online-Medien BA,34.635,True,2.8926,3.3383,2.4647,2.9889
+60,40,2,Embedded Systems BA,23.48,True,8.5862,2.4981,3.6264,2.9494
+60,40,3,Visual Computing MA,22.373,True,8.3093,2.4148,3.5699,2.8768
+60,40,4,IT-Sicherheit BA,26.926,False,4.1504,2.7577,2.7213,2.7431
+60,40,5,Digital Engineering MA,28.792,True,2.2116,2.8982,2.3257,2.6692
+60,40,6,Medienmanagement BA,29.987,False,-1.1097,2.9882,1.648,2.4521
+60,40,7,Medien und Kommunikation BA,21.733,False,1.1247,2.3665,2.104,2.2615
+60,40,8,Systems Engineering BA,23.607,True,-1.3702,2.5077,1.5949,2.1426
+60,40,9,Elektrische Energiesysteme BA,25.438,False,-3.0586,2.6456,1.2504,2.0875
+70,30,,Film BA,50.467,True,-0.8422,4.5307,1.7026,3.6823
+70,30,1,Online-Medien BA,34.635,True,2.8926,3.3383,2.4647,3.0762
+70,30,2,Embedded Systems BA,23.48,True,8.5862,2.4981,3.6264,2.8366
+70,30,3,Visual Computing MA,22.373,True,8.3093,2.4148,3.5699,2.7613
+70,30,4,IT-Sicherheit BA,26.926,False,4.1504,2.7577,2.7213,2.7468
+70,30,5,Digital Engineering MA,28.792,True,2.2116,2.8982,2.3257,2.7265
+70,30,6,Medienmanagement BA,29.987,False,-1.1097,2.9882,1.648,2.5861
+70,30,7,Medien und Kommunikation BA,21.733,False,1.1247,2.3665,2.104,2.2878
+70,30,8,Systems Engineering BA,23.607,True,-1.3702,2.5077,1.5949,2.2339
+70,30,9,Elektrische Energiesysteme BA,25.438,False,-3.0586,2.6456,1.2504,2.227

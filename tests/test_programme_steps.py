@@ -410,3 +410,34 @@ def test_step5_check_page_covers_the_ten_programmes_and_hides_the_result():
         assert len(p["says"]) == 2 and not now & more and now | more <= set(x["groups"])
     shown = json.dumps(x, ensure_ascii=False) + (HERE / "step5_check.html").read_text(encoding="utf-8").split("<body>")[1]
     assert not re.search(r"[+−-]\d+[.,]\d+ ?%|2035|\b(strong|weak)\b", re.sub(r"</?strong>", "", shown))
+
+
+R6, N6 = pd.read_csv(HERE / "results" / "step6_ranking.csv"), json.loads((HERE / "results" / "step6.json").read_text(encoding="utf-8"))
+
+
+def test_step6_scores_and_places():
+    students = S.set_index("name")["students new to OTH"]
+    low, high = students.min(), students.max()
+    assert len(R6) == 50 and set(R6["programme"]) == set(T5.index) and set(R6["students %"]) == {30, 40, 50, 60, 70}
+    for _, t in R6.groupby("students %"):
+        for r in t.to_dict("records"):
+            points = 1 + 4 * (students[r["programme"]] - low) / (high - low)
+            assert abs(r["student points"] - points) < 1e-3 and abs(r["job points"] - T5.at[r["programme"], "job points"]) < 1e-3
+            assert abs(r["score"] - (r["students %"] * points + r["jobs %"] * r["job points"]) / 100) < 1e-3
+        ranked = t[t["programme"] != "Film BA"].sort_values("score", ascending=False)
+        assert t.loc[t["programme"] == "Film BA", "place"].isna().all() and ranked["place"].tolist() == list(range(1, 10))
+
+
+def test_step6_word_follows_the_rule():
+    first = R6[R6["place"] == 1].set_index("students %")["programme"].to_dict()
+    assert {int(k): v for k, v in N6["first in each table (weight of the students)"].items()} == first and N6["first place, main table"] == first[50]
+    assert N6["word"] == ("clear winner" if len(set(first.values())) == 1 else "leading option")
+    main = R6[(R6["students %"] == 50) & R6["place"].notna()].sort_values("place")["score"].tolist()
+    assert N6["too close to call"] == (main[0] - main[1] < 0.10)
+
+
+def test_step6_report_uses_the_calculated_numbers():
+    text = (HERE / "STEP6.md").read_text(encoding="utf-8")
+    for r in R6.to_dict("records"):
+        place = "no place" if pd.isna(r["place"]) else int(r["place"])
+        assert f"| {place} | {r['programme']}{' *' if r['thin data'] else ''} | {r['student points']:.2f} | {r['job points']:.2f} | **{r['score']:.2f}** |" in text

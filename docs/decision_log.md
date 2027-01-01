@@ -980,3 +980,10 @@ Reason: the universities name mostly image processing, AI and software for Visua
 Result: Visual Computing MA from +4.8 % (2.86 points) to +8.3 % (3.57); Online-Medien BA from -1.1 % (1.65, medium) to +2.9 % (2.46, strong). Now 6 strong, 3 medium, 1 weak. The result before the check is in programme_steps/results/step5_before_check/.
 To be said openly: an AI filled the page and all 57 answers are the same as its draft; Soma wrote in the chat that Soma checked them. The growth numbers were known, and both changes give more weight to the group that grows the most.
 Decided by: Soma (two of three proposed changes), on a proposal by Claude.
+
+## 2027-01-01: Programme steps, step 6, the ranking
+Decision: five tables with the weights students/jobs 30/70 to 70/30; the 50/50 table gives the first place. Film BA is shown without a place, because its number of students is not usable (1.4 Bavarian programmes behind it; 50.5 with Bavaria, 16.1 with Germany). The rule was saved before the calculation (programme_steps/RULES.md, section 16).
+Corrected before the calculation: the plan said that Film BA would have about 18 students if OTH's Digital Design is counted as a whole programme. The right number is 40.1. Soma had said yes to the plan with the wrong number; Soma is told.
+Result: Embedded Systems BA 3.06 (leading option), Visual Computing MA 2.99 (too close to call), Online-Medien BA 2.90, IT-Sicherheit BA 2.74, Digital Engineering MA 2.61, Medienmanagement BA 2.32, Medien und Kommunikation BA 2.24, Systems Engineering BA 2.05, Elektrische Energiesysteme BA 1.95. With 60/40 and 70/30 Online-Medien BA is first.
+To be said openly: with its number of 50.5 Film BA would be first in the main table; with the links before the check of step 5 Embedded Systems BA would be first in all five tables; the first three programmes have thin student data.
+Decided by: Soma (plan and Film BA without a place); Claude (calculation by the written rule).
