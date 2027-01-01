@@ -1,7 +1,9 @@
 """Programme steps (programme_steps/RULES.md): checks on the committed outputs."""
 
+import itertools
 import json
 import math
+import re
 from pathlib import Path
 
 import numpy as np
@@ -202,3 +204,115 @@ def test_step3_report_uses_the_counted_numbers():
 def test_step3_rule_was_written_before_the_run():
     rules = (HERE / "RULES.md").read_text(encoding="utf-8")
     assert "## 10. Corrected rule of step 3 (this one counts)" in rules and "## 11. Corrected number for masters" in rules and "with and without" not in rules.split("## 5.")[0]
+
+
+# ---------------------------------------------------------------------------------------------- step 4
+
+P4 = pd.read_csv(HERE / "results" / "step4_programmes.csv", keep_default_na=False).set_index("programme")
+C4 = pd.read_csv(HERE / "results" / "step4_courses.csv", keep_default_na=False)
+D4 = pd.read_csv(HERE / "results" / "step4_to_decide.csv", keep_default_na=False)
+W4 = pd.read_csv(HERE / "results" / "step4_what_if.csv", keep_default_na=False).set_index("assumption")
+N4 = json.loads((HERE / "results" / "step4_result.json").read_text(encoding="utf-8"))
+RESULTS4 = ["taught today", "an existing lecturer could teach it", "needs a new professor", "needs a laboratory EMI lacks"]
+
+
+def by_hand(g, column):
+    """Share taught today, credits for a new professor and for a laboratory, from the committed list of courses only (RULES.md, section 12)."""
+    size = 165 if g["level"].iloc[0] == "bachelor" else 60
+    must = g[g["kind"].eq("compulsory")].groupby(column)["ects"].sum().reindex(RESULTS4, fill_value=0.0)
+    free = g[g["kind"].eq("elective")].groupby(column)["ects"].sum().reindex(RESULTS4, fill_value=0.0)
+    left = max(size - must.sum(), 0)
+    for pool in (RESULTS4[:2], RESULTS4[2:]):
+        take = min(left, free[pool].sum())
+        if take > 0:
+            must[pool] += free[pool] * take / free[pool].sum()
+            left -= take
+    share = must / must.sum()
+    return 100 * share.iloc[0], share.iloc[2] * size, share.iloc[3] * size
+
+
+def test_step4_is_about_the_20_programmes_of_step3():
+    assert set(P4.index) == set(S.loc[S["stays"], "name"]) and len(P4) == 20
+    now = S.set_index("name").loc[P4.index, "students new to OTH"]
+    assert (P4["students new to OTH"].astype(float) - now).abs().max() < 0.06
+
+
+def test_step4_checks():
+    c = N4["checks"]
+    assert c["A earlier numbers again, largest difference"] <= 0.05 and c["B errors in the answers"] == 0 and c["C new handbooks add up and are described"]
+    assert c["E names of universities in the sheets"] == 0 and c["F simple code, largest difference"] <= 0.05
+
+
+def test_step4_every_course_is_read_twice():
+    assert len(C4) == N4["courses"] == 906 and C4["handbook"].nunique() == N4["handbooks"] == 25 and C4["course no."].is_unique
+    assert set(C4["reading 1"]) | set(C4["reading 2"]) <= set(RESULTS4)
+    assert ((C4["reading 1"] == C4["reading 2"]) == C4["agree"].astype(str).eq("True")).all()
+    assert N4["courses where the readings differ"] == (C4["reading 1"] != C4["reading 2"]).sum()
+    assert round(100 * (C4["reading 1"] == C4["reading 2"]).mean(), 1) == N4["checks"]["D readings agree %"]
+
+
+def test_step4_numbers_again_from_the_list_of_courses():
+    """All numbers and all answers once more, only from the committed list of courses, with every mix of the two readings."""
+    for name, g in C4.groupby("programme"):
+        r, v, mixes = P4.loc[name], {k: [by_hand(x, k) for _, x in g.groupby("handbook")] for k in ("reading 1", "reading 2")}, []
+        for _, x in g.groupby("handbook"):
+            differ = x.index[x["reading 1"] != x["reading 2"]]
+            mixes.append([by_hand(x.assign(mix=x["reading 1"].where(~x.index.isin(pick), x["reading 2"])), "mix") for n in range(len(differ) + 1) for pick in itertools.combinations(differ, n)])
+        for k in ("reading 1", "reading 2"):
+            shown = [float(x) for x in str(r[f"taught today %, {k}"]).split(" to ")]
+            assert abs(shown[0] - min(x[0] for x in v[k])) < 0.06 and abs(shown[-1] - max(x[0] for x in v[k])) < 0.06, name
+            assert abs(float(r[f"new professor credits, {k}"]) - max(x[1] for x in v[k])) < 0.06 and abs(float(r[f"laboratory credits, {k}"]) - max(x[2] for x in v[k])) < 0.06, name
+        share = [x[0] for m in mixes for x in m]
+        assert abs(float(r["taught today %, lowest"]) - min(share)) < 0.06 and abs(float(r["taught today %, highest"]) - max(share)) < 0.06, name
+        good = [[39.99999 < x[0] < 80.00001 and x[1] < 45.00001 and x[2] == 0 for x in m] for m in mixes]
+        assert r["answer"] == ("yes" if all(map(all, good)) else "open" if all(map(any, good)) else "no"), name
+
+
+def test_step4_courses_to_decide_belong_to_open_programmes():
+    assert set(D4["programme"]) == set(N4["open"]) == set(P4.index[P4["answer"] == "open"])
+    assert (D4["reading 1"] != D4["reading 2"]).all() and len(D4) == N4["courses to decide"]
+    assert (D4["your answer"] == "").all() and (D4["name"] == "").all()                     # only Soma and Poovallal fill these in, never an AI
+
+
+def test_step4_what_if_starts_with_the_rule():
+    assert [int(W4.loc["the rule", k]) for k in ("yes", "open", "no")] == [len(N4[k]) for k in ("yes", "open", "no")]
+    assert (W4[["yes", "open", "no"]].astype(int).sum(axis=1) == 20).all() and len(W4) == 12
+
+
+def test_step4_report_uses_the_counted_numbers():
+    text = (HERE / "STEP4.md").read_text(encoding="utf-8")
+    thin = S.set_index("name")["thin data"]
+    parts = dict(zip(("yes", "open", "no"), re.split("### (?:Yes|Open|No):", text)[1:]))
+    for name, r in P4.iterrows():
+        low, high = float(r["taught today %, lowest"]), float(r["taught today %, highest"])
+        line = f"| {name}{' *' if thin[name] else ''} | {float(r['students new to OTH']):.1f} | {r['taught today %, reading 1']} | {r['taught today %, reading 2']} | {low:.1f}{'' if low == high else f' to {high:.1f}'} |"
+        assert line in parts[r["answer"]], name
+    for a, r in W4.iterrows():
+        assert f"| {a} | {r['yes']} | {r['open']} | {r['no']} |" in text, a
+    n, d = len(C4), N4["courses where the readings differ"]
+    assert f"{n - d} of {n} courses ({N4['checks']['D readings agree %']} %)" in text and f"all {N4['mixes tried']:,} are" in " ".join(text.split())
+    assert f"better for EMI in {N4['better for EMI in reading 2']} and worse in {N4['better for EMI in reading 1']}" in text
+    assert f"**{len(N4['yes'])} of the 20 programmes keep all three rules" not in text and f"{len(N4['yes'])} of the 20 programmes keep all three rules" in text
+    assert f"The list has {N4['courses to decide']} courses" in text
+
+
+def test_step4_what_decides_the_open_programmes():
+    """The sentences of STEP4.md about the open programmes, tried on the list of courses."""
+    def kept(handbook, taught):
+        """Is the 40 to 80 % rule kept if exactly these of the courses to decide count as taught today?"""
+        g = C4[C4["handbook"] == handbook]
+        ask = D4.loc[D4["handbook"] == handbook, "course no."]
+        mix = g["reading 1"].where(~g["course no."].isin(ask), "an existing lecturer could teach it").where(~g["module"].isin(taught), "taught today")
+        return 40 <= by_hand(g.assign(mix=mix), "mix")[0] <= 80
+    a, b = "B9 Projekt A", "B13 Projekt B"
+    assert kept("e199_game_design_ba_a", [a, b]) and not kept("e199_game_design_ba_a", [a]) and not kept("e199_game_design_ba_a", [b])
+    c, d = "Digitaltechnik 2", "Sensoren und Aktoren"
+    assert kept("technische_informatik_ba_b", []) and not kept("technische_informatik_ba_b", [c]) and not kept("technische_informatik_ba_b", [d])
+    assert kept("s425_business_analytics_ai_ma_a", ["Data and Web Mining"]) and not kept("s425_business_analytics_ai_ma_a", [])
+    three = D4.loc[D4["programme"] == "Embedded Systems BA", "module"].tolist()
+    assert len(three) == 3 and all(kept("e235_embedded_systems_ba_b", [x]) for x in three) and not any(kept("e235_embedded_systems_ba_b", list(x)) for x in itertools.combinations(three, 2))
+
+
+def test_step4_rule_was_written_before_the_reading():
+    rules = (HERE / "RULES.md").read_text(encoding="utf-8")
+    assert "## 12. Exact rule of step 4" in rules and "### Correction after the first calculation" in rules

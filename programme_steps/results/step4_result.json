@@ -1,0 +1,71 @@
+{
+ "programmes": 20,
+ "handbooks": 25,
+ "courses": 906,
+ "yes": [
+  "Film BA",
+  "Online-Medien BA",
+  "Medienmanagement BA",
+  "Digital Engineering MA",
+  "Elektrische Energiesysteme BA",
+  "Systems Engineering BA",
+  "Visual Computing MA",
+  "Medien und Kommunikation BA"
+ ],
+ "open": [
+  "Game Design BA",
+  "IT-Sicherheit BA",
+  "Elektromobilität und autonomes Fahren BA",
+  "Technische Informatik BA",
+  "Embedded Systems BA",
+  "Business Analytics & AI MA"
+ ],
+ "no": [
+  "Business Analytics & Data Science BA",
+  "Digital Engineering BA",
+  "Quantum Engineering MA",
+  "Elektromobilität BA",
+  "Medizinische Informatik BA",
+  "Games Engineering BA"
+ ],
+ "checks": {
+  "A earlier numbers again, largest difference": 0.0005,
+  "B errors in the answers": 0,
+  "C new handbooks add up and are described": true,
+  "D readings agree %": 88.0,
+  "E names of universities in the sheets": 0,
+  "F simple code, largest difference": 0.0
+ },
+ "mixes tried": 3286,
+ "better for EMI in reading 2": 78,
+ "better for EMI in reading 1": 31,
+ "reading 1 (rows) against reading 2 (columns)": {
+  "taught today": [
+   427,
+   17,
+   0,
+   0
+  ],
+  "an existing lecturer could teach it": [
+   60,
+   273,
+   12,
+   1
+  ],
+  "needs a new professor": [
+   2,
+   15,
+   91,
+   1
+  ],
+  "needs a laboratory EMI lacks": [
+   0,
+   1,
+   0,
+   6
+  ]
+ },
+ "courses where the readings differ": 109,
+ "courses to decide": 25,
+ "errors": []
+}

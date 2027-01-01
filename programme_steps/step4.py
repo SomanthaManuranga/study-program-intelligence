@@ -111,7 +111,7 @@ def timetable_subjects() -> pd.DataFrame:
     return t.assign(text=[plain(s) in known or n in by_reader for n, s in zip(t["number"], t["subject"])], master=[groups[s] <= MASTER_GROUPS for s in t["subject"]])
 
 
-def emi_list() -> pd.DataFrame:
+def emi_list(cut: int = EMI_CUT) -> pd.DataFrame:
     """EMI's courses in the timetables, with their contents. The earlier lists showed the learning goals first and often lost the contents."""
     c = pd.read_csv(M4.CAT_TABLE)
     c = c[c["number"].isin(offered.offered_set())].reset_index(drop=True)
@@ -126,11 +126,11 @@ def emi_list() -> pd.DataFrame:
             if m:
                 end = CONTENT_END.search(t, m.end() + 20)
                 contents = one_line(CONTENT.sub("", t[m.end(): end.start() if end else None]))
-                return contents[:EMI_CUT] if len(contents) >= 300 else f"{contents} | {goals}"[:EMI_CUT]
+                return contents[:cut] if len(contents) >= 300 else f"{contents} | {goals}"[:cut]
         for t in copies:
             if "Zuordnung zum Curriculum" not in t[:600] and len(t) > 100:                      # handbooks that begin with the contents
-                return one_line(t)[:EMI_CUT]
-        return goals[:EMI_CUT] if "Kind of Module" not in goals else "(only the title is known)"
+                return one_line(t)[:cut]
+        return goals[:cut] if "Kind of Module" not in goals else "(only the title is known)"
     return c.assign(shown=[shown(r) for r in c.itertuples()])
 
 

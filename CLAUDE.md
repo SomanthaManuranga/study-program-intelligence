@@ -194,7 +194,11 @@ in Amberg; all related OTH programmes count as a source; every official subject 
 bring at least 20 students new to OTH today, 16 bachelor and 4 master (STEP3.md, RULES.md sections 10 and 11; the runs before with 31 and 26 are in
 results/step3_first_run/ and step3_second_run/). Informatik BA leaves (17.2), also Data Science BA; IT-Sicherheit BA 26.9, Technische Informatik BA 24.5, Business Analytics &
 AI MA 23.1, Visual Computing MA 22.4. German numbers probably too high, the highest numbers and all four masters rest on thin data (Film BA is not usable as it is); no person
-has checked the list. Next: step 4 (modules against EMI's timetables), after Soma's yes; four of the 20 were never compared with EMI's modules.
+has checked the list. Step 4 done (modules of 25 handbooks against EMI's timetables, two AI readings of all 906 courses, every mix of both calculated; STEP4.md, RULES.md section 12): 8 yes (Film BA,
+Online-Medien BA, Medienmanagement BA, Digital Engineering MA, Elektrische Energiesysteme BA, Systems Engineering BA, Visual Computing MA, Medien und Kommunikation BA), 6 open (Game Design BA,
+IT-Sicherheit BA, Elektromobilität und autonomes Fahren BA, Technische Informatik BA, Embedded Systems BA, Business Analytics & AI MA), 6 no. Open programmes go on too; Soma and Poovallal decide
+their 25 courses (results/step4_to_decide.csv; never an AI) only if one could come first. Question for the faculty: the materials laboratory of mechanical engineering (Digital Engineering BA would
+be a yes). Next: step 5 (job growth to 2035), after Soma's yes.
 PROGRAMME DECISION (branch soma/programme-decision, folder programme_decision/: RULES.md, run.py, health.py, students.py, RESULT.md, results/): the version
 before, CLOSED; four yes/no rules, then students new to OTH (50 %) and job growth to 2035 (50 %, forecast of 2026). Informatik BA first (3.72), not a
 clear winner; then Business Analytics & AI MA 3.56, Technische Informatik BA 3.48, Visual Computing MA 3.48, Data Science BA 3.27, IT-Sicherheit BA 3.24.

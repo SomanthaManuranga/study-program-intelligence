@@ -543,3 +543,14 @@ Information only, one change at a time, as in step 3.
 4. **Level:** a bachelor course can only be covered by EMI's bachelor courses, as before. This also holds for timetable courses without a text.
 5. **Reading 1 of the four new programmes** is made by an AI reader of its own, with the same sheets and the same [brief](step4_brief.md) as the other readers, and not by
    the AI that wrote these rules, because that one knows which programme a course belongs to.
+
+### Correction after the first calculation
+
+**What was wrong:** the rule says "yes" only if the three rules hold with **every** mix of the two readings. The code tried only two mixes, the less favourable and the
+more favourable result everywhere, and took them for the limits. They are not always the limits. Example: an elective that EMI cannot teach leaves the group of electives
+that are taken first. Then the other electives weigh more, and the part taught today can go up. For Digital Engineering MA the "lowest" value was above the "highest".
+
+**What is done now:** no handbook has more than 10 courses where the readings differ. So every mix is calculated (3,286 in total), as the rule says. No limit and no answer of
+a reader was changed.
+
+**What it changed:** one answer. IT-Sicherheit BA goes from "yes" to "open", because 3 of its 256 mixes have 80.2 % instead of at most 80 %.
