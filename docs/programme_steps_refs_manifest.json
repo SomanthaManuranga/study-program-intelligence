@@ -4,7 +4,7 @@
   "url": "https://business.thws.de/studierende/studiengaenge/bachelor-medienmanagement/spostudienplan",
   "asked_utc": "2027-01-01T11:44:54+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/mm_thws_page.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/mm_thws_page.html",
   "bytes": 53136,
   "sha256": "b88f7e913a39452881caaba72f15558ab57a986c880618fc1232f0f1142808af",
   "content_type": "text/html; charset=utf-8"
@@ -14,7 +14,7 @@
   "url": "https://www.th-ab.de/fileadmin/th-ab-redaktion/dokumente/Dekanat-IW/Modulhandbuch/modulhandbuch-studiengang-e3-po16.pdf",
   "asked_utc": "2027-01-01T11:45:02+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/e3_th_ab_handbook_po16.pdf",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/e3_th_ab_handbook_po16.pdf",
   "bytes": 858756,
   "sha256": "80be2fa0b31cad0d9435c17ba30a3b1e68d2559fc12825a4ace5344c2b8fcfcb",
   "content_type": "application/pdf"
@@ -24,7 +24,7 @@
   "url": "https://thi.de/fileadmin/daten/fakultaetE/Studiengangseiten/EMB/MHB_EMB-B_SPO2022_092024.pdf",
   "asked_utc": "2027-01-01T11:45:09+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/emb_thi_handbook.pdf",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/emb_thi_handbook.pdf",
   "bytes": 1055532,
   "sha256": "f0871a9e991ddbd9a067ba2edb3203ffaf53139bb4fa683def955b888dbf93f9",
   "content_type": "application/pdf"
@@ -41,7 +41,7 @@
   "url": "https://business.thws.de/fileadmin/5._Studierende/Studieng%C3%A4nge/SPO_Studienplan_Ausbildung/BMM/WS2026_27_Modulhandbuch_BMM_SPO2026_inkldual_final.pdf",
   "asked_utc": "2027-01-01T11:45:38+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/mm_thws_handbook.pdf",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/mm_thws_handbook.pdf",
   "bytes": 1230874,
   "sha256": "ac9f4403fafed87e6524802e0f6c4746c3f827bd6f982f1503621cca8ee0d15b",
   "content_type": "application/pdf"
@@ -51,7 +51,7 @@
   "url": "https://hdm-stuttgart.de/studienangebot/bachelor/online-medien-management",
   "asked_utc": "2027-01-01T11:45:45+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_page.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_page.html",
   "bytes": 405294,
   "sha256": "c780774acf52704612365f77939a3f720468b570336f5da256bdec840299a67c",
   "content_type": "text/html; charset=utf-8"
@@ -61,7 +61,7 @@
   "url": "https://hdm-stuttgart.de/en/study-offer/bachelor/online-medien-management",
   "asked_utc": "2027-01-01T11:45:54+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_page_en.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_page_en.html",
   "bytes": 394055,
   "sha256": "73277943a3c80fb1bc9ea87d4c8de5f726f4f8a3806e9c89406fb3238024fc20",
   "content_type": "text/html; charset=utf-8"
@@ -71,7 +71,7 @@
   "url": "https://www.thi.de/elektro-und-informationstechnik/studiengaenge/elektrotechnik-und-elektromobilitaet-beng/",
   "asked_utc": "2027-01-01T11:45:59+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/emb_thi_page.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/emb_thi_page.html",
   "bytes": 218395,
   "sha256": "f20db67a8d654492387cfc966f6baa8407e4ad920f3e563665e9d7324408b1de",
   "content_type": "text/html; charset=utf-8"
@@ -81,7 +81,7 @@
   "url": "https://www.hdm-stuttgart.de/studiengang?sgang_ID=550055",
   "asked_utc": "2027-01-01T11:46:33+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_handbook.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_handbook.html",
   "bytes": 206674,
   "sha256": "e73f07821c7293043ef937d2aed9309cc8b38c893c1cb7878e14f2dcde3f5402",
   "content_type": "text/html; charset=utf-8"
@@ -91,7 +91,7 @@
   "url": "https://www.hdm-stuttgart.de/studiengang?sgang_ID=550055&sgname=Online-Medien-Management++%28Bachelor%2C+7+Semester%29+&alles=1",
   "asked_utc": "2027-01-01T11:47:08+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_all.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_all.html",
   "bytes": 222184,
   "sha256": "2171ac423f1ba154441d15e33826a26a34f473ec297dbe57972a8af4620a3eb2",
   "content_type": "text/html; charset=utf-8"
@@ -101,7 +101,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572718&sgang=550055",
   "asked_utc": "2027-01-01T11:47:17+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_block_2572718.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_block_2572718.html",
   "bytes": 68049,
   "sha256": "bb7f4f1340d42714b4c8f905ce346c7987b5811aa0ff4c5c05063b5f8678922a",
   "content_type": "text/html; charset=utf-8"
@@ -111,7 +111,7 @@
   "url": "https://hdm-stuttgart.de/media/hdm/studiengang/om7/download/om7_studyplan.pdf",
   "asked_utc": "2027-01-01T11:47:21+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_plan.pdf",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_plan.pdf",
   "bytes": 159475,
   "sha256": "5e1df99793f1b115bf7b2f2fbc364a23ae3701dc132645ab7efe8c2a7b2fdb4e",
   "content_type": "application/pdf"
@@ -128,7 +128,7 @@
   "url": "https://hdm-stuttgart.de/im-studium/studien-und-pruefungsordnungen-spo/aktuelles-semester/",
   "asked_utc": "2027-01-01T11:47:56+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_spo_page.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_spo_page.html",
   "bytes": 389102,
   "sha256": "c6f23b9097db1da815ba343d5be4c822ca3ca1e42f4393e7d05a97dc097f40ca",
   "content_type": "text/html; charset=utf-8"
@@ -138,7 +138,7 @@
   "url": "https://hdm-stuttgart.de/media/spo/spo_bachelor_7_ws26-27_sig.pdf",
   "asked_utc": "2027-01-01T11:48:11+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_spo.pdf",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_spo.pdf",
   "bytes": 3542885,
   "sha256": "b5cc8bbe752fa8eb92c03d0e2d14d56ad8b5914dd88dde2727380c525056419d",
   "content_type": "application/pdf"
@@ -148,7 +148,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214560&sgbvsid=5169768",
   "asked_utc": "2027-01-01T11:49:00+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_lecture_5214560.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_lecture_5214560.html",
   "bytes": 61233,
   "sha256": "e250d2b61a44d75c98f7838a61e8db2cff364784ef1f112af629760c46ea8426",
   "content_type": "text/html; charset=utf-8"
@@ -158,7 +158,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572678&sgang=550055",
   "asked_utc": "2027-01-01T11:49:08+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_block_2572678.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_block_2572678.html",
   "bytes": 67640,
   "sha256": "9fba543f1dcd054be96fe22e1bdb3b71503b1170a564886dcbe1a0de9795a72f",
   "content_type": "text/html; charset=utf-8"
@@ -168,7 +168,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574476&sgang=550055",
   "asked_utc": "2027-01-01T11:50:00+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337106.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337106.html",
   "bytes": 66491,
   "sha256": "6cc6de671b259a8adf24f6d8cbd006f0286d5af028a9d993250a1aa4f10f7456",
   "content_type": "text/html; charset=utf-8"
@@ -178,7 +178,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216727&sgbvsid=5174654",
   "asked_utc": "2027-01-01T11:50:14+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216727.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216727.html",
   "bytes": 61693,
   "sha256": "615f1b4989639b73a65c85b73619f76c7d5bd19d54b905b3ed548dfe21d0cdeb",
   "content_type": "text/html; charset=utf-8"
@@ -188,7 +188,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216728&sgbvsid=5174655",
   "asked_utc": "2027-01-01T11:50:18+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216728.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216728.html",
   "bytes": 63654,
   "sha256": "79121409e0d74e889bb5839862f4a78ee45afacb84ac4a94e840f1dd84e62151",
   "content_type": "text/html; charset=utf-8"
@@ -198,7 +198,7 @@
   "url": "https://www.th-ab.de/fileadmin/th-ab-redaktion/dokumente/Hochschulleitung/Hochschulrecht/Pruefungsrecht/SPO/E3/E3_PO16.pdf",
   "asked_utc": "2027-01-01T11:50:22+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/e3_th_ab_spo16.pdf",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/e3_th_ab_spo16.pdf",
   "bytes": 170086,
   "sha256": "a895c459d2c4c37fa0fa3add3441e2365d89383a80a64371dc3894e7af473f8f",
   "content_type": "application/pdf"
@@ -208,7 +208,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572717&sgang=550055",
   "asked_utc": "2027-01-01T11:50:23+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337071.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337071.html",
   "bytes": 67571,
   "sha256": "d12322a4578eaefb1eababe035b7ce1ed555575c28c8225f0d694ee7c7ea5cc8",
   "content_type": "text/html; charset=utf-8"
@@ -218,7 +218,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214556&sgbvsid=5169764",
   "asked_utc": "2027-01-01T11:50:27+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214556.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214556.html",
   "bytes": 64999,
   "sha256": "2103aab5fca2365b26febe9f5dfe7235c4491192f74760481eb8e72e4a0fad1b",
   "content_type": "text/html; charset=utf-8"
@@ -228,7 +228,7 @@
   "url": "https://www.th-ab.de/fileadmin/th-ab-redaktion/dokumente/Dekanat-IW/Studienplaene/Studienplan_WiSe_Studiengang_E3_PO16.pdf",
   "asked_utc": "2027-01-01T11:50:29+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/e3_th_ab_plan16.pdf",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/e3_th_ab_plan16.pdf",
   "bytes": 218563,
   "sha256": "849826fef872877a9b9e2453a8a2a0a46156a5f528f60e5fd5a91b041ca7839e",
   "content_type": "application/pdf"
@@ -238,7 +238,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214557&sgbvsid=5169765",
   "asked_utc": "2027-01-01T11:50:31+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214557.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214557.html",
   "bytes": 65400,
   "sha256": "5f8395b78087852738fb20a899c48ee0a6107c8cbf039f9b9146c3eed3d85383",
   "content_type": "text/html; charset=utf-8"
@@ -248,7 +248,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572719&sgang=550055",
   "asked_utc": "2027-01-01T11:50:35+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337074.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337074.html",
   "bytes": 68160,
   "sha256": "383fa018e02d5a6ad9c977cf9e470fc6ee08bd3faa948a18bfeaf1217cb26781",
   "content_type": "text/html; charset=utf-8"
@@ -258,7 +258,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214563&sgbvsid=5169771",
   "asked_utc": "2027-01-01T11:50:39+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214563.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214563.html",
   "bytes": 65749,
   "sha256": "67046334fe92bcfa2ba712f9fadb6582d111b87c5ae543e75102b9aa02aa8773",
   "content_type": "text/html; charset=utf-8"
@@ -268,7 +268,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572718&sgang=550055",
   "asked_utc": "2027-01-01T11:50:43+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337072.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337072.html",
   "bytes": 68049,
   "sha256": "bb7f4f1340d42714b4c8f905ce346c7987b5811aa0ff4c5c05063b5f8678922a",
   "content_type": "text/html; charset=utf-8"
@@ -278,7 +278,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214560&sgbvsid=5169768",
   "asked_utc": "2027-01-01T11:50:47+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214560.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214560.html",
   "bytes": 61233,
   "sha256": "e250d2b61a44d75c98f7838a61e8db2cff364784ef1f112af629760c46ea8426",
   "content_type": "text/html; charset=utf-8"
@@ -288,7 +288,7 @@
   "url": "https://www.th-ab.de/studium/im-studium/organisiert-im-studium/studien-und-pruefungsrecht/",
   "asked_utc": "2027-01-01T11:50:53+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/e3_th_ab_page.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/e3_th_ab_page.html",
   "bytes": 302893,
   "sha256": "9c444b7caf1ae8b3910ee50cf22c3e1420297395a5e39930cb7c06ffee9c6157",
   "content_type": "text/html; charset=utf-8"
@@ -298,7 +298,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214561&sgbvsid=5169769",
   "asked_utc": "2027-01-01T11:50:53+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214561.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214561.html",
   "bytes": 61964,
   "sha256": "270aa8c74a84c71aa28a770fae1fb4e346c0e1c2e012a6f8f41d9b687bb72242",
   "content_type": "text/html; charset=utf-8"
@@ -308,7 +308,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214562&sgbvsid=5169770",
   "asked_utc": "2027-01-01T11:50:57+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214562.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214562.html",
   "bytes": 60937,
   "sha256": "36a696ca1ab9f615b592b73a8052763b706981e242e6f2329ea902b9476dff70",
   "content_type": "text/html; charset=utf-8"
@@ -318,7 +318,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2573311&sgang=550055",
   "asked_utc": "2027-01-01T11:51:01+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337093.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337093.html",
   "bytes": 67277,
   "sha256": "0803963cb2f35304cb1cfefd098f4444ca76c5843ca406f800d2f15cea0440b0",
   "content_type": "text/html; charset=utf-8"
@@ -328,7 +328,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215335&sgbvsid=5171564",
   "asked_utc": "2027-01-01T11:51:05+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215335.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215335.html",
   "bytes": 61540,
   "sha256": "18ae02e30752d7be9813ce3f5d159695768f8c29cfb3be55f78b42698789d418",
   "content_type": "text/html; charset=utf-8"
@@ -338,7 +338,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215336&sgbvsid=5171565",
   "asked_utc": "2027-01-01T11:51:10+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215336.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215336.html",
   "bytes": 61455,
   "sha256": "1004282d2d256a84406d69f2710bacbb75f3ebaf6c78ca0d4164b87bba842527",
   "content_type": "text/html; charset=utf-8"
@@ -348,7 +348,7 @@
   "url": "https://www.th-ab.de/fileadmin/th-ab-redaktion/dokumente/Hochschulleitung/Hochschulrecht/Pruefungsrecht/SPO/IW/IW_Schwerpunkt_PO4_aktuell.pdf",
   "asked_utc": "2027-01-01T11:51:13+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/e3_th_ab_focus_rules.pdf",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/e3_th_ab_focus_rules.pdf",
   "bytes": 380874,
   "sha256": "775b65540bcce35d17f39dbf772c80ebec33c89da7676c5504466ff6634c90f3",
   "content_type": "application/pdf"
@@ -358,7 +358,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2573931&sgang=550055",
   "asked_utc": "2027-01-01T11:51:14+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338055.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338055.html",
   "bytes": 68848,
   "sha256": "ea46da5368ca0c65fdd271bcecf01f7f59b37fe1a2dae0fb1539010584f4cf41",
   "content_type": "text/html; charset=utf-8"
@@ -368,7 +368,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216031&sgbvsid=5172881",
   "asked_utc": "2027-01-01T11:51:18+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216031.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216031.html",
   "bytes": 63239,
   "sha256": "94e094ca8e6ad6ed906a1747efd39719fab7d21fca4aaa8767e2a9a922c1c629",
   "content_type": "text/html; charset=utf-8"
@@ -378,7 +378,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574477&sgang=550055",
   "asked_utc": "2027-01-01T11:51:22+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337107.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337107.html",
   "bytes": 66506,
   "sha256": "fdbbaec93c0126e9ea608a527137c4ebffe8475461f5eecb247bdb01521d72e2",
   "content_type": "text/html; charset=utf-8"
@@ -388,7 +388,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216729&sgbvsid=5174656",
   "asked_utc": "2027-01-01T11:51:26+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216729.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216729.html",
   "bytes": 63001,
   "sha256": "1a6c7914399f89172a8ba07c67c3d46a1f2867e20754fcd18ffda250dcdac0fd",
   "content_type": "text/html; charset=utf-8"
@@ -398,7 +398,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216730&sgbvsid=5174657",
   "asked_utc": "2027-01-01T11:51:30+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216730.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216730.html",
   "bytes": 63054,
   "sha256": "225e1fcb95cc4fc0198b02a4de2acdfd420bb7621d1bed9d217e6fbcc655ef71",
   "content_type": "text/html; charset=utf-8"
@@ -408,7 +408,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572720&sgang=550055",
   "asked_utc": "2027-01-01T11:51:34+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337075.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337075.html",
   "bytes": 67963,
   "sha256": "808ceaf1f24499ead99ca739284eed7da722bfb8b38c8585a6377be9e34c703e",
   "content_type": "text/html; charset=utf-8"
@@ -418,7 +418,7 @@
   "url": "https://www.th-ab.de/fileadmin/th-ab-redaktion/dokumente/Dekanat-IW/Modulhandbuch/modulhandbuch-studiengang-sp-po15.pdf",
   "asked_utc": "2027-01-01T11:51:38+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/e3_th_ab_focus_handbook.pdf",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/e3_th_ab_focus_handbook.pdf",
   "bytes": 1133086,
   "sha256": "2ab18c58cdeae474d31b5fcb4ceacf1c13e7d70781cd23a6e24d61e1b7f41ff5",
   "content_type": "application/pdf"
@@ -428,7 +428,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214564&sgbvsid=5169772",
   "asked_utc": "2027-01-01T11:51:38+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214564.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214564.html",
   "bytes": 61598,
   "sha256": "95f550c48534f43ccb6850e2e84cb9de4997a45552695d272b11f20e96111a9a",
   "content_type": "text/html; charset=utf-8"
@@ -438,7 +438,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214565&sgbvsid=5169773",
   "asked_utc": "2027-01-01T11:51:42+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214565.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214565.html",
   "bytes": 61030,
   "sha256": "6aac43a52980e21e5d6bbb10ac875599413e24a2f6fbbe9e6144a809b05f5c93",
   "content_type": "text/html; charset=utf-8"
@@ -448,7 +448,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215332&sgbvsid=5171539",
   "asked_utc": "2027-01-01T11:51:47+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215332.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215332.html",
   "bytes": 63591,
   "sha256": "6d3e90c91b08d0f08e4f86a044346621ca276dd0b89df338b75a5a0f3b5a0891",
   "content_type": "text/html; charset=utf-8"
@@ -458,7 +458,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572721&sgang=550055",
   "asked_utc": "2027-01-01T11:51:51+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337076.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337076.html",
   "bytes": 69287,
   "sha256": "525db7659638e3fcb2d18bd138f00a291ccc88f4b2408dd8959bbbfb1c52ed70",
   "content_type": "text/html; charset=utf-8"
@@ -468,7 +468,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214567&sgbvsid=5169775",
   "asked_utc": "2027-01-01T11:51:55+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214567.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214567.html",
   "bytes": 62577,
   "sha256": "004681642788f7fccf160106b798a6566240c09031c173d0f5dde9615b2292bd",
   "content_type": "text/html; charset=utf-8"
@@ -478,7 +478,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214568&sgbvsid=5169776",
   "asked_utc": "2027-01-01T11:51:59+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214568.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214568.html",
   "bytes": 61832,
   "sha256": "5a57898dd84a45e5cc7fa8101c24c0fdff6399b14e932edd49862054c686ea5a",
   "content_type": "text/html; charset=utf-8"
@@ -488,7 +488,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574478&sgang=550055",
   "asked_utc": "2027-01-01T11:52:03+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337108.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337108.html",
   "bytes": 66641,
   "sha256": "2708afdecf938f8ff3c3202ffd9b23ca6425d6c665eefeec31b7c3e68910c80b",
   "content_type": "text/html; charset=utf-8"
@@ -498,7 +498,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216731&sgbvsid=5174658",
   "asked_utc": "2027-01-01T11:52:07+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216731.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216731.html",
   "bytes": 63810,
   "sha256": "e05b786f70fa74984c4166fe032bb677172b19bbed49e0b22e2aa29b1d16dac2",
   "content_type": "text/html; charset=utf-8"
@@ -508,7 +508,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216732&sgbvsid=5174659",
   "asked_utc": "2027-01-01T11:52:11+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216732.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216732.html",
   "bytes": 64054,
   "sha256": "fa138ae0edddf012d43e7e3cf1792a1e13ec777d2307facb7deb6eb219d55d7e",
   "content_type": "text/html; charset=utf-8"
@@ -518,7 +518,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5217049&sgbvsid=5175217",
   "asked_utc": "2027-01-01T11:52:15+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5217049.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5217049.html",
   "bytes": 63114,
   "sha256": "a667fef9a6ddd745d95cbe3859ca7ff9dddcf4bd55bd6f5412845d3ef455e943",
   "content_type": "text/html; charset=utf-8"
@@ -528,7 +528,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5217050&sgbvsid=5175218",
   "asked_utc": "2027-01-01T11:52:19+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5217050.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5217050.html",
   "bytes": 63723,
   "sha256": "0c8165249347b231766421b211e8ba2c0a46d9bc611c6e8022dd2eae2d163714",
   "content_type": "text/html; charset=utf-8"
@@ -538,7 +538,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2573934&sgang=550055",
   "asked_utc": "2027-01-01T11:52:23+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338056.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338056.html",
   "bytes": 69369,
   "sha256": "50698465fbf84401bde9803c5c914f2aaf84f71e44e8aa066eef18b33cbec45c",
   "content_type": "text/html; charset=utf-8"
@@ -548,7 +548,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216032&sgbvsid=5172885",
   "asked_utc": "2027-01-01T11:52:27+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216032.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216032.html",
   "bytes": 63150,
   "sha256": "30098fe48db11fe35cef50ebc851dc4a20a883209ca3f0f76ab4d2062156a9c1",
   "content_type": "text/html; charset=utf-8"
@@ -558,7 +558,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572652&sgang=550055",
   "asked_utc": "2027-01-01T11:52:31+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338002.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338002.html",
   "bytes": 71003,
   "sha256": "f7782e76a272c5aae66501e51f4b13c2d378b94c664003f0491f21750b85f1ee",
   "content_type": "text/html; charset=utf-8"
@@ -568,7 +568,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214522&sgbvsid=5169738",
   "asked_utc": "2027-01-01T11:52:35+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214522.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214522.html",
   "bytes": 64809,
   "sha256": "bedc1118c74c59d0c42db39e282c20797a58980d263bea899415b14b9d356602",
   "content_type": "text/html; charset=utf-8"
@@ -578,7 +578,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214523&sgbvsid=5169739",
   "asked_utc": "2027-01-01T11:52:39+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214523.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214523.html",
   "bytes": 65855,
   "sha256": "da8ece777482d59e3556faee09688c1491f49e64b24f875c65924b15275c8886",
   "content_type": "text/html; charset=utf-8"
@@ -588,7 +588,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214524&sgbvsid=5169740",
   "asked_utc": "2027-01-01T11:52:43+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214524.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214524.html",
   "bytes": 64432,
   "sha256": "2c0e5c9b1cc5bf8275c8375a94f2cde346f88754bbe3dca57dfa18a025e838a9",
   "content_type": "text/html; charset=utf-8"
@@ -598,7 +598,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214525&sgbvsid=5169741",
   "asked_utc": "2027-01-01T11:52:47+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214525.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214525.html",
   "bytes": 64003,
   "sha256": "3f9e4b9db6df13bedcd07bbde4b867fd0047b8148d5ae041f19ffd160178af4c",
   "content_type": "text/html; charset=utf-8"
@@ -608,7 +608,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214526&sgbvsid=5169742",
   "asked_utc": "2027-01-01T11:52:51+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214526.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214526.html",
   "bytes": 64336,
   "sha256": "d5478211a61cc677d1fdd03b386728fd3fc2222c5742be2c158fb8c3652afa0d",
   "content_type": "text/html; charset=utf-8"
@@ -618,7 +618,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214527&sgbvsid=5169743",
   "asked_utc": "2027-01-01T11:52:56+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214527.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214527.html",
   "bytes": 64722,
   "sha256": "2a0a52cd447d4ad770998b83422383fd7a8de86f9ef8a4ec56efcbbf6168a98d",
   "content_type": "text/html; charset=utf-8"
@@ -628,7 +628,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215109&sgbvsid=5170901",
   "asked_utc": "2027-01-01T11:53:00+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215109.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215109.html",
   "bytes": 65289,
   "sha256": "497d8b4687e2666209f11bca2ecc2b01da9073905346b63b85044d7a54e981ad",
   "content_type": "text/html; charset=utf-8"
@@ -638,7 +638,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572723&sgang=550055",
   "asked_utc": "2027-01-01T11:53:04+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337079.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337079.html",
   "bytes": 68200,
   "sha256": "f01cc08c62659ae9423ba188ad46daec46763d90cf7b8052619c28de002afcf7",
   "content_type": "text/html; charset=utf-8"
@@ -648,7 +648,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215523&sgbvsid=5171935",
   "asked_utc": "2027-01-01T11:53:08+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215523.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215523.html",
   "bytes": 64490,
   "sha256": "00cbbaa499433eb8f917f1d542f31c83843d9a89a0c88c07160b9888e3c4deb2",
   "content_type": "text/html; charset=utf-8"
@@ -658,7 +658,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215342&sgbvsid=5171571",
   "asked_utc": "2027-01-01T11:53:12+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215342.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215342.html",
   "bytes": 64768,
   "sha256": "d7e101e03b2e248f7e09b870755abb0d5c706ec56c38d78509f2f17f1f66f690",
   "content_type": "text/html; charset=utf-8"
@@ -668,7 +668,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572658&sgang=550055",
   "asked_utc": "2027-01-01T11:53:16+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337080.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337080.html",
   "bytes": 69952,
   "sha256": "56bd8c496f8776753b2b3be8c2c1eaca10033155845250969b0116558981580c",
   "content_type": "text/html; charset=utf-8"
@@ -678,7 +678,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214537&sgbvsid=5169745",
   "asked_utc": "2027-01-01T11:53:20+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214537.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214537.html",
   "bytes": 62661,
   "sha256": "66b1dfe3429822528a84d7e6d03831b37e80648eb4d4363237c23e2f12d17aa2",
   "content_type": "text/html; charset=utf-8"
@@ -688,7 +688,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214538&sgbvsid=5169746",
   "asked_utc": "2027-01-01T11:53:24+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214538.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214538.html",
   "bytes": 63051,
   "sha256": "207888d188a3dd42dc393930a6405d38f06e6a5c349dce308f025cf7cfe2a02a",
   "content_type": "text/html; charset=utf-8"
@@ -698,7 +698,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574479&sgang=550055",
   "asked_utc": "2027-01-01T11:53:28+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337111.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337111.html",
   "bytes": 71596,
   "sha256": "c54e3fb7befb4d9bcd16a68f303f4f685643c1093100dd6a3f9965dc8772c898",
   "content_type": "text/html; charset=utf-8"
@@ -708,7 +708,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216733&sgbvsid=5174660",
   "asked_utc": "2027-01-01T11:53:32+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216733.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216733.html",
   "bytes": 67600,
   "sha256": "5970e5f14ab0ffbedf78d22d421f029451141483f6ae3f1a15991a4b04333281",
   "content_type": "text/html; charset=utf-8"
@@ -718,7 +718,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216734&sgbvsid=5174661",
   "asked_utc": "2027-01-01T11:53:36+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216734.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216734.html",
   "bytes": 67432,
   "sha256": "ba5498dabbc9fe18d3a397f8f627022131fb685d60034fcc564e26abfd1fbf26",
   "content_type": "text/html; charset=utf-8"
@@ -728,7 +728,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574480&sgang=550055",
   "asked_utc": "2027-01-01T11:53:40+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337109.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337109.html",
   "bytes": 66068,
   "sha256": "d43ca97472be7fed20e19b70dbebb364651dda14a78a75da4fa2e0c6f52048c4",
   "content_type": "text/html; charset=utf-8"
@@ -738,7 +738,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216735&sgbvsid=5174662",
   "asked_utc": "2027-01-01T11:53:44+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216735.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216735.html",
   "bytes": 60847,
   "sha256": "2895cc57753e8ec6b1a2dad7ac57bbbd85d58119d946e14ff3ead7065307bcf4",
   "content_type": "text/html; charset=utf-8"
@@ -748,7 +748,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216736&sgbvsid=5174663",
   "asked_utc": "2027-01-01T11:53:48+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216736.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216736.html",
   "bytes": 64106,
   "sha256": "509221016f03a5dadb40941c2d0872a1b9f9ac4025f17b5f90739ea9f0ea73ed",
   "content_type": "text/html; charset=utf-8"
@@ -758,7 +758,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572646&sgang=550055",
   "asked_utc": "2027-01-01T11:53:52+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338003.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338003.html",
   "bytes": 70450,
   "sha256": "4b3e948160d36ade5571780f394721ab3fb4ce60413825088190d7195be6a2a4",
   "content_type": "text/html; charset=utf-8"
@@ -768,7 +768,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214500&sgbvsid=5169748",
   "asked_utc": "2027-01-01T11:53:56+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214500.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214500.html",
   "bytes": 64584,
   "sha256": "7fd50162cb444f5a257288d5fa7a941ba10a100a1c8af108cadb01eb735bfa5e",
   "content_type": "text/html; charset=utf-8"
@@ -778,7 +778,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214501&sgbvsid=5169749",
   "asked_utc": "2027-01-01T11:54:00+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214501.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214501.html",
   "bytes": 65749,
   "sha256": "863b8b8f4f8e57631b3c0819ce21f32d837d5019a89df1b6e17980adb07568d7",
   "content_type": "text/html; charset=utf-8"
@@ -788,7 +788,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214502&sgbvsid=5169750",
   "asked_utc": "2027-01-01T11:54:04+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214502.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214502.html",
   "bytes": 65174,
   "sha256": "bbf11025c509ff5395093570367457352b4b27c2220cfbc51b2d109d2b51d746",
   "content_type": "text/html; charset=utf-8"
@@ -798,7 +798,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214503&sgbvsid=5169751",
   "asked_utc": "2027-01-01T11:54:08+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214503.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214503.html",
   "bytes": 64909,
   "sha256": "42d3542da75ccb88cbcba8a2a2b9e2dd4fb4f1006cc1cc65d13121342129b44c",
   "content_type": "text/html; charset=utf-8"
@@ -808,7 +808,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214504&sgbvsid=5169752",
   "asked_utc": "2027-01-01T11:54:13+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214504.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214504.html",
   "bytes": 63656,
   "sha256": "e1ee2188c2cbf1aecb658bc985ae99d37a67008c0dcf808f4f19e95324d1455b",
   "content_type": "text/html; charset=utf-8"
@@ -818,7 +818,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214505&sgbvsid=5169753",
   "asked_utc": "2027-01-01T11:54:17+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214505.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214505.html",
   "bytes": 64275,
   "sha256": "635b81570bbc48b86c3b15f65e48521c70b99b2776e010d9fe51bc5a27d12c52",
   "content_type": "text/html; charset=utf-8"
@@ -828,7 +828,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574481&sgang=550055",
   "asked_utc": "2027-01-01T11:54:21+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337110.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337110.html",
   "bytes": 68590,
   "sha256": "aa4f82b551beee0a007cc5db2c66ce612fb5cbd3325a294a243f122bfff4e6db",
   "content_type": "text/html; charset=utf-8"
@@ -838,7 +838,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216737&sgbvsid=5174664",
   "asked_utc": "2027-01-01T11:54:25+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216737.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216737.html",
   "bytes": 63714,
   "sha256": "7c88a9fb805bee095595cd08a8fa1326bfa69d9588053ead683101531b771cb6",
   "content_type": "text/html; charset=utf-8"
@@ -848,7 +848,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216738&sgbvsid=5174665",
   "asked_utc": "2027-01-01T11:54:29+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216738.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216738.html",
   "bytes": 62248,
   "sha256": "77e15c403ff551bd1910b33406aa0bbea67328b87977fc4262647ff2dcc805e7",
   "content_type": "text/html; charset=utf-8"
@@ -858,7 +858,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216739&sgbvsid=5174666",
   "asked_utc": "2027-01-01T11:54:33+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216739.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216739.html",
   "bytes": 60693,
   "sha256": "bcee05de71ef6fbd914d89622f7cb406a297eeb0c169e529caf635fc529b4fd2",
   "content_type": "text/html; charset=utf-8"
@@ -868,7 +868,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2573314&sgang=550055",
   "asked_utc": "2027-01-01T11:54:37+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337095.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337095.html",
   "bytes": 66508,
   "sha256": "e815a1bef9274a167652e2433689af4d79dee1f96a542123161aed277f08c2fd",
   "content_type": "text/html; charset=utf-8"
@@ -878,7 +878,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215346&sgbvsid=5171575",
   "asked_utc": "2027-01-01T11:54:41+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215346.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215346.html",
   "bytes": 64606,
   "sha256": "bced0ff157316102bf7ffd3fb1c5cc841e346b843099e0bb5494c40814e944df",
   "content_type": "text/html; charset=utf-8"
@@ -888,7 +888,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215347&sgbvsid=5171576",
   "asked_utc": "2027-01-01T11:54:45+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215347.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215347.html",
   "bytes": 64491,
   "sha256": "ceeb0eaebb46f507b9f333e9836d425a14d05ea9361757a3ddc3caadd54ac21a",
   "content_type": "text/html; charset=utf-8"
@@ -898,7 +898,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2573315&sgang=550055",
   "asked_utc": "2027-01-01T11:54:49+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337097.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337097.html",
   "bytes": 67356,
   "sha256": "671ebc17cb5b97733a07b9f59b85bb5dbba07dbc1fcf78c7b756b96f2ca6b80c",
   "content_type": "text/html; charset=utf-8"
@@ -908,7 +908,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215348&sgbvsid=5171577",
   "asked_utc": "2027-01-01T11:54:53+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215348.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215348.html",
   "bytes": 64727,
   "sha256": "b8e7195af3e70cc9b49e034def17927601621762d66b60e7a2114de3edac62c0",
   "content_type": "text/html; charset=utf-8"
@@ -918,7 +918,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215922&sgbvsid=5172709",
   "asked_utc": "2027-01-01T11:54:57+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215922.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215922.html",
   "bytes": 65842,
   "sha256": "79c7d44190a6f25621ea4393066f5bced505ce9f3039ba26c8dafe5f2361103c",
   "content_type": "text/html; charset=utf-8"
@@ -928,7 +928,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2573316&sgang=550055",
   "asked_utc": "2027-01-01T11:55:01+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337099.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337099.html",
   "bytes": 66220,
   "sha256": "41d1ef3d8f7e3d062cda6b959446b9af2012c317ba7946eabe01853aa919a686",
   "content_type": "text/html; charset=utf-8"
@@ -938,7 +938,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215349&sgbvsid=5171578",
   "asked_utc": "2027-01-01T11:55:05+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215349.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215349.html",
   "bytes": 63127,
   "sha256": "f2edcbe4d6a85918f12723548957d9606bf76358b1cda6cad2c99c12d90b5ed8",
   "content_type": "text/html; charset=utf-8"
@@ -948,7 +948,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2573313&sgang=550055",
   "asked_utc": "2027-01-01T11:55:09+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337096.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337096.html",
   "bytes": 70115,
   "sha256": "9024b1f23d65c60384274d1f77cf45f2372be1c5199010cdd1a1e173a398f31a",
   "content_type": "text/html; charset=utf-8"
@@ -958,7 +958,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215343&sgbvsid=5171572",
   "asked_utc": "2027-01-01T11:55:14+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215343.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215343.html",
   "bytes": 62288,
   "sha256": "371a2f37f8d0a93ca7cb1355262cf1833fd25b5faa41fe5e7c19965c3b0284d9",
   "content_type": "text/html; charset=utf-8"
@@ -968,7 +968,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215344&sgbvsid=5171573",
   "asked_utc": "2027-01-01T11:55:18+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215344.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215344.html",
   "bytes": 60705,
   "sha256": "8cd8f3b67530254b2974a83777eb3ded722aad0a59e4bf8962d7b63e34f29e65",
   "content_type": "text/html; charset=utf-8"
@@ -978,7 +978,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215895&sgbvsid=5172663",
   "asked_utc": "2027-01-01T11:55:22+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215895.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215895.html",
   "bytes": 61463,
   "sha256": "12ea5a5e58bb4cc2ac2bca3f3e590c1735c9f1e4e14af639f8092d3d61f55f52",
   "content_type": "text/html; charset=utf-8"
@@ -988,7 +988,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572664&sgang=550055",
   "asked_utc": "2027-01-01T11:55:26+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338004.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338004.html",
   "bytes": 70715,
   "sha256": "d8105325398355c2dab34729fafe1f506731332e8b5a62a0fe5c460d4b0aad5b",
   "content_type": "text/html; charset=utf-8"
@@ -998,7 +998,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214547&sgbvsid=5169755",
   "asked_utc": "2027-01-01T11:55:30+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214547.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214547.html",
   "bytes": 67356,
   "sha256": "729d8d9b2f369b57d1b8491d6e7460069c7542dbb9af3f74cb7628ce5fa8e539",
   "content_type": "text/html; charset=utf-8"
@@ -1008,7 +1008,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214548&sgbvsid=5169756",
   "asked_utc": "2027-01-01T11:55:34+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214548.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214548.html",
   "bytes": 67382,
   "sha256": "7e6350c7bdb19d6945dae48a2d3287445d2597f555ea8d48ff5caf37f5ee6411",
   "content_type": "text/html; charset=utf-8"
@@ -1018,7 +1018,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214549&sgbvsid=5169757",
   "asked_utc": "2027-01-01T11:55:38+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214549.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214549.html",
   "bytes": 68098,
   "sha256": "1116c3dbf32256fef4d18ba8b9bd5f793273ec2bee1be847157c8330aa935f31",
   "content_type": "text/html; charset=utf-8"
@@ -1028,7 +1028,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215322&sgbvsid=5171524",
   "asked_utc": "2027-01-01T11:55:42+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215322.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215322.html",
   "bytes": 67288,
   "sha256": "e9b3ae87c0aca418f50a2bed512615da02887686440cf91133c0caf0dcb56f3c",
   "content_type": "text/html; charset=utf-8"
@@ -1038,7 +1038,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215323&sgbvsid=5171530",
   "asked_utc": "2027-01-01T11:55:46+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215323.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215323.html",
   "bytes": 67174,
   "sha256": "820844a12bfcb7253a3c8c98008b8d0302a9a7c6f846c28f84e91e3a158c5e78",
   "content_type": "text/html; charset=utf-8"
@@ -1048,7 +1048,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216433&sgbvsid=5173915",
   "asked_utc": "2027-01-01T11:55:50+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216433.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216433.html",
   "bytes": 64791,
   "sha256": "7f9088602cc2457d36b23c21c2a0fbf37f18aba5e2feb8cf748fb269d9e2d04a",
   "content_type": "text/html; charset=utf-8"
@@ -1058,7 +1058,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2570646&sgang=550055",
   "asked_utc": "2027-01-01T11:55:55+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337036.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337036.html",
   "bytes": 66806,
   "sha256": "8f8deb907f13b3b4fd14db30a25a4d6da8ac78602674ee770cd0b3a20a494f6f",
   "content_type": "text/html; charset=utf-8"
@@ -1068,7 +1068,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572730&sgang=550055",
   "asked_utc": "2027-01-01T11:55:59+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337088.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337088.html",
   "bytes": 66755,
   "sha256": "1e1c059c24f4dcafa8d5e1c0097198b84f5849f167cba1f60f5b4e7d7c453a4e",
   "content_type": "text/html; charset=utf-8"
@@ -1078,7 +1078,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214589&sgbvsid=5169797",
   "asked_utc": "2027-01-01T11:56:03+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214589.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214589.html",
   "bytes": 61506,
   "sha256": "ca0f223833aae7a7f2d61d0a37b22b27476480c9bf0809c8a5eff53212c64445",
   "content_type": "text/html; charset=utf-8"
@@ -1088,7 +1088,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2573777&sgang=550055",
   "asked_utc": "2027-01-01T11:56:07+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337103.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337103.html",
   "bytes": 68173,
   "sha256": "dd187f89f64302f2f235ab21e25e69127e07045f2d51b477ede3a5e0f8c5e0a7",
   "content_type": "text/html; charset=utf-8"
@@ -1098,7 +1098,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215924&sgbvsid=5172711",
   "asked_utc": "2027-01-01T11:56:11+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215924.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215924.html",
   "bytes": 61992,
   "sha256": "0b81cc80cd87a5b57577bb21179c323a08b037c886da703507097d2444aa3766",
   "content_type": "text/html; charset=utf-8"
@@ -1108,7 +1108,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574219&sgang=550055",
   "asked_utc": "2027-01-01T11:56:15+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337105.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337105.html",
   "bytes": 67026,
   "sha256": "915a5dc259c6c4ba88ee6d96b1ec73ece3dc7f1b84e07c631b9670a88d1130c4",
   "content_type": "text/html; charset=utf-8"
@@ -1118,7 +1118,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216423&sgbvsid=5173839",
   "asked_utc": "2027-01-01T11:56:19+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216423.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216423.html",
   "bytes": 61830,
   "sha256": "2ba54ed0e12479236ce2d9d7880e5acf5bd8b131343332b5094710c58eab04db",
   "content_type": "text/html; charset=utf-8"
@@ -1128,7 +1128,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2571250&sgang=550055",
   "asked_utc": "2027-01-01T11:56:23+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b335066.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b335066.html",
   "bytes": 69402,
   "sha256": "534bcfb77ffcfdae87bbe6d4ad101624a2a265942829c8383ff9382444d7a531",
   "content_type": "text/html; charset=utf-8"
@@ -1138,7 +1138,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5211788&sgbvsid=5167898",
   "asked_utc": "2027-01-01T11:56:27+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5211788.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5211788.html",
   "bytes": 63752,
   "sha256": "03ac55102cfcf51afa703535fc3bcc036c99a38ef4f4692a9d5340c09c331330",
   "content_type": "text/html; charset=utf-8"
@@ -1148,7 +1148,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2571307&sgang=550055",
   "asked_utc": "2027-01-01T11:56:31+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b335068.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b335068.html",
   "bytes": 68765,
   "sha256": "f0768dad41cd1d83196703d5f7672d3897242ef61171a1deca6c9f22b317cc27",
   "content_type": "text/html; charset=utf-8"
@@ -1158,7 +1158,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5211987&sgbvsid=5167911",
   "asked_utc": "2027-01-01T11:56:35+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5211987.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5211987.html",
   "bytes": 63054,
   "sha256": "1684f3b3ae603c1b6d86be7136f4c1e9d3a3b371b9b584d6b643072cfc7c6680",
   "content_type": "text/html; charset=utf-8"
@@ -1168,7 +1168,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2571324&sgang=550055",
   "asked_utc": "2027-01-01T11:56:39+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b335075.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b335075.html",
   "bytes": 69343,
   "sha256": "13745885a4a475adadc244e85a0b62ac3ad2469bdfd3a6980aa1d420030a6fc0",
   "content_type": "text/html; charset=utf-8"
@@ -1178,7 +1178,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5212002&sgbvsid=5167922",
   "asked_utc": "2027-01-01T11:56:43+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5212002.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5212002.html",
   "bytes": 65896,
   "sha256": "2c0083820017048a80c4f6b8640e8b98d2d1abfe1fa95759c5c795520809b01b",
   "content_type": "text/html; charset=utf-8"
@@ -1188,7 +1188,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572671&sgang=550055",
   "asked_utc": "2027-01-01T11:56:48+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b335115.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b335115.html",
   "bytes": 66839,
   "sha256": "585c003a247e03ae196ba38c7f47cf122d81fabccc47914bfb4ba343f37c07f0",
   "content_type": "text/html; charset=utf-8"
@@ -1198,7 +1198,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214664&sgbvsid=5169915",
   "asked_utc": "2027-01-01T11:56:52+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214664.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214664.html",
   "bytes": 61373,
   "sha256": "8b12bda65e1fec1a355ebf7adf7683317ea513834313fd5f3ee62388b623d972",
   "content_type": "text/html; charset=utf-8"
@@ -1208,7 +1208,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572672&sgang=550055",
   "asked_utc": "2027-01-01T11:56:56+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337089.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337089.html",
   "bytes": 67402,
   "sha256": "294a490b60bf0e062f1b15c68bc780031266b187cbc2e091ab0b478c943c5817",
   "content_type": "text/html; charset=utf-8"
@@ -1218,7 +1218,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214661&sgbvsid=5169909",
   "asked_utc": "2027-01-01T11:57:00+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214661.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214661.html",
   "bytes": 62434,
   "sha256": "712668395fb51dfcd8007e50cb98288967082cfef72874fbb7c76b622fa344c6",
   "content_type": "text/html; charset=utf-8"
@@ -1228,7 +1228,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2573087&sgang=550055",
   "asked_utc": "2027-01-01T11:57:04+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337091.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337091.html",
   "bytes": 66463,
   "sha256": "bede0956d191ce19fa81d4b0b7de7f31b502de628980d4b4f8b415b274c78a18",
   "content_type": "text/html; charset=utf-8"
@@ -1238,7 +1238,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5215123&sgbvsid=5170921",
   "asked_utc": "2027-01-01T11:57:08+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5215123.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5215123.html",
   "bytes": 63460,
   "sha256": "b9b289220892784e5594d950878060fbbe80d42cbaaeb4df8128e84504f01293",
   "content_type": "text/html; charset=utf-8"
@@ -1248,7 +1248,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574638&sgang=550055",
   "asked_utc": "2027-01-01T11:57:12+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337112.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337112.html",
   "bytes": 65966,
   "sha256": "c94a4b774e553b600cf5063297d36cca65fa4b82af2ece60a399d3c8b1cef0a9",
   "content_type": "text/html; charset=utf-8"
@@ -1258,7 +1258,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216933&sgbvsid=5174974",
   "asked_utc": "2027-01-01T11:57:16+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216933.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216933.html",
   "bytes": 60756,
   "sha256": "593f4960e66db0f048d6b59c4908d40d0439d5da6246e9ce942b677a8ba80b48",
   "content_type": "text/html; charset=utf-8"
@@ -1268,7 +1268,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574639&sgang=550055",
   "asked_utc": "2027-01-01T11:57:20+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337113.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337113.html",
   "bytes": 65780,
   "sha256": "35ab2cb470128c68cb21d167709f9112a1ce48fbac5e202290a396105ae25363",
   "content_type": "text/html; charset=utf-8"
@@ -1278,7 +1278,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216934&sgbvsid=5175148",
   "asked_utc": "2027-01-01T11:57:24+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216934.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216934.html",
   "bytes": 62675,
   "sha256": "025e0a59854c713ce78d4d047e9bb8189af1ab146c5c263e3e73752c0b2e859d",
   "content_type": "text/html; charset=utf-8"
@@ -1288,7 +1288,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574642&sgang=550055",
   "asked_utc": "2027-01-01T11:57:28+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337115.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337115.html",
   "bytes": 66253,
   "sha256": "826eec1fa2fe9b0b8930242e0fc138600e2e93528b533c08981f2750688da782",
   "content_type": "text/html; charset=utf-8"
@@ -1298,7 +1298,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216937&sgbvsid=5174973",
   "asked_utc": "2027-01-01T11:57:32+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216937.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216937.html",
   "bytes": 64882,
   "sha256": "e1d2732d63da6f7c2e81c13858dc95c3e9cdddf6512304424133b93a43c86c3e",
   "content_type": "text/html; charset=utf-8"
@@ -1308,7 +1308,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574664&sgang=550055",
   "asked_utc": "2027-01-01T11:57:36+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337116.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337116.html",
   "bytes": 65788,
   "sha256": "b70e6c1f835fa53c8eececd65219b1c221bee522088e3907f8ff0243742c759a",
   "content_type": "text/html; charset=utf-8"
@@ -1318,7 +1318,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216971&sgbvsid=5174962",
   "asked_utc": "2027-01-01T11:57:40+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216971.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216971.html",
   "bytes": 60726,
   "sha256": "f57e5eb4006ad3ccdc73a9042485c25d30bc80fba816f4eb61644390e9a840cf",
   "content_type": "text/html; charset=utf-8"
@@ -1328,7 +1328,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574643&sgang=550055",
   "asked_utc": "2027-01-01T11:57:45+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b337117.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b337117.html",
   "bytes": 66601,
   "sha256": "f21622f6c9dabc29e43dac501e76577c2a2218da85643a757025065ab1fd5018",
   "content_type": "text/html; charset=utf-8"
@@ -1338,7 +1338,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216938&sgbvsid=5174972",
   "asked_utc": "2027-01-01T11:57:49+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216938.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216938.html",
   "bytes": 64006,
   "sha256": "f03be98d20cb229f166c29077206b9b79a48daa84fc22b0f51fc0556d7901c6a",
   "content_type": "text/html; charset=utf-8"
@@ -1348,7 +1348,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572634&sgang=550055",
   "asked_utc": "2027-01-01T11:57:53+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b335122.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b335122.html",
   "bytes": 81879,
   "sha256": "216663689b5ad4861c029ebe6120d108dc80358a29e33017a76c69cb90b8e786",
   "content_type": "text/html; charset=utf-8"
@@ -1358,7 +1358,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214489&sgbvsid=5174969",
   "asked_utc": "2027-01-01T11:57:58+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214489.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214489.html",
   "bytes": 64096,
   "sha256": "acc00f97c148c0a7d60742a2a7945118c951776c94dd8c023c31062982e3d574",
   "content_type": "text/html; charset=utf-8"
@@ -1368,7 +1368,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5214490&sgbvsid=5174970",
   "asked_utc": "2027-01-01T11:58:02+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5214490.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5214490.html",
   "bytes": 62439,
   "sha256": "5b380551df013563f0cf60aec7e6f6f09b6b11b7b5988860c1631a9f1af5ffc6",
   "content_type": "text/html; charset=utf-8"
@@ -1378,7 +1378,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2573936&sgang=550055",
   "asked_utc": "2027-01-01T11:58:07+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b335150.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b335150.html",
   "bytes": 67896,
   "sha256": "04678c580e1fa85a6cdf7136dc2918e481c41af52fe2231921f008b32bc38a40",
   "content_type": "text/html; charset=utf-8"
@@ -1388,7 +1388,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216034&sgbvsid=5174966",
   "asked_utc": "2027-01-01T11:58:11+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216034.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216034.html",
   "bytes": 63256,
   "sha256": "a947359f681669378ff4343f11d0e2593febe604696cdfdc8d5cd9c81f7696be",
   "content_type": "text/html; charset=utf-8"
@@ -1398,7 +1398,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216035&sgbvsid=5174967",
   "asked_utc": "2027-01-01T11:58:15+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216035.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216035.html",
   "bytes": 64761,
   "sha256": "79ec3309cb48fbfafc9a934414806c19a3820f5df44ca0432b1f52ce3c10c00b",
   "content_type": "text/html; charset=utf-8"
@@ -1408,7 +1408,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574665&sgang=550055",
   "asked_utc": "2027-01-01T11:58:19+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b339025.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b339025.html",
   "bytes": 65781,
   "sha256": "caa57a1af5b8eebf39661b6343b66b137e5f14a698e771687d3b768050a12c57",
   "content_type": "text/html; charset=utf-8"
@@ -1418,7 +1418,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216972&sgbvsid=5174963",
   "asked_utc": "2027-01-01T11:58:23+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216972.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216972.html",
   "bytes": 60709,
   "sha256": "53442445030bac818fb8fedece8fb8d510f287c21fccabe83ab380f1f66bece8",
   "content_type": "text/html; charset=utf-8"
@@ -1428,7 +1428,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574626&sgang=550055",
   "asked_utc": "2027-01-01T11:58:28+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b339031.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b339031.html",
   "bytes": 68368,
   "sha256": "e50529943c72087ab555cefd5bfc4008a28aa865f9c29c8b7ec71948184847e3",
   "content_type": "text/html; charset=utf-8"
@@ -1438,7 +1438,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216918&sgbvsid=5174964",
   "asked_utc": "2027-01-01T11:58:32+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216918.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216918.html",
   "bytes": 64349,
   "sha256": "55821225220b356d2cddd34dc33b8fb24ee839f80df9a685807cc80953e705a7",
   "content_type": "text/html; charset=utf-8"
@@ -1448,7 +1448,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574637&sgang=550055",
   "asked_utc": "2027-01-01T11:58:35+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b339033.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b339033.html",
   "bytes": 65904,
   "sha256": "557fbed5018707692d537b9ee8692c938e2f2c746b3a586cc9652b4d7d2e114e",
   "content_type": "text/html; charset=utf-8"
@@ -1458,7 +1458,7 @@
   "url": "https://www.hdm-stuttgart.de/vorlesung_detail?ansicht=1&vorlid=5216932&sgbvsid=5174965",
   "asked_utc": "2027-01-01T11:58:40+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_l5216932.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_l5216932.html",
   "bytes": 61236,
   "sha256": "05b2603832c8a9fb60afdb01a72bc19d58a86b145228c06a1444f80442b343b7",
   "content_type": "text/html; charset=utf-8"
@@ -1468,7 +1468,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572673&sgang=550055",
   "asked_utc": "2027-01-01T11:58:44+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338005.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338005.html",
   "bytes": 67601,
   "sha256": "810a71abe3288d3f06623b45331de01dd8dd38a8f58721e6acdeec03ef665009",
   "content_type": "text/html; charset=utf-8"
@@ -1478,7 +1478,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572678&sgang=550055",
   "asked_utc": "2027-01-01T11:58:48+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338010.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338010.html",
   "bytes": 67640,
   "sha256": "9fba543f1dcd054be96fe22e1bdb3b71503b1170a564886dcbe1a0de9795a72f",
   "content_type": "text/html; charset=utf-8"
@@ -1488,7 +1488,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572683&sgang=550055",
   "asked_utc": "2027-01-01T11:58:52+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338015.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338015.html",
   "bytes": 67620,
   "sha256": "b5826c0960727ac5e00e1df984e6c9ef206e0e627af307318d5e415ec14c16d4",
   "content_type": "text/html; charset=utf-8"
@@ -1498,7 +1498,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572688&sgang=550055",
   "asked_utc": "2027-01-01T11:58:56+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338020.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338020.html",
   "bytes": 67610,
   "sha256": "223c9fea276e33acbdeb4e70a36b1f61ef90c13ace79e97bb914346a64c9dbff",
   "content_type": "text/html; charset=utf-8"
@@ -1508,7 +1508,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574147&sgang=550055",
   "asked_utc": "2027-01-01T11:59:00+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338110.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338110.html",
   "bytes": 67975,
   "sha256": "641ff7701f2e6ace9de02e8c6476b59b0787155bbe486df55d5d2869155574f3",
   "content_type": "text/html; charset=utf-8"
@@ -1518,7 +1518,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574322&sgang=550055",
   "asked_utc": "2027-01-01T11:59:04+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338128.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338128.html",
   "bytes": 65854,
   "sha256": "19738bfb72fb644a86d7d94a0a24465b208e4d99e9568cb148b2760946b4ec42",
   "content_type": "text/html; charset=utf-8"
@@ -1528,7 +1528,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572697&sgang=550055",
   "asked_utc": "2027-01-01T11:59:08+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338028.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338028.html",
   "bytes": 68144,
   "sha256": "f2cab4fa33bd7b287ca1a24fa80ece52713906c2fa1b66c815397858e62c887f",
   "content_type": "text/html; charset=utf-8"
@@ -1538,7 +1538,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572700&sgang=550055",
   "asked_utc": "2027-01-01T11:59:12+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338031.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338031.html",
   "bytes": 68134,
   "sha256": "bf89f49e03e56e5b049fe1a01e15be84f39330df707a5ded13eac95bbfb77944",
   "content_type": "text/html; charset=utf-8"
@@ -1548,7 +1548,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572703&sgang=550055",
   "asked_utc": "2027-01-01T11:59:16+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338034.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338034.html",
   "bytes": 68183,
   "sha256": "ba095459452e417e71c3dab39b3e0b3d8be08f3f2b1718960e997a01877f06f4",
   "content_type": "text/html; charset=utf-8"
@@ -1558,7 +1558,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572706&sgang=550055",
   "asked_utc": "2027-01-01T11:59:20+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338037.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338037.html",
   "bytes": 68173,
   "sha256": "2be9e2c356e297c019ff7ee64691a415a2ee4cf20a395cf7c6b110d974e6cc52",
   "content_type": "text/html; charset=utf-8"
@@ -1568,7 +1568,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572709&sgang=550055",
   "asked_utc": "2027-01-01T11:59:24+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338040.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338040.html",
   "bytes": 68153,
   "sha256": "bfb0c3f247d7e91173e674350e1637614bbd46a53602576cd074f850d832c21c",
   "content_type": "text/html; charset=utf-8"
@@ -1578,7 +1578,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574233&sgang=550055",
   "asked_utc": "2027-01-01T11:59:28+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338116.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338116.html",
   "bytes": 65872,
   "sha256": "573540bfd62c88a28d77b93724c79c682541a4cb052688334960c09b64bf436f",
   "content_type": "text/html; charset=utf-8"
@@ -1588,7 +1588,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574236&sgang=550055",
   "asked_utc": "2027-01-01T11:59:32+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338119.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338119.html",
   "bytes": 65898,
   "sha256": "01f14773b3956b51edcd8410c943bc4d51618900e0eea77ef233c90edc3edfdf",
   "content_type": "text/html; charset=utf-8"
@@ -1598,7 +1598,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574239&sgang=550055",
   "asked_utc": "2027-01-01T11:59:36+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338122.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338122.html",
   "bytes": 65818,
   "sha256": "d429d41458d1b0f502a3ebecbe8588b1eccd63ef44c78f25964a729c59f9ffd1",
   "content_type": "text/html; charset=utf-8"
@@ -1608,7 +1608,7 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2574242&sgang=550055",
   "asked_utc": "2027-01-01T11:59:40+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338125.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338125.html",
   "bytes": 67128,
   "sha256": "270c12c1697cee7656e875a9dc4f157100d9cda1dc87351a3b5c1720cc0d8efd",
   "content_type": "text/html; charset=utf-8"
@@ -1618,9 +1618,145 @@
   "url": "https://www.hdm-stuttgart.de/block?sgblockID=2572712&sgang=550055",
   "asked_utc": "2027-01-01T11:59:44+00:00",
   "status": "downloaded",
-  "file": "data/raw/programme_steps_refs/omm_hdm_b338043.html",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/omm_hdm_b338043.html",
   "bytes": 67789,
   "sha256": "dee058ca4afb210de7475f9de992d2e2adb1f89ecfbd71339b16c0df0dfb5d2f",
   "content_type": "text/html; charset=utf-8"
+ },
+ {
+  "id": "iab_substitution_2022",
+  "url": "https://doku.iab.de/arbeitsmarktdaten/Substituierbarkeitspotenziale_2022.pdf",
+  "asked_utc": "2027-01-01T18:33:24+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/iab_substitution_2022.pdf",
+  "bytes": 480355,
+  "sha256": "824de776b6de156243372b617f849e63d987105ba9fa56485e7426fb88c72b32",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "iab_substitution_2022_notes",
+  "url": "https://doku.iab.de/arbeitsmarktdaten/Substituierbarkeitspotenziale_2022_Erlaeuterungen.pdf",
+  "asked_utc": "2027-01-01T18:33:33+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/iab_substitution_2022_notes.pdf",
+  "bytes": 76668,
+  "sha256": "3bcf612c170784f7cb67dc40e22ba38040e643a6aa7260813a69c57232f6841c",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "ba_shortage_search",
+  "url": "https://statistik.arbeitsagentur.de/SiteGlobals/Forms/Suche/Einzelheftsuche_Formular.html?nn=20626&topic_f=fachkraefte-engpassanalyse",
+  "asked_utc": "2027-01-01T18:33:42+00:00",
+  "status": "skipped_robots"
+ },
+ {
+  "id": "ba_shortage_page",
+  "url": "https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Fachkraeftebedarf/Fachkraefteengpassanalyse/Fachkraefteengpassanalyse.html",
+  "asked_utc": "2027-01-01T18:34:42+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/ba_shortage_page.html",
+  "bytes": 430234,
+  "sha256": "f9722b8c763b0f648af474873d3b09686441516e626db78ab571e63eaa5b6a9d",
+  "content_type": "text/html;charset=utf-8"
+ },
+ {
+  "id": "ba_graduates_groups",
+  "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Statistiken/Themen-im-Fokus/Berufe/Akademikerinnen/Berufsgruppen-Nav.html",
+  "asked_utc": "2027-01-01T18:35:46+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/ba_graduates_groups.html",
+  "bytes": 602553,
+  "sha256": "b7b1ea4f3393a507b8330d1ff77bc1d989543652737de58a5839596b17453afc",
+  "content_type": "text/html;charset=utf-8"
+ },
+ {
+  "id": "iab_kb2024_05",
+  "url": "https://doku.iab.de/kurzber/2024/kb2024-05.pdf",
+  "asked_utc": "2027-01-01T18:36:53+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/iab_kb2024_05.pdf",
+  "bytes": 448747,
+  "sha256": "9ed19e374be648c31d435b88fdad30e7ebdd393f7eac2e537029354989f916e4",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "iab_futuromat_home",
+  "url": "https://job-futuromat.iab.de/",
+  "asked_utc": "2027-01-01T18:37:01+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/iab_futuromat_home.html",
+  "bytes": 22971,
+  "sha256": "1a043ccc0e8b43b22bec7b69e0376ef4425fdc4fa622a046f4e37330f65ad1bb",
+  "content_type": "text/html"
+ },
+ {
+  "id": "ba_grad_2_1_2_mechatronik_ener",
+  "url": "https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Berufe/AkademikerInnen/Berufsgruppen/Generische-Publikationen/2-1-2-Mechatronik-Energie-und-Elektrotechnik.pdf?__blob=publicationFile",
+  "asked_utc": "2027-01-01T18:37:19+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/ba_grad_2_1_2_mechatronik_ener.pdf",
+  "bytes": 460633,
+  "sha256": "b1e15bf8ea829c63187d71610fa49f6e4be56cb1110078de216e0d9c746ff358",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "ba_grad_2_1_3_forschung_entwic",
+  "url": "https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Berufe/AkademikerInnen/Berufsgruppen/Generische-Publikationen/2-1-3-Forschung-Entwicklung-Konstruktion-und-Produktion.pdf?__blob=publicationFile",
+  "asked_utc": "2027-01-01T18:38:22+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/ba_grad_2_1_3_forschung_entwic.pdf",
+  "bytes": 464405,
+  "sha256": "c4155fb94cf5691a32596c2f7bd6e32a4b64a4a34e38d9fb873e87770f89037d",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "ba_grad_2_2_informatik",
+  "url": "https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Berufe/AkademikerInnen/Berufsgruppen/Generische-Publikationen/2-2-Informatik.pdf?__blob=publicationFile",
+  "asked_utc": "2027-01-01T18:39:26+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/ba_grad_2_2_informatik.pdf",
+  "bytes": 481938,
+  "sha256": "efdf8e5aceedb1ec33f11389e0e8a476e5112b048947b885550cd9234f056f4e",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "ba_grad_2_4_wirtschaftswissens",
+  "url": "https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Berufe/AkademikerInnen/Berufsgruppen/Generische-Publikationen/2-4-Wirtschaftswissenschaften.pdf?__blob=publicationFile",
+  "asked_utc": "2027-01-01T18:40:29+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/ba_grad_2_4_wirtschaftswissens.pdf",
+  "bytes": 532031,
+  "sha256": "0bcfb2a58a12450ae8c08eba9e3f6d28b79491871cbf7162170d35ae98dd339d",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "ba_grad_2_12_publizistik",
+  "url": "https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Themen-im-Fokus/Berufe/AkademikerInnen/Berufsgruppen/Generische-Publikationen/2-12-Publizistik.pdf?__blob=publicationFile",
+  "asked_utc": "2027-01-01T18:41:32+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/ba_grad_2_12_publizistik.pdf",
+  "bytes": 462923,
+  "sha256": "b2b1fa6b29abc416c3e9a679289e70fe61e961adddcd4ca196606b26c9669da2",
+  "content_type": "application/pdf"
+ },
+ {
+  "id": "iab_futuromat_js",
+  "url": "https://job-futuromat.iab.de/resources/javascript/distribution/main.min.js",
+  "asked_utc": "2027-01-01T18:42:35+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/iab_futuromat_js.html",
+  "bytes": 623797,
+  "sha256": "455c3dddd06957569763ed5e81596bf8a551aaed7a1d07444cd2af91a69fde41",
+  "content_type": "application/javascript"
+ },
+ {
+  "id": "iab_futuromat_data",
+  "url": "https://job-futuromat.iab.de/resources/javascript/source/data/thesaurus.min.js",
+  "asked_utc": "2027-01-01T18:46:50+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/iab_futuromat_data.html",
+  "bytes": 6802871,
+  "sha256": "979ef4a3ac2175a6bdf204e5079fb81e7cafcb3374643f71d26eb73007c8e632",
+  "content_type": "application/javascript"
  }
 ]

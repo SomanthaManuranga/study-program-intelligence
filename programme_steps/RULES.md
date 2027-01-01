@@ -647,7 +647,19 @@ The word gives no points. The same calculation is made with the older forecast (
 
 ### What is not blind
 
-- From the earlier version I already knew: all jobs in Germany -2.8 %, Film with the old link -1.7 %, Informatik BA +4.2 % (forecast of 2026) and +9.7 % (2024).
+- From the earlier version I already knew: all jobs in Germany -2.8 %, Film with the old link -1.7 %, IT-Sicherheit BA +4.2 % (forecast of 2026) and +9.7 % (2024). (Corrected after the
+  calculation: the first text named Informatik BA by mistake.)
 - The two corrections were named to Soma in the plan, before the numbers were read. After that, and before this rule was saved, a search in the code showed me the numbers of the **older** forecast for most groups by accident. No link was changed after
   that. The value of group 944 was not among them.
 - The links were made by an AI with the official list. No person has checked them yet.
+
+### What was made clear while calculating
+
+No point and no limit was changed.
+
+- The older forecast has the years 2023, 2030 and 2040. So its values for 2025 and 2035 lie on a straight line between these years.
+- Chapter 2.4 of the reports does not cover group 921, so Medien und Kommunikation BA has "no data" for today.
+- The Job-Futuromat leads from two titles to another title: Filmemacher/in to Regisseur/in, Diplom-Kommunikationswirt/in (Uni) to Betriebswirt/in (Hochschule) - Marketing. For Digital Engineering MA the nearest title is used
+  (Ingenieurinformatiker/in). "Multimedia-Projektmanager/in" leads to an engineering title of another group, so Online-Medien BA has "no data".
+- **Added, without points:** the forecast gives full thousands. For small job groups this matters, so the table shows how low and how high the growth can be. And for the programmes without an unemployment rate, the report names the unemployed people
+  and the reported free jobs at the end of 2024, from the same page of the Job-Futuromat.

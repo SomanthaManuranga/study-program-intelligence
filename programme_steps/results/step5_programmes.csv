@@ -1,0 +1,63 @@
+programme,level,answer of step 4,job growth 2025 to 2035 %,job points,word,forecast of 2024: growth %,forecast of 2024: word,firm
+Medizinische Informatik BA,bachelor,no,15.3179,5.0,strong,7.5499,strong,yes
+Bioinformatik BA,bachelor,not compared (fewer than 20 students),15.3179,5.0,strong,7.5499,strong,yes
+Umweltinformatik MA,master,not compared (fewer than 20 students),15.3179,5.0,strong,7.5499,strong,yes
+Umweltinformatik BA,bachelor,not compared (fewer than 20 students),15.3179,5.0,strong,7.5499,strong,yes
+Medizinische Informatik MA,master,not compared (fewer than 20 students),15.3179,5.0,strong,7.5499,strong,yes
+Bioinformatik MA,master,not compared (fewer than 20 students),15.3179,5.0,strong,7.5499,strong,yes
+Geoinformatik MA,master,not compared (fewer than 20 students),15.3179,5.0,strong,7.5499,strong,yes
+Wirtschaftsinformatik MA,master,not compared (fewer than 20 students),15.1981,4.9755,strong,9.0457,strong,yes
+Informatik BA,bachelor,not compared (fewer than 20 students),12.5956,4.4445,strong,9.3858,strong,yes
+Advanced Information Technology MA,master,not compared (fewer than 20 students),12.5956,4.4445,strong,9.3858,strong,yes
+Informatik MA,master,not compared (fewer than 20 students),12.5956,4.4445,strong,9.3858,strong,yes
+Technische Informatik BA,bachelor,no,9.351,3.7825,strong,6.988,strong,yes
+Technische Informatik MA,master,not compared (fewer than 20 students),9.351,3.7825,strong,6.988,strong,yes
+Embedded Systems BA,bachelor,yes,8.5862,3.6264,strong,5.8005,strong,yes
+Embedded Systems MA,master,not compared (fewer than 20 students),8.5862,3.6264,strong,5.8005,strong,yes
+Business Analytics & Data Science BA,bachelor,no,8.4455,3.5977,strong,6.2521,strong,yes
+Business Analytics & AI MA,master,no,8.4455,3.5977,strong,6.2521,strong,yes
+Data Science BA,bachelor,not compared (fewer than 20 students),8.4455,3.5977,strong,6.2521,strong,yes
+Business Analytics & Data Science MA,master,not compared (fewer than 20 students),8.4455,3.5977,strong,6.2521,strong,yes
+Medieninformatik MA,master,not compared (fewer than 20 students),8.3397,3.5761,strong,4.8656,strong,yes
+Computational Science MA,master,not compared (fewer than 20 students),7.9579,3.4982,strong,6.2747,strong,yes
+Computational Engineering BA,bachelor,not compared (fewer than 20 students),7.9579,3.4982,strong,6.2747,strong,yes
+Computational Engineering MA,master,not compared (fewer than 20 students),7.9579,3.4982,strong,6.2747,strong,yes
+AI Engineering of Autonomous Systems MA,master,not compared (fewer than 20 students),7.4765,3.4,strong,3.9645,strong,yes
+Mathematics in Data Science MA,master,not compared (fewer than 20 students),6.1272,3.1247,strong,5.5199,strong,yes
+Games Engineering BA,bachelor,no,5.6469,3.0267,strong,7.35,strong,yes
+Visual Computing MA,master,yes,4.8202,2.858,strong,4.9198,strong,yes
+Visual Computing BA,bachelor,not compared (fewer than 20 students),4.8202,2.858,strong,4.9198,strong,yes
+IT-Sicherheit BA,bachelor,yes,4.1504,2.7213,strong,7.7583,strong,yes
+IT-Sicherheit MA,master,not compared (fewer than 20 students),4.1504,2.7213,strong,7.7583,strong,yes
+Quantum Engineering MA,master,no,2.7021,2.4258,strong,3.0393,strong,yes
+Digital Engineering BA,bachelor,no,2.2116,2.3257,strong,1.4183,strong,yes
+Digital Engineering MA,master,yes,2.2116,2.3257,strong,1.4183,strong,yes
+Robotik und Automatisierung BA,bachelor,not compared (fewer than 20 students),2.2116,2.3257,strong,1.4183,strong,yes
+Robotik und Automatisierung MA,master,not compared (fewer than 20 students),2.2116,2.3257,strong,1.4183,strong,yes
+Smart Systems BA,bachelor,not compared (fewer than 20 students),1.1755,2.1143,strong,0.7363,strong,yes
+Smart Systems MA,master,not compared (fewer than 20 students),1.1755,2.1143,strong,0.7363,strong,yes
+Medien und Kommunikation BA,bachelor,yes,1.1247,2.104,strong,1.4102,strong,yes
+Communication and Information Technology MA,master,not compared (fewer than 20 students),0.3258,1.941,strong,1.7723,strong,yes
+Film BA,bachelor,yes,-0.8422,1.7026,medium,4.0136,strong,no
+Film MA,master,not compared (fewer than 20 students),-0.8422,1.7026,medium,4.0136,strong,no
+Online-Medien BA,bachelor,yes,-1.1097,1.648,medium,-0.5387,medium,yes
+Medienmanagement BA,bachelor,yes,-1.1097,1.648,medium,-0.5387,medium,yes
+Medienmanagement MA,master,not compared (fewer than 20 students),-1.1097,1.648,medium,-0.5387,medium,yes
+Microelectronics MA,master,not compared (fewer than 20 students),-1.2048,1.6286,medium,-0.6992,medium,yes
+Animation and Game MA,master,not compared (fewer than 20 students),-1.2766,1.614,medium,2.6722,strong,no
+Systems Engineering BA,bachelor,yes,-1.3702,1.5949,medium,-0.8117,medium,yes
+Systems Engineering MA,master,not compared (fewer than 20 students),-1.3702,1.5949,medium,-0.8117,medium,yes
+Kommunikationsdesign MA,master,not compared (fewer than 20 students),-2.1277,1.4403,medium,0.8392,strong,no
+User Experience Design BA,bachelor,not compared (fewer than 20 students),-2.1277,1.4403,medium,0.8392,strong,no
+Game Design BA,bachelor,no,-2.3577,1.3934,medium,-0.2747,medium,yes
+Game Design MA,master,not compared (fewer than 20 students),-2.3577,1.3934,medium,-0.2747,medium,yes
+Electrical Systems Engineering MA,master,not compared (fewer than 20 students),-2.7479,1.3138,medium,-2.1662,weak,no
+Elektrotechnik MA,master,not compared (fewer than 20 students),-2.7479,1.3138,medium,-2.1662,weak,no
+Elektrische Energiesysteme BA,bachelor,yes,-3.0586,1.2504,weak,-3.3475,weak,yes
+Elektrische Energiesysteme MA,master,not compared (fewer than 20 students),-3.0586,1.2504,weak,-3.3475,weak,yes
+Dezentrale Energiesysteme MA,master,not compared (fewer than 20 students),-3.0586,1.2504,weak,-3.3475,weak,yes
+Elektromobilität BA,bachelor,no,-3.0723,1.2476,weak,-1.5271,weak,yes
+Elektromobilität MA,master,not compared (fewer than 20 students),-3.0723,1.2476,weak,-1.5271,weak,yes
+Elektromobilität und autonomes Fahren BA,bachelor,no,-3.2216,1.2171,weak,-1.463,weak,yes
+Mechatronische Systeme MA,master,not compared (fewer than 20 students),-4.2857,1.0,weak,-1.4136,weak,yes
+Mechatronik MA,master,not compared (fewer than 20 students),-4.2857,1.0,weak,-1.4136,weak,yes

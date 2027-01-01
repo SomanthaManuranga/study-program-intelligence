@@ -1,0 +1,21 @@
+job group,name,forecast 2026: 2025,forecast 2026: 2035,forecast 2026: 2045,forecast 2026: source,forecast 2026: read twice,forecast 2024: 2023,forecast 2024: 2030,forecast 2024: 2040,forecast 2024: source,forecast 2024: read twice
+0,all jobs in Germany,45982,44676,43817,"jobs_qube_bhg19_w9, page 10",same,45933,45464,45025,"jobs_qube_bhg19_w8, page 12",same
+232,Technische Mediengestaltung,188,184,182,"jobs_qube_bhg06_w9, page 10",same,204,205,207,"jobs_qube_bhg06_w8, page 12",same
+252,"Fahrzeug-, Luft-, Raumfahrt- und Schiffbautechnik",664,625,600,"jobs_qube_bhg08_w9, page 10",same,636,622,607,"jobs_qube_bhg08_w8, page 12",same
+261,Mechatronik und Automatisierungstechnik,140,134,129,"jobs_qube_bhg09_w9, page 10",same,137,135,134,"jobs_qube_bhg09_w8, page 12",same
+262,Energietechnik,489,468,447,"jobs_qube_bhg09_w9, page 10",same,486,467,445,"jobs_qube_bhg09_w8, page 12",same
+263,Elektrotechnik,581,574,561,"jobs_qube_bhg09_w9, page 10",same,603,602,595,"jobs_qube_bhg09_w8, page 12",same
+271,Technische Forschung und Entwicklung,342,365,376,"jobs_qube_bhg10_w9, page 10",same,342,361,378,"jobs_qube_bhg10_w8, page 13",same
+273,Technische Produktionsplanung und -steuerung,639,641,641,"jobs_qube_bhg10_w9, page 10",same,649,648,643,"jobs_qube_bhg10_w8, page 13",same
+411,Mathematik und Statistik,12,12,11,"jobs_qube_bhg17_w9, page 10",same,12,12,13,"jobs_qube_bhg17_w8, page 12",same
+414,Physik,49,49,49,"jobs_qube_bhg17_w9, page 10",same,49,50,52,"jobs_qube_bhg17_w8, page 12",same
+431,Informatik,346,399,435,"jobs_qube_bhg19_w9, page 10",same,345,366,389,"jobs_qube_bhg19_w8, page 12",same
+432,"IT-Systemanalyse, IT-Anwendungsberatung und IT-Vertrieb",273,314,355,"jobs_qube_bhg19_w9, page 10",same,269,293,321,"jobs_qube_bhg19_w8, page 12",same
+433,"IT-Netzwerktechnik, IT-Koordination, IT-Administration und IT-Organisation",267,274,289,"jobs_qube_bhg19_w9, page 10",same,237,247,259,"jobs_qube_bhg19_w8, page 12",same
+434,Softwareentwicklung und Programmierung,388,413,461,"jobs_qube_bhg19_w9, page 10",same,367,400,437,"jobs_qube_bhg19_w8, page 12",same
+921,Werbung und Marketing,547,554,566,"jobs_qube_bhg35_w9, page 10",same,544,549,559,"jobs_qube_bhg35_w8, page 12",same
+922,Öffentlichkeitsarbeit,49,50,51,"jobs_qube_bhg35_w9, page 10",same,46,46,46,"jobs_qube_bhg35_w8, page 12",same
+923,Verlags- und Medienwirtschaft,37,36,35,"jobs_qube_bhg35_w9, page 10",same,37,36,36,"jobs_qube_bhg35_w8, page 12",same
+924,Redaktion und Journalismus,157,156,157,"jobs_qube_bhg35_w9, page 10",same,161,166,169,"jobs_qube_bhg35_w8, page 12",same
+944,"Theater-, Film- und Fernsehproduktion",37,37,37,"jobs_qube_bhg37_w9, page 10",same,35,37,38,"jobs_qube_bhg37_w8, page 12",same
+945,"Veranstaltungs-, Kamera- und Tontechnik",72,71,71,"jobs_qube_bhg37_w9, page 10",same,69,72,73,"jobs_qube_bhg37_w8, page 12",same

@@ -198,7 +198,10 @@ has checked the list. Step 4 done (modules of 25 handbooks against EMI's timetab
 STEP4.md, RULES.md sections 12 and 13): 10 yes (Film BA, Online-Medien BA, Medienmanagement BA, Digital Engineering MA, IT-Sicherheit BA, Elektrische Energiesysteme BA, Systems Engineering BA,
 Embedded Systems BA, Visual Computing MA, Medien und Kommunikation BA), 10 no (also Technische Informatik BA and Elektromobilität und autonomes Fahren BA with more than 80 %, Game Design BA and
 Business Analytics & AI MA with less than 40 %). IT-Sicherheit BA is very close: 79.92 % in one handbook. Before the check: 8 yes, 6 open, 6 no (results/step4_before_check/). Poovallal has not
-answered. Question for the faculty: the materials laboratory of mechanical engineering (Digital Engineering BA would be a yes). Next: step 5 (job growth to 2035) for the 10, after Soma's yes.
+answered. Question for the faculty: the materials laboratory of mechanical engineering (Digital Engineering BA would be a yes). Step 5 done (job growth 2025 to 2035, forecast of BIBB and IAB 2026; links and rule saved before the numbers;
+STEP5.md, RULES.md section 14): strong Embedded Systems BA +8.6 %, Visual Computing MA +4.8 %, IT-Sicherheit BA +4.2 %, Digital Engineering MA +2.2 %, Medien und Kommunikation BA +1.1 %; medium Film BA -0.8 %,
+Online-Medien BA and Medienmanagement BA -1.1 %, Systems Engineering BA -1.4 %; weak Elektrische Energiesysteme BA -3.1 % (all jobs -2.8 %). Only growth gives points; jobs today and AI are notes. The links were not checked by a
+person. Next: step 6 (five ranking tables), after Soma's yes.
 PROGRAMME DECISION (branch soma/programme-decision, folder programme_decision/: RULES.md, run.py, health.py, students.py, RESULT.md, results/): the version
 before, CLOSED; four yes/no rules, then students new to OTH (50 %) and job growth to 2035 (50 %, forecast of 2026). Informatik BA first (3.72), not a
 clear winner; then Business Analytics & AI MA 3.56, Technische Informatik BA 3.48, Visual Computing MA 3.48, Data Science BA 3.27, IT-Sicherheit BA 3.24.

@@ -346,3 +346,41 @@ def test_step4_list_for_the_check_by_a_person():
 def test_step4_rule_was_written_before_the_reading():
     rules = (HERE / "RULES.md").read_text(encoding="utf-8")
     assert "## 12. Exact rule of step 4" in rules and "### Correction after the first calculation" in rules
+
+
+L5, J5 = pd.read_csv(HERE / "step5_links.csv"), pd.read_csv(HERE / "step5_jobs.csv").set_index("job group")
+P5, T5 = (pd.read_csv(HERE / "results" / f).set_index("programme") for f in ("step5_programmes.csv", "step5_ten.csv"))
+
+
+def test_step5_links_cover_all_kinds_with_the_fixed_weights():
+    assert set(L5["programme"]) == set(S["name"]) and len(P5) == 62
+    fixed = {1: [1.0], 2: [0.6, 0.4], 3: [0.5, 0.3, 0.2]}
+    assert all(list(g["weight"]) == fixed[len(g)] for _, g in L5.groupby("programme", sort=False))
+    named = L5[L5["job title"].notna()]
+    assert set(named["programme"]) == set(T5.index) == set(N4["yes"])
+    assert all(str(int(c))[:3] == str(g) and str(int(c))[4] in "34" for c, g in zip(named["code of the title"], named["job group"]))
+
+
+def test_step5_growth_points_and_words():
+    a, b = J5["forecast 2026: 2025"], J5["forecast 2026: 2035"]
+    assert (J5[["forecast 2026: read twice", "forecast 2024: read twice"]] == "same").all().all()
+    growth = {n: sum(w * (b[g] / a[g] - 1) * 100 for g, w in zip(d["job group"], d["weight"])) for n, d in L5.groupby("programme")}
+    low, high, everyone = min(growth.values()), max(growth.values()), (b[0] / a[0] - 1) * 100
+    for n, r in P5.iterrows():
+        assert abs(r["job growth 2025 to 2035 %"] - growth[n]) < 1e-3 and abs(r["job points"] - (1 + 4 * (growth[n] - low) / (high - low))) < 1e-3
+        assert r["word"] == ("strong" if growth[n] > 0 else "medium" if growth[n] > everyone else "weak"), n
+    assert T5["word"].value_counts().to_dict() == {"strong": 5, "medium": 4, "weak": 1}
+
+
+def test_step5_same_forecast_as_the_earlier_version():
+    earlier = pd.read_csv(HERE.parent / "programme_decision" / "inputs" / "jobs_2026.csv").set_index("kldb3")
+    both = J5.index.intersection(earlier.index)
+    assert len(both) == 19
+    assert (J5.loc[both, "forecast 2026: 2025"] == earlier.loc[both, "jobs_2025"]).all() and (J5.loc[both, "forecast 2026: 2035"] == earlier.loc[both, "jobs_2035"]).all()
+
+
+def test_step5_report_uses_the_calculated_numbers():
+    text = (HERE / "STEP5.md").read_text(encoding="utf-8")
+    for n, r in T5.iterrows():
+        growth = f"{r['job growth 2025 to 2035 %']:+.1f} %".replace("-", "−")
+        assert f"| {n} | {growth} | {r['job points']:.2f} | **{r['word']}**{'' if r['firm'] == 'yes' else ' (not firm)'} |" in text, n

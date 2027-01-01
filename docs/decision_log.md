@@ -953,8 +953,16 @@ To be said openly: the notes in the file were written with the help of an AI, an
 Open: Poovallal has not answered. May EMI use the materials laboratory of mechanical engineering?
 Decided by: Soma (all 39 answers); Claude (the calculation, by the rule written before).
 
-### 2027-01-01 Programme steps, step 5: links to jobs and rule saved before the forecast is opened
+## 2027-01-01: Programme steps, step 5: links to jobs and rule saved before the forecast is opened
+Decision: only job growth from 2025 to 2035 gives points; jobs today and AI are notes without points; the words strong, medium and weak have limits that were fixed before the numbers. First the links and the rule, then the numbers.
+Links corrected by the official list of job titles: Film BA and MA get group 944 as main group (Filmemacher/in), Animation and Game MA in the same way, Visual Computing BA and MA get 232 as main group (Computervisualist/in). Three links are new (Technische Informatik MA, Bioinformatik MA, Kommunikationsdesign MA).
+Not used: the complete tables of the shortage analysis (blocked by robots.txt). The reports about jobs for graduates are used instead.
+Decided by: Soma (only growth gives points, and the order); Claude (links, by the official list). What was known before: programme_steps/RULES.md, section 14.
 
-- **Decision:** only job growth from 2025 to 2035 gives points; jobs today and AI are notes without points; words strong / medium / weak with limits fixed before the numbers. Order: first the links and the rule, then the numbers. Decided by Soma (1 January 2027).
-- **Links corrected (AI, by the official list of job titles):** Film BA and MA with group 944 as main group (Filmemacher/in), Animation and Game MA in the same way, Visual Computing BA and MA with 232 as main group (Computervisualist/in). Three links new (Technische Informatik MA, Bioinformatik MA, Kommunikationsdesign MA). Reason: the list names these titles in other groups than the earlier links. Details and what was already known: programme_steps/RULES.md, section 14.
-- **Not used:** the complete tables of the shortage analysis (blocked by robots.txt); the reports about jobs for graduates are used instead.
+## 2027-01-01: Programme steps, result of step 5
+Result for the 10 programmes that passed step 4: strong: Embedded Systems BA (+8.6 %), Visual Computing MA (+4.8 %), IT-Sicherheit BA (+4.2 %), Digital Engineering MA (+2.2 %), Medien und Kommunikation BA (+1.1 %); medium: Film BA (-0.8 %), Online-Medien BA and Medienmanagement BA (-1.1 %), Systems Engineering BA (-1.4 %); weak: Elektrische Energiesysteme BA (-3.1 %). All jobs in Germany: -2.8 %.
+Made clear while calculating: the older forecast has no value for 2025 and 2035, so they lie on a straight line between its years; two notes were added without points (effect of rounded numbers, unemployed people and free jobs where there is no unemployment rate).
+Effect of the two corrected links: Film BA from -1.7 % to -0.8 %, Visual Computing MA from +8.3 % to +4.8 %.
+Corrected: the numbers +4.2 % and +9.7 %, known from the earlier version, belong to IT-Sicherheit BA. The rule named Informatik BA by mistake.
+To be said openly: the forecast counts all people in a job group, also without a degree; IT security has no own group; no person has checked the links.
+Decided by: Claude (calculation by the written rule); Soma decides if step 6 starts.

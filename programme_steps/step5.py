@@ -15,7 +15,7 @@ import pandas as pd
 
 from .step1 import HERE, INTERIM, RES
 
-LINKS, JOBS, OLD = HERE / "step5_links.csv", HERE / "step5_jobs.csv", HERE.parent / "docs" / "simple_occupations.csv"
+LINKS, JOBS, NOTES, OLD = HERE / "step5_links.csv", HERE / "step5_jobs.csv", HERE / "step5_notes.csv", HERE.parent / "docs" / "simple_occupations.csv"
 TITLES, GROUPS = INTERIM / "joint" / "kldb2010_berufsbenennungen.csv", INTERIM / "joint" / "kldb2010_berufsgruppen_3.csv"
 WRONG_FILM = "corrected: the job title Filmemacher/in is in group 944, which was missing"
 WRONG_VISUAL = "corrected: the own job title Computervisualist/in is in group 232, so 232 is the main group"
@@ -77,9 +77,45 @@ def growth(link: pd.DataFrame, jobs: pd.DataFrame, start: str, end: str) -> pd.D
     return r.assign(points=points(r["growth"]), word=[word(v, g[ALL]) for v in r["growth"]])
 
 
+def older(jobs: pd.DataFrame) -> pd.DataFrame:
+    """The forecast of 2024 has the years 2023, 2030 and 2040: 2025 and 2035 lie on the straight line between them."""
+    a, b, c = (jobs[f"forecast 2024: {y}"] for y in (2023, 2030, 2040))
+    return pd.DataFrame({"2025": a + (b - a) * 2 / 7, "2035": (b + c) / 2})
+
+
+def result() -> pd.DataFrame:
+    link, jobs = pd.read_csv(LINKS), pd.read_csv(JOBS).set_index("job group")
+    new, old = growth(link, jobs, "forecast 2026: 2025", "forecast 2026: 2035"), growth(link, older(jobs), "2025", "2035")
+    answer = pd.read_csv(RES / "step4_programmes.csv").set_index("programme")["answer"]
+    r = pd.DataFrame({"level": link.groupby("programme", sort=False)["level"].first(), "answer of step 4": answer.reindex(new.index).fillna("not compared (fewer than 20 students)"),
+                      "job growth 2025 to 2035 %": new["growth"], "job points": new["points"], "word": new["word"],
+                      "forecast of 2024: growth %": old["growth"], "forecast of 2024: word": old["word"]})
+    r["firm"] = np.where(r["word"] == r["forecast of 2024: word"], "yes", "no")
+    return r.sort_values("job growth 2025 to 2035 %", ascending=False, kind="stable")
+
+
+def ten(r: pd.DataFrame) -> pd.DataFrame:
+    """The programmes that passed step 4, with the range from the rounded job numbers and the two notes without points."""
+    link, jobs, notes = pd.read_csv(LINKS), pd.read_csv(JOBS).set_index("job group"), pd.read_csv(NOTES).set_index("programme")
+    a, b = jobs["forecast 2026: 2025"], jobs["forecast 2026: 2035"]          # thousand people, rounded to full thousands by the source
+    t = r[r["answer of step 4"] == "yes"].drop(columns=["level", "answer of step 4"])
+    for name, x, y in (("lowest", a + 0.5, b - 0.5), ("highest", a - 0.5, b + 0.5)):
+        g = 100 * (y / x - 1)
+        t[f"growth %, {name} with rounding"] = link.assign(v=link["job group"].map(g) * link["weight"]).groupby("programme")["v"].sum().reindex(t.index)
+    share = 100 * notes["main tasks a computer could do"] / notes["main tasks"]
+    ai = pd.cut(share, [-1, 30, 70, 100], labels=["low", "medium", "high"]).astype(object).fillna("no data")
+    return t.join(notes[["unemployment rate 2025 %", "shortage 2025"]]).join(share.rename("AI: tasks a computer could do %")).join(ai.rename("AI: word"))
+
+
 if __name__ == "__main__":
     if sys.argv[1:] == ["links"]:
         links().to_csv(LINKS, index=False, encoding="utf-8", lineterminator="\n")
         d = pd.read_csv(LINKS)
         print(d["programme"].nunique(), "programmes,", d["job group"].nunique(), "job groups")
         print(d[d["programme"].isin(TEN)][["programme", "job group", "weight", "job title", "own job title", "link"]].to_string(index=False))
+    else:
+        r = result()
+        r.round(4).to_csv(RES / "step5_programmes.csv", encoding="utf-8", lineterminator="\n")
+        t = ten(r)
+        t.round(4).to_csv(RES / "step5_ten.csv", encoding="utf-8", lineterminator="\n")
+        print(t.round(2).drop(columns="shortage 2025").to_string())
