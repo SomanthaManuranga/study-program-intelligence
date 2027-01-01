@@ -39,7 +39,7 @@ Not known: how many of the 66 kinds have at least 20 students today, and what th
 | 1 | New to OTH, and in EMI's field |
 | 2 | EMI already teaches 40 to 80 % of it, judged by the two timetables (the handbooks alone are not up to date) |
 | 3 | At most one new professor (45 credits a year), and no laboratory EMI lacks |
-| 4 | At least 20 students new to OTH today (newest data: 2024), German and international counted together from the start |
+| 4 | At least 20 students new to OTH today (data of 2024, the last normal year), German and international counted together from the start |
 
 ## 3. Two scores (1 to 5 points)
 
@@ -203,7 +203,11 @@ It is the one of `programme_decision/` with the setting "no trend". For every ki
 | c | International students per programme | foreign beginners of its subjects in all of Germany, divided by the programmes of these subjects in Germany, times a factor for the campus Amberg (its foreign students per programme against the German average) |
 | d | New to OTH | (a x b + c) without the share that would come from the closest OTH programme |
 
-**Newest data:** beginners of winter semester 2024/25. The statistics count beginners only once in a student's life, so for a master the
+**Year of the data:** beginners of winter semester 2024/25, the last normal year. Winter 2025/26 is already in the same table, but one school class was missing:
+the Gymnasium in Bavaria went back from 8 to 9 years, so almost no class finished in 2025. (Corrected: this line said that 2024/25 is the
+newest data. That was not exact. The year and all numbers stay.)
+
+The statistics count beginners only once in a student's life, so for a master the
 German number is half of the German graduates of the subject in 2025 (assumption: every second one goes on to a master).
 
 **Full-time:** the official tables (Destatis 21311 and 21321) do not separate full-time from part-time students. So students and

@@ -66,6 +66,10 @@ catalogue has 73.7 Bavarian bachelor programmes of this subject. A programme wit
 
 IT-Sicherheit has no own line in the official statistics. It is counted inside Informatik, so it starts with nearly the same number.
 
+**Why winter 2024/25 and not 2025/26?** Winter 2025/26 is already published, but it is not a normal year. The Gymnasium in Bavaria went back from 8 to 9 years, so almost no class
+finished there in 2025. The number of people who finished school and may study was 55,017 in 2024 and only 27,575 in 2025; 50,110 are expected for 2026 (KMK, Dokumentation 251). The
+German beginners in Bavaria fell from 49,527 to 37,400. A new programme will start in normal years again.
+
 ### Part 2: is Amberg a good place?
 
 The place factor compares Amberg with the average Bavarian place that has a similar programme. 1 means as good, 0.5 means half as good.
@@ -299,6 +303,9 @@ Separate, simple code counted 11 masters again from the official files: the ten 
   international beginners. And it does not say if a programme is in German or in English. (Wissenschaft weltoffen 2026, pages 38 and 42.)
 - **"Related" comes from the catalogue.** Some OTH programmes are related only on paper: Steuerrecht und Steuerlehre MA counts for Business Analytics & AI MA.
 - **Full-time is not separated** in the official tables. Students and programmes are both counted with all study forms.
+- **The year matters.** With the German beginners of winter 2025/26, only 10 of the 16 bachelors reach 20 (extra calculation, information only). IT-Sicherheit BA has 20.1 then. Technische
+  Informatik, Systems Engineering, Medizinische Informatik, Embedded Systems, Games Engineering and Elektromobilität und autonomes Fahren fall below 20. No other programme comes in, and the
+  masters do not change.
 - **People who change their subject are not counted.** The official number has only people who study for the first time.
 - No person has checked the list of the 62 or the flags.
 

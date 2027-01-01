@@ -914,3 +914,8 @@ What if: 18 tests. IT-Sicherheit BA stays in 17, Informatik BA would come back i
 Extra calculation after the run, information only: the official table of foreign beginners does not separate bachelor and master. With the split of all of Germany (3.4 international beginners per bachelor programme and 5.3 per master programme, study year 2024, Wissenschaft weltoffen 2026, page 42) the same 20 programmes stay.
 Still weak: the part for German master exams is the same for all subjects of a group; the 7 % counts only people who stop in the first four semesters; the share is from 2024 and the exams are from 2025.
 Decided by: Soma (that it is corrected); Claude (the exact rule, before the run; nothing changed after it).
+
+## 2027-01-01: Programme steps, reason for the year 2024 corrected
+Correction: RULES.md called winter 2024/25 the newest data. This is not exact: winter 2025/26 is already in the same table (Destatis 21311-0015). The year stays, with the right reason: 2024/25 is the last normal year. In 2025 almost no class of the Bavarian Gymnasium finished, because it went back from 8 to 9 years (people who finished school and may study: 55,017 in 2024, 27,575 in 2025; KMK, Dokumentation 251), and the German beginners in Bavaria fell from 49,527 to 37,400.
+To be said openly: with the beginners of winter 2025/26, 10 of the 16 bachelors reach 20, and no other programme comes in (extra calculation, information only). No number, rule or list changed.
+Found by: Claude, while the evidence for step 3 was collected. Decided by: Soma (go-ahead for the correction).
