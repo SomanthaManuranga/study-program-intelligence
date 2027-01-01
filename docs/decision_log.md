@@ -945,3 +945,10 @@ Decision: 39 courses go to Soma and Poovallal before step 5 starts: the 25 cours
 Change: section 12 planned the decision only if an open programme could come first. Reason for doing it now: nobody knows the ranking yet, so it cannot influence an answer.
 Help on the page: an AI writes the topics of every course in short English and puts the closest lines of EMI's courses next to them. The person gives the answer. The page does not show the answers of the AI readers. It stays outside the repository, because it has texts of other universities.
 Decided by: Soma (check before step 5, as a page); Claude (details).
+
+## 2027-01-01: Programme steps, Soma's check of step 4
+Result: Soma answered all 39 courses. 10 of the 20 programmes keep the three rules, 10 break one, none is open. The six open programmes: IT-Sicherheit BA and Embedded Systems BA are "yes"; Technische Informatik BA and Elektromobilität und autonomes Fahren BA are "no" (more than 80 % taught); Game Design BA and Business Analytics & AI MA are "no" (less than 40 %). The other 14 programmes did not change. The earlier result is in `programme_steps/results/step4_before_check/`.
+Control: on the 10 courses drawn by chance, Soma and the AI readings agree 10 times (target 8).
+To be said openly: the notes in the file were written with the help of an AI, and the file first came without a name. It was used only after Soma confirmed that every answer was checked by Soma and compared with a second AI model. Before this confirmation Soma knew what the answers would change; no answer was changed after that. So the agreement of 10 of 10 is not fully independent of an AI. IT-Sicherheit BA has 79.92 % in one handbook, and one changed answer would make it a "no"; the limit of 80 % was not changed.
+Open: Poovallal has not answered. May EMI use the materials laboratory of mechanical engineering?
+Decided by: Soma (all 39 answers); Claude (the calculation, by the rule written before).

@@ -210,9 +210,12 @@ def test_step3_rule_was_written_before_the_run():
 
 P4 = pd.read_csv(HERE / "results" / "step4_programmes.csv", keep_default_na=False).set_index("programme")
 C4 = pd.read_csv(HERE / "results" / "step4_courses.csv", keep_default_na=False)
-D4 = pd.read_csv(HERE / "results" / "step4_to_decide.csv", keep_default_na=False)
+BEFORE4 = HERE / "results" / "step4_before_check"
+D4 = pd.read_csv(BEFORE4 / "step4_to_decide.csv", keep_default_na=False)
+H4 = pd.read_csv(HERE / "results" / "step4_person_check.csv", keep_default_na=False)
 W4 = pd.read_csv(HERE / "results" / "step4_what_if.csv", keep_default_na=False).set_index("assumption")
 N4 = json.loads((HERE / "results" / "step4_result.json").read_text(encoding="utf-8"))
+O4 = json.loads((BEFORE4 / "step4_result.json").read_text(encoding="utf-8"))
 RESULTS4 = ["taught today", "an existing lecturer could teach it", "needs a new professor", "needs a laboratory EMI lacks"]
 
 
@@ -252,9 +255,12 @@ def test_step4_every_course_is_read_twice():
 
 
 def test_step4_numbers_again_from_the_list_of_courses():
-    """All numbers and all answers once more, only from the committed list of courses, with every mix of the two readings."""
-    for name, g in C4.groupby("programme"):
-        r, v, mixes = P4.loc[name], {k: [by_hand(x, k) for _, x in g.groupby("handbook")] for k in ("reading 1", "reading 2")}, []
+    """All numbers and all answers once more, only from the committed list of courses, with every mix of the two readings: before the check and with the answers of the person."""
+    person = C4["answer of the person"]
+    checked = C4.assign(**{k: C4[k].where(person.eq(""), person) for k in ("reading 1", "reading 2")})
+    before = pd.read_csv(BEFORE4 / "step4_programmes.csv", dtype=str, keep_default_na=False).set_index("programme")
+    for name, g, r in [(n, g, t.loc[n]) for c, t in ((C4, before), (checked, P4)) for n, g in c.groupby("programme")]:
+        v, mixes = {k: [by_hand(x, k) for _, x in g.groupby("handbook")] for k in ("reading 1", "reading 2")}, []
         for _, x in g.groupby("handbook"):
             differ = x.index[x["reading 1"] != x["reading 2"]]
             mixes.append([by_hand(x.assign(mix=x["reading 1"].where(~x.index.isin(pick), x["reading 2"])), "mix") for n in range(len(differ) + 1) for pick in itertools.combinations(differ, n)])
@@ -269,9 +275,41 @@ def test_step4_numbers_again_from_the_list_of_courses():
 
 
 def test_step4_courses_to_decide_belong_to_open_programmes():
-    assert set(D4["programme"]) == set(N4["open"]) == set(P4.index[P4["answer"] == "open"])
-    assert (D4["reading 1"] != D4["reading 2"]).all() and len(D4) == N4["courses to decide"]
-    assert (D4["your answer"] == "").all() and (D4["name"] == "").all()                     # only Soma and Poovallal fill these in, never an AI
+    assert set(D4["programme"]) == set(O4["open"]) and len(D4) == O4["courses to decide"] and (D4["reading 1"] != D4["reading 2"]).all()
+
+
+def test_step4_answers_of_the_person():
+    asked = pd.read_csv(HERE / "results" / "step4_check_courses.csv")
+    assert H4["course no."].tolist() == asked["course no."].tolist() and (H4["name"] == "Soma").all() and H4["answer"].isin(["yes", "no"]).all()
+    means = {"content": {"yes": RESULTS4[0], "no": RESULTS4[1]}, "lecturer": {"yes": RESULTS4[1], "no": RESULTS4[2]}, "laboratory": {"no": RESULTS4[3]}}
+    c = C4.set_index("course no.")
+    assert (c["answer of the person"] != "").sum() == 39 == N4["courses checked by a person"]
+    for r in H4.itertuples():
+        x = c.loc[r[4]]
+        assert x["answer of the person"] == means[r.question][r.answer] and x["answer of the person"] in (x["reading 1"], x["reading 2"])
+        assert r.part == 1 or x["reading 1"] == x["reading 2"] == x["answer of the person"]                 # part 2, and part 3 with 10 of 10
+    one = c.loc[H4.loc[H4["part"] == 1, "course no."]]
+    assert ((one["answer of the person"] == one["reading 2"]).sum(), (one["answer of the person"] == one["reading 1"]).sum()) == (20, 5)
+    assert not N4["open"] and {p: P4.at[p, "answer"] for p in O4["open"]} == {"IT-Sicherheit BA": "yes", "Embedded Systems BA": "yes", "Game Design BA": "no", "Technische Informatik BA": "no",
+                                                                            "Elektromobilität und autonomes Fahren BA": "no", "Business Analytics & AI MA": "no"}
+    assert set(O4["yes"]) <= set(N4["yes"]) and set(O4["no"]) <= set(N4["no"])
+
+
+def test_step4_how_firm_the_answers_of_the_person_are():
+    """The table of STEP4.md: which answers turn a programme, tried on the list of courses."""
+    person = C4["answer of the person"]
+    used, row = C4["reading 2"].where(person.eq(""), person), H4.set_index("check no.")["course no."]
+    other = {RESULTS4[0]: RESULTS4[1], RESULTS4[1]: RESULTS4[0]}
+    def taught(handbook, turned, to=None):
+        g = C4[C4["handbook"] == handbook]
+        u = used[g.index].where(~g["course no."].isin(row[turned]), used[g.index].map(lambda x: to or other.get(x, x)))
+        return by_hand(g.assign(mix=u), "mix")[0]
+    assert abs(taught("159_bachelor_a", []) - 79.92) < 0.01 and all(abs(taught("159_bachelor_a", [i], RESULTS4[2]) - 80.04) < 0.01 for i in ("A7", "A8"))
+    assert all(abs(taught("e235_embedded_systems_ba_b", [i]) - 81.2) < 0.06 for i in ("A23", "A24"))
+    assert all(taught("e513_elektromobilitaet_und_autonomes_fahren_ba_a", [i]) < 79.45 for i in ("A11", "A13", "A14", "A16", "C3"))
+    assert abs(taught("s425_business_analytics_ai_ma_a", ["A25"]) - 42.9) < 0.06
+    assert max(taught("e199_game_design_ba_a", [i]) for i in ("A1", "A2")) < 40 < taught("e199_game_design_ba_a", ["A1", "A2"])
+    assert min(taught("technische_informatik_ba_b", [i]) for i in ("A20", "A21", "C2")) > 80 and taught("technische_informatik_ba_b", ["A20", "A21"]) < 80 < min(taught("technische_informatik_ba_a", []), 81)
 
 
 def test_step4_what_if_starts_with_the_rule():
@@ -282,7 +320,7 @@ def test_step4_what_if_starts_with_the_rule():
 def test_step4_report_uses_the_counted_numbers():
     text = (HERE / "STEP4.md").read_text(encoding="utf-8")
     thin = S.set_index("name")["thin data"]
-    parts = dict(zip(("yes", "open", "no"), re.split("### (?:Yes|Open|No):", text)[1:]))
+    parts = dict(zip(("yes", "no"), re.split("### (?:Yes|No):", text)[1:]))
     for name, r in P4.iterrows():
         low, high = float(r["taught today %, lowest"]), float(r["taught today %, highest"])
         line = f"| {name}{' *' if thin[name] else ''} | {float(r['students new to OTH']):.1f} | {r['taught today %, reading 1']} | {r['taught today %, reading 2']} | {low:.1f}{'' if low == high else f' to {high:.1f}'} |"
@@ -290,10 +328,10 @@ def test_step4_report_uses_the_counted_numbers():
     for a, r in W4.iterrows():
         assert f"| {a} | {r['yes']} | {r['open']} | {r['no']} |" in text, a
     n, d = len(C4), N4["courses where the readings differ"]
-    assert f"{n - d} of {n} courses ({N4['checks']['D readings agree %']} %)" in text and f"all {N4['mixes tried']:,} are" in " ".join(text.split())
+    assert f"{n - d} of {n} courses ({N4['checks']['D readings agree %']} %)" in text and f"all {O4['mixes tried']:,} were" in " ".join(text.split())
     assert f"better for EMI in {N4['better for EMI in reading 2']} and worse in {N4['better for EMI in reading 1']}" in text
-    assert f"**{len(N4['yes'])} of the 20 programmes keep all three rules" not in text and f"{len(N4['yes'])} of the 20 programmes keep all three rules" in text
-    assert f"| 1 | {N4['courses to decide']} | they decide the {len(N4['open'])} open programmes |" in text
+    assert f"{len(N4['yes'])} of the 20 programmes keep all three rules" in text and f"it was {len(O4['yes'])} yes, {len(O4['open'])} open and {len(O4['no'])} no" in text
+    assert f"| 1 | {O4['courses to decide']} | they decided the {len(O4['open'])} open programmes |" in text and f"{N4['courses checked by a person']} of {n} courses" in text
 
 
 def test_step4_list_for_the_check_by_a_person():
@@ -303,23 +341,6 @@ def test_step4_list_for_the_check_by_a_person():
     agree = C4.set_index("course no.").loc[k.loc[k["part"] == 3, "course no."]]
     assert (agree["reading 1"] == agree["reading 2"]).all()
     assert not any(w in " ".join(k.columns) for w in ("programme", "reading", "answer"))      # the page does not show them
-
-
-def test_step4_what_decides_the_open_programmes():
-    """The sentences of STEP4.md about the open programmes, tried on the list of courses."""
-    def kept(handbook, taught):
-        """Is the 40 to 80 % rule kept if exactly these of the courses to decide count as taught today?"""
-        g = C4[C4["handbook"] == handbook]
-        ask = D4.loc[D4["handbook"] == handbook, "course no."]
-        mix = g["reading 1"].where(~g["course no."].isin(ask), "an existing lecturer could teach it").where(~g["module"].isin(taught), "taught today")
-        return 40 <= by_hand(g.assign(mix=mix), "mix")[0] <= 80
-    a, b = "B9 Projekt A", "B13 Projekt B"
-    assert kept("e199_game_design_ba_a", [a, b]) and not kept("e199_game_design_ba_a", [a]) and not kept("e199_game_design_ba_a", [b])
-    c, d = "Digitaltechnik 2", "Sensoren und Aktoren"
-    assert kept("technische_informatik_ba_b", []) and not kept("technische_informatik_ba_b", [c]) and not kept("technische_informatik_ba_b", [d])
-    assert kept("s425_business_analytics_ai_ma_a", ["Data and Web Mining"]) and not kept("s425_business_analytics_ai_ma_a", [])
-    three = D4.loc[D4["programme"] == "Embedded Systems BA", "module"].tolist()
-    assert len(three) == 3 and all(kept("e235_embedded_systems_ba_b", [x]) for x in three) and not any(kept("e235_embedded_systems_ba_b", list(x)) for x in itertools.combinations(three, 2))
 
 
 def test_step4_rule_was_written_before_the_reading():

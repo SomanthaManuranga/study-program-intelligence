@@ -7,24 +7,23 @@
   "Online-Medien BA",
   "Medienmanagement BA",
   "Digital Engineering MA",
+  "IT-Sicherheit BA",
   "Elektrische Energiesysteme BA",
   "Systems Engineering BA",
+  "Embedded Systems BA",
   "Visual Computing MA",
   "Medien und Kommunikation BA"
  ],
- "open": [
-  "Game Design BA",
-  "IT-Sicherheit BA",
-  "Elektromobilität und autonomes Fahren BA",
-  "Technische Informatik BA",
-  "Embedded Systems BA",
-  "Business Analytics & AI MA"
- ],
+ "open": [],
  "no": [
   "Business Analytics & Data Science BA",
   "Digital Engineering BA",
+  "Game Design BA",
   "Quantum Engineering MA",
+  "Elektromobilität und autonomes Fahren BA",
+  "Technische Informatik BA",
   "Elektromobilität BA",
+  "Business Analytics & AI MA",
   "Medizinische Informatik BA",
   "Games Engineering BA"
  ],
@@ -36,7 +35,7 @@
   "E names of universities in the sheets": 0,
   "F simple code, largest difference": 0.0
  },
- "mixes tried": 3286,
+ "mixes tried": 2847,
  "better for EMI in reading 2": 78,
  "better for EMI in reading 1": 31,
  "reading 1 (rows) against reading 2 (columns)": {
@@ -66,6 +65,11 @@
   ]
  },
  "courses where the readings differ": 109,
- "courses to decide": 25,
+ "courses checked by a person": 39,
+ "the person says the same as": {
+  "reading 1": 19,
+  "reading 2": 34,
+  "both": 14
+ },
  "errors": []
 }
