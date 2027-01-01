@@ -18,22 +18,24 @@ from .step1 import HERE, INTERIM, RES
 LINKS, JOBS, NOTES, OLD = HERE / "step5_links.csv", HERE / "step5_jobs.csv", HERE / "step5_notes.csv", HERE.parent / "docs" / "simple_occupations.csv"
 TITLES, GROUPS = INTERIM / "joint" / "kldb2010_berufsbenennungen.csv", INTERIM / "joint" / "kldb2010_berufsgruppen_3.csv"
 WRONG_FILM = "corrected: the job title Filmemacher/in is in group 944, which was missing"
-WRONG_VISUAL = "corrected: the own job title Computervisualist/in is in group 232, so 232 is the main group"
+# after the check of the links (RULES.md, section 15); the links before are in results/step5_before_check
+CHECK_VISUAL = "changed after the check: most jobs that two universities name are image processing, AI and software, so 431 is the main group and not 232"
+CHECK_ONLINE = "changed after the check: most named jobs are in marketing, and web development was missing"
 # kind: (job groups with the main group first, why it is not the earlier link); the weights follow from the number of groups
 CHANGED = {158: ((944, 945, 232), WRONG_FILM), 170: ((944, 945, 232), WRONG_FILM), 514: ((232, 944), "corrected like Film: film titles are in 944"),
-           507: ((232, 431, 434), WRONG_VISUAL), 1001: ((431, 434, 263), "new: as the bachelor"), 1002: ((431,), "new: as the bachelor"),
+           507: ((431, 232, 434), CHECK_VISUAL), 653: ((921, 923, 431), CHECK_ONLINE), 1001: ((431, 434, 263), "new: as the bachelor"), 1002: ((431,), "new: as the bachelor"),
            1003: ((232,), "new: own job title Designer/in (Hochschule) - Kommunikationsdesign")}
 WEIGHTS = {1: (1.0,), 2: (0.6, 0.4), 3: (0.5, 0.3, 0.2)}
 # one job title per group for the programmes that passed step 4; True: the first title is the programme's own job title
 TEN = {"Film BA": (True, "Filmemacher/in", "Kameramann/-frau", "Filmdesigner/in"),
-       "Online-Medien BA": (False, "Multimedia-Projektmanager/in", "Onlinemarketing-Manager/in"),
+       "Online-Medien BA": (False, "Onlinemarketing-Manager/in", "Multimedia-Projektmanager/in", "Web-Entwickler/in"),
        "Medienmanagement BA": (True, "Medienwirt/in / Medienmanager/in", "Onlinemarketing-Manager/in"),
        "Digital Engineering MA": (False, "Ingenieurinformatiker/in - Prozeß-/Automatisierungstechnik", "Ingenieurinformatiker/in", "Ingenieur/in - Elektrotechnik (Elektronik)"),
        "IT-Sicherheit BA": (True, "Cyber-Security-Consultant", "Software-Ingenieur/in"),
        "Elektrische Energiesysteme BA": (True, "Elektroingenieur/in - Energietechnik", "Ingenieur/in - Elektrotechnik (Elektronik)"),
        "Systems Engineering BA": (True, "Ingenieur/in - Systems Engineering", "Mechatronikingenieur/in", "Ingenieur/in - Elektrotechnik (Elektronik)"),
        "Embedded Systems BA": (True, "Embedded-Systems-Entwickler/in", "Ingenieur/in - Elektrotechnik (Elektronik)", "Software-Ingenieur/in"),
-       "Visual Computing MA": (True, "Computervisualist/in", "Medieninformatiker/in", "Software-Ingenieur/in"),
+       "Visual Computing MA": (False, "Medieninformatiker/in", "Computervisualist/in", "Software-Ingenieur/in"),
        "Medien und Kommunikation BA": (True, "Diplom-Kommunikationswirt/in (Uni)", "PR-Berater/in", "Content-Manager/in")}
 ALL, STRONG, MEDIUM, WEAK = 0, "strong", "medium", "weak"
 

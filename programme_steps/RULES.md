@@ -712,3 +712,15 @@ If a page does not name jobs or may not be read by a program, the page says so.
 2. If more than three groups stay, the person clicks the ones that leave.
 3. The texts about the universities are short summaries by an AI in English, with a link to the page. TH Köln, Furtwangen, Siegen and Freiburg name no single jobs; Koblenz writes mainly about the bachelor. The page says so.
 4. The person also says if an AI helped.
+
+### The answers and what is done with them (written before step 5 was calculated again)
+
+1. **Who answered.** Another Claude session filled the page. The file with the answers ([step5_person_check.csv](results/step5_person_check.csv), 57 answers) is the same as this draft of the AI in every answer; it has no name, and every row has the mark
+   "NOT checked by a person". Soma wrote in the chat that Soma checked the answers. So we say: filled by an AI, then checked and confirmed by Soma in the chat. We do not say that a person answered the questions alone.
+2. **Used: two changed links.** Visual Computing BA and MA: 431 comes first (50), then 232 (30), 434 (20). Online-Medien BA: 921 (50), 923 (30), 431 (20).
+3. **Not used: one.** The file also puts 431 first for Digital Engineering MA, but calls it a "close decision" with low confidence. "Not sure" changes nothing, so the link stays for the bachelor and the master. Claude proposed this, Soma decided it.
+4. The other seven links stay.
+5. **Not blind.** Before this decision Soma saw a preview of the new growth numbers in the chat. All three changes give more weight to group 431, which grows the most. So the result before and after the check is always shown.
+6. **The notes about today and AI** belong to the main job group. So they change for the two programmes, with the job titles that were already in the links: Medieninformatiker/in for 431 and Onlinemarketing-Manager/in for 921.
+7. **Two mistakes in our texts, without an effect on a link.** The title "Kommunikationswirt/in" is in group 922, not in 921 as section 14 says; the title in 921 is "Diplom-Kommunikationswirt/in (Uni)". And the text about Furtwangen on the page
+   left out that the university also names web development, e-commerce and online marketing.
