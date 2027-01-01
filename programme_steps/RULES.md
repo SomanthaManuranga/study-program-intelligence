@@ -663,3 +663,44 @@ No point and no limit was changed.
   (Ingenieurinformatiker/in). "Multimedia-Projektmanager/in" leads to an engineering title of another group, so Online-Medien BA has "no data".
 - **Added, without points:** the forecast gives full thousands. For small job groups this matters, so the table shows how low and how high the growth can be. And for the programmes without an unemployment rate, the report names the unemployed people
   and the reported free jobs at the end of 2024, from the same page of the Job-Futuromat.
+
+## 15. Check of the links by a person, between step 5 and step 6
+
+Written before the page for the check was built and before a person answered. Soma asked for this check on 1 January 2027. Reason: the links from programme to jobs carry the whole step 5, and an AI made them.
+
+### What the person checks
+
+The links of the 10 programmes that passed step 4. For every job group of a link there is one question, and then two for the programme:
+
+1. Do graduates of this programme typically work in these jobs? Yes, no, or not sure.
+2. Which of these job groups is the most important one?
+3. Is an important job group missing?
+
+**To compare, the page shows for every job group:** the share, job titles from the official list, and what two universities with such a programme say about the jobs of their graduates, with a link to the page. The universities were fixed before their pages were
+read: the universities of step 4, and where this was only one, a second one with the same kind of programme.
+
+| Programme | Universities |
+|---|---|
+| Embedded Systems BA | Freiburg, DHBW Stuttgart |
+| Visual Computing MA | Coburg, Koblenz |
+| IT-Sicherheit BA | Mannheim, Deggendorf |
+| Digital Engineering MA | Weimar, Siegen |
+| Medien und Kommunikation BA | Ostfalia, Zwickau |
+| Film BA | TH Köln, FH Dortmund |
+| Online-Medien BA | HdM Stuttgart, Furtwangen |
+| Medienmanagement BA | Würzburg-Schweinfurt, Mittweida |
+| Systems Engineering BA | Saarland, Bremen |
+| Elektrische Energiesysteme BA | Aschaffenburg, TU Chemnitz |
+
+If a page does not name jobs or may not be read by a program, the page says so.
+
+**The page does not show** growth, points or the words strong, medium and weak. It is still not a blind check: Soma has seen the result of step 5.
+
+### How an answer is used
+
+1. "No" for a job group: the group leaves the link. "Not sure" changes nothing.
+2. A missing job group comes into the link if the person names it. At most three groups stay; then the person says which ones.
+3. The most important group comes first. The others keep their order, a new group comes last. The shares stay fixed: 100 %; 60/40; 50/30/20.
+4. The same change is made for the bachelor and the master of the same kind, as in the rule for the links.
+5. Then step 5 is calculated once more with the same rule. The result before the check is kept and both are shown.
+6. The answers are saved with the name of the person, and if an AI helped.
