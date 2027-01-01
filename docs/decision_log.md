@@ -926,3 +926,9 @@ Reason: the same rule for every programme. Several results are close to a limit 
 New: each programme gets "yes", "no" or "open". Open means that the answer depends on courses where the two readings differ. Soma and Poovallal decide only these courses; an AI does not decide them.
 To be said openly: Soma was told that the 16 programmes had been read by one AI reader. This was not exact: five of them already had two readers, and a third where the two differed. They are read again all the same, so that all programmes have the same new reading.
 Decided by: Soma (both additions); Claude (the exact rule, before the work).
+
+## 2027-01-01: Programme steps, handbooks of the four new programmes and the sheets for the readers
+Decision: the handbooks of Stuttgart (Online-Medien-Management), Würzburg-Schweinfurt (Medienmanagement), Aschaffenburg (Erneuerbare Energien und Energiemanagement) and Ingolstadt (Elektrotechnik und Elektromobilität) are used. Each was the first in the fixed order, all are public, and robots.txt allows them. All 906 courses of the 25 handbooks go to new AI readers with the brief in `programme_steps/step4_brief.md`. The details are in `programme_steps/RULES.md`, end of section 12, written before the first reader started.
+Found while the sheets were made: (1) the earlier list of EMI's courses often showed the learning goals and cut off the contents, and for some courses it showed only the headings of the form. (2) The earlier sheets hid the word "Elektrotechnik" in seven course titles and some texts, because it is part of the name of one university's faculty. The new sheets show the contents first and hide only names of universities, cities and programmes. The earlier answers are not changed; they stay reading 1.
+Reason for an own AI reader for reading 1 of the four new programmes: the AI that wrote the rules knows which programme a course belongs to.
+Decided by: Claude (details, before any answer of a new reader was known).

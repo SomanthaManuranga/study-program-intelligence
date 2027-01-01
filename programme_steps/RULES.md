@@ -528,3 +528,18 @@ Information only, one change at a time, as in step 3.
 | An existing lecturer could teach it | EMI's field is enough | EMI must already have a course or a timetable subject with this topic |
 | Electives | first those that EMI can teach | all electives in the same proportion |
 | Size of a course | only the content counts | EMI's courses must also have as many credits |
+
+### Details, written down before the first reader started
+
+1. **The four new handbooks** ([step4_new_handbooks.csv](results/step4_new_handbooks.csv)). In all four programmes the first university of the order could be used:
+   Stuttgart (Hochschule der Medien), Würzburg-Schweinfurt, Aschaffenburg, Ingolstadt. Each adds up to 210 credits, and 94 to 100 % of the credits are described.
+   "Described" means a text of at least 100 letters. In Stuttgart, the numbered copies of a project ("Management 1" to "5") are one course, because their text is the
+   same, and three electives without a page are left out.
+2. **Electives:** as many elective credits count as are needed to reach 165 credits (bachelor) or 60 credits (master) together with the compulsory courses. The
+   earlier calculation did the same.
+3. **The sheets for the new readers are better than the earlier ones.** Two faults were found: for many EMI courses the earlier list showed the learning goals and cut
+   off the contents, and for some it showed no contents at all; and in the sheets the word "Elektrotechnik" was hidden in seven course titles and in some texts,
+   because it is also part of a university's name. Both are repaired for the new readers. Part of the differences between the two readings can come from this.
+4. **Level:** a bachelor course can only be covered by EMI's bachelor courses, as before. This also holds for timetable courses without a text.
+5. **Reading 1 of the four new programmes** is made by an AI reader of its own, with the same sheets and the same [brief](step4_brief.md) as the other readers, and not by
+   the AI that wrote these rules, because that one knows which programme a course belongs to.

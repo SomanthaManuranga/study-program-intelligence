@@ -317,6 +317,14 @@ sources:
     access: public PDFs via joint/fetch.py; manifest docs/joint_refs_manifest.json
     status: downloaded
 
+  - id: programme_steps_handbooks
+    owner: Hochschule der Medien Stuttgart, TH Wuerzburg-Schweinfurt, TH Aschaffenburg, TH Ingolstadt
+    url: see programme_steps/results/step4_new_handbooks.csv
+    table: module handbooks and study regulations of four bachelor programmes (Online-Medien-Management, Medienmanagement, Erneuerbare Energien und Energiemanagement, Elektrotechnik und Elektromobilitaet)
+    use: course-by-course comparison with EMI in step 4 of the programme steps; only titles, credits and answers are committed, no module text
+    access: public pages and PDFs, robots.txt checked (hdm-stuttgart.de has none), at least 3 s between two requests; manifest docs/programme_steps_refs_manifest.json
+    status: used in programme_steps/step4_handbooks.py
+
   # Used for the masters in the programme steps (programme_steps/RULES.md, section 11).
   - id: by_pruefungen_hochschulen_2024
     owner: Bayerisches Landesamt für Statistik
