@@ -1,0 +1,113 @@
+\section{Finding the candidates}\label{sec:candidates}
+
+\textbf{Question of this section:} which programmes exist in Germany that OTH does not offer and that belong to the field of EMI?
+
+\subsection{The data: every programme in Germany}
+
+The source is the study catalogue of the Federal Employment Agency. Figure~\ref{fig:entry} shows one real entry. We use the title, the topics (``Schwerpunkte''), the subject, the degree and the place.
+
+\begin{figure}[H]
+\centering
+\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.78\textwidth]{catalogue_entry.png}}
+\caption{From the source: the entry ``Embedded Systems Engineering'' of the University of Freiburg in the study catalogue~\cite{studiensuche} (entry 78846185, screenshot of 2 January 2027).}
+\label{fig:entry}
+\end{figure}
+
+On 19 October 2026 the catalogue had \nEntries{} entries. \nGermanOffers{} of them are bachelor or master programmes in Germany. We removed \nRepeated{} that repeat the same university, title and degree. Of the other \nAllOffers{} programmes, \textbf{\nOffers{} are full-time}.
+
+\subsection{Grouping by content and not by name}
+
+\textbf{Why not simply by name?} Names can mislead. ``Embedded Systems Engineering'', ``Embedded Systems -- Aerospace Engineering'' and ``Embedded and Autonomous Systems'' have different names but similar content. ``Digital Business Management'' belongs to business administration in Worms and to information management in Koblenz. So we compare what is written in the whole entry.
+
+\textbf{Step A: text becomes numbers.} A language model for many languages~\cite{e5} reads the title, the topics and the subject of a programme and turns them into a list of 768 numbers, a \emph{vector}. Texts with a similar meaning get similar vectors, also if one text is German and the other English. The similarity of two programmes $a$ and $b$ is the cosine of the angle between their vectors:
+\begin{equation*}
+\text{similarity}(a,b)=\frac{a\cdot b}{\lVert a\rVert\,\lVert b\rVert}, \qquad \text{where 1 means the same direction.}
+\end{equation*}
+
+\begin{example}{how similar are other programmes to Embedded Systems Engineering in Freiburg?}
+\centering\footnotesize\vspace{4pt}
+\begin{tabular}{@{}lc@{}}
+\toprule
+\textbf{Programme} & \textbf{Similarity}\\
+\midrule
+Embedded Systems, master, TU Chemnitz & \nSimA\\
+Embedded Systems Design, master, Hochschule Bremerhaven & \nSimB\\
+Elektrotechnik, bachelor, HAW Kiel & \nSimC\\
+Elektro- und Informationstechnik, bachelor, OTH in Amberg & \nSimD\\
+Informatik, bachelor, University of Bonn & \nSimE\\
+Soziale Arbeit, bachelor, Hochschule Osnabrück & \nSimF\\
+\bottomrule
+\end{tabular}
+
+\medskip
+\raggedright\normalsize The order makes sense: other Embedded Systems programmes are closest, then electrical engineering, then computer science, and social work is last. All values are high; this is normal for this language model. So only the order is important, not the value itself.
+\end{example}
+
+\textbf{Step B: similar programmes become groups.} First the 768 numbers are reduced to 10 with UMAP~\cite{umap}, which keeps neighbours together. Then HDBSCAN~\cite{hdbscan} looks for places where many programmes lie close together. We chose it because we do not have to say in advance how many groups there are, and because a programme that fits nowhere is not forced into a group. Small subjects, for example with only four programmes, would be lost in this way. So the programmes that are left over are compared once more and joined if they are as close as the members of a normal group.
+
+\textbf{Rule:} a group needs programmes of at least two universities. A single programme can be a special case, and nobody can compare it. The result is \textbf{\nGroups{} groups} with \nInGroup{} programmes; \nNoGroup{} programmes fit no group.
+
+\begin{example}{the group of Embedded Systems}
+The group has ten full-time programmes. Six are master programmes (Freiburg, Chemnitz, Dortmund, Duisburg-Essen, Bremerhaven, Zwickau). Four are bachelor programmes: one in Freiburg and three at the DHBW in Friedrichshafen and Stuttgart. \textbf{No programme in Bavaria is in the group.} Some Bavarian programmes, for example Technische Informatik in Augsburg, teach embedded systems as one topic of many.
+\end{example}
+
+\subsection{From groups to candidates}
+
+A group can hold bachelor and master programmes. We separate them, because they need different students and different courses. This gives \nCases{} cases that at least two universities offer. Table~\ref{tab:filter} shows how they become \nKinds{} candidates.
+
+\begin{table}[!htb]
+\centering\footnotesize
+\caption{From \nCases{} cases to \nKinds{} candidates.}\label{tab:filter}
+\begin{tabularx}{\textwidth}{@{}c@{\hspace{6pt}}l@{\hspace{6pt}}Lrr@{}}
+\toprule
+& \textbf{What is removed} & \textbf{Why} & \textbf{Out} & \textbf{Left}\\
+\midrule
+1 & Teacher training & A faculty cannot start it alone. & \nOutTeacher & \nAfterTeacher\\
+2 & Far from EMI & The texts are not similar to the titles of EMI's courses (by computer). & \nOutFar & \nAfterFar\\
+3 & Already at OTH & An OTH programme of the same level is in the group or very close to it (by computer). & \nOutOth & \nAfterOth\\
+4 & Mixed groups & Fewer than 8 of 10 titles are the same kind of programme (AI reading). & \nOutMixed & \nAfterMixed\\
+\midrule
+& \multicolumn{2}{@{}l}{\emph{Cases with the same subject are joined}} & & \nJoined\\
+\midrule
+5 & Not EMI's field & Not electrical engineering, computing, media technology or media design (AI reading). & \nOutField & \nAfterField\\
+6 & Same subject at OTH & OTH has the subject under another name (AI reading). & \nOutSame & \nAfterSame\\
+7 & Not full-time & Fewer than two universities offer it full-time. & \nOutFullTime & \nAfterFullTime\\
+\midrule
+& \multicolumn{2}{@{}l}{\emph{Check of the list: three masters added, two equal masters joined}} & $+\nAdded-\nMerged$ & \textbf{\nKinds}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Why two kinds of filters?} The computer filters are fast but rough. For this reason the limit in line~2 is generous: it keeps at least 95\,\% of the groups of EMI's field (measured with 300 groups that an AI reader had marked). A wrong programme in the list is no problem, because a later rule removes it. A good programme that is removed here is lost. In the last line we looked at the removed groups again and put back three masters: Technische Informatik, Bioinformatik and Kommunikationsdesign. Many universities offer them, but the computer had put them into a mixed group or just below the limit.
+
+\textbf{Result:} \nKinds{} candidates, \nKindsBachelor{} bachelor and \nKindsMaster{} master. Together they stand for \nKindsProgrammes{} full-time programmes in Germany. Embedded Systems is one of them. EMI teaches this topic inside Elektro- und Informationstechnik, but OTH has no programme with this content as its main subject.
+
+\subsection{Our choices and how sure we are}
+
+Table~\ref{tab:choices3} shows the choices that matter most in this section.
+
+\begin{table}[!htb]
+\centering\footnotesize
+\caption{The important choices of this section.}\label{tab:choices3}
+\begin{tabularx}{\textwidth}{@{}P{3.5cm}LL@{}}
+\toprule
+\textbf{Our choice} & \textbf{Reason} & \textbf{If we choose differently}\\
+\midrule
+Compare texts, not names & the same content has many names & With names only, small subjects with several names would be split.\\
+At least two universities & one single programme cannot be compared & With one, programmes without any comparison would enter. With more, rare programmes would leave, but rare ones are welcome for us.\\
+One language model for the groups & one clear basis for all steps & The borders move. With a second model only 22 of the \nAfterSame{} candidates of line~6 were found again as nearly the same group.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{What this means.} The groups are useful, but they are not exact:
+
+\begin{itemize}
+  \item An AI reader looked at 30 random groups. In 22 of them, at least 8 of 10 titles were the same kind of programme. Our target was 24 groups.
+  \item Of the candidates, \nMixedKinds{} still hold a mixture of programmes. We mark them, because their student numbers are less sure.
+  \item For about half of all programmes (\nNoContent{} of \nAllOffers) the catalogue gives no topics. They are grouped by title and subject only.
+  \item With the second language model, Embedded Systems was not found as its own group, probably because it has so few programmes.
+  \item A programme that no other university in Germany offers yet cannot be found in this way.
+\end{itemize}
+
+For this reason the groups have only one task: they give us a broad and fair \textbf{list of ideas}. They do not decide which programme is best. Every later section uses new data: official student numbers, real courses and a job forecast.

@@ -1,0 +1,122 @@
+% AI Project report, OTH Amberg-Weiden, Faculty of Electrical Engineering, Media and Computer Science
+% Build: latexmk -pdf master.tex     Numbers: python -m programme_steps.report (writes numbers.tex)
+
+\documentclass[12pt,oneside]{report}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{csquotes}
+\usepackage{parskip}
+\usepackage[a4paper,left=2.5cm,right=2.5cm,top=1.5cm,bottom=1.5cm,marginparsep=5mm,marginparwidth=10mm,
+    headheight=7mm,headsep=1.0cm,footskip=1.3cm,includeheadfoot]{geometry}
+
+\usepackage{amsmath,amssymb}
+\usepackage[sc]{mathpazo}
+\usepackage[svgnames,table]{xcolor}
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+\usepackage{array,tabularx,booktabs,multirow}
+\usepackage{float}
+\usepackage{enumitem}
+\setlist{itemsep=1pt,topsep=2pt,parsep=1pt}
+\usepackage[most]{tcolorbox}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage[format=hang,font={footnotesize},labelfont={bf},margin=0.5cm,aboveskip=5pt,belowskip=3pt]{caption}
+\usepackage[style=numeric,sorting=none,maxbibnames=6]{biblatex}
+\addbibresource{references.bib}
+\setcounter{biburllcpenalty}{7000}\setcounter{biburlucpenalty}{8000}\appto{\bibsetup}{\sloppy}
+\usepackage{microtype}
+\newcommand*{\Sperren}[1]{\textls*[100]{#1}}
+
+% ---- colours and boxes
+\definecolor{main}{RGB}{30,95,165}
+\definecolor{mainlight}{RGB}{232,240,249}
+\definecolor{maindark}{RGB}{20,60,110}
+\definecolor{note}{RGB}{110,110,110}
+\tcbset{report/.style={enhanced,sharp corners,boxrule=0pt,leftrule=3pt,left=8pt,right=8pt,top=5pt,bottom=5pt,
+    before skip=8pt,after skip=10pt,fonttitle=\bfseries\small,coltitle=maindark,attach title to upper={\par\smallskip}}}
+\newtcolorbox{example}[1]{report,colback=mainlight,colframe=main,title={Example: #1}}
+\newtcolorbox{keybox}[1]{report,colback=black!4,colframe=black!55,coltitle=black,title={#1}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\intextsep}{7pt plus 2pt minus 2pt}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{13pt plus 2pt minus 2pt}{3pt}
+\titlespacing*{\subsection}{0pt}{9pt plus 2pt minus 2pt}{1pt}
+
+% ---- sections without chapters
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{2}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\arabic{section}.\arabic{subsection}}
+\counterwithout{figure}{chapter}
+\counterwithout{table}{chapter}
+\counterwithout{equation}{chapter}
+
+% ---- project data
+\newcommand*{\IhrVorname}{Somantha}
+\newcommand*{\IhrNachname}{Manuranga}
+\newcommand*{\IhrStudiengang}{Artificial Intelligence for Industrial Applications}
+\newcommand*{\IhreArbeit}{AI Project Report}
+\newcommand*{\IhrTitel}{Which New Degree Programme Should the Faculty EMI Offer?}
+\newcommand*{\IhrUntertitel}{An Analysis of Students, Teaching and Future Jobs}
+\newcommand*{\IhrSemester}{Winter Semester 2026/27}
+\newcommand*{\IhrErstpruefer}{Prof. Dr.-Ing. Thomas Nierhoff}
+\newcommand*{\IhrBearbeitungszeitraumBIS}{10 January 2027}
+\newcommand*{\IhreZusammenfassung}{\textit{[The abstract is written when all sections are finished.]}}
+\newcommand*{\IhreSchluesselwoerter}{new degree programme, student demand, course overlap, job forecast, text embeddings, Huff model}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[R]{\thepage}
+\fancyhead[R]{\IhreArbeit}
+\fancyhead[L]{S. Manuranga, P. Jayepalan}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\thepage}\fancyhead[R]{\IhreArbeit}\fancyhead[L]{S. Manuranga, P. Jayepalan}}
+
+\usepackage[bookmarks,pageanchor,hyperindex,colorlinks,citecolor=maindark,linkcolor=black,urlcolor=maindark]{hyperref}
+\hypersetup{pdftitle={\IhrTitel},pdfauthor={Somantha Manuranga, Poovallal Jayepalan},pdfsubject={\IhreArbeit},pdfkeywords={\IhreSchluesselwoerter}}
+
+\input{numbers}
+
+\begin{document}
+\pagenumbering{roman}
+
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{center}
+\Large
+Ostbayerische Technische Hochschule Amberg-Weiden\\
+Faculty of Electrical Engineering, Media and Computer Science\\[1.5cm]
+Study Program \IhrStudiengang\\[2.2cm]
+{\large \textbf{\IhreArbeit}}\\[1.2cm]
+{\huge \textbf{\IhrTitel}}\\[0.6cm]
+{\Large \IhrUntertitel}\\[2.2cm]
+by\\[0.6cm]
+\IhrVorname\ \Sperren{\textbf{\IhrNachname}} and Poovallal \Sperren{\textbf{Jayepalan}}\\[2.2cm]
+Supervisor: \IhrErstpruefer\\[0.6cm]
+\IhrSemester
+\end{center}
+\end{titlepage}
+
+\include{summary_page}
+
+\makeatletter\section*{Contents}\@starttoc{toc}\makeatother
+\clearpage
+\pagenumbering{arabic}
+
+\input{1_introduction}
+\input{2_approach}
+\input{3_candidates}
+
+\clearpage
+\defbibheading{report}{\section*{References}\addcontentsline{toc}{section}{References}}
+\printbibliography[heading=report]
+
+\end{document}

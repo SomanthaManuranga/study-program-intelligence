@@ -1,0 +1,7 @@
+programme_id,title,institution,city,level,type,similarity
+73424450,Embedded Systems Master,TU Chemnitz,"Chemnitz, Sachsen",master,235,0.966727
+73423928,Embedded Systems Design Master,Hochschule Bremerhaven,Bremerhaven,master,235,0.952229
+73427593,Elektrotechnik Bachelor,Hochschule für Angewandte Wissenschaften Kiel,Kiel,bachelor,331,0.94948
+73209589,Elektro- und Informationstechnik Bachelor of Engineering,Ostbayerische Technische Hochschule Amberg-Weiden,"Amberg, Oberpfalz",bachelor,331,0.93776
+10843193,Informatik Bachelor of Science,Universität Bonn,Bonn,bachelor,13,0.860534
+10850110,Soziale Arbeit Bachelor,Hochschule Osnabrück,Osnabrück,bachelor,99,0.852241

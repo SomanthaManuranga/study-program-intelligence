@@ -1,0 +1,99 @@
+\section{Approach and data}\label{sec:approach}
+
+\subsection{From all programmes to one: a funnel}
+
+We do not start with our own favourite ideas. We start with \textbf{all} full-time programmes that German universities offer and remove, step by step, what does not fit (Figure~\ref{fig:funnel}).
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  n/.style={font=\bfseries\large,text=white},
+  s/.style={font=\scriptsize,text=white},
+  q/.style={font=\footnotesize,anchor=west,align=left,text width=7.9cm},
+  sec/.style={font=\footnotesize\bfseries,text=main}]
+\def\h{1.08}
+\foreach \i/\a/\b/\num/\txt/\shade in {0/3.7/3.25/\nOffers/full-time programmes in Germany/100,1/3.25/2.85/\nGroups/groups with similar content/92,2/2.85/2.5/\nKinds/candidates/84,3/2.5/2.15/\nStay/bring enough students/76,4/2.15/1.8/\nTaught/can be taught by EMI/68}{
+  \fill[main!\shade!maindark] (-\a,-\i*\h) -- (\a,-\i*\h) -- (\b,-\i*\h-\h+0.08) -- (-\b,-\i*\h-\h+0.08) -- cycle;
+  \node[n] at (0,-\i*\h-0.33) {\num};
+  \node[s] at (0,-\i*\h-0.74) {\txt};
+}
+\fill[maindark] (-1.8,-5*\h) rectangle (1.8,-5*\h-0.95);
+\node[n] at (0,-5*\h-0.30) {1};
+\node[s] at (0,-5*\h-0.68) {leading option};
+\draw[note,thin] (3.95,0) -- (3.95,-5*\h-0.95);
+\node[q] at (4.1,-1*\h) {Which programmes have similar content?\\ \textcolor{main}{\footnotesize Section 3: text comparison by computer}};
+\node[q] at (4.1,-2*\h) {Which are new to OTH and in EMI's field?\\ \textcolor{main}{\footnotesize Section 3: computer filters and reading}};
+\node[q] at (4.1,-3*\h) {Which bring at least 20 new students?\\ \textcolor{main}{\footnotesize Section 4: official statistics, distance model}};
+\node[q] at (4.1,-4*\h) {Which can EMI teach?\\ \textcolor{main}{\footnotesize Section 5: comparison of \nCourses{} courses}};
+\node[q] at (4.1,-5*\h) {Which is best for students and future jobs?\\ \textcolor{main}{\footnotesize Sections 6 and 7: job forecast, ranking}};
+\end{tikzpicture}
+\caption{The funnel. On the left: how many programmes are left. On the right: the question that leads to the next level.}
+\label{fig:funnel}
+\end{figure}
+
+\textbf{Why a funnel?} The steps do not need the same amount of work. A computer can compare the texts of \nOffers{} programmes without help. To compare one programme with EMI course by course, somebody must read its whole module handbook. So the quick checks come first and the slow checks come last, when only \nStay{} programmes are left. This also protects us from our own bias, because every programme in Germany goes through the same checks.
+
+\subsection{Four rules that a programme must pass}
+
+Table~\ref{tab:rules} shows the four rules. Each one has only two answers, yes or no.
+
+\begin{table}[!htb]
+\centering\footnotesize
+\caption{The four rules and the reason for each one.}\label{tab:rules}
+\begin{tabularx}{\textwidth}{@{}clLP{2.9cm}@{}}
+\toprule
+& \textbf{Rule} & \textbf{Why} & \textbf{Where it comes from}\\
+\midrule
+1 & \parbox[t]{4.1cm}{\raggedright New to OTH and in EMI's field} & A programme that OTH already has brings few new students. A programme outside EMI's field needs another faculty. & the task\\
+2 & \parbox[t]{4.1cm}{\raggedright At least 20 first-year students a year who are new to OTH} & A smaller group does not justify its own lectures for several years. & our own choice; 15 and 25 are also tested\\
+3 & \parbox[t]{4.1cm}{\raggedright EMI already teaches 40 to 80\,\%} & Below 40\,\% the programme costs too much. Above 80\,\% it is an old programme with a new name. & our supervisor\\
+4 & \parbox[t]{4.1cm}{\raggedright At most one new professor, and no laboratory that EMI lacks} & Professors and laboratories are high costs for many years. & laboratories: our supervisor; one professor: our own choice\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Why yes or no, and not points?} With points, a good value can hide a bad one. A programme with very many students and no laboratory would still get a good total, but nobody could teach it. These four conditions must all be true, so they work as a gate.
+
+\textbf{One professor} means 45 credits a year. A course with 5 credits has about 4 hours of teaching a week, and a professor at a university of applied sciences teaches about 18 hours a week, so 36 hours in two semesters:
+\begin{equation*}
+\frac{36 \text{ hours}}{4 \text{ hours per course}} \times 5 \text{ credits per course} = 45 \text{ credits a year}.
+\end{equation*}
+
+\subsection{Two scores for the ranking}
+
+The programmes that pass all four rules are ranked with two scores from 1 to 5: \textbf{students new to OTH} (50\,\%) and \textbf{job growth from 2025 to 2035} (50\,\%).
+
+\textbf{Why only these two?} They are the two goals of our question. The other points, for example the share that EMI already teaches, are limits and not goals: a programme with 70\,\% is not better than one with 60\,\%, both can be taught. Two scores are also easy to check. With many scores, the result depends on many weights that nobody can prove.
+
+\textbf{Why 50/50?} The question names both goals and gives no order. Equal weights are the neutral start. Because this is a choice and not a fact, we also calculate the ranking with 30/70, 40/60, 60/40 and 70/30. A weighted sum with openly stated weights is a standard method for decisions with several goals~\cite{belton2002}.
+
+\subsection{Data}
+
+Table~\ref{tab:data} lists the sources. Where official statistics exist, we use them, because they count every student and not only a sample.
+
+\begin{table}[!htb]
+\centering\footnotesize
+\caption{Data sources. All are public except the timetables of EMI.}\label{tab:data}
+\begin{tabularx}{\textwidth}{@{}P{5.1cm}LP{2.9cm}c@{}}
+\toprule
+\textbf{Source} & \textbf{What we take from it} & \textbf{Time} & \textbf{Section}\\
+\midrule
+Study catalogue of the Federal Employment Agency, with data of the Hochschulkompass~\cite{studiensuche} & all degree programmes in Germany: title, content, place, degree & 19 October 2026 & 3, 4\\
+Student statistics of the Federal Statistical Office (Destatis)~\cite{destatis21311} & first-year students by subject, German and international & winter 2024/25 & 4\\
+Bavarian Statistical Office~\cite{bayernexams,bayernschools} & final exams by subject; young people who finish school, by district & 2024 & 4\\
+Module handbooks of other universities & \nCourses{} courses in \nHandbooks{} handbooks & newest version & 5\\
+Timetables of EMI (internal) & the courses that EMI really teaches & summer 2026 and winter 2026/27 & 5\\
+Job forecast of BIBB and IAB~\cite{qube9} & number of jobs by occupation group~\cite{kldb2010} & 2025 to 2035 & 6\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Why winter 2024/25?} It is the last normal year. In 2025 almost no class finished the Gymnasium in Bavaria, because the school time went back from eight to nine years. For 2025, only about half as many young people as in 2024 are expected to finish school with the right to study~\cite{kmk251}. With the numbers of this year, new programmes would look too small.
+
+\textbf{Why timetables and not only handbooks?} A handbook shows what a faculty could teach. The timetable shows what it teaches today. The timetables are internal, so this report shows only names of courses and never names of lecturers.
+
+\subsection{How we worked}
+
+\textbf{Rules before results.} For every step we first wrote down the exact rule and saved it, and then we calculated the result. This makes it harder to choose a rule only because we like its winner. It is not a blind test: we knew some of the numbers before, and when we found a mistake, we corrected the rule (Section~8). The code, the rules and all result tables are in the public project repository\footnote{\url{https://github.com/SomanthaManuranga/study-program-intelligence}}, so every number can be checked.
+
+\textbf{AI as a reader.} Some steps need the reading of hundreds of programme and course descriptions. For this we used an AI language model (Claude) with fixed questions. We say in each section where it was used, how we checked it and how reliable it was. An AI answer is never counted as a check by a person.

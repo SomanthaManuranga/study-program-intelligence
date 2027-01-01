@@ -204,8 +204,9 @@ Film BA -0.8 %, Medienmanagement BA -1.1 %, Systems Engineering BA -1.4 %; weak 
 the page, Soma confirmed in the chat, two links changed (Visual Computing, Online-Medien; before: +4.8 % and -1.1 %, results/step5_before_check/). Never call this an independent or blind check.
 Step 6 done (five tables, STEP6.md, RULES.md section 16): Embedded Systems BA is the
 leading option (3.06), not a clear winner and too close to call against Visual Computing MA (2.99); then Online-Medien BA 2.90 (first if the students count 58 % or more) and IT-Sicherheit BA 2.74 (best with safer student data). The
-first three have thin student data. Film BA has no place, because its number (50.5) is not usable; with it, Film BA would be first in the main table. All six steps are done. Next: Soma decides what comes now (programme, report); not in the report, slides or
-dashboard yet.
+first three have thin student data. Film BA has no place, because its number (50.5) is not usable; with it, Film BA would be first in the main table. All six steps are done. REPORT in work: Report/AI_Project_Report/ (LaTeX, at most 20 pages; numbers from `python -m programme_steps.report`, build with `latexmk -pdf master.tex`; the
+PDF is git-ignored). Sections 1 to 3 are written and wait for Soma's reading; then 4 to 6 (students, teaching, jobs), then 7 and 8 and the abstract. For section 7, add to step 6: the ranking with the 16 other student
+numbers of step 3, and the effect of the materials laboratory (Digital Engineering BA). Slides and dashboard do not show this result yet.
 PROGRAMME DECISION (branch soma/programme-decision, folder programme_decision/: RULES.md, run.py, health.py, students.py, RESULT.md, results/): the version
 before, CLOSED; four yes/no rules, then students new to OTH (50 %) and job growth to 2035 (50 %, forecast of 2026). Informatik BA first (3.72), not a
 clear winner; then Business Analytics & AI MA 3.56, Technische Informatik BA 3.48, Visual Computing MA 3.48, Data Science BA 3.27, IT-Sicherheit BA 3.24.

@@ -441,3 +441,16 @@ def test_step6_report_uses_the_calculated_numbers():
     for r in R6.to_dict("records"):
         place = "no place" if pd.isna(r["place"]) else int(r["place"])
         assert f"| {place} | {r['programme']}{' *' if r['thin data'] else ''} | {r['student points']:.2f} | {r['job points']:.2f} | **{r['score']:.2f}** |" in text
+
+
+def test_report_numbers_come_from_the_result_files():
+    """Report: every number in numbers.tex is the number of the result files, and every number command in the text exists."""
+    import re
+    from programme_steps import report
+    made = dict(re.findall(r"\\newcommand\{\\n(\w+)\}\{(.*)\}", (report.OUT / "numbers.tex").read_text(encoding="utf-8")))
+    sims = pd.read_csv(report.RES / "report_similarity.csv")["similarity"]
+    want = report.numbers() | {f"Sim{k}": f"{v:.3f}" for k, v in zip("ABCDEF", sims)}
+    assert {k: v.replace("{,}", ",") for k, v in made.items()} == want
+    text = "".join(f.read_text(encoding="utf-8") for f in sorted(report.OUT.glob("[0-9]_*.tex")))
+    used = {m for m in re.findall(r"\\n([A-Z]\w*)", text)}
+    assert used and used <= set(made)

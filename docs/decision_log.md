@@ -992,3 +992,9 @@ Decided by: Soma (plan and Film BA without a place); Claude (calculation by the 
 Decision: Film BA keeps no place in the ranking of step 6. Soma confirmed this after the wrong number (18) was corrected to 40.1, and after seeing the ranking and that this choice decides the first place.
 Reason: its number of students rests on 1.4 Bavarian programmes and changes from 50.5 to 16.1 with the data of all of Germany.
 Decided by: Soma.
+
+## 2027-01-02: Report on the programme steps, plan and sections 1 to 3
+Decision: a new report in `Report/AI_Project_Report/` (at most 20 pages without title page, contents, references and appendix), eight sections, one programme (Embedded Systems BA) as the example in all sections, small extracts of the real data, about 15 references. It describes only the final method; what stays open and the corrected rules are named in the limits. The four rules are numbered in the order of use (field, students, 40 to 80 %, staff and laboratory), so the numbers differ from programme_steps/RULES.md. Written in three parts; Soma reads each part before the next one.
+Numbers: taken from the result files by `programme_steps/report.py` into `numbers.tex`; a test compares both.
+Not in the repository: the old report used as a template and the form folder (`Report/Abschlussarbeit/`, `Report/Formalia/`), because the repository is public. The old report in docs/report_final stays as it is.
+Decided by: Soma (plan, 20 pages, data extracts, no history in the text); Claude (text of the draft).

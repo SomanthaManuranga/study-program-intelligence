@@ -1,0 +1,13 @@
+# LaTeX build files and the finished PDF
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+master.pdf

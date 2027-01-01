@@ -293,3 +293,11 @@ reports/final/*
 !programme_decision/**/*.csv
 # programme steps: result tables
 !programme_steps/**/*.csv
+
+# Report template with an older report and personal forms: only on this computer
+Report/Abschlussarbeit/
+Report/Formalia/
+Report/*.md
+Report/*.pdf
+Report/*.pptx
+Report/*.docx
