@@ -2,6 +2,7 @@
 
     python -m programme_steps.step4_check draw     # the 39 courses, results/step4_check_courses.csv, and their texts in data/interim/programme_steps_reading/check
     python -m programme_steps.step4_check page     # the page for the person, data/interim/programme_steps_reading/check/check.html
+    python -m programme_steps.step4_check save <file> <name>     # the answers of the person, results/step4_person_check.csv
 
 Run from the repository root. The page has texts of other universities, so it stays in data/ and is never committed.
 """
@@ -23,7 +24,7 @@ from study_program_intelligence.analysis.funnel_feasibility import LABS, PERSON
 from .step1 import HERE, RES
 from .step4 import READING, earlier_courses, emi_list, new_courses, timetable_subjects
 
-CHECK = READING / "check"
+CHECK, BEFORE = READING / "check", RES / "step4_before_check"
 SEED, EACH, LETTERS = 2027, 5, 300
 LAB = {"Digital Engineering BA": "Werkstoffkunde", "Elektromobilität BA": "Grundlagen der Elektrochemie", "Medizinische Informatik BA": "Medizinisches Praktikum (Hands-On Medicine)", "Games Engineering BA": "GEB1121 Character Animation"}
 RAW = [M4.CAT_TABLE.parents[1] / "raw" / f for f in ("joint_refs", "funnel2_refs")] + [HERE.parent / "data" / "raw" / "programme_steps_refs"]
@@ -46,8 +47,8 @@ def texts() -> pd.Series:
 
 def draw() -> None:
     t = pd.read_csv(RES / "step4_courses.csv")
-    answer = pd.read_csv(RES / "step4_programmes.csv").set_index("programme")["answer"]
-    one = pd.read_csv(RES / "step4_to_decide.csv").assign(part=1)
+    answer = pd.read_csv(BEFORE / "step4_programmes.csv").set_index("programme")["answer"]
+    one = pd.read_csv(BEFORE / "step4_to_decide.csv").assign(part=1)
     two = t[[LAB.get(p) == m for p, m in zip(t["programme"], t["module"])]].assign(part=2)
     size = t["course no."].map(texts().str.len())
     pool = t[t["agree"] & t["kind"].eq("compulsory") & t["programme"].map(answer).isin(["yes", "open"]) & t["reading 1"].isin([TEACH, EXIST]) & size.ge(LETTERS)]
@@ -122,5 +123,21 @@ def page() -> None:
     print("topics", sum(len(c["topics"]) for c in courses), "EMI courses", len(emi), "->", CHECK / "check.html")
 
 
+def save(file: str, name: str) -> None:
+    """The file of the page, with the name of the person. A note can have a broken quotation mark, so every line is cut at its first five commas."""
+    asked, rows = pd.read_csv(RES / "step4_check_courses.csv").set_index("check no."), []
+    for line in Path(file).read_text(encoding="utf-8-sig").splitlines()[1:]:
+        i, course, answer, marks, count, rest = line.split(",", 5)
+        assert asked.at[i, "course no."] == course and answer in ("yes", "no", "unsure"), i
+        tag = re.match(r'"?\s*\[?\s*,?\s*confidence (\w+),\s*(?:NOT checked by a person\]\s*)?', rest)
+        note = re.sub(r'[",\s]+$', "", rest[tag.end():] if tag else rest.lstrip('" '))
+        rows.append({"check no.": i, **asked.loc[i, ["part", "question", "course no.", "university", "module"]], "answer": answer, "topics": marks, "count %": count, "confidence": tag[1] if tag else "", "note": note, "name": name})
+    d = pd.DataFrame(rows)
+    assert d["check no."].tolist() == asked.index.tolist()
+    d.to_csv(RES / "step4_person_check.csv", index=False, encoding="utf-8", lineterminator="\n")
+    (CHECK / "answers_as_received.csv").write_bytes(Path(file).read_bytes())
+    print(d[["check no.", "answer", "count %", "confidence", "note", "name"]].to_string(max_colwidth=90))
+
+
 if __name__ == "__main__":
-    {"draw": draw, "page": page}[sys.argv[1]]()
+    {"draw": draw, "page": page, "save": save}[sys.argv[1]](*sys.argv[2:])

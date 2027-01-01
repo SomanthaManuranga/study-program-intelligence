@@ -566,7 +566,7 @@ Reason: at this moment nobody knows which programme will be first, so the rankin
 
 | Part | Courses | Why a person looks at them | Question |
 |---|---|---|---|
-| 1 | the 25 courses of the six open programmes ([step4_to_decide.csv](results/step4_to_decide.csv)) | the two AI readings differ, and the course can change the answer | Does EMI teach at least two thirds of this content today, with one course or with two together? For two of them the readings differ on something else. There the question is: could an existing lecturer of EMI teach it? |
+| 1 | the 25 courses of the six open programmes ([step4_to_decide.csv](results/step4_before_check/step4_to_decide.csv)) | the two AI readings differ, and the course can change the answer | Does EMI teach at least two thirds of this content today, with one course or with two together? For two of them the readings differ on something else. There the question is: could an existing lecturer of EMI teach it? |
 | 2 | the 4 courses that alone make a programme a "no" because of a laboratory: Werkstoffkunde, Grundlagen der Elektrochemie, Medizinisches Praktikum, Character Animation | one course decides about a whole programme | Could EMI teach this course with the laboratories it has? |
 | 3 | 10 courses drawn by chance where both AI readings agree | until now nobody knows how often both AI readings make the same mistake | the same question as in part 1 |
 
@@ -591,3 +591,13 @@ The page has texts of other universities. So it stays on the computer and is not
 6. Part 3 is passed if a person and the AI readings agree on at least 8 of the 10 courses. If not, Soma is told before anything else is done, and decides whether more courses
    are checked.
 7. The answers are saved with the name of the person. Only answers that a person gave are called a check by a person.
+
+### How the answers came
+
+- Soma answered all 39 courses; there is no "not sure". The answers are in [step4_person_check.csv](results/step4_person_check.csv).
+- **Soma had help of an AI.** The notes in the file were written with an AI, one of them still said "NOT checked by a person", and the name was missing. So the file was not used at
+  first. Then Soma confirmed: every answer was checked by Soma and compared with a second AI model. Since this confirmation the answers count as a check by a person.
+- **Not blind:** before the confirmation Soma was told what the answers would change. No answer was changed after that.
+- Poovallal has not answered.
+- In the calculation, both readings of a course get the facts of the reading that says the same as Soma. This is always possible: for each of the 39 courses, at least one reading says the
+  same.

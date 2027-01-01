@@ -1,0 +1,13 @@
+assumption,yes,open,no,changes
+the rule,8,6,6,
+taught today: 30 to 80 %,8,6,6,
+taught today: 50 to 80 %,2,7,11,Game Design BA: open -> no; Online-Medien BA: yes -> open; Digital Engineering MA: yes -> no; Elektrische Energiesysteme BA: yes -> no; Systems Engineering BA: yes -> open; Business Analytics & AI MA: open -> no; Visual Computing MA: yes -> open; Medien und Kommunikation BA: yes -> no
+taught today: 40 to 70 %,8,4,8,Technische Informatik BA: open -> no; Embedded Systems BA: open -> no
+taught today: 40 to 90 %,11,3,6,IT-Sicherheit BA: open -> yes; Technische Informatik BA: open -> yes; Embedded Systems BA: open -> yes
+new professors: none,3,3,14,Online-Medien BA: yes -> no; Medienmanagement BA: yes -> no; IT-Sicherheit BA: open -> no; Elektromobilität und autonomes Fahren BA: open -> no; Elektrische Energiesysteme BA: yes -> no; Systems Engineering BA: yes -> no; Business Analytics & AI MA: open -> no; Medien und Kommunikation BA: yes -> no
+new professors: half a professor,5,7,8,Medienmanagement BA: yes -> no; Elektrische Energiesysteme BA: yes -> no; Medien und Kommunikation BA: yes -> open
+new professors: two,9,6,5,Business Analytics & Data Science BA: no -> yes
+a missing laboratory is allowed,11,7,2,Digital Engineering BA: no -> yes; Elektromobilität BA: no -> yes; Medizinische Informatik BA: no -> yes; Games Engineering BA: no -> open
+an existing lecturer only if EMI has a course with this topic,6,5,9,Game Design BA: open -> no; Medienmanagement BA: yes -> no; Elektrische Energiesysteme BA: yes -> no
+all electives in the same proportion,5,6,9,Digital Engineering MA: yes -> no; IT-Sicherheit BA: open -> yes; Elektrische Energiesysteme BA: yes -> open; Systems Engineering BA: yes -> no; Embedded Systems BA: open -> no; Medien und Kommunikation BA: yes -> open
+EMI's courses must have as many credits,6,8,6,Digital Engineering MA: yes -> open; IT-Sicherheit BA: open -> yes; Systems Engineering BA: yes -> open; Medien und Kommunikation BA: yes -> open

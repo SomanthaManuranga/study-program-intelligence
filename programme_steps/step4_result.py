@@ -1,15 +1,18 @@
 """Step 4, last part: the numbers from both readings (programme_steps/RULES.md, section 12)
 
-    python -m programme_steps.step4_result        # from the repository root, after step4 sheets and the readers' answers
+    python -m programme_steps.step4_result before     # with the two AI readings only, results/step4_before_check/
+    python -m programme_steps.step4_result            # with the answers of the person (section 13), results/step4_*.csv and step4_result.json
 
-Every course gets one of four results from each reading. The numbers of a programme are calculated with reading 1, with
-reading 2 and with every mix of both. Writes results/step4_*.csv and step4_result.json.
+Run from the repository root, after step4 sheets and the readers' answers. Every course gets one of four results from each
+reading. The numbers of a programme are calculated with reading 1, with reading 2 and with every mix of both. An answer of
+a person replaces both readings of a course.
 """
 
 from __future__ import annotations
 
 import json
 import re
+import sys
 from itertools import product
 
 import numpy as np
@@ -82,6 +85,26 @@ def result(c: pd.DataFrame, facts: pd.DataFrame, spec: dict = MAIN) -> pd.Series
     """0 taught today, 1 an existing lecturer could teach it, 2 needs a new professor, 3 needs a laboratory EMI lacks."""
     r = M4.readings(c.join(facts), spec["marking"], spec["size"], CREDITS)
     return pd.Series(np.select([r["lab"] & ~r["general"], r["new"], r["N"]], [3, 2, 1], 0), index=c.index)
+
+
+def person(c: pd.DataFrame) -> pd.Series:
+    """The answers of the person as results of the courses (section 13). "Not sure" is left out, it changes nothing."""
+    d = pd.read_csv(RES / "step4_person_check.csv").set_index("course no.")
+    means = {("content", "yes"): 0, ("content", "no"): 1, ("lecturer", "yes"): 1, ("lecturer", "no"): 2, ("laboratory", "no"): 3}
+    assert d["name"].notna().all() and d.index.is_unique and set(d.index) <= set(c.index)
+    d = d[d["answer"].ne("unsure")]
+    return pd.Series([means[q, a] for q, a in zip(d["question"], d["answer"])], index=d.index)
+
+
+def with_person(c: pd.DataFrame, first: pd.DataFrame, second: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, pd.Series]:
+    """Both readings, with the answer of the person in place of both: the facts of the reading that says the same as the person."""
+    a, b, p = result(c, first), result(c, second), person(c)
+    first, second = first.copy(), second.copy()
+    for i, k in p.items():
+        assert k in (a[i], b[i]), f"{i}: the person gives an answer that no reading has"
+        first.loc[i] = second.loc[i] = (first if a[i] == k else second).loc[i].to_numpy()
+    assert all((result(c, f)[p.index] == p).all() for f in (first, second))
+    return first, second, p
 
 
 def numbers(c: pd.DataFrame, facts: pd.DataFrame, spec: dict = MAIN) -> pd.DataFrame:
@@ -209,12 +232,18 @@ def check_earlier(c: pd.DataFrame, one: pd.DataFrame) -> float:
     return float(max(diff))
 
 
-def main() -> None:
+def main(before: bool = False) -> None:
     c, first, second, wrong = readings()
     a, b = result(c, first), result(c, second)
+    largest = check_earlier(c, numbers(c, first))
+    where = RES / "step4_before_check" if before else RES
     title = {**dict(zip(CATALOGUE["number"], CATALOGUE["title"].str.replace(r"^\s*\[[^\]]*\]\s*", "", regex=True))), **dict(zip(timetable_subjects()["number"], timetable_subjects()["subject"]))}
     emi = lambda f: [" + ".join(f"{title[x]} ({x})" for x in re.findall(r"[ET]\d+", cv if cov != "no" else tp)) for cov, cv, tp in zip(f["covered"], f["covering"], f["topic"])]
     t = c.assign(**{"reading 1": [KINDS[i] for i in a], "EMI course, reading 1": emi(first), "reading 2": [KINDS[i] for i in b], "EMI course, reading 2": emi(second), "agree": a.eq(b), "reason, reading 1": first["reason"], "reason, reading 2": second["reason"]})
+    asked = None
+    if not before:                                                                          # from here on with the answers of the person
+        first, second, asked = with_person(c, first, second)
+        t.insert(t.columns.get_loc("agree") + 1, "answer of the person", asked.map(dict(enumerate(KINDS))).reindex(t.index).fillna(""))
     one, two, mixes = numbers(c, first), numbers(c, second), every_mix(c, first, second)
     w = words(mixes)
     span = lambda x, k, f=1.0: " to ".join(dict.fromkeys(f"{f * v + 0:.1f}" for v in (x[k].min(), x[k].max())))
@@ -230,30 +259,33 @@ def main() -> None:
                      **{f"new professor credits, reading {k}": round(g[k]["professor"].max() + 0, 1) for k in "12"}, "new professor credits, lowest": round(most[0] + 0, 1), "new professor credits, highest": round(most[1] + 0, 1),
                      **{f"laboratory credits, reading {k}": round(g[k]["lab"].max() + 0, 1) for k in "12"}, "laboratory credits, lowest": round(most[2] + 0, 1), "laboratory credits, highest": round(most[3] + 0, 1)})
     table = pd.DataFrame(rows)
-    d = to_decide(mixes, t, w)
+    d = to_decide(mixes, t, w) if before else pd.DataFrame()
     sheets = "\n".join(f.read_text(encoding="utf-8") for f in READING.glob("sheet_*.md"))
     names = [x for x in blind_terms() if re.search(rf"(?<![\wäöüß]){re.escape(x)}(?![\wäöüß])", sheets, re.I)]
     books = pd.read_csv(RES / "step4_new_handbooks.csv")
-    checks = {"A earlier numbers again, largest difference": round(check_earlier(c, one), 4), "B errors in the answers": len(wrong), "C new handbooks add up and are described": bool(books["adds up"].all() and books["part described"].ge(0.8).all()),
+    checks = {"A earlier numbers again, largest difference": round(largest, 4), "B errors in the answers": len(wrong), "C new handbooks add up and are described": bool(books["adds up"].all() and books["part described"].ge(0.8).all()),
               "D readings agree %": round(100 * t["agree"].mean(), 1), "E names of universities in the sheets": len(names), "F simple code, largest difference": None}
-    v = np.array([simple(c.loc[c["handbook"].eq(h), "ects"].to_numpy(), c.loc[c["handbook"].eq(h), "kind"].to_numpy(), r[c["handbook"].eq(h)].to_numpy(), 165.0 if c.loc[c["handbook"].eq(h), "level"].iloc[0] == "bachelor" else 60.0) for r in (a, b) for h in one.index])
+    v = np.array([simple(c.loc[c["handbook"].eq(h), "ects"].to_numpy(), c.loc[c["handbook"].eq(h), "kind"].to_numpy(), r[c["handbook"].eq(h)].to_numpy(), 165.0 if c.loc[c["handbook"].eq(h), "level"].iloc[0] == "bachelor" else 60.0) for r in (result(c, first), result(c, second)) for h in one.index])
     f = pd.concat([one, two])[["taught", "professor", "lab"]].to_numpy(float)
     checks["F simple code, largest difference"] = round(float(np.abs(v - f).max()), 6)
     agree = pd.crosstab(a.map(dict(enumerate(KINDS))), b.map(dict(enumerate(KINDS)))).reindex(index=KINDS, columns=KINDS, fill_value=0)
     out = {"programmes": len(table), "handbooks": int(c["handbook"].nunique()), "courses": len(c), **{k: table.loc[table["answer"].eq(k), "programme"].tolist() for k in ("yes", "open", "no")},
            "checks": checks, "mixes tried": sum(len(m["picks"]) for m in mixes.values()), "better for EMI in reading 2": int((b < a).sum()), "better for EMI in reading 1": int((a < b).sum()), "reading 1 (rows) against reading 2 (columns)": {k: agree.loc[k].tolist() for k in KINDS},
-           "courses where the readings differ": int((~t["agree"]).sum()), "courses to decide": len(d), "errors": wrong[:20]}
-    table.to_csv(RES / "step4_programmes.csv", index=False, encoding="utf-8", lineterminator="\n")
-    t.rename_axis("course no.").reset_index().to_csv(RES / "step4_courses.csv", index=False, encoding="utf-8", lineterminator="\n")
-    d.assign(**{"your answer": "", "name": ""}).to_csv(RES / "step4_to_decide.csv", index=False, encoding="utf-8", lineterminator="\n")
-    (READING / "to_decide.md").write_text(side_by_side(d, first, second), encoding="utf-8", newline="\n")
-    m = new_answers()[0]
-    m.rename_axis("number").reset_index()[["number", "reading", "reader", "row", *FACTS]].to_csv(RES / "step4_answers.csv", index=False, encoding="utf-8", lineterminator="\n")
-    what_if(c, first, second).to_csv(RES / "step4_what_if.csv", index=False, encoding="utf-8", lineterminator="\n")
-    (RES / "step4_result.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+           "courses where the readings differ": int((~t["agree"]).sum()), **({"courses to decide": len(d)} if before else {"courses checked by a person": len(asked), "the person says the same as": {k: int((asked == x[asked.index]).sum()) for k, x in (("reading 1", a), ("reading 2", b), ("both", a.where(a == b)))}}), "errors": wrong[:20]}
+    where.mkdir(exist_ok=True)
+    table.to_csv(where / "step4_programmes.csv", index=False, encoding="utf-8", lineterminator="\n")
+    what_if(c, first, second).to_csv(where / "step4_what_if.csv", index=False, encoding="utf-8", lineterminator="\n")
+    (where / "step4_result.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps({k: v for k, v in out.items() if k != "errors"}, indent=1, ensure_ascii=False))
     print(table.drop(columns=["level", "handbooks"]).to_string())
+    if before:
+        d.assign(**{"your answer": "", "name": ""}).to_csv(where / "step4_to_decide.csv", index=False, encoding="utf-8", lineterminator="\n")
+        (READING / "to_decide.md").write_text(side_by_side(d, first, second), encoding="utf-8", newline="\n")
+        return
+    t.rename_axis("course no.").reset_index().to_csv(RES / "step4_courses.csv", index=False, encoding="utf-8", lineterminator="\n")
+    m = new_answers()[0]
+    m.rename_axis("number").reset_index()[["number", "reading", "reader", "row", *FACTS]].to_csv(RES / "step4_answers.csv", index=False, encoding="utf-8", lineterminator="\n")
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1:] == ["before"])
