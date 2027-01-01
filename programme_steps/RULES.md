@@ -748,8 +748,12 @@ Written and saved before the ranking was calculated. Soma said yes to this plan 
 
 ### Film BA has no place
 
-Film BA stands in every table with its points, but without a place, and it cannot be first. Reason, written down in step 3 before the steps 4 and 5: its number of students (50.5) is not usable. It comes from one Bavarian programme, OTH's own Digital
-Design, which was counted as one third of a programme. Counted as a whole programme, Film BA would have about 18 students, and this is below the limit of 20. For information we say which place it would have with the number 50.5.
+Film BA stands in every table with its points, but without a place, and it cannot be first. Reason, written down in step 3 before the steps 4 and 5: its number of students (50.5) is not usable. It rests on only 1.4 Bavarian programmes (the other nine
+programmes: 7 to 69), and the main subject has only OTH's own Digital Design, which was counted as one third of a programme. With the data of all of Germany the number falls from 50.5 to 16.1, which is below the limit of 20. The numbers of the other nine
+change much less with the same test (at most from 34.6 to 22.3). For information we say which place Film BA would have with the number 50.5, and with 40.1.
+
+**Corrected before the ranking was calculated:** the first text of this rule, and the plan that Soma said yes to, said that Film BA would have about 18 students if Digital Design is counted as a whole programme. This was a wrong quick estimate. The right
+number is 40.1. So this is not the reason any more; the reasons above are.
 
 This replaces the sentence "step 6 shows one ranking" of section 10 only for Film BA.
 
