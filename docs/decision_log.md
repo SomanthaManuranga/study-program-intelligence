@@ -987,3 +987,8 @@ Corrected before the calculation: the plan said that Film BA would have about 18
 Result: Embedded Systems BA 3.06 (leading option), Visual Computing MA 2.99 (too close to call), Online-Medien BA 2.90, IT-Sicherheit BA 2.74, Digital Engineering MA 2.61, Medienmanagement BA 2.32, Medien und Kommunikation BA 2.24, Systems Engineering BA 2.05, Elektrische Energiesysteme BA 1.95. With 60/40 and 70/30 Online-Medien BA is first.
 To be said openly: with its number of 50.5 Film BA would be first in the main table; with the links before the check of step 5 Embedded Systems BA would be first in all five tables; the first three programmes have thin student data.
 Decided by: Soma (plan and Film BA without a place); Claude (calculation by the written rule).
+
+## 2027-01-01: Programme steps, Film BA stays without a place
+Decision: Film BA keeps no place in the ranking of step 6. Soma confirmed this after the wrong number (18) was corrected to 40.1, and after seeing the ranking and that this choice decides the first place.
+Reason: its number of students rests on 1.4 Bavarian programmes and changes from 50.5 to 16.1 with the data of all of Germany.
+Decided by: Soma.

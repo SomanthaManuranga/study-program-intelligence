@@ -755,6 +755,8 @@ change much less with the same test (at most from 34.6 to 22.3). For information
 **Corrected before the ranking was calculated:** the first text of this rule, and the plan that Soma said yes to, said that Film BA would have about 18 students if Digital Design is counted as a whole programme. This was a wrong quick estimate. The right
 number is 40.1. So this is not the reason any more; the reasons above are.
 
+**Confirmed after the result:** Soma saw the right number, the ranking, and that Film BA would be first in the main table with 50.5 students and fifth with 40.1. Soma decided that Film BA stays without a place.
+
 This replaces the sentence "step 6 shows one ranking" of section 10 only for Film BA.
 
 ### What is not blind

@@ -111,7 +111,8 @@ Score = weight x student points + weight x job points. Points: 1 is the lowest a
 
 1. **Film BA has no place, and this decides the first place.** With its number of 50.5 students it would be first with 50/50, 60/40 and 70/30. The number is not usable: it rests on 1.4 Bavarian programmes, and its main subject has only OTH's own Digital Design. Counted as a whole programme, the
    number is 40.1, and Film BA would be fifth in the main table and first only with 70/30. With the data of all of Germany it is 16.1, below the limit of 20.
-2. **Correction:** in the plan for this step I said that Film BA would have about 18 students if Digital Design is counted as a whole programme. This was wrong, the right number is 40.1. It was corrected before the ranking was calculated.
+2. **Correction:** in the plan for this step I said that Film BA would have about 18 students if Digital Design is counted as a whole programme. This was wrong, the right number is 40.1. It was corrected before the ranking was calculated. Soma then saw the right number and the ranking, and decided that
+   Film BA stays without a place.
 3. **The check of the links changed the word.** With the links before the check, Embedded Systems BA would be first in all five tables, a "clear winner". Now it is a "leading option", because Online-Medien BA got more job points.
 4. **The number of students of Embedded Systems BA is not safe.** There is no similar programme in Bavaria to compare with. In 4 of the 16 tests of step 3, where one assumption is changed, it falls below 20 (the lowest is 13.5). Visual Computing MA also falls in 4 of 16,
    Online-Medien BA in none, IT-Sicherheit BA in one.
