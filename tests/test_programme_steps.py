@@ -384,3 +384,13 @@ def test_step5_report_uses_the_calculated_numbers():
     for n, r in T5.iterrows():
         growth = f"{r['job growth 2025 to 2035 %']:+.1f} %".replace("-", "−")
         assert f"| {n} | {growth} | {r['job points']:.2f} | **{r['word']}**{'' if r['firm'] == 'yes' else ' (not firm)'} |" in text, n
+
+
+def test_step5_check_page_covers_the_ten_programmes_and_hides_the_result():
+    x = json.loads((HERE / "step5_check_texts.json").read_text(encoding="utf-8"))
+    assert sorted(p["name"] for p in x["programmes"]) == sorted(T5.index)
+    for p in x["programmes"]:
+        now, more = set(L5.loc[L5["programme"] == p["name"], "job group"].astype(str)), {g for g, _ in p["more"]}
+        assert len(p["says"]) == 2 and not now & more and now | more <= set(x["groups"])
+    shown = json.dumps(x, ensure_ascii=False) + (HERE / "step5_check.html").read_text(encoding="utf-8").split("<body>")[1]
+    assert not re.search(r"[+−-]\d+[.,]\d+ ?%|2035|\b(strong|weak)\b", re.sub(r"</?strong>", "", shown))

@@ -1758,5 +1758,185 @@
   "bytes": 6802871,
   "sha256": "979ef4a3ac2175a6bdf204e5079fb81e7cafcb3374643f71d26eb73007c8e632",
   "content_type": "application/javascript"
+ },
+ {
+  "id": "jobs_emb_dhbw",
+  "url": "https://www.dhbw-stuttgart.de/studium/bachelor-studienangebot/technik/embedded-systems/",
+  "asked_utc": "2027-01-01T19:11:47+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/emb_dhbw.html",
+  "bytes": 1389067,
+  "sha256": "51c5ba5f94accd3b2b7f375cf319cbe7ea96f7ec5be5d41c6063d9c614cc548b"
+ },
+ {
+  "id": "jobs_vc_coburg_en",
+  "url": "https://hs-coburg.de/en/study/master-programs/masters-degree-programs-in-engineering-computer-science/visual-computing-artificial-intelligence",
+  "asked_utc": "2027-01-01T19:12:09+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/vc_coburg_en.html",
+  "bytes": 508228,
+  "sha256": "83a69089e2128b18d6760457f73e730c992ae96a6acae75f3c31341b8c1361da"
+ },
+ {
+  "id": "jobs_vc_koblenz",
+  "url": "https://www.uni-koblenz.de/de/informatik/icv/studiengangsflyer/@@download/file",
+  "asked_utc": "2027-01-01T19:12:18+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/vc_koblenz.pdf",
+  "bytes": 1679547,
+  "sha256": "9aaf7d839759fb5e218afc51d9951aec11787a6f79b58cff402381677e2f3d4e"
+ },
+ {
+  "id": "jobs_it_mannheim",
+  "url": "https://www.cs.hs-mannheim.de/study-programs/offer-study-programs/cyber-security.html",
+  "asked_utc": "2027-01-01T19:12:25+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/it_mannheim.html",
+  "bytes": 57186,
+  "sha256": "50ec0bb95a47d93425e1fd51c8c786d57597685364e011dd72766de3026fcc55"
+ },
+ {
+  "id": "jobs_it_deggendorf",
+  "url": "https://th-deg.de/cy-b",
+  "asked_utc": "2027-01-01T19:12:32+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/it_deggendorf.html",
+  "bytes": 165184,
+  "sha256": "a50b7a89539e9f541796e37342bef6eb06b6d04245560311c0c33479c0d67218"
+ },
+ {
+  "id": "jobs_de_weimar",
+  "url": "https://www.uni-weimar.de/en/civil-and-environmental-engineering/studies/master-degree-programmes/digital-engineering/profession-and-career/",
+  "asked_utc": "2027-01-01T19:12:46+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/de_weimar.html",
+  "bytes": 62805,
+  "sha256": "833856282cdf428b8ba48281936e560b557eb510228ec4ab2c85ad949e0d774d"
+ },
+ {
+  "id": "jobs_de_siegen",
+  "url": "https://www.uni-siegen.de/en/study/master/digital-engineering-electrical-engineering",
+  "asked_utc": "2027-01-01T19:12:54+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/de_siegen.html",
+  "bytes": 150434,
+  "sha256": "8fcb4cd5357a6050fab1ea29ed467e39239c0d26c85cd4fd31da36a4ee03b5b6"
+ },
+ {
+  "id": "jobs_mk_ostfalia",
+  "url": "https://www.ostfalia.de/k/bachelor/medienkommunikation",
+  "asked_utc": "2027-01-01T19:13:09+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/mk_ostfalia.html",
+  "bytes": 258640,
+  "sha256": "5f4cf0874af54fc2ce19a4257681d9fc8e3957f05e1bd5b295ff47ad47b50686"
+ },
+ {
+  "id": "jobs_film_dortmund",
+  "url": "https://www.fh-dortmund.de/studiengaenge/film-sound-bachelor.php",
+  "asked_utc": "2027-01-01T19:13:36+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/film_dortmund.html",
+  "bytes": 102188,
+  "sha256": "ce4b104341e5a68ae13b99754a09bab90da106c916c5d27eb526f343e2c45bf4"
+ },
+ {
+  "id": "jobs_om_hdm",
+  "url": "https://om-bachelor.hdm-stuttgart.de/en/karriere",
+  "asked_utc": "2027-01-01T19:13:50+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/om_hdm.html",
+  "bytes": 61762,
+  "sha256": "83baabacca0e448191cad8e890258fb54986cf32a65068f28a13fabdc3f2ff2a"
+ },
+ {
+  "id": "jobs_om_furtwangen",
+  "url": "https://www.hs-furtwangen.de/studium/studiengaenge/onlinemedien-bachelor/",
+  "asked_utc": "2027-01-01T19:14:06+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/om_furtwangen.html",
+  "bytes": 104743,
+  "sha256": "5fad0f5f71dbdf14342f783936ec06e110921f4d3b5e4daeb0c37c674c19bc57"
+ },
+ {
+  "id": "jobs_mm_mittweida",
+  "url": "https://www.hs-mittweida.de/fileadmin/www/zentrale_elemente/studienangebote/fk_me/Medienmanagement_B/dokumente/Flyer_Medienmanagement_Bachelor.pdf",
+  "asked_utc": "2027-01-01T19:14:20+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/mm_mittweida.pdf",
+  "bytes": 377729,
+  "sha256": "1f81b73030f9b7834b0b1d1dfeaf3b1045892ce738bfe76da48aa24cfde29559"
+ },
+ {
+  "id": "jobs_se_saarland",
+  "url": "https://www.uni-saarland.de/studium/angebot/bachelor/systems-engineering.html",
+  "asked_utc": "2027-01-01T19:14:28+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/se_saarland.html",
+  "bytes": 293670,
+  "sha256": "59f7bf8905bc5dd8315d9d06d614b45eb5082ae8cedfde42ff97d54cf43201ad"
+ },
+ {
+  "id": "jobs_se_bremen",
+  "url": "https://www.uni-bremen.de/studium/orientieren-bewerben/studienangebot/dbs/study/systems-engineering-bachelor",
+  "asked_utc": "2027-01-01T19:14:35+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/se_bremen.html",
+  "bytes": 268004,
+  "sha256": "80991dca14e0ac28b546ae9c15067054d7f4afeba0da2003226602960070966c"
+ },
+ {
+  "id": "jobs_ee_chemnitz_bf",
+  "url": "https://www.tu-chemnitz.de/studierendenservice/zsb/studiengaenge/flyer/elektromobilit%C3%A4t_und_regenerative_energietechnik_bachelor_bf.pdf",
+  "asked_utc": "2027-01-01T19:15:00+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/ee_chemnitz_bf.pdf",
+  "bytes": 118909,
+  "sha256": "ee74d57dedfac05baac65e9732767148d08e8546bd9b3363c2d833a5e5f336be"
+ },
+ {
+  "id": "jobs_emb_freiburg_en",
+  "url": "https://www.tf.uni-freiburg.de/en/study-programs/embedded-systems-engineering/b-sc-embedded-system-engineering",
+  "asked_utc": "2027-01-01T19:15:48+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/emb_freiburg_en.html",
+  "bytes": 70503,
+  "sha256": "f337b7a96582d10eba3b2a6fc5e4b3a8d1e25dc832ef547ded90d19207d9ba7b"
+ },
+ {
+  "id": "jobs_ee_aschaffenburg2",
+  "url": "https://www.th-ab.de/studium/vor-dem-studium/studiengaenge-von-a-z/erneuerbare-energien-und-energiemanagement/",
+  "asked_utc": "2027-01-01T19:16:32+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/ee_aschaffenburg2.html",
+  "bytes": 252537,
+  "sha256": "a73cd6e9dae73f2501866ff02be584012d883aa965bd25dc777dcd07a45a2c0f"
+ },
+ {
+  "id": "jobs_mk_zwickau_w",
+  "url": "https://www.whz.de/studium/studieninteressenten/studienangebot/kommunikation-und-soziale-medien-bachelor/",
+  "asked_utc": "2027-01-01T19:17:07+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/mk_zwickau_w.html",
+  "bytes": 390968,
+  "sha256": "11041dbdcdb67db27a47e3136e1d9e535e91a4fdea9cf12d23e59d41b5c617b9"
+ },
+ {
+  "id": "jobs_mm_thws_v",
+  "url": "https://www.thws.de/studium-an-der-thws/studieren/studiengaenge/medienmanagement/",
+  "asked_utc": "2027-01-01T19:17:28+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/mm_thws_v.html",
+  "bytes": 185336,
+  "sha256": "3b33cfa424097ccf8561f8a4da5fc82f184c4d64731bddfde59e82ea0664771f"
+ },
+ {
+  "id": "jobs_film_koeln_w",
+  "url": "https://www.th-koeln.de/studium/film-bachelor_92702.php",
+  "asked_utc": "2027-01-01T19:17:35+00:00",
+  "status": "downloaded",
+  "file": ".claude/worktrees/programme-steps/data/raw/programme_steps_refs/jobs/film_koeln_w.html",
+  "bytes": 78661,
+  "sha256": "e960a353bc3851151448c91d1ae88b38758a1590fb446d0b28646f3981ad851a"
  }
 ]

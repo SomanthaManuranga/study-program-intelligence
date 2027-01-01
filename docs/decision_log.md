@@ -966,3 +966,10 @@ Effect of the two corrected links: Film BA from -1.7 % to -0.8 %, Visual Computi
 Corrected: the numbers +4.2 % and +9.7 %, known from the earlier version, belong to IT-Sicherheit BA. The rule named Informatik BA by mistake.
 To be said openly: the forecast counts all people in a job group, also without a degree; IT security has no own group; no person has checked the links.
 Decided by: Claude (calculation by the written rule); Soma decides if step 6 starts.
+
+## 2027-01-01: Programme steps, a person checks the links of step 5 before step 6
+Decision: a person checks the links from programme to jobs of the 10 programmes before step 6. The rule was written first (programme_steps/RULES.md, section 15), then the page (programme_steps/step5_check.py, step5_check.html, step5_check_texts.json).
+Reason: the links carry the whole step 5 and an AI made them.
+The page shows for each programme what two universities say about the jobs, the 26 job groups of the links and 31 others that could fit. It shows no growth numbers, but it is not a blind check: Soma has seen the result of step 5.
+State: the page is ready, no answers yet.
+Decided by: Soma.

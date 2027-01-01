@@ -317,6 +317,14 @@ sources:
     access: public PDFs via joint/fetch.py; manifest docs/joint_refs_manifest.json
     status: downloaded
 
+  - id: programme_steps_job_pages
+    owner: 20 universities in Germany, two for each of the 10 programmes of step 5
+    url: see programme_steps/step5_check_texts.json
+    table: what the universities write about the jobs of their graduates
+    use: page for the check of the links from programme to jobs by a person; only short English summaries are committed
+    access: public pages and PDFs, robots.txt checked, at least 3 s between two requests; manifest docs/programme_steps_refs_manifest.json (ids jobs_...)
+    status: used in programme_steps/step5_check.py
+
   - id: programme_steps_handbooks
     owner: Hochschule der Medien Stuttgart, TH Wuerzburg-Schweinfurt, TH Aschaffenburg, TH Ingolstadt
     url: see programme_steps/results/step4_new_handbooks.csv

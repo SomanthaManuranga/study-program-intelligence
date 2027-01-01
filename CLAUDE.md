@@ -201,7 +201,7 @@ Business Analytics & AI MA with less than 40 %). IT-Sicherheit BA is very close:
 answered. Question for the faculty: the materials laboratory of mechanical engineering (Digital Engineering BA would be a yes). Step 5 done (job growth 2025 to 2035, forecast of BIBB and IAB 2026; links and rule saved before the numbers;
 STEP5.md, RULES.md section 14): strong Embedded Systems BA +8.6 %, Visual Computing MA +4.8 %, IT-Sicherheit BA +4.2 %, Digital Engineering MA +2.2 %, Medien und Kommunikation BA +1.1 %; medium Film BA -0.8 %,
 Online-Medien BA and Medienmanagement BA -1.1 %, Systems Engineering BA -1.4 %; weak Elektrische Energiesysteme BA -3.1 % (all jobs -2.8 %). Only growth gives points; jobs today and AI are notes. The links were not checked by a
-person. Next: step 6 (five ranking tables), after Soma's yes.
+person yet: the page for this check is ready (step5_check.py, RULES.md section 15), Soma answers. Next: use the answers, calculate step 5 once more, then step 6 (five ranking tables), after Soma's yes.
 PROGRAMME DECISION (branch soma/programme-decision, folder programme_decision/: RULES.md, run.py, health.py, students.py, RESULT.md, results/): the version
 before, CLOSED; four yes/no rules, then students new to OTH (50 %) and job growth to 2035 (50 %, forecast of 2026). Informatik BA first (3.72), not a
 clear winner; then Business Analytics & AI MA 3.56, Technische Informatik BA 3.48, Visual Computing MA 3.48, Data Science BA 3.27, IT-Sicherheit BA 3.24.

@@ -704,3 +704,11 @@ If a page does not name jobs or may not be read by a program, the page says so.
 4. The same change is made for the bachelor and the master of the same kind, as in the rule for the links.
 5. Then step 5 is calculated once more with the same rule. The result before the check is kept and both are shown.
 6. The answers are saved with the name of the person, and if an AI helped.
+
+### What was made clear while building the page (before a person answered)
+
+1. The page also shows other job groups that are not in the link (31 in total), because a person can only miss what they know. A group is shown only if a word on one of the two university pages points to it. An AI made this list from the pages and the
+   official job titles. The same three buttons are used for it; only "yes" brings a group into the link.
+2. If more than three groups stay, the person clicks the ones that leave.
+3. The texts about the universities are short summaries by an AI in English, with a link to the page. TH Köln, Furtwangen, Siegen and Freiburg name no single jobs; Koblenz writes mainly about the bachelor. The page says so.
+4. The person also says if an AI helped.

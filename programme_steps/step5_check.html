@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job check, step 5</title>
+<style>
+:root{color-scheme:light;--bg:#f3f5f4;--card:#fff;--ink:#18211f;--soft:#55625e;--line:#d8dfdc;--main:#0d5f6b;--main-soft:#e3f0f1;--yes:#1f7a45;--yes-soft:#e2f3e8;--part:#8a5a00;--part-soft:#fbf0d6;--no:#a23a2c;--no-soft:#f9e7e3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--main)}
+:focus-visible{outline:3px solid #7fb8c0;outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);padding:10px 20px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+header strong{font-size:17px}
+#bar{flex:1 1 140px;min-width:120px;height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+#bar i{display:block;height:100%;background:var(--main);width:0}
+#count{font-variant-numeric:tabular-nums;color:var(--soft)}
+header label{display:flex;gap:8px;align-items:center;color:var(--soft)}
+input[type=text]{padding:6px 9px;border:1px solid var(--line);border-radius:6px;color:var(--ink);background:#fff}
+header input{width:150px}
+.btn{border:1px solid var(--main);background:var(--card);color:var(--main);border-radius:6px;padding:7px 14px;font-weight:600}
+.btn.full{background:var(--main);color:#fff}
+.wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:24px;max-width:1180px;margin:0 auto;padding:20px}
+nav button{display:flex;gap:9px;width:100%;text-align:left;border:0;background:none;padding:7px 8px;border-radius:6px;font-size:15px;line-height:1.35}
+nav button:hover{background:#e7ecea}
+nav button[aria-current=true]{background:var(--main-soft);font-weight:600}
+nav b{flex:0 0 20px;height:20px;border-radius:50%;border:2px solid #b8c3bf;font-size:12px;line-height:16px;text-align:center;color:#fff}
+nav b.done{background:var(--yes);border-color:var(--yes)}
+main{min-width:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px 26px;margin-bottom:16px}
+h1{font-size:25px;line-height:1.25;margin:0 0 4px;text-wrap:balance}
+h2{font-size:19px;margin:0 0 4px}
+.orig{color:var(--soft);margin:0 0 10px}
+.about{font-size:17px;margin:0 0 14px;max-width:68ch}
+.help{margin:0 0 10px;color:var(--soft);max-width:75ch}
+.says{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;border-top:1px solid var(--line);padding-top:14px}
+.says p{margin:0 0 6px}
+.says b{display:block}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:6px 24px;padding:14px 0;border-top:1px solid var(--line);align-items:center}
+.row h3{font-size:17px;margin:0}
+.row h3 span{color:var(--main);font-weight:600;font-size:14px;margin-left:6px;white-space:nowrap}
+.row p{margin:2px 0 0;max-width:66ch}
+.jobs{color:var(--soft);font-size:15px}
+.why{color:var(--part)}
+.pick{display:flex;gap:6px}
+.pick button{flex:1;border:1px solid #b8c3bf;background:var(--card);border-radius:6px;padding:8px 4px;font-size:14px;font-weight:600;white-space:nowrap}
+.pick button:hover{border-color:var(--main)}
+.pick .on.y{background:var(--yes-soft);border-color:var(--yes);color:var(--yes)}
+.pick .on.u{background:var(--part-soft);border-color:var(--part);color:var(--part)}
+.pick .on.n{background:var(--no-soft);border-color:var(--no);color:var(--no)}
+.big{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 6px}
+.big button{flex:0 1 auto;border:2px solid #b8c3bf;background:var(--card);border-radius:8px;padding:10px 16px;font-weight:600;text-align:left}
+.big button:hover{border-color:var(--main)}
+.big .on{background:var(--main);border-color:var(--main);color:#fff}
+.big .out{background:var(--no-soft);border-color:var(--no);color:var(--no);text-decoration:line-through}
+.res{background:var(--main-soft);border-radius:8px;padding:12px 16px;margin-top:14px}
+.res p{margin:0 0 8px}
+.res .l{display:flex;gap:2px}
+.res .l div{background:var(--main);color:#fff;padding:7px 10px;font-size:14px;line-height:1.3;min-width:0;overflow-wrap:anywhere}
+.res .l div:first-child{border-radius:6px 0 0 6px}.res .l div:last-child{border-radius:0 6px 6px 0}.res .l div:only-child{border-radius:6px}
+.hint{background:var(--part-soft);border-radius:8px;padding:10px 14px;margin:0 0 14px;max-width:80ch}
+.need{background:var(--no-soft);border-radius:8px;padding:10px 14px;margin:0 0 14px;max-width:80ch}
+.field{display:block;margin-top:14px;font-weight:600}
+.field input,textarea{display:block;width:100%;border:1px solid var(--line);border-radius:6px;padding:8px 10px;margin-top:5px;font-weight:400;resize:vertical;background:#fff}
+textarea{min-height:58px}
+.next{display:flex;justify-content:space-between;gap:10px;margin-top:16px}
+ol{padding-left:22px}li{margin:6px 0;max-width:72ch}
+#msg{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:8px;padding:10px 18px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw}
+#msg.on{opacity:1}
+#out{min-height:170px;font:13px/1.45 Consolas,monospace}
+@media(max-width:820px){.wrap{grid-template-columns:minmax(0,1fr);padding:12px;gap:12px}nav{display:flex;overflow-x:auto;gap:4px;padding-bottom:6px}nav button{width:auto;flex:0 0 auto;white-space:nowrap}.card{padding:18px 16px}.row,.says{grid-template-columns:minmax(0,1fr)}header{position:static;padding:10px 12px}}
+@media(prefers-reduced-motion:reduce){#msg{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <strong>Job check, step 5</strong>
+  <div id="bar"><i></i></div><span id="count"></span>
+  <label>Who answers? <input type="text" id="name" autocomplete="off" placeholder="your name"></label>
+  <button class="btn full" id="finish">Give the answers to Claude</button>
+</header>
+<div class="wrap"><nav id="nav" aria-label="Programmes"></nav><main id="main"></main></div>
+<div id="msg" role="status"></div>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+const D=JSON.parse(document.getElementById("data").textContent),P=D.programmes,G=D.groups,KEY="step5_check_v1",$=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const SHARES={1:[100],2:[60,40],3:[50,30,20]};
+let S={name:"",now:"start",ai:"",a:{}},saves=true;
+try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&x.a)S=x;localStorage.setItem(KEY,JSON.stringify(S))}catch(e){saves=false}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){saves=false}};
+const A=n=>S.a[n]??={g:{},top:"",out:[],other:"",note:""};
+const all=p=>[...p.now,...p.more].map(x=>x[0]);
+function stay(p){const a=A(p.name);return[...p.now.filter(x=>a.g[x[0]]!=="n"),...p.more.filter(x=>a.g[x[0]]==="y")].map(x=>x[0])}
+function link(p){const a=A(p.name),s=stay(p),k=s.filter(g=>!a.out.includes(g));
+  return{all:s,kept:k,order:k.includes(a.top)?[a.top,...k.filter(g=>g!==a.top)]:k}}
+function state(p){const a=A(p.name),l=link(p),open=all(p).filter(g=>!a.g[g]).length;
+  if(open)return{open};if(!l.kept.length)return{none:!a.other.trim(),ok:!!a.other.trim(),l};
+  if(l.kept.length>3)return{many:true,l};if(l.kept.length>1&&!l.kept.includes(a.top))return{top:true,l};return{ok:true,l}}
+function nav(){
+  const done=P.filter(p=>S.a[p.name]&&state(p).ok).length;
+  $("#count").textContent=`${done} of ${P.length} programmes finished`;$("#bar i").style.width=100*done/P.length+"%";
+  $("#nav").innerHTML=P.map(p=>{const ok=S.a[p.name]&&state(p).ok;return`<button data-go="${esc(p.name)}" aria-current="${S.now===p.name}"><b class="${ok?"done":""}" aria-label="${ok?"finished":"open"}">${ok?"✓":""}</b><span>${esc(p.name)}</span></button>`}).join("");
+  $("#nav [aria-current=true]")?.scrollIntoView({block:"nearest",inline:"nearest"})}
+function start(){const o=P.find(p=>!(S.a[p.name]&&state(p).ok))||P[0];return`<div class="card"><h1>Do the jobs fit the programme?</h1>
+<p class="about">You see 10 programmes. Step 5 linked each one to one, two or three groups of jobs. An AI chose these groups, so a person must check them.</p>
+<ol><li><b>Read at the top</b> what two universities say about the jobs of their graduates.</li>
+<li><b>Jobs in the link now:</b> do graduates typically work there? Click Yes, No or Not sure.</li>
+<li><b>Jobs that are not in the link:</b> is one of them so important that it is missing? The same three buttons.</li>
+<li><b>Then click the most important group.</b> It counts the most.</li></ol>
+<p class="about">Think of most graduates, not of one special person. "Not sure" is a good answer too: then nothing is changed.</p>
+<p class="hint">The page shows no growth numbers. You saw them in the chat. Please try not to think about them: the only question is if the jobs fit.</p>
+<p class="help">${saves?"Your answers are saved in this browser after every click. You can stop and continue later, in the same browser.":"This window cannot save your answers. Please open the file in Chrome or Edge, or finish everything in one go."}</p>
+<button class="btn full" data-go="${esc(o.name)}">${Object.keys(S.a).some(n=>Object.keys(S.a[n].g).length)?"Continue":"Start with the first programme"}</button></div>`}
+function row(p,[g,x],now){const v=G[g],m=A(p.name).g[g];
+  return`<div class="row"><div><h3>${esc(v.en)}${now?`<span>${x} % of the link</span>`:""}</h3>${now?"":`<p class="why">${esc(x)}</p>`}<p>${esc(v.what)}</p><p class="jobs">Job titles: ${v.titles.map(([d,e])=>`<span title="${esc(d)}" lang="en">${esc(e)}</span>`).join(", ")}. Official group ${g}: ${esc(v.de)}</p></div>
+<div class="pick" role="group" aria-label="${esc(v.en)}">${[["y","Yes"],["n","No"],["u","Not sure"]].map(([k,w])=>`<button class="${k} ${m===k?"on":""}" aria-pressed="${m===k}" data-g="${g}" data-v="${k}">${w}</button>`).join("")}</div></div>`}
+function last(p){const a=A(p.name),s=state(p);let h="";
+  if(s.open)return`<h2>3. Which group is the most important?</h2><p class="help">${s.open} ${s.open===1?"group has":"groups have"} no answer yet. After that you choose here.</p>`;
+  if(!s.l.kept.length)return`<h2>3. No group is left</h2><p class="help">Please write below which jobs fit this programme.</p>`;
+  const but=(g,c,d)=>`<button class="${c}" data-${d}="${g}" aria-pressed="${!!c}">${esc(G[g].en)}</button>`;
+  if(s.l.all.length>3)h+=`<h2>You have ${s.l.all.length} groups, but only three may stay</h2><p class="help">Click the ${s.l.all.length-3===1?"one":s.l.all.length-3} that should leave, because fewer graduates work there. Click again to bring it back.</p><div class="big">${s.l.all.map(g=>but(g,a.out.includes(g)?"out":"","out")).join("")}</div>`;
+  if(s.l.kept.length<=3){h+=s.l.kept.length>1?`<h2${h?' style="margin-top:16px"':""}>3. Which group is the most important?</h2><p class="help">Where do most graduates work? This group counts the most.</p><div class="big">${s.l.kept.map(g=>but(g,a.top===g?"on":"","top")).join("")}</div>`:`<h2>3. Only one group stays</h2><p class="help">So it counts for 100 %.</p>`;
+    if(s.ok){const w=SHARES[s.l.order.length],same=JSON.stringify(s.l.order)===JSON.stringify(p.now.map(x=>x[0]));
+      h+=`<div class="res"><p><b>${same?"Your link is the same as before.":"Your link is different from before."}</b> The shares are fixed by the rule.</p><div class="l">${s.l.order.map((g,i)=>`<div style="flex:${w[i]} 1 0"><b>${w[i]} %</b><br>${esc(G[g].en)}</div>`).join("")}</div></div>`}}
+  return h}
+function prog(p){const a=A(p.name),i=P.indexOf(p);return`<div class="card"><h1>${esc(p.name)}</h1><p class="orig">${esc(p.en)}</p><p class="about">${esc(p.about)}</p>
+<div class="says">${p.says.map(s=>`<div><p><b>${esc(s.who)}, ${esc(s.title)}</b>${esc(s.text)}</p><a href="${esc(s.url)}" target="_blank" rel="noopener">Open the page of the university</a></div>`).join("")}</div></div>
+<div class="card"><h2>1. Jobs in the link now</h2><p class="help">Do graduates of this programme typically work in these jobs?</p>${p.now.map(x=>row(p,x,true)).join("")}</div>
+<div class="card"><h2>2. Jobs that are not in the link</h2><p class="help">The universities above name something in this direction. Is the group so important that it is missing in the link?</p>${p.more.map(x=>row(p,x,false)).join("")}</div>
+<div class="card"><div id="last">${last(p)}</div>
+<label class="field">Is another important job missing that you do not see here?<input type="text" id="other" autocomplete="off" value="${esc(a.other)}" placeholder="only if something is missing"></label>
+<label class="field">Note, if you want<textarea id="note" placeholder="why?">${esc(a.note)}</textarea></label>
+<div class="next"><button class="btn" data-go="${i?esc(P[i-1].name):"start"}">Back</button><button class="btn full" data-go="${i<P.length-1?esc(P[i+1].name):"end"}">${i<P.length-1?"Next programme":"To the end"}</button></div></div>`}
+function csv(){const z=s=>`"${String(s).replace(/"/g,"'").replace(/\s+/g," ").trim()}"`,W={y:"yes",n:"no",u:"not sure"};
+  return["programme,job group,in the link before %,answer,place in the new link,share in the new link %,finished,other job,note,name,help of an AI"].concat(P.filter(p=>S.a[p.name]).flatMap(p=>{const a=A(p.name),s=state(p),o=s.ok?s.l.order:[],b=Object.fromEntries(p.now);
+    return all(p).map(g=>{const k=o.indexOf(g);return[z(p.name),g,b[g]??0,W[a.g[g]]||"open",k<0?"":k+1,k<0?"":SHARES[o.length][k],s.ok?"yes":"no",z(a.other),z(a.note),z(S.name),z(S.ai)].join(",")})})).join("\n")}
+function end(){const left=P.filter(p=>!(S.a[p.name]&&state(p).ok));return`<div class="card"><h1>Give the answers to Claude</h1>
+<p class="about">${left.length?`${left.length} of ${P.length} programmes are not finished: ${left.map(p=>esc(p.name)).join(", ")}.`:"All 10 programmes are finished. Thank you!"}</p>
+${S.name.trim()?"":'<p class="need">Please write your name at the top of the page first. Without a name we cannot say that a person checked it.</p>'}
+<h2>Did an AI help you with the answers?</h2><p class="help">Both are fine. We only have to write it down honestly.</p>
+<div class="big">${["No","Yes, but I decided myself"].map(t=>`<button class="${S.ai===t?"on":""}" aria-pressed="${S.ai===t}" data-ai="${t}">${t}</button>`).join("")}</div>
+<ol><li>Click "Copy the answers".</li><li>Paste them into the chat with Claude and send.</li></ol>
+<p><button class="btn full" id="copy">Copy the answers</button> <button class="btn" id="file">Save as a file</button></p><textarea id="out" readonly aria-label="Answers">${esc(csv())}</textarea></div>`}
+function show(top=true){const p=P.find(x=>x.name===S.now);$("#main").innerHTML=p?prog(p):S.now==="end"?end():start();nav();save();if(top)scrollTo(0,0)}
+function part(sel){const p=P.find(x=>x.name===S.now);$("#last").innerHTML=last(p);nav();save();sel&&$(sel)?.focus({preventScroll:true})}
+const msg=t=>{$("#msg").textContent=t;$("#msg").classList.add("on");clearTimeout(msg.t);msg.t=setTimeout(()=>$("#msg").classList.remove("on"),2600)};
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const a=P.some(x=>x.name===S.now)?A(S.now):null,d=b.dataset;
+  if(d.go){S.now=d.go;show()}
+  else if(b.id==="finish"){S.now="end";show()}
+  else if(d.v){const on=a.g[d.g]===d.v;if(on)delete a.g[d.g];else a.g[d.g]=d.v;a.out=a.out.filter(g=>g!==d.g);
+    b.parentNode.querySelectorAll("button").forEach(x=>{const y=x===b&&!on;x.classList.toggle("on",y);x.setAttribute("aria-pressed",y)});
+    const s=stay(P.find(x=>x.name===S.now));if(s.length<=3)a.out=[];if(!s.includes(a.top))a.top="";part()}
+  else if(d.out){a.out=a.out.includes(d.out)?a.out.filter(g=>g!==d.out):[...a.out,d.out];if(a.out.includes(a.top))a.top="";part(`[data-out="${d.out}"]`)}
+  else if(d.top){a.top=a.top===d.top?"":d.top;part(`[data-top="${d.top}"]`)}
+  else if(d.ai){S.ai=S.ai===d.ai?"":d.ai;show(false)}
+  else if(b.id==="copy"){const o=$("#out"),ok=()=>msg("Copied. Now paste it into the chat.");const old=()=>{o.select();document.execCommand("copy")?ok():msg("Please select the text below and copy it with Ctrl + C.")};navigator.clipboard?navigator.clipboard.writeText(o.value).then(ok,old):old()}
+  else if(b.id==="file"){const l=document.createElement("a");l.href=URL.createObjectURL(new Blob(["\ufeff"+csv()],{type:"text/csv"}));l.download="step5_check_answers.csv";l.click();msg("Saved in your downloads folder.")}});
+document.addEventListener("input",e=>{const i=e.target.id;if(i==="note"){A(S.now).note=e.target.value;save()}if(i==="other"){A(S.now).other=e.target.value;nav();save()}if(i==="name"){S.name=e.target.value;save()}});
+document.addEventListener("change",e=>{if(e.target.id==="name"&&S.now==="end")show(false)});
+$("#name").value=S.name;show();
+</script>
+</body>
+</html>
