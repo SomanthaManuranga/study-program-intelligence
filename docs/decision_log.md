@@ -952,3 +952,9 @@ Control: on the 10 courses drawn by chance, Soma and the AI readings agree 10 ti
 To be said openly: the notes in the file were written with the help of an AI, and the file first came without a name. It was used only after Soma confirmed that every answer was checked by Soma and compared with a second AI model. Before this confirmation Soma knew what the answers would change; no answer was changed after that. So the agreement of 10 of 10 is not fully independent of an AI. IT-Sicherheit BA has 79.92 % in one handbook, and one changed answer would make it a "no"; the limit of 80 % was not changed.
 Open: Poovallal has not answered. May EMI use the materials laboratory of mechanical engineering?
 Decided by: Soma (all 39 answers); Claude (the calculation, by the rule written before).
+
+### 2027-01-01 Programme steps, step 5: links to jobs and rule saved before the forecast is opened
+
+- **Decision:** only job growth from 2025 to 2035 gives points; jobs today and AI are notes without points; words strong / medium / weak with limits fixed before the numbers. Order: first the links and the rule, then the numbers. Decided by Soma (1 January 2027).
+- **Links corrected (AI, by the official list of job titles):** Film BA and MA with group 944 as main group (Filmemacher/in), Animation and Game MA in the same way, Visual Computing BA and MA with 232 as main group (Computervisualist/in). Three links new (Technische Informatik MA, Bioinformatik MA, Kommunikationsdesign MA). Reason: the list names these titles in other groups than the earlier links. Details and what was already known: programme_steps/RULES.md, section 14.
+- **Not used:** the complete tables of the shortage analysis (blocked by robots.txt); the reports about jobs for graduates are used instead.

@@ -601,3 +601,53 @@ The page has texts of other universities. So it stays on the computer and is not
 - Poovallal has not answered.
 - In the calculation, both readings of a course get the facts of the reading that says the same as Soma. This is always possible: for each of the 39 courses, at least one reading says the
   same.
+
+## 14. Exact rule of step 5
+
+Written and saved before the forecast of 2026 was opened for this step. Soma asked for this order on 1 January 2027: first the links and the rule, then the numbers.
+
+**Question:** how many more or fewer jobs will there be in 2035 in the jobs that graduates of a programme typically do?
+
+### Links from programme to jobs
+
+- The links are in [step5_links.csv](step5_links.csv). They follow the rule in [joint_occupations_rule.md](../docs/joint_occupations_rule.md), which was written before any job number was read: the own job title of the
+  programme in the official list of the Bundesagentur für Arbeit decides the main job group; at most two more groups with typical jobs. The weights are fixed: one group 100 %; two groups 60/40; three groups 50/30/20.
+- All 62 programmes of step 3 need a link, because the scale of the points uses all of them.
+- **Corrected, because the official list says something else:** Film BA and MA (the title "Filmemacher/in" is in group 944, which was missing; Animation and Game MA in the same way), and Visual Computing BA and MA (the title
+  "Computervisualist/in" is in group 232, so this is the main group; before it was 431). **New:** Technische Informatik MA and Bioinformatik MA get the link of their bachelor, Kommunikationsdesign MA gets group 232. All other links stay.
+- **Not clear, and not changed:**
+  - Online-Medien BA and Digital Engineering MA have no own job title in the list. Their links use the nearest titles.
+  - Medien und Kommunikation BA: the title "Kommunikationswirt/in" is in group 921 and "Kommunikationswissenschaftler/in" in 912. Only 2 of the 15 programmes are communication science, so 921 stays.
+  - Elektrische Energiesysteme BA: 7 of the 9 programmes in this kind teach building technology. The link follows the name and the handbook of step 4 (renewable energy), not building technology.
+
+### Growth and points
+
+1. Source: forecast of BIBB and IAB (QuBe project, ninth wave, 2026), number of people who work in a job group in Germany, 2025 and 2035.
+2. Growth of a job group = jobs 2035 / jobs 2025 - 1, in per cent. Growth of a programme = weighted mean of its job groups.
+3. Points = 1 + 4 x (growth - lowest) / (highest - lowest), lowest and highest of all 62 programmes. Nothing is rounded before.
+4. **Only this growth gives points.**
+5. Every number is read from the official PDF with two different programs. Both must give the same number.
+
+### The word for a programme
+
+| Word | Limit |
+|---|---|
+| strong | its jobs grow (above 0 %) |
+| medium | its jobs shrink, but less than all jobs in Germany together |
+| weak | its jobs shrink as much as all jobs in Germany, or more |
+
+The word gives no points. The same calculation is made with the older forecast (eighth wave, 2024). If it gives a different word, the programme gets the note "not firm".
+
+### Two notes without points
+
+- **Today:** the reports of the Bundesagentur für Arbeit about jobs for graduates (August 2026, data of 2025), for the main job group: unemployment rate, and if the report names a shortage. Groups: 431 to 434 = chapter 2.2, 261 to 263 = 2.1.2, 271 and
+  273 = 2.1.3, 922 to 924 = 2.12, 921 = 2.4 if this chapter covers it. If no chapter covers the group: "no data".
+- **AI:** the Job-Futuromat of the IAB, share of the main tasks that computers could do (technology of 2022, with generative AI), for the job title of the main group. Words of the IAB: up to 30 % low, above 30 % to 70 % medium, above 70 % high. If
+  the title is not there: "no data". The share says what is possible, not how many jobs will be lost.
+
+### What is not blind
+
+- From the earlier version I already knew: all jobs in Germany -2.8 %, Film with the old link -1.7 %, Informatik BA +4.2 % (forecast of 2026) and +9.7 % (2024).
+- The two corrections were named to Soma in the plan, before the numbers were read. After that, and before this rule was saved, a search in the code showed me the numbers of the **older** forecast for most groups by accident. No link was changed after
+  that. The value of group 944 was not among them.
+- The links were made by an AI with the official list. No person has checked them yet.

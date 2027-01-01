@@ -22,7 +22,7 @@ LARGEST, NEAR, FAR = 3, 5, 2
 
 def data_root() -> Path:
     """The folder with data/: this checkout, or the main checkout if this is a git worktree."""
-    if (HERE.parent / "data" / "interim").exists():
+    if (HERE.parent / "data" / "raw" / "studiensuche_full").exists():
         return HERE.parent
     git = subprocess.run(["git", "-C", str(HERE), "rev-parse", "--path-format=absolute", "--git-common-dir"], capture_output=True, text=True, check=True)
     return Path(git.stdout.strip()).parent
