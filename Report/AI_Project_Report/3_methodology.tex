@@ -55,7 +55,7 @@ university and the place.
 \textbf{Cleaning.} We kept only the entries that fit our question, in three rounds (Figure~\ref{fig:clean}):
 
 \begin{enumerate}
-  \item \textbf{Bachelor and master in Germany}, because our new programme will be one of these.
+  \item \textbf{Bachelor and master in Germany}, because we look for one of these.
   \item \textbf{Each programme only once}, because some universities list the same programme twice, for example full-time and part-time.
   \item \textbf{Full-time}, because we look for a full-time programme.
 \end{enumerate}
@@ -68,9 +68,9 @@ university and the place.
   gone/.style={font=\footnotesize,anchor=west,align=left,text width=3.9cm}]
 \foreach \y/\w/\before/\name/\num/\gone in {
   0/1/1/All entries/\nEntries/,
-  1/\nBarGerman/1/{Bachelor and master\\in Germany}/\nGermanOffers/{$-$\,\nNotGerman{} other degree or not in Germany},
-  2/\nBarAll/\nBarGerman/{Each programme\\only once}/\nAllOffers/{$-$\,\nRepeated{} repeated},
-  3/\nBarOffers/\nBarAll/Full-time/\nOffers/{$-$\,\nNotFullTime{} not full-time}}{
+  1/\nBarGerman/1/{Bachelor and master\\in Germany}/\nGermanOffers/{\nNotGerman{} removed,\\for example Diplom},
+  2/\nBarAll/\nBarGerman/{Each programme\\only once}/\nAllOffers/{\nRepeated{} removed,\\listed more than once},
+  3/\nBarOffers/\nBarAll/Full-time/\nOffers/{\nNotFullTime{} removed,\\for example part-time}}{
   \fill[main!22] (0,-\y-0.3) rectangle (\before,-\y+0.3);
   \fill[main] (0,-\y-0.3) rectangle (\w,-\y+0.3);
   \node[lab] at (-0.015,-\y) {\name};
