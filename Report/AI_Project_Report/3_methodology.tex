@@ -34,7 +34,9 @@ Figure~\ref{fig:flow} shows the way from the catalogue to the groups. Boxes 1 an
 
 \subsubsection{Collecting and cleaning the data}
 
-\textbf{The source.} We use the study catalogue of the Federal Employment Agency~\cite{studiensuche}. Its data come from the Hochschulkompass, where the universities describe their own programmes. We chose it because it is public, covers all of Germany and describes every programme with the same fields. Figure~\ref{fig:entry} shows one real entry, and Table~\ref{tab:fields} shows what we take from it.
+\textbf{The source.} We use the study catalogue of the Federal Employment Agency~\cite{studiensuche}. Its data come from the Hochschulkompass, where the universities describe their own programmes. We chose it because it is public, covers all of Germany and describes every programme with the same fields.
+
+\textbf{Collecting.} The catalogue sorts the programmes into 90 fields of study. We searched every field twice, once for first degrees and once for further degrees. These 180 searches on 19 October 2026 gave \nSearchHits{} results. Many programmes belong to more than one field and appear several times. When each one is counted once, \textbf{\nEntries{} entries} are left. Figure~\ref{fig:entry} shows one real entry, and Table~\ref{tab:fields} shows what we take from it.
 
 \begin{figure}[H]
 \centering
@@ -59,8 +61,6 @@ University, place & Universität Freiburg im Breisgau, Freiburg & cleaning; step
 \bottomrule
 \end{tabularx}
 \end{table}
-
-\textbf{Collecting.} The catalogue sorts the programmes into 90 fields of study. We searched every field twice, once for first degrees and once for further degrees. These 180 searches on 19 October 2026 gave \nSearchHits{} results. Many programmes belong to more than one field and appear several times. When each one is counted once, \textbf{\nEntries{} entries} are left.
 
 \textbf{Cleaning.} Not every entry helps to answer our question. We removed entries in three rounds (Figure~\ref{fig:clean}):
 
@@ -118,3 +118,11 @@ The three rounds together:
 \textbf{Result.} \textbf{\nOffers{} full-time programmes} at \nUniversities{} universities are left: \nOffersBachelor{} bachelor and \nOffersMaster{} master programmes. All following parts use this list.
 
 \textbf{How sure are we?} We counted the programmes a second time from the saved replies of the catalogue, and the numbers agree. Two small limits remain. The list shows the catalogue on one day, and it is only as correct as the entries of the universities. Also, \nHidden{} programmes (about 1\,\%) have nearly the same title as another programme of the same university and could be repeated. We kept them, because many of them are really different, for example Informatik and Informatik for teachers.
+
+% ---- Kept for later, from the older section 2.2 ----
+% Step 3: the limit of 20 students is our own choice; 15 and 25 are also tested.
+% Step 4: 40 to 80 % and the laboratories come from our supervisor; at most one new professor is our own choice.
+% \textbf{One professor} means 45 credits a year. A course with 5 credits has about 4 hours of teaching a week, and a professor at a university of applied sciences teaches about 18 hours a week, so 36 hours in two semesters:
+% \begin{equation*}
+% \frac{36 \text{ hours}}{4 \text{ hours per course}} \times 5 \text{ credits per course} = 45 \text{ credits a year}.
+% \end{equation*}
