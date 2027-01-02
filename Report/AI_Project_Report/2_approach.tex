@@ -11,7 +11,7 @@ We start with \textbf{all} full-time programmes that German universities offer a
   s/.style={font=\scriptsize,text=white},
   q/.style={font=\footnotesize,anchor=west,align=left,text width=7.9cm},
   sec/.style={font=\footnotesize\bfseries,text=main}]
-\def\h{1.08}
+\def\h{1.0}
 \foreach \i/\a/\b/\num/\txt/\shade in {0/3.7/3.25/\nOffers/full-time programmes in Germany/100,1/3.25/2.85/\nGroups/groups with similar content/92,2/2.85/2.5/\nKinds/candidates/84,3/2.5/2.15/\nStay/bring enough students/76,4/2.15/1.8/\nTaught/can be taught by EMI/68}{
   \fill[main!\shade!maindark] (-\a,-\i*\h) -- (\a,-\i*\h) -- (\b,-\i*\h-\h+0.08) -- (-\b,-\i*\h-\h+0.08) -- cycle;
   \node[n] at (0,-\i*\h-0.33) {\num};
@@ -27,7 +27,7 @@ We start with \textbf{all} full-time programmes that German universities offer a
 \node[q] at (4.1,-4*\h) {Which can EMI teach?\\ \textcolor{main}{\footnotesize Step 4: comparison of \nCourses{} courses}};
 \node[q] at (4.1,-5*\h) {Which is best for students and future jobs?\\ \textcolor{main}{\footnotesize Steps 5 and 6: job forecast, ranking}};
 \end{tikzpicture}
-\caption{The funnel. On the left: how many programmes are left. On the right: the question that leads to the next level.}
+\caption{The funnel. Left: how many are left. Right: the question that leads to the next level.}
 \label{fig:funnel}
 \end{figure}
 
@@ -38,7 +38,7 @@ A programme must pass all four rules in Table~\ref{tab:rules}, because many stud
 \begin{table}[!htb]
 \centering\footnotesize
 \caption{The four rules and the reason for each one.}\label{tab:rules}
-\begin{tabularx}{\textwidth}{@{}cP{6.3cm}L@{}}
+\begin{tabularx}{\textwidth}{@{}cP{4.9cm}L@{}}
 \toprule
 & \textbf{Rule} & \textbf{Why}\\
 \midrule
@@ -50,30 +50,27 @@ A programme must pass all four rules in Table~\ref{tab:rules}, because many stud
 \end{tabularx}
 \end{table}
 
+\enlargethispage{\baselineskip}
 \subsection{Data}
 
-Table~\ref{tab:data} lists the sources. Where official statistics exist, we use them, because they count every student and not only a sample.
+Table~\ref{tab:data} shows our data and the step that uses them. Where official statistics exist, we use them, because they count every student and not only a sample. All sources are public except the timetables of EMI, so this report shows no names of lecturers.
 
-\begin{table}[!htb]
+\begin{table}[H]
 \centering\footnotesize
-\caption{Data sources. All are public except the timetables of EMI.}\label{tab:data}
-\begin{tabularx}{\textwidth}{@{}P{5.1cm}LP{2.9cm}c@{}}
+\caption{Data sources.}\label{tab:data}
+\begin{tabularx}{\textwidth}{@{}P{8.9cm}Lc@{}}
 \toprule
-\textbf{Source} & \textbf{What we take from it} & \textbf{Time} & \textbf{Step}\\
+\textbf{Source} & \textbf{What we take from it} & \textbf{Step}\\
 \midrule
-Study catalogue of the Federal Employment Agency, with data of the Hochschulkompass~\cite{studiensuche} & all degree programmes in Germany: title, content, place, degree & 19 October 2026 & 1, 2, 3\\
-Student statistics of the Federal Statistical Office (Destatis)~\cite{destatis21311} & first-year students by subject, German and international & winter 2024/25 & 3\\
-Bavarian Statistical Office~\cite{bayernexams,bayernschools} & final exams by subject; young people who finish school, by district & 2024 & 3\\
-Module handbooks of other universities & \nCourses{} courses in \nHandbooks{} handbooks & newest version & 4\\
-Timetables of EMI (internal) & the courses that EMI really teaches & summer 2026 and winter 2026/27 & 4\\
-Job forecast of BIBB and IAB~\cite{qube9} & number of jobs by occupation group~\cite{kldb2010} & 2025 to 2035 & 5\\
+Study catalogue of the Federal Employment Agency~\cite{studiensuche} & all programmes in Germany & 1, 2, 3\\
+Federal Statistical Office (Destatis)~\cite{destatis21311} & first-year students by subject & 3\\
+Bavarian Statistical Office~\cite{bayernexams,bayernschools} & final exams and school leavers & 3\\
+Module handbooks of other universities & \nCourses{} courses in \nHandbooks{} handbooks & 4\\
+Timetables of EMI (internal) & courses that EMI teaches today & 4\\
+Job forecast of BIBB and IAB~\cite{qube9} & jobs by occupation group~\cite{kldb2010} & 5\\
 \bottomrule
 \end{tabularx}
 \end{table}
-
-\textbf{Why winter 2024/25?} It is the last normal year. In 2025 almost no class finished the Gymnasium in Bavaria, because the school time went back from eight to nine years. For 2025, only about half as many young people as in 2024 are expected to finish school with the right to study~\cite{kmk251}. With the numbers of this year, new programmes would look too small.
-
-\textbf{Why timetables and not only handbooks?} A handbook shows what a faculty could teach. The timetable shows what it teaches today. The timetables are internal, so this report shows only names of courses and never names of lecturers.
 
 \subsection{How we worked}
 
