@@ -37,7 +37,13 @@ Figure~\ref{fig:flow} shows the way from the catalogue to the groups. Boxes 1 an
 
 \subsubsection{Collecting and cleaning the data}
 
-\textbf{Collecting.} We use the study catalogue of the Federal Employment Agency~\cite{studiensuche}, because it is public and covers all of Germany. The universities describe their own programmes there. On 19 October 2026 we searched all 90 fields of study and got \nSearchHits{} results. Many programmes appear in more than one field. Counted once, \textbf{\nEntries{} entries} are left. Figure~\ref{fig:entry} shows one of them. From each entry we take the title, the topics (``Schwerpunkte''), the subject, the degree, the form of study, the university and the place.
+\textbf{Collecting.} We use the study catalogue of the Federal Employment 
+Agency~\cite{studiensuche}, because it is public and covers all of Germany. 
+The universities describe their own programmes there. Many programmes 
+appear in more than one field of study. Counted once, \textbf{\nEntries{} entries} are left. 
+Figure~\ref{fig:entry} shows one of them. From each entry we take the title, the 
+topics (``Schwerpunkte''), the subject, the degree, the form of study, the 
+university and the place.
 
 \begin{figure}[H]
 \centering
@@ -46,12 +52,12 @@ Figure~\ref{fig:flow} shows the way from the catalogue to the groups. Boxes 1 an
 \label{fig:entry}
 \end{figure}
 
-\textbf{Cleaning.} Not every entry helps to answer our question. We removed entries in three rounds (Figure~\ref{fig:clean}):
+\textbf{Cleaning.} We kept only the entries that fit our question, in three rounds (Figure~\ref{fig:clean}):
 
 \begin{enumerate}
-  \item \textbf{Only bachelor and master in Germany.} Our task is a new bachelor or master. So \nOtherDegree{} entries with another degree leave, for example state examinations (Staatsexamen) and Diplom. Another \nAbroad{} entries are outside Germany or name no place.
-  \item \textbf{Every programme only once.} Some universities list the same programme again, for example for a second campus or as a part-time form. If university, title and degree are the same, we keep one entry, and the full-time one if there is one. Without this rule, a programme with three entries would look like three programmes.
-  \item \textbf{Only full-time.} We look for a full-time programme. So \nPartTime{} part-time programmes, \nDistance{} distance programmes and \nOtherForm{} with another or no clear form leave.
+  \item \textbf{Bachelor and master in Germany}, because our new programme will be one of these.
+  \item \textbf{Each programme only once}, because some universities list the same programme twice, for example full-time and part-time.
+  \item \textbf{Full-time}, because we look for a full-time programme.
 \end{enumerate}
 
 \begin{figure}[H]
@@ -94,14 +100,9 @@ Figure~\ref{fig:flow} shows the way from the catalogue to the groups. Boxes 1 an
 \raggedright\normalsize The two entries from Schmalkalden are the same programme, once full-time and once part-time. So only the full-time entry stays.
 \end{example}
 
-The three rounds together:
-\begin{equation*}
-\nEntries-\nNotGerman-\nRepeated-\nNotFullTime=\nOffers.
-\end{equation*}
-
 \textbf{Result.} \textbf{\nOffers{} full-time programmes} at \nUniversities{} universities are left: \nOffersBachelor{} bachelor and \nOffersMaster{} master programmes. All following parts use this list.
 
-\textbf{How sure are we?} We counted the programmes a second time from the saved replies of the catalogue, and the numbers agree. Two small limits remain. The list shows the catalogue on one day, and it is only as correct as the entries of the universities. Also, \nHidden{} programmes (about 1\,\%) have nearly the same title as another programme of the same university and could be repeated. We kept them, because many of them are really different, for example Informatik and Informatik for teachers.
+\textbf{How sure are we?} A second count gives the same numbers. The list shows the catalogue on 19 October 2026. About 1\,\% of the programmes (\nHidden) could still be repeated, because their titles differ only a little.
 
 % ---- Kept for later, from the older section 2.2 ----
 % Step 3: the limit of 20 students is our own choice; 15 and 25 are also tested.
