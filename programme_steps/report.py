@@ -92,6 +92,7 @@ def numbers() -> dict[str, str]:
     came = ("Freiburg", "Chemnitz", "Bremerhaven", "Duisburg", "Westsächsische", "Hamm-Lippstadt")
     assert len(path) == len(came) and all(any(c in x for x in j["first"] + j["second"]) for c, j in zip(came, path))
     assert all(j["joined"] for j in path[:-1]) and len(path[2]["single distances"]) == 4
+    assert ["Freiburg" in path[2]["second"][0], "Freiburg" in path[2]["second"][1], "Chemnitz" in path[2]["second"][2], "Dortmund" in path[2]["second"][3]] == [True] * 4
     size = one["groups by kind"]
     assert not out_of_reach["joined"] and second["programmes"] == first["programmes left for round 2"] and second["groups"] == size["mid-sized"]["groups"] + size["rare"]["groups"]
     other = json.loads((HERE.parent / "results" / "final" / "embedding.json").read_text(encoding="utf-8"))
@@ -127,6 +128,7 @@ def numbers() -> dict[str, str]:
             "GroupsRead": n(READER["read"]), "GroupsGood": n(READER["good"]), "GroupsTarget": n(READER["target"]), "SecondModelKinds": n(other["kinds compared"]), "SecondModelFound": n(other["found again"])}
     out |= {f"Join{k}": f"{j['distance']:.4f}" for k, j in zip(("A", "B", "C", "D", "E", "F"), path)}
     out |= {f"Dist{k}": f"{v:.4f}" for k, v in zip(("A", "B", "C", "D"), path[2]["single distances"])}
+    out |= {f"Near{k}": f"{1 - v:.4f}" for k, v in zip(("A", "B", "C", "D"), path[2]["single distances"])}
     for k, i in places.items():
         out |= {f"Vec{k}": f"{vec.at[i, 'example']:.3f}", f"Other{k}": f"{vec.at[i, 'compared']:.3f}", f"Product{k}": f"{vec.at[i, 'product']:z.4f}"}
     out["Numbers"] = places["Last"]

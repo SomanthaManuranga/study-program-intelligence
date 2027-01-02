@@ -216,18 +216,29 @@ We start with the bachelor in Freiburg. The closest programmes join step by step
 \bottomrule
 \end{tabular}\par}
 \medskip
-\textbf{Where does a distance come from?} In step 3, Bremerhaven is compared with each of the four programmes that are already in the group. We take the average:
-\begin{equation*}
-\frac{\nDistA+\nDistB+\nDistC+\nDistD}{4}=\nJoinC
-\end{equation*}
-The finished group has \textbf{\nLeadSize{} programmes at \nLeadUniversities{} universities}.
-\end{example}
+\textbf{Where does a distance come from?} In step 3, we compare Bremerhaven with the four programmes that are already in the group and take the average:
 
-A group needs at least two universities. One university alone can be a special case.
+\medskip
+{\centering\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+\textbf{Bremerhaven compared with} & \textbf{Similarity} & \textbf{Distance ($1-\text{similarity}$)}\\
+\midrule
+Freiburg, bachelor & \nNearA & \nDistA\\
+Freiburg, master & \nNearB & \nDistB\\
+Chemnitz & \nNearC & \nDistC\\
+Dortmund & \nNearD & \nDistD\\
+\midrule
+\textbf{Average} & & \textbf{\nJoinC}\\
+\bottomrule
+\end{tabular}\par}
+\medskip
+The finished group has \textbf{\nLeadSize{} programmes at \nLeadUniversities{} universities}. Every group needs at least two universities, because one alone can be a special case.
+\end{example}
 
 \subsubsection{Result of step 1}
 
-Table~\ref{tab:groups} shows all groups. \textbf{\nShareInGroup\,\% of all full-time programmes are in a group.}
+\textbf{\nShareInGroup\,\% of all full-time programmes are in a group} (Table~\ref{tab:groups}). The other \nNoGroup{} have no group.
 
 \begin{table}[H]
 \centering\footnotesize
@@ -241,12 +252,11 @@ Round 2: groups with 10 or more programmes & \nMiddle & \nInMiddle\\
 Round 2: groups with 2 to 9 programmes & \nSmall & \nInSmall\\
 \midrule
 \textbf{All groups} & \textbf{\nGroups} & \textbf{\nInGroup}\\
-No group & & \nNoGroup\\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\textbf{How sure are we?} An AI language model (Claude) read \nGroupsRead{} random groups. In \nGroupsGood{} of them, the programmes really belong together. Our target was \nGroupsTarget, so some groups are mixed. We also built the groups with a second language model. Only \nSecondModelFound{} of \nSecondModelKinds{} subjects that we compared were found again. Embedded Systems was not one of them, because most of its master programmes joined Elektrotechnik. So the borders of a group are not exact. A group only helps us to find candidates, and the next steps check them.
+\vspace{-8pt}\textbf{How sure are we?} An AI language model (Claude) read \nGroupsRead{} random groups. In \nGroupsGood{} of them, the programmes really belong together. Our target was \nGroupsTarget, so some groups are mixed. We also built the groups with a second language model. Only \nSecondModelFound{} of \nSecondModelKinds{} compared subjects were found again. Embedded Systems was not one of them: most of its master programmes joined Elektrotechnik. So the borders of a group are not exact. A group only helps us to find candidates.
 
 
 % ---- Kept for later, from the older section 2.2 ----
