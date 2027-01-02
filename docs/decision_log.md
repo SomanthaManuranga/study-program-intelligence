@@ -998,3 +998,9 @@ Decision: a new report in `Report/AI_Project_Report/` (at most 20 pages without 
 Numbers: taken from the result files by `programme_steps/report.py` into `numbers.tex`; a test compares both.
 Not in the repository: the old report used as a template and the form folder (`Report/Abschlussarbeit/`, `Report/Formalia/`), because the repository is public. The old report in docs/report_final stays as it is.
 Decided by: Soma (plan, 20 pages, data extracts, no history in the text); Claude (text of the draft).
+
+## 2027-01-02: Report, new structure with one methodology section
+Decision: section 3 is now the methodology and explains steps 1 to 6 one after the other, each with question, data, method and reason, sample calculation and result; then discussion and conclusion. This replaces the eight sections and the limit of 20 pages.
+Reason: Soma finds it clearer to follow the steps in the order in which the work was done.
+Numbers: the counts of the cleaning (degree, country, form of study) are made by `programme_steps/report.py` into `programme_steps/results/report_cleaning.json` and must add up to the numbers of step 1.
+Decided by: Soma (structure, page limit); Claude (text of the draft).

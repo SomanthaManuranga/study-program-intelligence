@@ -47,9 +47,10 @@
 \usepackage{titlesec}
 \titlespacing*{\section}{0pt}{13pt plus 2pt minus 2pt}{3pt}
 \titlespacing*{\subsection}{0pt}{9pt plus 2pt minus 2pt}{1pt}
+\titlespacing*{\subsubsection}{0pt}{8pt plus 2pt minus 2pt}{1pt}
 
 % ---- sections without chapters
-\setcounter{secnumdepth}{2}
+\setcounter{secnumdepth}{3}
 \setcounter{tocdepth}{2}
 \renewcommand{\thesection}{\arabic{section}}
 \renewcommand{\thesubsection}{\arabic{section}.\arabic{subsection}}
@@ -112,7 +113,8 @@ Supervisor: \IhrErstpruefer\\[0.6cm]
 \input{1_introduction}
 \clearpage
 \input{2_approach}
-\input{3_candidates}
+\input{3_methodology}
+% 3_candidates.tex is the older version of steps 1 and 2; its text moves into 3_methodology.tex
 
 \clearpage
 \defbibheading{report}{\section*{References}\addcontentsline{toc}{section}{References}}

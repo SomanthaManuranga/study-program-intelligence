@@ -1,0 +1,120 @@
+\section{Methodology}\label{sec:method}
+
+The analysis has six steps. Each step answers one question, and its result is the start of the next step. For every step we describe the data, the method and the reason for it, an example with real numbers, and the result.
+
+\subsection{Step 1: Grouping the programmes by content}\label{sec:step1}
+
+\begin{keybox}{Question of step 1}
+Which programmes in Germany teach similar content?
+\end{keybox}
+
+Before we can judge a subject, we must know which programmes belong to it. The name alone does not tell us this, because every university chooses its own names. ``Embedded Systems Engineering'' in Freiburg and ``Embedded and Autonomous Systems'' in Zwickau have different names but similar content. So step~1 sorts the programmes by what they teach and not by what they are called.
+
+\subsubsection{Overview}
+
+Figure~\ref{fig:flow} shows the way from the catalogue to the groups. Boxes 1 and 2 prepare the data. Boxes 3 and 4 turn each programme into numbers that a computer can compare. Boxes 5 and 6 build the groups.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw=main,fill=mainlight,line width=0.7pt,text width=4.4cm,minimum height=1.75cm,align=center,font=\footnotesize,inner sep=4pt},
+  last/.style={box,draw=maindark,fill=maindark,text=white},
+  go/.style={-{Stealth[length=6pt]},line width=1pt,draw=main}]
+\node[box] (a) at (0,0) {\textbf{1 Collect}\\ study catalogue:\\ \nEntries{} entries};
+\node[box] (b) at (5.5,0) {\textbf{2 Clean}\\ full-time bachelor and\\ master: \nOffers{} programmes};
+\node[box] (c) at (11,0) {\textbf{3 Describe}\\ one text for each programme:\\ title, topics, subject};
+\node[box] (d) at (11,-2.55) {\textbf{4 Turn into numbers}\\ language model:\\ 768 numbers for each text};
+\node[box] (e) at (5.5,-2.55) {\textbf{5 Compare and group}\\ similar numbers\\ come together};
+\node[last] (f) at (0,-2.55) {\textbf{6 Result}\\ \nGroups{} groups with\\ \nInGroup{} programmes};
+\draw[go] (a) -- (b); \draw[go] (b) -- (c); \draw[go] (c) -- (d); \draw[go] (d) -- (e); \draw[go] (e) -- (f);
+\end{tikzpicture}
+\caption{The six parts of step 1.}
+\label{fig:flow}
+\end{figure}
+
+\subsubsection{Collecting and cleaning the data}
+
+\textbf{The source.} We use the study catalogue of the Federal Employment Agency~\cite{studiensuche}. Its data come from the Hochschulkompass, where the universities describe their own programmes. We chose it because it is public, covers all of Germany and describes every programme with the same fields. Figure~\ref{fig:entry} shows one real entry, and Table~\ref{tab:fields} shows what we take from it.
+
+\begin{figure}[H]
+\centering
+\setlength{\fboxsep}{0pt}\fbox{\includegraphics[width=0.78\textwidth]{catalogue_entry.png}}
+\caption{From the source: the entry ``Embedded Systems Engineering'' of the University of Freiburg in the study catalogue (entry 78846185, screenshot of 2 January 2027).}
+\label{fig:entry}
+\end{figure}
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{The fields that we use, with the values of the entry in Figure~\ref{fig:entry}.}\label{tab:fields}
+\begin{tabularx}{\textwidth}{@{}P{2.6cm}LP{4.1cm}@{}}
+\toprule
+\textbf{Field} & \textbf{Value in this entry} & \textbf{What we use it for}\\
+\midrule
+Title & Embedded Systems Engineering Bachelor of Science & comparing the content\\
+Topics & Algorithmenentwurf, Aufbau- und Verbindungstechnik, Hardwareentwicklung, Mikroelektronik, Sensorik, Simulation, Softwaretechnik & comparing the content\\
+Subject & Elektrotechnik & comparing the content\\
+Degree & Bachelor & cleaning\\
+Form of study & Vollzeitstudium (full-time) & cleaning\\
+University, place & Universität Freiburg im Breisgau, Freiburg & cleaning; step 3 (distance)\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Collecting.} The catalogue sorts the programmes into 90 fields of study. We searched every field twice, once for first degrees and once for further degrees. These 180 searches on 19 October 2026 gave \nSearchHits{} results. Many programmes belong to more than one field and appear several times. When each one is counted once, \textbf{\nEntries{} entries} are left.
+
+\textbf{Cleaning.} Not every entry helps to answer our question. We removed entries in three rounds (Figure~\ref{fig:clean}):
+
+\begin{enumerate}
+  \item \textbf{Only bachelor and master in Germany.} Our task is a new bachelor or master. So \nOtherDegree{} entries with another degree leave, for example state examinations (Staatsexamen) and Diplom. Another \nAbroad{} entries are outside Germany or name no place.
+  \item \textbf{Every programme only once.} Some universities list the same programme again, for example for a second campus or as a part-time form. If university, title and degree are the same, we keep one entry, and the full-time one if there is one. Without this rule, a programme with three entries would look like three programmes.
+  \item \textbf{Only full-time.} We look for a full-time programme. So \nPartTime{} part-time programmes, \nDistance{} distance programmes and \nOtherForm{} with another or no clear form leave.
+\end{enumerate}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[x=7.6cm,y=1cm,
+  lab/.style={font=\footnotesize,anchor=east,align=right,text width=3.3cm},
+  num/.style={font=\footnotesize\bfseries,text=white,anchor=west},
+  gone/.style={font=\footnotesize,anchor=west,align=left,text width=3.9cm}]
+\foreach \y/\w/\before/\name/\num/\gone in {
+  0/1/1/All entries/\nEntries/,
+  1/\nBarGerman/1/{Bachelor and master\\in Germany}/\nGermanOffers/{$-$\,\nNotGerman{} other degree or not in Germany},
+  2/\nBarAll/\nBarGerman/{Each programme\\only once}/\nAllOffers/{$-$\,\nRepeated{} repeated},
+  3/\nBarOffers/\nBarAll/Full-time/\nOffers/{$-$\,\nNotFullTime{} not full-time}}{
+  \fill[main!22] (0,-\y-0.3) rectangle (\before,-\y+0.3);
+  \fill[main] (0,-\y-0.3) rectangle (\w,-\y+0.3);
+  \node[lab] at (-0.015,-\y) {\name};
+  \node[num] at (0.01,-\y) {\num};
+  \node[gone] at (1.02,-\y) {\gone};
+}
+\end{tikzpicture}
+\caption{Cleaning the catalogue. Dark: entries that stay. Light: entries that this round removes.}
+\label{fig:clean}
+\end{figure}
+
+\begin{example}{what happens to real entries}
+\centering\footnotesize\vspace{4pt}
+\begin{tabularx}{\linewidth}{@{}lLP{2.9cm}lll@{}}
+\toprule
+\textbf{Entry} & \textbf{Programme} & \textbf{University} & \textbf{Degree} & \textbf{Form} & \textbf{Decision}\\
+\midrule
+78846185 & Embedded Systems Engineering & Freiburg & Bachelor & full-time & stays\\
+78850056 & Elektrotechnik & TU Dresden & Diplom & part-time & out, round 1\\
+73023749 & Elektrotechnik und Informationstechnik & Schmalkalden & Master & full-time & stays\\
+73023755 & Elektrotechnik und Informationstechnik & Schmalkalden & Master & part-time & out, round 2\\
+73430115 & IT-Sicherheit & Wilhelm Büchner Hochschule & Bachelor & distance & out, round 3\\
+\bottomrule
+\end{tabularx}
+
+\medskip
+\raggedright\normalsize The two entries from Schmalkalden are the same programme, once full-time and once part-time. So only the full-time entry stays.
+\end{example}
+
+The three rounds together:
+\begin{equation*}
+\nEntries-\nNotGerman-\nRepeated-\nNotFullTime=\nOffers.
+\end{equation*}
+
+\textbf{Result.} \textbf{\nOffers{} full-time programmes} at \nUniversities{} universities are left: \nOffersBachelor{} bachelor and \nOffersMaster{} master programmes. All following parts use this list.
+
+\textbf{How sure are we?} We counted the programmes a second time from the saved replies of the catalogue, and the numbers agree. Two small limits remain. The list shows the catalogue on one day, and it is only as correct as the entries of the universities. Also, \nHidden{} programmes (about 1\,\%) have nearly the same title as another programme of the same university and could be repeated. We kept them, because many of them are really different, for example Informatik and Informatik for teachers.

@@ -21,11 +21,11 @@ We start with \textbf{all} full-time programmes that German universities offer a
 \node[n] at (0,-5*\h-0.30) {1};
 \node[s] at (0,-5*\h-0.68) {leading option};
 \draw[note,thin] (3.95,0) -- (3.95,-5*\h-0.95);
-\node[q] at (4.1,-1*\h) {Which programmes have similar content?\\ \textcolor{main}{\footnotesize Section 3: text comparison (embedding model)}};
-\node[q] at (4.1,-2*\h) {Which are new to OTH and in EMI's field?\\ \textcolor{main}{\footnotesize Section 3: filters and reading}};
-\node[q] at (4.1,-3*\h) {Which bring at least 20 new students?\\ \textcolor{main}{\footnotesize Section 4: official statistics, distance model}};
-\node[q] at (4.1,-4*\h) {Which can EMI teach?\\ \textcolor{main}{\footnotesize Section 5: comparison of \nCourses{} courses}};
-\node[q] at (4.1,-5*\h) {Which is best for students and future jobs?\\ \textcolor{main}{\footnotesize Sections 6 and 7: job forecast, ranking}};
+\node[q] at (4.1,-1*\h) {Which programmes have similar content?\\ \textcolor{main}{\footnotesize Step 1: text comparison (embedding model)}};
+\node[q] at (4.1,-2*\h) {Which are new to OTH and in EMI's field?\\ \textcolor{main}{\footnotesize Step 2: filters and reading}};
+\node[q] at (4.1,-3*\h) {Which bring at least 20 new students?\\ \textcolor{main}{\footnotesize Step 3: official statistics, distance model}};
+\node[q] at (4.1,-4*\h) {Which can EMI teach?\\ \textcolor{main}{\footnotesize Step 4: comparison of \nCourses{} courses}};
+\node[q] at (4.1,-5*\h) {Which is best for students and future jobs?\\ \textcolor{main}{\footnotesize Steps 5 and 6: job forecast, ranking}};
 \end{tikzpicture}
 \caption{The funnel. On the left: how many programmes are left. On the right: the question that leads to the next level.}
 \label{fig:funnel}
@@ -74,14 +74,14 @@ Table~\ref{tab:data} lists the sources. Where official statistics exist, we use 
 \caption{Data sources. All are public except the timetables of EMI.}\label{tab:data}
 \begin{tabularx}{\textwidth}{@{}P{5.1cm}LP{2.9cm}c@{}}
 \toprule
-\textbf{Source} & \textbf{What we take from it} & \textbf{Time} & \textbf{Section}\\
+\textbf{Source} & \textbf{What we take from it} & \textbf{Time} & \textbf{Step}\\
 \midrule
-Study catalogue of the Federal Employment Agency, with data of the Hochschulkompass~\cite{studiensuche} & all degree programmes in Germany: title, content, place, degree & 19 October 2026 & 3, 4\\
-Student statistics of the Federal Statistical Office (Destatis)~\cite{destatis21311} & first-year students by subject, German and international & winter 2024/25 & 4\\
-Bavarian Statistical Office~\cite{bayernexams,bayernschools} & final exams by subject; young people who finish school, by district & 2024 & 4\\
-Module handbooks of other universities & \nCourses{} courses in \nHandbooks{} handbooks & newest version & 5\\
-Timetables of EMI (internal) & the courses that EMI really teaches & summer 2026 and winter 2026/27 & 5\\
-Job forecast of BIBB and IAB~\cite{qube9} & number of jobs by occupation group~\cite{kldb2010} & 2025 to 2035 & 6\\
+Study catalogue of the Federal Employment Agency, with data of the Hochschulkompass~\cite{studiensuche} & all degree programmes in Germany: title, content, place, degree & 19 October 2026 & 1, 2, 3\\
+Student statistics of the Federal Statistical Office (Destatis)~\cite{destatis21311} & first-year students by subject, German and international & winter 2024/25 & 3\\
+Bavarian Statistical Office~\cite{bayernexams,bayernschools} & final exams by subject; young people who finish school, by district & 2024 & 3\\
+Module handbooks of other universities & \nCourses{} courses in \nHandbooks{} handbooks & newest version & 4\\
+Timetables of EMI (internal) & the courses that EMI really teaches & summer 2026 and winter 2026/27 & 4\\
+Job forecast of BIBB and IAB~\cite{qube9} & number of jobs by occupation group~\cite{kldb2010} & 2025 to 2035 & 5\\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -92,6 +92,6 @@ Job forecast of BIBB and IAB~\cite{qube9} & number of jobs by occupation group~\
 
 \subsection{How we worked}
 
-\textbf{Rules before results.} For every step we first wrote down the exact rule and saved it, and then we calculated the result. This makes it harder to choose a rule only because we like its winner. It is not a blind test: we knew some of the numbers before, and when we found a mistake, we corrected the rule (Section~8). The code, the rules and all result tables are in the public project repository\footnote{\url{https://github.com/SomanthaManuranga/study-program-intelligence}}, so every number can be checked.
+\textbf{Rules before results.} For every step we first wrote down the exact rule and saved it, and then we calculated the result. This makes it harder to choose a rule only because we like its winner. It is not a blind test: we knew some of the numbers before, and when we found a mistake, we corrected the rule (Section~4). The code, the rules and all result tables are in the public project repository\footnote{\url{https://github.com/SomanthaManuranga/study-program-intelligence}}, so every number can be checked.
 
 \textbf{AI as a reader.} Some steps need the reading of hundreds of programme and course descriptions. For this we used an AI language model (Claude) with fixed questions. We say in each section where it was used, how we checked it and how reliable it was. An AI answer is never counted as a check by a person.
