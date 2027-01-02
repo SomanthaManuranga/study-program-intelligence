@@ -456,3 +456,7 @@ def test_report_numbers_come_from_the_result_files():
     assert used and used <= set(made)
     vec = pd.read_csv(report.RES / "report_vector.csv").set_index("position")["product"]
     assert abs(vec["sum"] - sims.iloc[0]) < 1e-5
+    first = json.loads((report.RES / "report_round1.json").read_text(encoding="utf-8"))
+    shares = [r["in both"] / r["in at least one"] for r in first["repeats"]]
+    assert len(shares) == 10 and abs(sum(shares) / 10 - first["mean agreement"]) < 1e-3
+    assert all(r["old group"] + r["new group"] - r["in both"] == r["in at least one"] for r in first["repeats"])

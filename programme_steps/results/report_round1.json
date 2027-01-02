@@ -1,0 +1,80 @@
+{
+ "groups of round 1": 427,
+ "example group": 223,
+ "repeats": [
+  {
+   "old group": 26,
+   "new group": 28,
+   "in both": 26,
+   "in at least one": 28,
+   "agreement": 0.9286
+  },
+  {
+   "old group": 30,
+   "new group": 31,
+   "in both": 30,
+   "in at least one": 31,
+   "agreement": 0.9677
+  },
+  {
+   "old group": 27,
+   "new group": 30,
+   "in both": 27,
+   "in at least one": 30,
+   "agreement": 0.9
+  },
+  {
+   "old group": 29,
+   "new group": 29,
+   "in both": 29,
+   "in at least one": 29,
+   "agreement": 1.0
+  },
+  {
+   "old group": 25,
+   "new group": 25,
+   "in both": 25,
+   "in at least one": 25,
+   "agreement": 1.0
+  },
+  {
+   "old group": 24,
+   "new group": 26,
+   "in both": 23,
+   "in at least one": 27,
+   "agreement": 0.8519
+  },
+  {
+   "old group": 26,
+   "new group": 26,
+   "in both": 26,
+   "in at least one": 26,
+   "agreement": 1.0
+  },
+  {
+   "old group": 27,
+   "new group": 30,
+   "in both": 27,
+   "in at least one": 30,
+   "agreement": 0.9
+  },
+  {
+   "old group": 23,
+   "new group": 25,
+   "in both": 22,
+   "in at least one": 26,
+   "agreement": 0.8462
+  },
+  {
+   "old group": 30,
+   "new group": 30,
+   "in both": 30,
+   "in at least one": 30,
+   "agreement": 1.0
+  }
+ ],
+ "mean agreement": 0.9394,
+ "stable groups": 233,
+ "programmes in stable groups": 8063,
+ "programmes left for round 2": 6839
+}

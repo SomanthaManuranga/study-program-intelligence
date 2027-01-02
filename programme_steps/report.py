@@ -4,7 +4,8 @@
 
 Writes Report/AI_Project_Report/numbers.tex (one LaTeX command per number, so no number is typed by hand) and
 three small result files in programme_steps/results/: report_similarity.csv and report_vector.csv (worked example of the
-similarity) and report_cleaning.json (what the cleaning of the catalogue removed).
+similarity) and report_cleaning.json (what the cleaning of the catalogue removed). The map of all programmes and the
+numbers of round 1 (report_round1.json) come from programme_steps/report_map.py, which takes longer.
 """
 
 from __future__ import annotations
@@ -81,6 +82,9 @@ def numbers() -> dict[str, str]:
     assert two["kinds"] + added - merged == len(kinds)
     vec = pd.read_csv(RES / "report_vector.csv").set_index("position")
     places = dict(zip(("First", "Second", "Third", "Fourth", "Last"), vec.index[:-1]))
+    first = json.loads((RES / "report_round1.json").read_text(encoding="utf-8"))
+    repeat = first["repeats"][0]
+    assert first["programmes in stable groups"] + first["programmes left for round 2"] == offers
     low, high = teach.loc[LEAD, ["taught today %, lowest", "taught today %, highest"]]
     n = lambda x: f"{x:,.0f}"
     out = {
@@ -104,6 +108,9 @@ def numbers() -> dict[str, str]:
         "SaferStudents": f"{kinds.at[SAFER, 'students new to OTH']:.1f}", "SaferScore": f"{main.at[SAFER, 'score']:.2f}", "MediaScore": f"{main.at[MEDIA, 'score']:.2f}",
         "Tests": n(what_if.shape[1] - 1),
     }
+    out |= {"RoundOne": n(first["groups of round 1"]), "Stable": n(first["stable groups"]), "InStable": n(first["programmes in stable groups"]), "RoundTwo": n(first["programmes left for round 2"]),
+            "OldGroup": n(repeat["old group"]), "NewGroup": n(repeat["new group"]), "InBoth": n(repeat["in both"]), "InEither": n(repeat["in at least one"]),
+            "Agreement": n(100 * repeat["agreement"]), "MeanAgreement": n(100 * first["mean agreement"])}
     for k, i in places.items():
         out |= {f"Vec{k}": f"{vec.at[i, 'example']:.3f}", f"Other{k}": f"{vec.at[i, 'compared']:.3f}", f"Product{k}": f"{vec.at[i, 'product']:z.4f}"}
     out["Numbers"] = places["Last"]

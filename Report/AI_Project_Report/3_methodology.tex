@@ -124,7 +124,7 @@ Subject & Elektrotechnik \textcolor{black!45}{(grundständig)}\\
 
 \subsubsection{From text to numbers}
 
-A computer cannot compare meanings directly. So a language model turns each text into a list of \textbf{\nNumbers{} numbers}. Texts with a similar meaning get similar numbers. We use the model multilingual-e5-base~\cite{e5}, because it understands German and English, is public and runs on our own computer.
+To compare the meaning, a language model turns each text into a list of \textbf{\nNumbers{} numbers}. Texts with a similar meaning get similar numbers. We use the model multilingual-e5-base~\cite{e5}, because it understands German and English and is public.
 
 For two programmes $a$ and $b$, we multiply the numbers in pairs and add the results:
 \begin{equation*}
@@ -162,6 +162,37 @@ Soziale Arbeit, Hochschule Osnabrück & \nSimF\\
 \bottomrule
 \end{tabular}
 \end{table}
+
+\subsubsection{A map of all programmes}
+
+With the \nNumbers{} numbers, every programme has its own place. Programmes with similar content are close together (Figure~\ref{fig:map}).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{programme_map.png}
+\caption{Each dot is one programme. Orange: Embedded Systems. Blue: other examples.}
+\label{fig:map}
+\end{figure}
+
+Embedded Systems lies next to Elektrotechnik, while Soziale Arbeit and Architektur are far away. The map is only for looking: the groups are built with more than two numbers.
+
+\subsubsection{Round 1: finding the large groups}
+
+\begin{enumerate}
+  \item \textbf{Make the lists shorter.} UMAP~\cite{umap} reduces the \nNumbers{} numbers to 10 and keeps neighbours together.
+  \item \textbf{Find the groups.} HDBSCAN~\cite{hdbscan} looks for places where many programmes are close together. We chose it because we do not have to say how many groups there are, and a programme that fits nowhere stays out. A group needs at least 10 programmes. This gives \textbf{\nRoundOne{} groups}.
+  \item \textbf{Test the groups.} A group could be there only by chance. So we remove 20\,\% of all programmes, build the groups again and compare. We do this 10 times. A group is \textbf{stable} if the old and the new group agree by at least 75\,\% on average, a common limit for this test~\cite{hennig2007}.
+\end{enumerate}
+
+\begin{example}{is the group IT-Sicherheit stable?}
+In the first repeat, \nOldGroup{} programmes of the old group are left. The new group has \nNewGroup{} programmes, and \nInBoth{} are in both:
+\begin{equation*}
+\text{agreement}=\frac{\text{programmes in both groups}}{\text{programmes in at least one group}}=\frac{\nInBoth}{\nInEither}=\nAgreement\,\%.
+\end{equation*}
+The average of all 10 repeats is \nMeanAgreement\,\%, so the group is stable.
+\end{example}
+
+\textbf{Result of round 1.} \textbf{\nStable{} of the \nRoundOne{} groups are stable.} They hold \nInStable{} programmes. The other \nRoundTwo{} programmes go to round 2.
 
 
 % ---- Kept for later, from the older section 2.2 ----
