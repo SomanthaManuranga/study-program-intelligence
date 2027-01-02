@@ -196,29 +196,34 @@ The average of all 10 repeats is \nMeanAgreement\,\%, so the group is stable.
 
 \subsubsection{Round 2: finding the small groups}
 
-Small subjects have too few programmes for round 1. So we compare the \nRoundTwo{} programmes that are left once more. Here we use the distance, which is $1-\text{similarity}$. The two closest programmes or groups join first, then the next closest, and so on. We stop at a distance of \textbf{\nLimit}. This is the typical distance (median) between two programmes of a stable group in round 1, so the small groups are about as close as the large ones.
+Small subjects have too few programmes for round 1. So we compare the \nRoundTwo{} programmes that are left once more. Here we use the distance, which is $1-\text{similarity}$. The two closest programmes or groups join first, then the next closest, and so on. We stop at \textbf{\nLimit}, the typical distance (median) between two programmes of a stable group. So the small groups are about as close as the large ones.
 
-\begin{example}{can two pairs of Embedded Systems programmes join?}
-The two programmes in Freiburg join at a distance of \nJoinFreiburg, Chemnitz and Dortmund at \nJoinChemnitz. Now there are two pairs, and four distances between them:
+\begin{example}{how the group Embedded Systems grows}
+We start with the bachelor in Freiburg. The closest programmes join step by step:
 
 \medskip
 {\centering\footnotesize
-\begin{tabular}{@{}lcc@{}}
+\begin{tabular}{@{}clcl@{}}
 \toprule
-& \textbf{TU Chemnitz, master} & \textbf{FH Dortmund, master}\\
+\textbf{Step} & \textbf{Who is next?} & \textbf{Distance} & \textbf{Below \nLimitExact?}\\
 \midrule
-University of Freiburg, bachelor & \nDistBachelorChemnitz & \nDistBachelorDortmund\\
-University of Freiburg, master & \nDistMasterChemnitz & \nDistMasterDortmund\\
+1 & Freiburg, master & \nJoinA & yes, joins\\
+2 & Chemnitz and Dortmund & \nJoinB & yes, join\\
+3 & Bremerhaven & \nJoinC & yes, joins\\
+4 & Duisburg-Essen & \nJoinD & yes, joins\\
+5 & Zwickau and three programmes of the DHBW & \nJoinE & yes, join\\
+6 & Intelligent Systems Design, Hamm-Lippstadt & \nJoinF & \textbf{no, stays out}\\
 \bottomrule
 \end{tabular}\par}
 \medskip
+\textbf{Where does a distance come from?} In step 3, Bremerhaven is compared with each of the four programmes that are already in the group. We take the average:
 \begin{equation*}
-\text{average distance}=\frac{\nDistBachelorChemnitz+\nDistBachelorDortmund+\nDistMasterChemnitz+\nDistMasterDortmund}{4}=\nJoinPairs
+\frac{\nDistA+\nDistB+\nDistC+\nDistD}{4}=\nJoinC
 \end{equation*}
-This is less than \nLimit, so the two pairs join. In the end, the group has \textbf{\nLeadSize{} programmes at \nLeadUniversities{} universities}. The next programme, Intelligent Systems Design in Hamm-Lippstadt, has a distance of \nTooFar. This is too far, so it stays out.
+The finished group has \textbf{\nLeadSize{} programmes at \nLeadUniversities{} universities}.
 \end{example}
 
-A group needs at least two universities, because the programmes of only one university can be a special case.
+A group needs at least two universities. One university alone can be a special case.
 
 \subsubsection{Result of step 1}
 

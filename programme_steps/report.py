@@ -87,9 +87,11 @@ def numbers() -> dict[str, str]:
     repeat = first["repeats"][0]
     assert first["programmes in stable groups"] + first["programmes left for round 2"] == offers
     second = json.loads((RES / "report_round2.json").read_text(encoding="utf-8"))
-    pairs = next(j for j in second["joins"] if len(j["first"]) == len(j["second"]) == 2)      # Freiburg bachelor and master, Chemnitz and Dortmund
-    near, out_of_reach = [j for j in second["joins"] if len(j["first"]) == len(j["second"]) == 1], second["joins"][-1]
-    join = {town: next(j["distance"] for j in near if town in j["first"][0]) for town in ("Freiburg", "Chemnitz")}
+    start, out_of_reach = "Embedded Systems Engineering, bachelor, Universität Freiburg im Breisgau", second["joins"][-1]
+    path = [j for j in second["joins"] if start in j["first"] + j["second"]]      # who joins the programme in Freiburg, in this order
+    came = ("Freiburg", "Chemnitz", "Bremerhaven", "Duisburg", "Westsächsische", "Hamm-Lippstadt")
+    assert len(path) == len(came) and all(any(c in x for x in j["first"] + j["second"]) for c, j in zip(came, path))
+    assert all(j["joined"] for j in path[:-1]) and len(path[2]["single distances"]) == 4
     size = one["groups by kind"]
     assert not out_of_reach["joined"] and second["programmes"] == first["programmes left for round 2"] and second["groups"] == size["mid-sized"]["groups"] + size["rare"]["groups"]
     other = json.loads((HERE.parent / "results" / "final" / "embedding.json").read_text(encoding="utf-8"))
@@ -119,11 +121,12 @@ def numbers() -> dict[str, str]:
     out |= {"RoundOne": n(first["groups of round 1"]), "Stable": n(first["stable groups"]), "InStable": n(first["programmes in stable groups"]), "RoundTwo": n(first["programmes left for round 2"]),
             "OldGroup": n(repeat["old group"]), "NewGroup": n(repeat["new group"]), "InBoth": n(repeat["in both"]), "InEither": n(repeat["in at least one"]),
             "Agreement": n(100 * repeat["agreement"]), "MeanAgreement": n(100 * first["mean agreement"])}
-    out |= {"Limit": f"{second['limit']:.3f}", "JoinFreiburg": f"{join['Freiburg']:.3f}", "JoinChemnitz": f"{join['Chemnitz']:.3f}", "JoinPairs": f"{pairs['distance']:.4f}", "TooFar": f"{out_of_reach['distance']:.3f}",
+    out |= {"Limit": f"{second['limit']:.3f}", "LimitExact": f"{second['limit']:.4f}",
             "LeadSize": n(second["size"]), "LeadUniversities": n(second["universities"]), "Middle": n(size["mid-sized"]["groups"]), "InMiddle": n(size["mid-sized"]["full-time offers"]),
             "Small": n(size["rare"]["groups"]), "InSmall": n(size["rare"]["full-time offers"]), "ShareInGroup": n(100 * one["full-time offers in a group"] / offers),
             "GroupsRead": n(READER["read"]), "GroupsGood": n(READER["good"]), "GroupsTarget": n(READER["target"]), "SecondModelKinds": n(other["kinds compared"]), "SecondModelFound": n(other["found again"])}
-    out |= {f"Dist{k}": f"{v:.4f}" for k, v in zip(("BachelorChemnitz", "BachelorDortmund", "MasterChemnitz", "MasterDortmund"), pairs["single distances"])}
+    out |= {f"Join{k}": f"{j['distance']:.4f}" for k, j in zip(("A", "B", "C", "D", "E", "F"), path)}
+    out |= {f"Dist{k}": f"{v:.4f}" for k, v in zip(("A", "B", "C", "D"), path[2]["single distances"])}
     for k, i in places.items():
         out |= {f"Vec{k}": f"{vec.at[i, 'example']:.3f}", f"Other{k}": f"{vec.at[i, 'compared']:.3f}", f"Product{k}": f"{vec.at[i, 'product']:z.4f}"}
     out["Numbers"] = places["Last"]
