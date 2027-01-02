@@ -3,8 +3,8 @@
     python -m programme_steps.report          # from the repository root; needs the project's data/ folder
 
 Writes Report/AI_Project_Report/numbers.tex (one LaTeX command per number, so no number is typed by hand) and
-the two small result files report_similarity.csv (worked example of the similarity) and report_cleaning.json (what the
-cleaning of the catalogue removed) in programme_steps/results/.
+three small result files in programme_steps/results/: report_similarity.csv and report_vector.csv (worked example of the
+similarity) and report_cleaning.json (what the cleaning of the catalogue removed).
 """
 
 from __future__ import annotations
@@ -31,6 +31,17 @@ def similarity() -> pd.DataFrame:
     f = o[o["full_time"]]
     rows = [f[f["programme_id"] == i].iloc[0] for i in COMPARED] + [f[(f["title"] == t) & (f["city"] == c)].iloc[0] for t, c in TITLES]
     return pd.DataFrame(rows).drop(columns="full_time").sort_values("similarity", ascending=False).round({"similarity": 6})
+
+
+def vector() -> pd.DataFrame:
+    """The sample calculation: five of the 768 numbers of the example and of the first compared programme, and their products."""
+    import numpy as np
+    ids = pd.read_csv(INTERIM / "funnel2_offer_types.csv", usecols=["programme_id"])["programme_id"]
+    e = np.load(INTERIM / "funnel2_embeddings.npy")
+    a, b = (e[ids.index[ids == i][0]].astype(float) for i in (EXAMPLE, next(iter(COMPARED))))
+    at = [0, 1, 2, 3, e.shape[1] - 1]
+    t = pd.DataFrame({"position": [i + 1 for i in at], "example": a[at], "compared": b[at], "product": (a * b)[at]}).round(6)
+    return pd.concat([t, pd.DataFrame([{"position": "sum", "product": round(float(a @ b), 6)}])], ignore_index=True)
 
 
 def cleaning() -> dict[str, int]:
@@ -68,6 +79,8 @@ def numbers() -> dict[str, str]:
     assert read_oth - kinds_left["7 not full-time at two universities"] == two["kinds"]
     added, merged = int(kinds["change"].eq("added").sum()), int(kinds["change"].eq("joined").sum())
     assert two["kinds"] + added - merged == len(kinds)
+    vec = pd.read_csv(RES / "report_vector.csv").set_index("position")
+    places = dict(zip(("First", "Second", "Third", "Fourth", "Last"), vec.index[:-1]))
     low, high = teach.loc[LEAD, ["taught today %, lowest", "taught today %, highest"]]
     n = lambda x: f"{x:,.0f}"
     out = {
@@ -91,6 +104,9 @@ def numbers() -> dict[str, str]:
         "SaferStudents": f"{kinds.at[SAFER, 'students new to OTH']:.1f}", "SaferScore": f"{main.at[SAFER, 'score']:.2f}", "MediaScore": f"{main.at[MEDIA, 'score']:.2f}",
         "Tests": n(what_if.shape[1] - 1),
     }
+    for k, i in places.items():
+        out |= {f"Vec{k}": f"{vec.at[i, 'example']:.3f}", f"Other{k}": f"{vec.at[i, 'compared']:.3f}", f"Product{k}": f"{vec.at[i, 'product']:z.4f}"}
+    out["Numbers"] = places["Last"]
     return out
 
 
@@ -101,6 +117,7 @@ def tex(values: dict[str, str]) -> str:
 def main() -> None:
     s = similarity()
     s.to_csv(RES / "report_similarity.csv", index=False, encoding="utf-8", lineterminator="\n")
+    vector().to_csv(RES / "report_vector.csv", index=False, encoding="utf-8", lineterminator="\n")
     (RES / "report_cleaning.json").write_text(json.dumps(cleaning(), indent=1) + "\n", encoding="utf-8", newline="\n")
     values = numbers() | {f"Sim{k}": f"{v:.3f}" for k, v in zip(("A", "B", "C", "D", "E", "F"), s["similarity"])}
     (OUT / "numbers.tex").write_text(tex(values), encoding="utf-8", newline="\n")

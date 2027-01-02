@@ -102,6 +102,67 @@ university and the place.
 
 \textbf{Result.} \textbf{\nOffers{} full-time programmes} at \nUniversities{} universities are left: \nOffersBachelor{} bachelor and \nOffersMaster{} master programmes.
 
+\subsubsection{One text for each programme}
+
+To compare the programmes, we need one short text for each of them. We join the title, the topics and the subject. Words that say nothing about the content, such as the degree, are left out (Table~\ref{tab:text}). About half of the programmes list no topics in the catalogue. For them, the text is only the title and the subject.
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{From the entry to the text. Words in grey are left out.}\label{tab:text}
+\begin{tabularx}{\textwidth}{@{}lL@{}}
+\toprule
+& \textbf{Embedded Systems Engineering, Freiburg}\\
+\midrule
+Title & Embedded Systems Engineering \textcolor{black!45}{Bachelor of Science}\\
+Topics & Algorithmenentwurf, Aufbau- und Verbindungstechnik, Hardwareentwicklung, Mikroelektronik, Sensorik, Simulation, Softwaretechnik\\
+Subject & Elektrotechnik \textcolor{black!45}{(grundständig)}\\
+\midrule
+\textbf{Text} & \emph{Embedded Systems Engineering. Algorithmenentwurf, Aufbau- und Verbindungstechnik, Hardwareentwicklung, Mikroelektronik, Sensorik, Simulation, Softwaretechnik. Elektrotechnik}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsubsection{From text to numbers}
+
+A computer cannot compare meanings directly. So a language model turns each text into a list of \textbf{\nNumbers{} numbers}. Texts with a similar meaning get similar numbers. We use the model multilingual-e5-base~\cite{e5}, because it understands German and English, is public and runs on our own computer.
+
+For two programmes $a$ and $b$, we multiply the numbers in pairs and add the results:
+\begin{equation*}
+\text{similarity}(a,b)=a_1b_1+a_2b_2+\dots+a_{\nNumbers}b_{\nNumbers}.
+\end{equation*}
+This is the cosine similarity. Its highest possible value is 1.
+
+\begin{example}{how similar are two Embedded Systems programmes?}
+\centering\footnotesize\vspace{4pt}
+\begin{tabularx}{\linewidth}{@{}Lrrrrcrr@{}}
+\toprule
+\textbf{Number} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \dots & \textbf{\nNumbers} & \textbf{Sum}\\
+\midrule
+University of Freiburg & $\nVecFirst$ & $\nVecSecond$ & $\nVecThird$ & $\nVecFourth$ & \dots & $\nVecLast$ &\\
+TU Chemnitz & $\nOtherFirst$ & $\nOtherSecond$ & $\nOtherThird$ & $\nOtherFourth$ & \dots & $\nOtherLast$ &\\
+\midrule
+Multiplied & $\nProductFirst$ & $\nProductSecond$ & $\nProductThird$ & $\nProductFourth$ & \dots & $\nProductLast$ & \textbf{\nSimA}\\
+\bottomrule
+\end{tabularx}
+\end{example}
+
+Table~\ref{tab:similar} compares Freiburg with four programmes. The order makes sense: the other Embedded Systems programme is closest, and social work is last. But with this model even very different programmes reach about 0.85. So we look at \textbf{which programmes are closest} and not at the value alone.
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{Similarity to Embedded Systems Engineering in Freiburg.}\label{tab:similar}
+\begin{tabular}{@{}lc@{}}
+\toprule
+\textbf{Programme} & \textbf{Similarity}\\
+\midrule
+Embedded Systems, TU Chemnitz & \nSimA\\
+Elektro- und Informationstechnik, OTH Amberg-Weiden & \nSimD\\
+Informatik, University of Bonn & \nSimE\\
+Soziale Arbeit, Hochschule Osnabrück & \nSimF\\
+\bottomrule
+\end{tabular}
+\end{table}
+
 
 % ---- Kept for later, from the older section 2.2 ----
 % Step 3: the limit of 20 students is our own choice; 15 and 25 are also tested.

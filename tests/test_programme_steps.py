@@ -454,3 +454,5 @@ def test_report_numbers_come_from_the_result_files():
     text = "".join(f.read_text(encoding="utf-8") for f in sorted(report.OUT.glob("[0-9]_*.tex")))
     used = {m for m in re.findall(r"\\n([A-Z]\w*)", text)}
     assert used and used <= set(made)
+    vec = pd.read_csv(report.RES / "report_vector.csv").set_index("position")["product"]
+    assert abs(vec["sum"] - sims.iloc[0]) < 1e-5
