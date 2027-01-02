@@ -460,3 +460,6 @@ def test_report_numbers_come_from_the_result_files():
     shares = [r["in both"] / r["in at least one"] for r in first["repeats"]]
     assert len(shares) == 10 and abs(sum(shares) / 10 - first["mean agreement"]) < 1e-3
     assert all(r["old group"] + r["new group"] - r["in both"] == r["in at least one"] for r in first["repeats"])
+    second = json.loads((report.RES / "report_round2.json").read_text(encoding="utf-8"))
+    for j in second["joins"]:
+        assert abs(sum(j["single distances"]) / len(j["single distances"]) - j["distance"]) < 2e-4 and j["joined"] == (j["distance"] <= second["limit"])

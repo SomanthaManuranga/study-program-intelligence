@@ -194,6 +194,55 @@ The average of all 10 repeats is \nMeanAgreement\,\%, so the group is stable.
 
 \textbf{Result of round 1.} \textbf{\nStable{} of the \nRoundOne{} groups are stable.} They hold \nInStable{} programmes. The other \nRoundTwo{} programmes go to round 2.
 
+\subsubsection{Round 2: finding the small groups}
+
+Small subjects have too few programmes for round 1. So we compare the \nRoundTwo{} programmes that are left once more. Here we use the distance, which is $1-\text{similarity}$. The two closest programmes or groups join first, then the next closest, and so on. We stop at a distance of \textbf{\nLimit}. This is the typical distance (median) between two programmes of a stable group in round 1, so the small groups are about as close as the large ones.
+
+\begin{example}{can two pairs of Embedded Systems programmes join?}
+The two programmes in Freiburg join at a distance of \nJoinFreiburg, Chemnitz and Dortmund at \nJoinChemnitz. Now there are two pairs, and four distances between them:
+
+\medskip
+{\centering\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+& \textbf{TU Chemnitz, master} & \textbf{FH Dortmund, master}\\
+\midrule
+University of Freiburg, bachelor & \nDistBachelorChemnitz & \nDistBachelorDortmund\\
+University of Freiburg, master & \nDistMasterChemnitz & \nDistMasterDortmund\\
+\bottomrule
+\end{tabular}\par}
+\medskip
+\begin{equation*}
+\text{average distance}=\frac{\nDistBachelorChemnitz+\nDistBachelorDortmund+\nDistMasterChemnitz+\nDistMasterDortmund}{4}=\nJoinPairs
+\end{equation*}
+This is less than \nLimit, so the two pairs join. In the end, the group has \textbf{\nLeadSize{} programmes at \nLeadUniversities{} universities}. The next programme, Intelligent Systems Design in Hamm-Lippstadt, has a distance of \nTooFar. This is too far, so it stays out.
+\end{example}
+
+A group needs at least two universities, because the programmes of only one university can be a special case.
+
+\subsubsection{Result of step 1}
+
+Table~\ref{tab:groups} shows all groups. \textbf{\nShareInGroup\,\% of all full-time programmes are in a group.}
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{The groups of step 1.}\label{tab:groups}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+& \textbf{Groups} & \textbf{Programmes}\\
+\midrule
+Round 1: stable groups & \nStable & \nInStable\\
+Round 2: groups with 10 or more programmes & \nMiddle & \nInMiddle\\
+Round 2: groups with 2 to 9 programmes & \nSmall & \nInSmall\\
+\midrule
+\textbf{All groups} & \textbf{\nGroups} & \textbf{\nInGroup}\\
+No group & & \nNoGroup\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{How sure are we?} An AI language model (Claude) read \nGroupsRead{} random groups. In \nGroupsGood{} of them, the programmes really belong together. Our target was \nGroupsTarget, so some groups are mixed. We also built the groups with a second language model. Only \nSecondModelFound{} of \nSecondModelKinds{} subjects that we compared were found again. Embedded Systems was not one of them, because most of its master programmes joined Elektrotechnik. So the borders of a group are not exact. A group only helps us to find candidates, and the next steps check them.
+
 
 % ---- Kept for later, from the older section 2.2 ----
 % Step 3: the limit of 20 students is our own choice; 15 and 25 are also tested.
@@ -228,3 +277,6 @@ The average of all 10 repeats is \nMeanAgreement\,\%, so the group is stable.
 
 % ---- Kept for section 4 (limits), from step 1, cleaning ----
 % \textbf{How sure are we?} A second count gives the same numbers. The list shows the catalogue on 19 October 2026. About 1\,\% of the programmes (\nHidden) could still be repeated, because their titles differ only a little.
+
+% ---- Kept for section 4 (limits), from step 1, round 2 ----
+% The group Embedded Systems is close to the limit: the last join (three programmes of the DHBW and one of Zwickau) has the distance 0.0717, the limit is 0.0720. With a slightly lower limit the group has only 6 programmes.

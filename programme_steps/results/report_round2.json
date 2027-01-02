@@ -1,0 +1,215 @@
+{
+ "limit": 0.072,
+ "programmes": 6839,
+ "groups": 591,
+ "programmes in groups": 5516,
+ "example group": 235,
+ "size": 10,
+ "universities": 7,
+ "joins": [
+  {
+   "distance": 0.0253,
+   "joined": true,
+   "first": [
+    "Embedded Systems - Automotive Engineering, bachelor, Duale Hochschule Baden Württemberg"
+   ],
+   "second": [
+    "Embedded Systems - General Engineering, bachelor, Duale Hochschule Baden Württemberg"
+   ],
+   "single distances": [
+    0.0253
+   ]
+  },
+  {
+   "distance": 0.0314,
+   "joined": true,
+   "first": [
+    "Embedded Systems Engineering, bachelor, Universität Freiburg im Breisgau"
+   ],
+   "second": [
+    "Embedded Systems Engineering, master, Universität Freiburg im Breisgau"
+   ],
+   "single distances": [
+    0.0314
+   ]
+  },
+  {
+   "distance": 0.0359,
+   "joined": true,
+   "first": [
+    "Embedded Systems, master, TU Chemnitz"
+   ],
+   "second": [
+    "Embedded Systems Engineering, master, Fachhochschule Dortmund"
+   ],
+   "single distances": [
+    0.0359
+   ]
+  },
+  {
+   "distance": 0.0424,
+   "joined": true,
+   "first": [
+    "Embedded Systems Engineering, bachelor, Universität Freiburg im Breisgau",
+    "Embedded Systems Engineering, master, Universität Freiburg im Breisgau"
+   ],
+   "second": [
+    "Embedded Systems, master, TU Chemnitz",
+    "Embedded Systems Engineering, master, Fachhochschule Dortmund"
+   ],
+   "single distances": [
+    0.0333,
+    0.0329,
+    0.0469,
+    0.0566
+   ]
+  },
+  {
+   "distance": 0.0436,
+   "joined": true,
+   "first": [
+    "Embedded Systems - Aerospace Engineering, bachelor, Duale Hochschule Baden Württemberg"
+   ],
+   "second": [
+    "Embedded Systems - Automotive Engineering, bachelor, Duale Hochschule Baden Württemberg",
+    "Embedded Systems - General Engineering, bachelor, Duale Hochschule Baden Württemberg"
+   ],
+   "single distances": [
+    0.0408,
+    0.0463
+   ]
+  },
+  {
+   "distance": 0.051,
+   "joined": true,
+   "first": [
+    "Embedded Systems Design, master, Hochschule Bremerhaven"
+   ],
+   "second": [
+    "Embedded Systems Engineering, bachelor, Universität Freiburg im Breisgau",
+    "Embedded Systems Engineering, master, Universität Freiburg im Breisgau",
+    "Embedded Systems, master, TU Chemnitz",
+    "Embedded Systems Engineering, master, Fachhochschule Dortmund"
+   ],
+   "single distances": [
+    0.0478,
+    0.0508,
+    0.0472,
+    0.0581
+   ]
+  },
+  {
+   "distance": 0.0589,
+   "joined": true,
+   "first": [
+    "Embedded Systems Engineering, ISE, master, Universität Duisburg-Essen"
+   ],
+   "second": [
+    "Embedded Systems Design, master, Hochschule Bremerhaven",
+    "Embedded Systems Engineering, bachelor, Universität Freiburg im Breisgau",
+    "Embedded Systems Engineering, master, Universität Freiburg im Breisgau",
+    "Embedded Systems, master, TU Chemnitz",
+    "Embedded Systems Engineering, master, Fachhochschule Dortmund"
+   ],
+   "single distances": [
+    0.0656,
+    0.0561,
+    0.0474,
+    0.055,
+    0.0706
+   ]
+  },
+  {
+   "distance": 0.068,
+   "joined": true,
+   "first": [
+    "Embedded and Autonomous Systems, master, Westsächsische Hochschule"
+   ],
+   "second": [
+    "Embedded Systems - Aerospace Engineering, bachelor, Duale Hochschule Baden Württemberg",
+    "Embedded Systems - Automotive Engineering, bachelor, Duale Hochschule Baden Württemberg",
+    "Embedded Systems - General Engineering, bachelor, Duale Hochschule Baden Württemberg"
+   ],
+   "single distances": [
+    0.0556,
+    0.0619,
+    0.0865
+   ]
+  },
+  {
+   "distance": 0.0717,
+   "joined": true,
+   "first": [
+    "Embedded Systems Engineering, ISE, master, Universität Duisburg-Essen",
+    "Embedded Systems Design, master, Hochschule Bremerhaven",
+    "Embedded Systems Engineering, bachelor, Universität Freiburg im Breisgau",
+    "Embedded Systems Engineering, master, Universität Freiburg im Breisgau",
+    "Embedded Systems, master, TU Chemnitz",
+    "Embedded Systems Engineering, master, Fachhochschule Dortmund"
+   ],
+   "second": [
+    "Embedded and Autonomous Systems, master, Westsächsische Hochschule",
+    "Embedded Systems - Aerospace Engineering, bachelor, Duale Hochschule Baden Württemberg",
+    "Embedded Systems - Automotive Engineering, bachelor, Duale Hochschule Baden Württemberg",
+    "Embedded Systems - General Engineering, bachelor, Duale Hochschule Baden Württemberg"
+   ],
+   "single distances": [
+    0.0727,
+    0.0677,
+    0.091,
+    0.1032,
+    0.0876,
+    0.0708,
+    0.1024,
+    0.1007,
+    0.0683,
+    0.0473,
+    0.077,
+    0.0764,
+    0.0709,
+    0.0592,
+    0.0873,
+    0.0846,
+    0.0533,
+    0.0413,
+    0.057,
+    0.0778,
+    0.067,
+    0.0453,
+    0.0583,
+    0.0542
+   ]
+  },
+  {
+   "distance": 0.0836,
+   "joined": false,
+   "first": [
+    "Intelligent Systems Design, bachelor, Hochschule Hamm-Lippstadt"
+   ],
+   "second": [
+    "Embedded Systems Engineering, ISE, master, Universität Duisburg-Essen",
+    "Embedded Systems Design, master, Hochschule Bremerhaven",
+    "Embedded Systems Engineering, bachelor, Universität Freiburg im Breisgau",
+    "Embedded Systems Engineering, master, Universität Freiburg im Breisgau",
+    "Embedded Systems, master, TU Chemnitz",
+    "Embedded Systems Engineering, master, Fachhochschule Dortmund",
+    "Embedded and Autonomous Systems, master, Westsächsische Hochschule",
+    "Embedded Systems - Aerospace Engineering, bachelor, Duale Hochschule Baden Württemberg",
+    "Embedded Systems - Automotive Engineering, bachelor, Duale Hochschule Baden Württemberg",
+    "Embedded Systems - General Engineering, bachelor, Duale Hochschule Baden Württemberg"
+   ],
+   "single distances": [
+    0.0873,
+    0.0736,
+    0.0766,
+    0.0793,
+    0.0706,
+    0.0778,
+    0.0834,
+    0.0832,
+    0.101,
+    0.103
+   ]
+  }
+ ]
+}

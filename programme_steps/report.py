@@ -5,7 +5,7 @@
 Writes Report/AI_Project_Report/numbers.tex (one LaTeX command per number, so no number is typed by hand) and
 three small result files in programme_steps/results/: report_similarity.csv and report_vector.csv (worked example of the
 similarity) and report_cleaning.json (what the cleaning of the catalogue removed). The map of all programmes and the
-numbers of round 1 (report_round1.json) come from programme_steps/report_map.py, which takes longer.
+numbers of rounds 1 and 2 (report_round1.json, report_round2.json) come from programme_steps/report_map.py, which takes longer.
 """
 
 from __future__ import annotations
@@ -18,6 +18,7 @@ from .step1 import HERE, INTERIM, RES, catalogue
 
 OUT = HERE.parent / "Report" / "AI_Project_Report"
 LEAD, SECOND, SAFER, MEDIA = "Embedded Systems BA", "Visual Computing MA", "IT-Sicherheit BA", "Online-Medien BA"
+READER = {"read": 30, "good": 22, "target": 24}      # AI reader's check of random groups: docs/funnel_run2_notes.md, criterion G9
 EXAMPLE = 78846185                      # Embedded Systems Engineering B.Sc., Freiburg
 COMPARED = {73424450: "Embedded Systems, master, TU Chemnitz", 73423928: "Embedded Systems Design, master, HS Bremerhaven"}
 TITLES = (("Elektrotechnik Bachelor", "Kiel"), ("Elektro- und Informationstechnik Bachelor of Engineering", "Amberg, Oberpfalz"), ("Informatik Bachelor of Science", "Bonn"), ("Soziale Arbeit Bachelor", "Osnabrück"))
@@ -85,6 +86,13 @@ def numbers() -> dict[str, str]:
     first = json.loads((RES / "report_round1.json").read_text(encoding="utf-8"))
     repeat = first["repeats"][0]
     assert first["programmes in stable groups"] + first["programmes left for round 2"] == offers
+    second = json.loads((RES / "report_round2.json").read_text(encoding="utf-8"))
+    pairs = next(j for j in second["joins"] if len(j["first"]) == len(j["second"]) == 2)      # Freiburg bachelor and master, Chemnitz and Dortmund
+    near, out_of_reach = [j for j in second["joins"] if len(j["first"]) == len(j["second"]) == 1], second["joins"][-1]
+    join = {town: next(j["distance"] for j in near if town in j["first"][0]) for town in ("Freiburg", "Chemnitz")}
+    size = one["groups by kind"]
+    assert not out_of_reach["joined"] and second["programmes"] == first["programmes left for round 2"] and second["groups"] == size["mid-sized"]["groups"] + size["rare"]["groups"]
+    other = json.loads((HERE.parent / "results" / "final" / "embedding.json").read_text(encoding="utf-8"))
     low, high = teach.loc[LEAD, ["taught today %, lowest", "taught today %, highest"]]
     n = lambda x: f"{x:,.0f}"
     out = {
@@ -111,6 +119,11 @@ def numbers() -> dict[str, str]:
     out |= {"RoundOne": n(first["groups of round 1"]), "Stable": n(first["stable groups"]), "InStable": n(first["programmes in stable groups"]), "RoundTwo": n(first["programmes left for round 2"]),
             "OldGroup": n(repeat["old group"]), "NewGroup": n(repeat["new group"]), "InBoth": n(repeat["in both"]), "InEither": n(repeat["in at least one"]),
             "Agreement": n(100 * repeat["agreement"]), "MeanAgreement": n(100 * first["mean agreement"])}
+    out |= {"Limit": f"{second['limit']:.3f}", "JoinFreiburg": f"{join['Freiburg']:.3f}", "JoinChemnitz": f"{join['Chemnitz']:.3f}", "JoinPairs": f"{pairs['distance']:.4f}", "TooFar": f"{out_of_reach['distance']:.3f}",
+            "LeadSize": n(second["size"]), "LeadUniversities": n(second["universities"]), "Middle": n(size["mid-sized"]["groups"]), "InMiddle": n(size["mid-sized"]["full-time offers"]),
+            "Small": n(size["rare"]["groups"]), "InSmall": n(size["rare"]["full-time offers"]), "ShareInGroup": n(100 * one["full-time offers in a group"] / offers),
+            "GroupsRead": n(READER["read"]), "GroupsGood": n(READER["good"]), "GroupsTarget": n(READER["target"]), "SecondModelKinds": n(other["kinds compared"]), "SecondModelFound": n(other["found again"])}
+    out |= {f"Dist{k}": f"{v:.4f}" for k, v in zip(("BachelorChemnitz", "BachelorDortmund", "MasterChemnitz", "MasterDortmund"), pairs["single distances"])}
     for k, i in places.items():
         out |= {f"Vec{k}": f"{vec.at[i, 'example']:.3f}", f"Other{k}": f"{vec.at[i, 'compared']:.3f}", f"Product{k}": f"{vec.at[i, 'product']:z.4f}"}
     out["Numbers"] = places["Last"]

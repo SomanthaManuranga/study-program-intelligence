@@ -1,9 +1,10 @@
-"""Map of all programmes and sample calculation of round 1 for the written report (about three minutes).
+"""Map of all programmes and sample calculations of rounds 1 and 2 for the written report (about three minutes).
 
     python -m programme_steps.report_map      # from the repository root; needs the project's data/ folder
 
 Repeats round 1 of the grouping with the saved rules, checks that the same stable groups come out, and writes
-Report/AI_Project_Report/figures/programme_map.png and programme_steps/results/report_round1.json.
+Report/AI_Project_Report/figures/programme_map.png and, in programme_steps/results/, report_round1.json and
+report_round2.json (every join of the group Embedded Systems in round 2 and the first programme that stays out).
 """
 
 from __future__ import annotations
@@ -42,6 +43,32 @@ def round_one(emb: np.ndarray, types: np.ndarray, stable: set[int], rules: dict,
     return {"groups of round 1": int(ref.max() + 1), "example group": EXAMPLE_GROUP, "repeats": repeats, "mean agreement": round(float(np.mean([r["agreement"] for r in repeats])), 4)}
 
 
+def round_two(emb: np.ndarray, o: pd.DataFrame) -> dict:
+    """Round 2 again (average linkage of the programmes without a stable group): the joins of the group Embedded Systems."""
+    from scipy.cluster.hierarchy import fcluster, linkage
+    from scipy.spatial.distance import pdist
+    types, stable = o["type"].to_numpy(), o["kind"].eq("stable").to_numpy()
+    limit = float(np.median(np.concatenate([pdist(emb[types == c], "cosine") for c in np.unique(types[stable])])))
+    d, x = o[~stable].reset_index(drop=True), emb[~stable]
+    z = linkage(pdist(x, "cosine"), "average")
+    of = pd.Series(fcluster(z, limit, "distance"))
+    enough = d.groupby(of)["institution"].nunique().loc[lambda s: s >= 2].index
+    mine = set(np.flatnonzero(d["type"] == ORANGE))
+    assert len(enough) == d.loc[d["type"] >= 0, "type"].nunique() and mine == set(np.flatnonzero(of == of[min(mine)])), "round 2 does not give the saved groups"
+    name = lambda k: f"{d['clean_title'][k]}, {d['level'][k]}, {d['institution'][k]}"
+    inside, joins = {k: [k] for k in range(len(d))}, []
+    for i, (a, b, height, _) in enumerate(z):
+        left, right = inside.pop(int(a)), inside.pop(int(b))
+        inside[len(d) + i] = left + right
+        if mine & set(left + right):
+            part = [float(1 - x[p] @ x[q]) for p in left for q in right]
+            joins.append({"distance": round(float(height), 4), "joined": bool(height <= limit), "first": [name(k) for k in left], "second": [name(k) for k in right], "single distances": [round(v, 4) for v in part]})
+            if height > limit:
+                break
+    return {"limit": round(limit, 4), "programmes": len(d), "groups": len(enough), "programmes in groups": int(of.isin(enough).sum()), "example group": ORANGE, "size": len(mine),
+            "universities": int(d.loc[sorted(mine), "institution"].nunique()), "joins": joins}
+
+
 def draw(emb: np.ndarray, types: np.ndarray) -> None:
     import matplotlib
     matplotlib.use("Agg")
@@ -73,7 +100,7 @@ def draw(emb: np.ndarray, types: np.ndarray) -> None:
 
 def main() -> None:
     from study_program_intelligence.analysis.funnel_types import config
-    o = pd.read_csv(INTERIM / "funnel2_offer_types.csv", usecols=["full_time", "type", "kind"])
+    o = pd.read_csv(INTERIM / "funnel2_offer_types.csv", usecols=["full_time", "type", "kind", "clean_title", "level", "institution"])
     full = o["full_time"].to_numpy()
     emb, types = np.load(INTERIM / "funnel2_embeddings.npy").astype(np.float64)[full], o.loc[full, "type"].to_numpy()
     kind = o.loc[full, "kind"]
@@ -82,7 +109,9 @@ def main() -> None:
     r = round_one(emb, types, stable, config()["discovery"])
     r |= {"stable groups": len(stable), "programmes in stable groups": int(kind.eq("stable").sum()), "programmes left for round 2": int(kind.ne("stable").sum())}
     (RES / "report_round1.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8", newline="\n")
-    print(json.dumps(r, indent=1))
+    two = round_two(emb, o[full].reset_index(drop=True))
+    (RES / "report_round2.json").write_text(json.dumps(two, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    print(json.dumps(r | two, indent=1, ensure_ascii=False))
 
 
 if __name__ == "__main__":
